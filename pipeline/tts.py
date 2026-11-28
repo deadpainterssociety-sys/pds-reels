@@ -75,7 +75,7 @@ def weight(w):  # rough share of the phrase's duration, refined later by align.p
     except Exception: return max(2, len(w))
 
 
-audio = [np.zeros(int(0.2 * SR), np.float32)]; t = 0.2; tl = []
+lead = float(story.get("lead", 0.2)); audio = [np.zeros(int(lead * SR), np.float32)]; t = lead; tl = []   # "lead": music alone on the painting before line 1 (long videos 2.5–3.5 s, 28 Nov 2026)
 for ln in story["lines"]:
     words_all, l_s = [], t
     for text, pause, sp in ln["perf"]:

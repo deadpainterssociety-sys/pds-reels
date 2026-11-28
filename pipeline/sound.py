@@ -153,10 +153,15 @@ def pop():
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 45) * 0.6
 
 
-def duck_env(voice, depth_db=-10, att=0.03, rel=0.35):
-    """gain curve that dips the music under the narration (attack 30 ms, release 350 ms)"""
+def duck_env(voice, depth_db=-10, att=0.03, rel=0.35, hold=0.0):
+    """gain curve that dips the music under the narration (attack 30 ms, release 350 ms).
+    hold: seconds the dip stays down after the voice stops, so the music doesn't pump up in the short pauses between
+    clauses and only rises in real breaths (long videos, 28 Nov 2026: hold 0.7, release 1.0)"""
     e = np.convolve(np.abs(voice), np.ones(int(0.02 * SR)) / int(0.02 * SR), mode="same")
     on = (e > 0.02).astype(float); out = np.zeros_like(on)
+    if hold > 0:
+        h = int(hold * SR); c = np.concatenate([[0.0], np.cumsum(on)])
+        idx = np.arange(len(on)); on = ((c[idx + 1] - c[np.maximum(0, idx + 1 - h)]) > 0).astype(float)
     a_c, r_c = np.exp(-1 / (att * SR)), np.exp(-1 / (rel * SR)); v = 0
     for i in range(0, len(on), 64):
         tgt = on[i]; c = a_c if tgt > v else r_c

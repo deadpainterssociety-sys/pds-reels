@@ -1,4 +1,4 @@
-# LONG.md — producer brief for the long videos (8–12 minutes, 16:9, YouTube)
+# LONG.md — producer brief for the long videos (4–8 minutes, 16:9, YouTube)
 
 You run unattended in GitHub Actions (workflow `longform.yml`). Nobody can answer questions: make the best call, keep
 quality at the level of the reference, and leave clear notes. **This file replaces steps 1–10 of CLAUDE.md for this
@@ -7,13 +7,18 @@ and the whole last section, *Learned from feedback*: Gigi's corrections override
 
 **The reference is `stories/repin-cossacks-long/`** (Gigi, 21 Nov 2026: "10/10 video. THIS IS THE QUALITY I EXPECT").
 Open its `script.py`, `plan.py`, `visuals.py`, `facts.json` first and copy their structure, density and care. It runs 9:20; ours are now 6–8 minutes, so keep its density and cut a chapter or two, never the care. Your story
-lives in `stories/<painter-keyword>-long/` with the same four files; `plan.py` writes `story.json`.
+lives in `stories/<painter-keyword>-long/` with the same four files; `plan.py` writes `story.json`. Keep its care, NOT
+its voice: since 28 Nov 2026 our films tell a secret, not a documentary (step 3).
 
 Your task names the slot: the date it goes public (Monday, Thursday or Saturday, 19:00 Madrid; three a week since 28 Nov 2026). The workflow, not you, voices the
 final narration (Chirp 3 HD "Enceladus"), renders, uploads it as private scheduled, and sends Gigi the preview on
 Telegram. You never publish, never call YouTube/Telegram, never read secrets. Budget: about 2–2.5 hours of work.
 
 ## 1. Pick the story
+- **E4 is running (EXPERIMENTS.md, 5 Dec 2026 – 2 Jan 2027).** A Saturday slot is arm B: a **4–6 minute** film
+  (560–800 words, 3–4 chapters); a Monday or Thursday slot is arm A (6–8 minutes, as below). Put
+  `"experiment": {"id": "E4", "arm": "B"}` (or `"A"`) in the story; `validate_long.py` checks words and chapters by arm.
+  Pick the Saturday story so it is complete in 5 minutes: one painting, one idea, mostly looking.
 - **Taboo is king (Gigi, 28 Nov 2026).** Every long video is a painting whose thumbnail you simply HAVE to click:
   religious taboo (Satan, a banned image of God, a scandalous Madonna), sexual taboo (who really posed, an affair, a
   painting censored for desire; framed safely, faces not bodies), political taboo (banned, burned, a ruler insulted),
@@ -31,23 +36,58 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   is good (the Short then funnels to it); a fresh story is fine too.
 
 ## 2. Research (this protects the channel)
-- Museum page first, then Wikipedia (read via wikiwand.com if wikipedia.org refuses) **and its cited sources**, then
-  scholars, catalogues, major newspapers; Russian/Ukrainian/Spanish/… sources are fine (translate yourself).
-- `facts.json`: 20–30 entries `{"claim", "source": "url ; url"}`, one per narrated claim; two sources wherever they
-  differ. Numbers, dates, names, quotes exactly as the source has them. Legends and anecdotes are narrated as such
+- **Reliable sources first (Gigi, 28 Nov 2026: pedants caught shaky claims in our sources).** In this order: the
+  museum's own page, collection entry and publications; scholarly books and articles (Google Books, JSTOR, Persée,
+  university presses, exhibition catalogues, catalogues raisonnés); archives and letters (national libraries, the
+  painter's correspondence, period newspapers in digitised archives); then serious journalism (The Guardian, NYT, BBC,
+  Smithsonian, The Art Newspaper, El País…). Russian/Polish/Spanish/… sources are fine (translate yourself).
+- **Wikipedia is a map, not a source.** Read it (via wikiwand.com if wikipedia.org refuses) to find leads, then open
+  what it cites and cite THAT. Never cite content farms or listicles (TheCollector, Artincontext, Daily Art Magazine,
+  My Modern Met, Medium, Ranker…), YouTube videos or social media. Every fact needs at least one source outside
+  `WEAK_SOURCES` (automation/common.py); `validate_long.py` lists the ones that don't. If only weak sources say it, cut it.
+- `facts.json`: 20–30 entries (15–22 for an E4 arm-B film) `{"claim", "source": "url ; url"}`, one per narrated claim;
+  two sources wherever they differ. Numbers, dates, names, quotes exactly as the source has them. Legends and anecdotes are narrated as such
   ("the story goes", "he supposedly said"). Where sources conflict on a date, narrate the season or the year only.
 - Quotes on screen: the words of a cited source (for a translation, a translation a source prints), under ~20 words.
 - Current events (wars, lawsuits, thefts): state facts plainly, name who did what as the sources do, no opinions.
+- Another channel's video on the same painting is never a source, and its script, order of details and lines are never
+  ours: watch it for what people respond to, then build our own film from our own sources.
 
 ## 3. Script (`script.py`: `L = [(id, [[text, pause_s, speed], …]), …]`)
-- **850–1,100 words** (≈ 6–8 min with Enceladus; Gigi, 28 Nov 2026: shorter until we monetize), plain spoken English, short phrases, no clichés, no jokes at the end.
+- **850–1,100 words** (≈ 6–8 min with Enceladus; Gigi, 28 Nov 2026: shorter until we monetize; E4 arm B 560–800), plain spoken English, short phrases, no clichés, no jokes at the end.
+- **Tell a secret, not a documentary (Gigi, 28 Nov 2026: "our videos sound like a boring documentary"; the Satan
+  video she liked "felt like a taboo controversial secret"; study in SAFARI.md, 28 Nov).** Write it like this:
+  1. *Talk to one viewer.* In front of the painting use "you" and the present tense ("He is smiling at you."); the
+     past tense is for the backstory only.
+  2. *Name the forbidden thing bluntly, then break the expectation.* Line 1 is still one claim ≤ 10 words; the next
+     2–4 short lines say what is wrong with it, what it is NOT, what nobody expects.
+  3. *Hand over the uncomfortable idea by ~60 s.* One plain sentence that is the film's secret: what this painting
+     says about power, money, desire, faith or death, and about us. Every chapter then proves or deepens it. The idea
+     is the throughline, not the painter's life.
+  4. *The painter comes second, and briefly*: after the idea, about 40 s in a 5-minute film (60 s in 7), only the facts
+     that serve the idea. Never open a chapter documentary-style ("Florence, the spring of 1880. Böcklin is fifty-two,
+     a Swiss painter…"): open on the painting, a question, or a person doing something.
+  5. *Guided looking is the spine.* At least a third of the film is ON the painting, moving the eye detail by detail
+     with plain imperatives ("Look at what he is sitting on." "Now look down."), each detail decoded as a small
+     revelation, from the harmless to the most disturbing.
+  6. *Short hard landings.* A beat ends on a line of 3–8 words that lands its meaning, then 0.8–1.2 s of silence.
+  7. *History only as a reveal*: 2–4 sentences, only when it changes how we read the painting, ending back on it.
+  8. *One human crack*: a small, sourced anecdote that shows the painter (or the model, the owner) fragile or strange.
+  9. *Close the circle*: the last chapter says the idea once more in one sentence and comes back to the cold open's
+     first image for the reflective line, then "It hangs in the …".
+  10. *Few names, plain words*: at most 6 named people in a 4–6-minute film, 8 in 6–8 minutes; everyone else is "a
+      critic", "his patron", "a priest". Plain words over academic ones ("paid for", not "commissioned").
+  11. *The secret is in the telling, never invented*: no "banned", "hidden", "they don't want you to know" unless a
+      source says exactly that. Hedges stay where sources hedge.
 - **Cold open ≤ 25 s**: line 1 is ONE claim about the painting on screen, ≤ 10 words, no date ("These men are laughing at
   an emperor."). Then the stakes, the human angle, the promise. (Bosch lost 57 % of viewers in its first 25 s.)
 - 4–6 chapters, each a step of the story with its own small turn; time order; a "Look closely" moment on the painting;
   the twist about two thirds in; the last chapter answers the title and the cold open, then ends with a reflective
   line and **exactly**: "It hangs in the <Museum>, in <City>."
 - Hedges where the facts are legends. Dates said normally; years in `say` ("1891": "eighteen ninety-one").
-- Pauses: 0.15–0.3 between clauses, 0.6–1.0 after a beat, 2.2 at the end of a chapter (the chapter card needs it).
+- Pauses: 0.15–0.3 between clauses, 0.8–1.2 after a beat lands, 2.8–3.5 at the end of a chapter (the chapter card
+  and the music's breath, step 4).
+- `"lead": 3.0` in the story (plan.py): 3 s of music alone on the painting before line 1 (step 4).
 - `chirp_say`: plain respellings for names Chirp may anglicise ("Yavornytsky": "Yavor-nitsky"); `ipa` for Kokoro.
 
 ## 4. Images and music (CI downloads directly: be patient, give these Bash calls a 1800000 ms timeout)
@@ -56,7 +96,8 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   documents, other works mentioned. Public domain preferred; CC BY/BY-SA only with the author's name: image `credit`,
   an on-screen `credit` overlay, and a line in `youtube.credits`.
 - Music: 4–8 public-domain recordings from Commons (Musopen and similar; composer died before 1956, check the
-  recording's licence) that fit the country/period/mood; declare them in `MUSIC["tracks"]` with `commons` titles.
+  recording's licence) that fit the country/period/mood; declare them in `MUSIC["tracks"]` with `commons` titles
+  (3–5 for an E4 arm-B film).
 - Declare all of them in `visuals.py` (`IM`), run `python stories/<slug>/plan.py`, then
   `python pipeline/fetch_images.py <slug> --minutes 40` (it downloads images and music; it falls back to big
   thumbnails when Wikimedia rate-limits). Check every file exists and is large enough; replace what failed.
@@ -67,14 +108,27 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   framed (`frame=True`, `z ≈ 0.62`) need a point near the head (`[x, 0.25]`), or the head is cut.
 - About one shot per phrase group (~5 s); slow moves (zoom change ≤ 0.15); hard cuts with `hit="big"` only on the
   reveal (after line 1) and on the finished painting; `gray=` for the past/backstory, colour for the painting.
-- Overlays: `title` after the cold open, a `chapter` card per chapter, `lower` thirds for people (only over THAT
-  person's picture — check), `label` (small, top-left: what the picture is), `quote` cards (≤ 3–4), one `stamp` at
-  most, `ring` on details, `credit` for CC photos, `pin` on the ending, `end` for the end screen.
+- **Bare-minimum text on screen (Gigi, 28 Nov 2026: too much info text "loses class and elegance").** The narration
+  carries names and dates; text appears only where the eye needs it. `title` after the cold open; a `chapter` card
+  per chapter (≤ 4 words); `lower` thirds for at most 4 people, on their first appearance only, over THAT person's
+  picture (check); `label` at most 8 (6 in an arm-B film), ≤ 28 characters (place · year), only on a picture the
+  narration doesn't name at that moment, never on the main painting, never twice; `quote` cards ≤ 2; no `stamp`;
+  `ring` on details (no text); `credit` for CC photos (prefer public-domain images, fewer credits); `pin` on the
+  ending; `end` for the end screen. `validate_long.py` counts them.
   **Never a big `year` date card** (Gigi, 21 Nov 2026; build_story.py drops them anyway).
 - Light backgrounds (maps, sketches on paper, skies) get `dim=0.2–0.35` so labels stay readable.
 - Anchors: `A(line, "word", nth)` matches lowercase words: "And"/"The"/"In" often need `nth` > 1 — check each one.
-- Music cue sheet: one recording per chapter mood, crossfades at chapter cards; measure each recording's loudness
-  (5-s windows, as in the reference notes) and set `start` so a climax lands on the reveal or the payoff.
+- **Music timing (Gigi, 28 Nov 2026: the Satan video "nailed classical music timing"; measured in SAFARI.md).**
+  - *Music first*: the film opens on the painting with ~3 s of music alone (`"lead": 3.0`), its first note at 0 s.
+  - *A new piece at each turn of the story* (the idea, the painter, the looking, the history, the ending), crossfaded at
+    the chapter card; never a change in the middle of a thought. Measure each recording's loudness (5-s windows, as
+    in the reference notes) and set `start` so a climax lands on the reveal or the payoff.
+  - *Silence before the line that matters*: 2–4 times per film (the title reveal, the twist, the payoff), cut the
+    music for the last 0.6–1.0 s before that line: `MUSIC["drops"] = [[A("c3a", off=-0.9), A("c3a")], …]`.
+  - *Let it breathe*: the pause after the last line of each movement (2.8–3.5 s) is where the music comes up; hold the
+    picture there. Under the voice the music is a steady bed: score.py holds the dip through short pauses in long
+    videos (`duck_hold` 0.7 s, `duck_release` 1.0 s), so it never pumps between clauses.
+  - *The ending plays out*: the last recording carries on under the end screen and fades over its last 8 s.
 
 ## 6. Timing pass, stills, thumbnails (your timeline is Kokoro; the final Chirp voice is ~5 % faster, anchors follow words)
 - `VOICE=kokoro python pipeline/tts.py <slug> && python pipeline/align.py <slug>` (≈ 10 min), then
@@ -95,7 +149,7 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
 ## 7. YouTube fields (`plan.py` → `story["youtube"]`) and checks
 - `titles`: A and B, ≤ 60 characters, a concrete claim or question about what is on screen (see the packaging rule in
   step 6), no numbers, no "you won't believe"; borrowed fame when there is one. `description_lead` (facts, names), `hashtags` (3), `credits` (all images: PD lines + every CC author/licence),
-  `sources` (12–18 best public URLs), `thumbnail`, `intro_chapter`, `outro_chapter` (not a chapter name),
+  `sources` (12–18 best public URLs: museums, scholars, archives, newspapers first; at most 2 Wikipedia links, no blogs), `thumbnail`, `intro_chapter`, `outro_chapter` (not a chapter name),
   `pinned_comment` (one line of extra fact + a question, ending with our signature 👁️, never a heart). `"next": False`. Add `"slot": "<YYYY-MM-DD>"` at the top level.
 - `python automation/validate_long.py <slug>` must print no problems. Fix everything it lists and run it again.
 - Do NOT render (the workflow renders on a bigger machine), do not commit or push, do not schedule anything.

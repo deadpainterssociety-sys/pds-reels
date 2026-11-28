@@ -56,8 +56,13 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   current bottom row, so the next story still follows the bottom row's formula.
 
 ### 2. Research and verify (this is what protects the channel)
-- WebSearch, then WebFetch the best results: the museum's own page first, then Wikipedia **and its cited sources**,
-  then a scholar/catalogue/major newspaper. Every claim you narrate needs ≥ 1 solid source; use 2 when sources differ.
+- WebSearch, then WebFetch the best results. **Reliable sources first (Gigi, 28 Nov 2026: pedants caught shaky
+  claims):** the museum's own page and collection entry; scholarly books and articles (Google Books, JSTOR, museum and
+  university publications, exhibition catalogues); archives and letters; then serious journalism (Guardian, NYT, BBC,
+  Smithsonian, The Art Newspaper). **Wikipedia is a map, not a source**: use it to find leads, then open and cite what it
+  cites. Content farms and listicles (TheCollector, Artincontext, Daily Art Magazine, My Modern Met, Medium…), wikis,
+  YouTube and social media never carry a claim. Every claim you narrate needs ≥ 1 solid source outside
+  `WEAK_SOURCES` (automation/common.py; `validate.py` checks); use 2 when sources differ. Only weak sources? Cut it.
 - Numbers, dates, names and quotes must match the source exactly. Quotes must be checked word for word or dropped.
 - Where scholars hedge, the narration hedges ("historians think…", "the legend says…"). Never state a legend as fact.
 - Write `facts`: `[{"claim": "...", "source": "https://… ; https://…"}]` — one entry per narrated claim (6–10 entries).
@@ -89,6 +94,10 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
 - Years and numbers: write digits in the text and add the spoken form to `say` ("1715": "seventeen fifteen").
   Names the voice may get wrong go to `ipa` (story) or `pipeline/pronounce.json` → `en-us` → `ipa` (if reusable).
 - Plain, vivid, spoken English. No clichés ("little did they know"), no rhetorical lists, no jokes at the end.
+- **A secret, not a documentary (Gigi, 28 Nov 2026).** In front of the painting talk to the viewer in the present
+  tense ("He is smiling at *you.*"); say the uncomfortable idea the painting holds in one plain line; end beats on short
+  hard lines (3–8 words). No "<City>, <year>. <Name> was a <nationality> painter…" openings. The taboo tone comes from
+  the telling, never from invented claims (LONG.md step 3 has the full list).
 
 ### 5. Voice check (by ear, via the recogniser)
 - `./make_reel.sh <slug> 1 2`. It prints the duration/wpm and, per line, `matched/total heard: …`.
@@ -123,9 +132,11 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   colour for the payoff (`"hit": "big"` once more) → ending on a face/detail with the museum pin.
   Pose `"<point>@<zoom>"` (z = 1 fills the 9:16 frame; z < 1 + `"frame": true` = small framed picture). Keep motion
   gentle (`from`→`to` zoom change ≤ 0.2). Don't put the caption zone (lower third) over the only face in a shot.
-- Overlays: `label` (mono caps top-left: place · date · source), `pin` (museum, on the ending), `title` (a name worth
+- Overlays — **bare minimum (Gigi, 28 Nov 2026: too much info text "loses class and elegance")**: the captions already
+  carry the words, so add text only where the eye needs it. `label` (mono caps top-left: place · year, ≤ 28
+  characters, at most 3 per reel; F4 series: one per work), `pin` (museum, on the ending), `title` (a name worth
   reading; add its span to `nocap`), `ring`/`hotspot` (point at a detail), `cut` (dashed keep-line + tinted removed
-  strips), `stamp` (max one per reel), `credit` (CC photos, required).
+  strips), `stamp` (max one per reel, usually none), `credit` (CC photos, required). `validate.py` counts labels.
 - Music: change `transpose` vs. the last three stories; sections `cold` (backstory), `drop` (a comic beat), `choir`
   (the payoff), `heartbeat` (before the reveal). SFX on key words: `snip`, `tick`, `shutter`, `impact`, `chime`, `pop`.
 - Dark paintings or copies: brighten that shot with `"dim": -0.3`.
@@ -133,7 +144,7 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
 ### 7. Build and LOOK
 - `./make_reel.sh <slug> 3 6` (visuals, score, cover, stills). Then Read `stories/<slug>/out/stills.jpg` and
   `stories/<slug>/out/cover.jpg`. Check: subject framed (faces not cut by the edge or hidden by captions), overlays
-  readable and not covering faces, nothing blurry, black or empty, labels short (≤ 32 characters), the story is
+  readable and not covering faces, nothing blurry, black or empty, labels short (≤ 28 characters, ≤ 3), the story is
   readable with the sound off. Extra moments: `python pipeline/preview_stills.py <slug> 12.5,20.1`. Fix and re-run
   `./make_reel.sh <slug> 3 6` until it is clean.
 - Cover (PLAYBOOK §1 "Cover" and §2): question ≤ 2 lines (≈ 28 characters max), loaded words in `<i>…</i>`, answered by

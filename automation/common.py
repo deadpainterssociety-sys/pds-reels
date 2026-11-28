@@ -161,6 +161,36 @@ def shorts_for_long(slug):
             and (story(d).get("related_long") == slug or same_painting(story(d), lg))]
 
 
+# Sources (Gigi, 28 Nov 2026: "prioritise reliable sources, less Wikipedia"; pedants caught shaky claims). These may
+# help you find leads but never carry a claim alone: every fact needs at least one source outside this list.
+WEAK_SOURCES = ("wikipedia.org", "wikiwand.com", "wikimedia.org", "wikiart.org", "fandom.com", "thecollector.com",
+                "artincontext.org", "dailyartmagazine.com", "mymodernmet.com", "artst.org", "artble.com", "totallyhistory.com",
+                "medium.com", "substack.com", "blogspot.", "wordpress.", "tumblr.com", "reddit.com", "quora.com", "pinterest.",
+                "youtube.com", "youtu.be", "facebook.com", "instagram.com", "tiktok.com", "twitter.com", "x.com", "threads.net",
+                "listverse.com", "ranker.com", "allthatsinteresting.com", "boredpanda.com", "grunge.com", "ripleys.com",
+                "ancient-origins.net", "historyofyesterday.com", "owlcation.com", "ebsco.com/research-starters")
+
+
+def source_domains(src):
+    """the URLs of a fact's "source" field ("https://a ; https://b"), as lowercase host+path strings"""
+    return [re.sub(r"^https?://(www\.)?", "", u.strip().lower()) for u in re.findall(r"https?://[^\s;,]+", src or "")]
+
+
+def weak_source(url):
+    h = "." + url.split("/")[0]
+    for w in WEAK_SOURCES:
+        if "/" in w and ("." + url).find("." + w) >= 0: return True
+        if w.endswith(".") and ("." + w) in h + ".": return True
+        if not w.endswith(".") and "/" not in w and h.endswith("." + w): return True
+    return False
+
+
+def unsourced_facts(facts):
+    """the claims whose sources are all weak (or have no URL at all): each needs a museum, scholar, archive, catalogue,
+    book or serious newspaper behind it"""
+    return [f.get("claim", "?") for f in facts if not any(not weak_source(u) for u in source_domains(f.get("source", "")))]
+
+
 def env(name, required=True):
     v = os.environ.get(name, "").strip()
     if required and not v: raise SystemExit(f"missing secret/env {name}")

@@ -186,6 +186,7 @@ music = dict(st.get("music", {}))
 if "sections" in music: music["sections"] = {k: [T(a), T(b)] for k, (a, b) in music["sections"].items()}
 if "heartbeat" in music: music["heartbeat"] = [T(music["heartbeat"][0]), T(music["heartbeat"][1])]
 if "segments" in music: music["segments"] = [{**g, "t": T(g["at"])} for g in music["segments"]]
+if "drops" in music: music["drops"] = [[T(a), T(b)] for a, b in music["drops"]]
 
 resolved = {"slug": slug, "format": st.get("format", "reel"), "duration": tl["duration"], "audio": f"stories/{slug}/audio.wav", "images": images, "shots": shots,
             "overlays": overlays, "flashes": sorted(flashes), "shakes": sorted(shakes), "words": words, "nocap": nocap, "maps": maps,

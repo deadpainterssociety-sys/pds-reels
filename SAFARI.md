@@ -248,3 +248,32 @@ plain narration. Production is simpler than ours. What it has that we don't:
 3. **Packaging**: the title and the face are one idea ("If the devil exists, he has this face" + a smiling young man).
 4. **Length 6–8 min** and **one long video a day** (9 tries in 7 days, 2 hits).
 Their median long video (~10k views) is ~80× ours (~120).
+
+## 2026-11-28 — how the Satan film tells it (Etternitum, transcript + sound, Gigi: "study it and learn from it")
+
+Etternitum's 5:42 film on Stasiak's *Allegory of Satan* (Spanish, about 750 words; read from YouTube's own transcript
+panel, sound measured in the built-in browser with the volume at zero). Analysis only: nothing downloaded or reused.
+
+**Shape (timestamps).** 0:00–0:09 music alone on the painting · 0:09 "this is the devil", then what he is NOT (no horns,
+no tail), what he is (elegant clothes, gold chain, a salesman's smile aimed at *you*) · 0:36 the title, and its second,
+creepier name · 0:46–1:18 the idea: the old devils were monsters, easy to avoid; this one could be a banker, a mayor or
+a bishop; the dangerous evil is the likeable one · 1:19–2:05 the painter, fast (birth town, teachers, his odd careers),
+only after the idea · 2:07–3:55 guided looking, half the film: "look at what he sits on", then each object decoded
+(lion-head throne, a chest of coins, the globe, the sceptre's tip, the chain, the scales, the peacock fan), then "now
+look down" at the skulls, each still wearing what it was in life · 3:55–4:28 history in four sentences (Poland off the
+map; the Young Poland painters put the devil in cafés and offices) · 4:29–4:55 one human crack (a critic attacked an
+early painting and he destroyed it) · 4:55 the thesis in one line (how easy it is to sell yourself) · 4:59 the museum ·
+5:13 the last line goes back to the opening smile and the coin, then 10 s of music to the end.
+
+**Why it feels like a secret, not a documentary.** Second person and present tense in front of the painting; the
+forbidden thing named in the first breath; an uncomfortable idea about power and money handed over by 1:00 and proved
+by every detail; biography short and late; few names (five people); short hard sentences that land each beat; history
+only as a reveal; a circle back to the first image. Our Böcklin and Hunt films open their chapters with
+"<City>, <year>. <Name> is <age>, a <nationality> painter…": that is the documentary voice. Rules: LONG.md step 3.
+
+**Music (loudness every 0.5 s; whole mix, voice ≈ 9 dB above the music-only passages).** Music alone for 9 s before the
+first word; the music cuts to dead silence for ~0.5 s just before the title reveal (0:33) and again before the painter
+section (1:17); quiet 2–3 s breaths where a section turns (2:08 before "look at what he sits on", 2:35, 3:34, 3:51–3:55
+before the history); a passage with almost no bass under the objects (2:52–3:04), so the piece changes with the
+section; under the voice the bed is steady (no pumping); the last 10 s are music alone. Rules: LONG.md step 5;
+`lead`, `drops` and the long-video duck hold are in the pipeline since 28 Nov.

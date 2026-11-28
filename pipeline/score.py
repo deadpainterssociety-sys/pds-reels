@@ -103,6 +103,9 @@ if M.get("tracks"):
         a, b = M["heartbeat"]; tt = a
         while tt < b: S.place(music, S.heartbeat() * float(M.get("heartbeat_gain", 0.25)), tt, 0.9); tt += max(0.5, 0.86 - 0.08 * (tt - a))
     music = np.clip(music, -1.5, 1.5)
+# "drops": [[a, b], …] the music cuts to silence just before a line that must land (long videos, 28 Nov 2026: the
+# Etternitum study; 0.5–1.0 s, fades of 0.15 s). Works with the pad and with recordings.
+for a, b in M.get("drops", []): music *= 1 - 0.97 * mask(a, b, 0.15)
 
 fx = np.zeros(len(t))
 for i, (ct, hit, wh) in enumerate(rs["cuts"]):
@@ -124,7 +127,9 @@ fx /= max(1.0, np.abs(fx).max())
 if rs.get("silent"):   # FORMULAS.md F3 (caption Short): the voice only times the captions; music and effects carry the sound
     mix = music * 10 ** (M.get("music_db", -12) / 20) + fx * 10 ** (M.get("fx_db", -6.5) / 20)
 else:
-    mix = v + music * 10 ** (M.get("music_db", -12) / 20) * S.duck_env(v, M.get("duck_db", -10)) + fx * 10 ** (M.get("fx_db", -6.5) / 20)
+    long = rs.get("format") == "long"   # long videos: a steady bed under the voice that breathes only in real pauses
+    duck = S.duck_env(v, M.get("duck_db", -10), rel=float(M.get("duck_release", 1.0 if long else 0.35)), hold=float(M.get("duck_hold", 0.7 if long else 0.0)))
+    mix = v + music * 10 ** (M.get("music_db", -12) / 20) * duck + fx * 10 ** (M.get("fx_db", -6.5) / 20)
 fade = int(0.8 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
 mix *= 10 ** ((-14.0 - pyln.Meter(SR).integrated_loudness(mix)) / 20)
 mix = np.where(np.abs(mix) > 0.7, np.sign(mix) * (0.7 + 0.28 * np.tanh((np.abs(mix) - 0.7) / 0.28)), mix)   # soft clip

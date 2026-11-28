@@ -6,7 +6,7 @@ step output: ok=<slugs> rejected=<json [{slug, problems}]>
 """
 import datetime, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import CONFIG, ROOT, now, gh_output, save_schedule, schedule, set_state, state, story
+from common import CONFIG, ROOT, now, gh_output, save_schedule, schedule, set_state, state, story, unsourced_facts
 
 MIN_YEARS = 70
 HOOK_TYPES = ("dark", "time-gap", "craft", "sacred-strange", "dark-legend", "damage", "hidden")   # PLAYBOOK §2
@@ -79,6 +79,12 @@ def problems(slug):
     facts = st.get("facts", [])
     if len(facts) < 4: p.append(f"only {len(facts)} facts listed")
     if any("http" not in f.get("source", "") and "Wikipedia" not in f.get("source", "") for f in facts): p.append("a fact without a source URL")
+    weak = unsourced_facts(facts)   # Gigi, 28 Nov 2026: reliable sources first, Wikipedia only as a pointer (CLAUDE.md step 2)
+    if weak: p.append(f"{len(weak)} fact(s) rest only on Wikipedia/blogs/social media: add a museum, scholar, archive, catalogue or serious newspaper URL, or cut the claim (first: {weak[0][:70]})")
+    labels = [o for o in st.get("overlays", []) if o.get("type") == "label"]   # bare-minimum text on screen (Gigi, 28 Nov 2026)
+    if fmt != "series" and len(labels) > 3: p.append(f"{len(labels)} labels on screen (max 3: only where the picture needs naming; captions already carry the story)")
+    if any(len(o.get("text", "")) > 28 for o in labels): p.append("a label over 28 characters: keep labels to place · year")
+    if sum(1 for o in st.get("overlays", []) if o.get("type") == "stamp") > 1: p.append("more than one stamp")
     ending = " ".join(ph[0] for ph in (st.get("lines") or [{}])[-1].get("perf", []))
     if m.get("museum") and m["museum"].split()[-1].lower() not in ending.lower() and m.get("city", "").lower() not in ending.lower():
         p.append("last line does not say where the painting hangs")

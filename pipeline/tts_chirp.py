@@ -78,7 +78,7 @@ def story_voice(slug):
     say = {**G.get("say", {}), **st.get("say", {})}
     v = Voice(cfg, os.path.join(sdir, "src", "voice-chirp"), say, st.get("chirp_say", {}), lang)
     out = os.path.join(sdir, "build"); os.makedirs(out, exist_ok=True)
-    audio = [np.zeros(int(0.2 * SR), np.float32)]; t = 0.2; tl = []; weak = []; t0 = time.time()
+    lead = float(st.get("lead", 0.2)); audio = [np.zeros(int(lead * SR), np.float32)]; t = lead; tl = []; weak = []; t0 = time.time()   # "lead": music alone on the painting before line 1 (long videos 2.5–3.5 s, 28 Nov 2026)
     for ln in st["lines"]:
         words_all, l_s = [], t
         for text, pause, sp in ln["perf"]:

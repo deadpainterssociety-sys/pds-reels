@@ -1,4 +1,4 @@
-# Experiments — one controlled test at a time
+# Experiments — one controlled test at a time (per format: Shorts and long videos can each run one)
 
 The analysis brief (LAB.md) proposes tests; Gigi starts one with ✅ on Telegram, and the row appears here. While a test
 is running, the story writer (CLAUDE.md step 1) alternates its two versions so the two arms stay balanced, and records
@@ -10,6 +10,7 @@ compares the arms once both have enough reels with 3 days of data, and proposes 
 | id | Question | Arm A | Arm B | Main metric | Started | Length |
 |---|---|---|---|---|---|---|
 | E3 | Do silent caption Shorts (F3) beat our other formats when they get half the slots? (Gigi, 25 Nov: "proceed with the F3 2-week test, 1/day") | F3 silent caption Short (FORMULAS.md F3) | Not F3: the rotation F1 → F4 → F2 without F3 (the formula after the last F1/F4/F2 row in STORY_QUEUE.md Done) | YouTube engaged views at 72 h; then subscribers per 1,000 views | 27 Nov 2026 | 2 weeks, to 10 Dec (one F3 a day; the day's other reel is arm B) |
+| E4 | Do 4–6-minute long videos get more views and subscribers than 6–8-minute ones while we are not monetized? (Gigi, 28 Nov 2026: "1 out of the 3 weekly long videos will be between 4-6 minutes") | 6–8-minute film (LONG.md: 850–1,100 words, 4–6 chapters): the Monday and Thursday slots | 4–6-minute film (560–800 words, 3–4 chapters, one painting, one idea, mostly looking): the Saturday slot. `"experiment": {"id": "E4", "arm": …}` in story.json; validate_long.py checks | Views at 7 days; then subscribers per 1,000 views, CTR, average view duration and % viewed (long.csv; long videos compared only with long videos) | 5 Dec 2026 | 4 weeks: films 5 Dec – 2 Jan (4 B, 8 A); verdict in the first week of January, an early read in the 25 Dec brief. If B wins: 2 of 3 weekly films at 4–5 min until the Partner Programme, then 8-min films. Caveat: B is always a Saturday (weekday effect is small over a 7-day window). |
 <!-- running -->
 
 ## Next
