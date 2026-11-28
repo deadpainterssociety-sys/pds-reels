@@ -1,6 +1,6 @@
 {
- "status": "approved",
- "updated": "2026-11-28T14:16:29+01:00",
+ "status": "posted",
+ "updated": "2026-11-28T21:01:51+01:00",
  "validated_at": "2026-11-26T03:42:07+01:00",
  "duration_s": 27.6,
  "review_message": 650,
@@ -8,5 +8,17 @@
  "feedback": [
   "The music starts like 3 seconds late. Make it start correctly"
  ],
- "approved_at": "2026-11-28T14:16:29+01:00"
+ "approved_at": "2026-11-28T14:16:29+01:00",
+ "instagram": {
+  "id": "17937892848144781",
+  "url": "https://www.instagram.com/reel/DgTEJrJBzke/"
+ },
+ "youtube": {
+  "id": "fWmLYjuodMs",
+  "url": "https://youtube.com/shorts/fWmLYjuodMs"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-11-28T21:01:51+01:00"
 }
