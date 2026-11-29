@@ -1,0 +1,430 @@
+{
+ "slug": "wallis-chatterton",
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "dark",
+ "experiment": {
+  "id": "E3",
+  "arm": "A"
+ },
+ "teaser": "The corpse whose wife ran off with the painter",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "chatterton": {
+   "file": "src/chatterton.jpg",
+   "commons": "File:Henry Wallis - Chatterton - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.22,
+     0.54
+    ],
+    "faceup": [
+     0.24,
+     0.6
+    ],
+    "chest": [
+     0.36,
+     0.44
+    ],
+    "hand": [
+     0.52,
+     0.86
+    ],
+    "handup": [
+     0.5,
+     0.88
+    ],
+    "bottle": [
+     0.52,
+     0.93
+    ],
+    "bottleup": [
+     0.5,
+     0.95
+    ],
+    "papers": [
+     0.32,
+     0.9
+    ],
+    "window": [
+     0.55,
+     0.2
+    ],
+    "body": [
+     0.42,
+     0.55
+    ],
+    "handbottle": [
+     0.5,
+     0.82
+    ]
+   }
+  },
+  "meredith": {
+   "file": "src/meredith.jpg",
+   "commons": "File:Portrait of George Meredith at 34.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ],
+    "face": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  "mary": {
+   "file": "src/mary.jpg",
+   "commons": "File:Mary Meredith by Henry Wallis.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.62,
+     0.52
+    ]
+   }
+  }
+ },
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_poet.ogg",
+    "commons": "File:Robert Schumann - scenes from childhood, op. 15 - xiii. the poet speaks.ogg",
+    "from": 0,
+    "start": 0.4,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Schumann, Scenes from Childhood: The Poet Speaks · Musopen, public domain"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "The man posing as this corpse lost his wife to the painter.",
+     0.75,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "poet",
+   "perf": [
+    [
+     "Chatterton, a poet, died of arsenic at 17.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "painted",
+   "perf": [
+    [
+     "Henry Wallis painted his death in 1856.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "model",
+   "perf": [
+    [
+     "The model was a young writer, George Meredith.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "wife",
+   "perf": [
+    [
+     "Meredith's wife began an affair with the painter.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "perf": [
+    [
+     "She had the painter's son, but the certificate named her husband.",
+     0.7,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "look",
+   "perf": [
+    [
+     "Look again: the dead poet is the *husband.*",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in Tate Britain, in London.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "17": "seventeen",
+  "1856": "eighteen fifty-six"
+ },
+ "ipa": {
+  "Wallis": "wˈɑːlɪs"
+ },
+ "respell": {
+  "Wallis": "WOL-iss"
+ },
+ "chirp_say": {},
+ "meta": {
+  "painter": "Henry Wallis",
+  "born": 1830,
+  "died": 1916,
+  "painting": "Chatterton (The Death of Chatterton)",
+  "year": "1856",
+  "museum": "Tate Britain",
+  "city": "London",
+  "image": "chatterton",
+  "image_credit": "Tate, London (bequeathed by Charles Gent Clement 1899), via Google Arts & Culture / Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1916,
+  "note": "Wallis d. 1916: public domain. Commons files tagged public domain (Tate N01685 via Google Art Project; Meredith photograph c. 1862; Wallis's drawing of Mary Ellen Meredith, c. 1857-58)."
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "chatterton",
+   "kind": "image",
+   "from": "faceup@2.4",
+   "to": "faceup@2.3"
+  },
+  {
+   "at": "hook.4-0.05",
+   "img": "chatterton",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "poet-0.12",
+   "img": "chatterton",
+   "kind": "image",
+   "from": "handbottle@1.6",
+   "to": "handbottle@1.72",
+   "dim": -0.3
+  },
+  {
+   "at": "painted-0.12",
+   "img": "chatterton",
+   "kind": "image",
+   "from": "center@0.46",
+   "to": "center@0.48",
+   "frame": true
+  },
+  {
+   "at": "model-0.12",
+   "img": "meredith",
+   "kind": "image",
+   "from": "face@0.62",
+   "to": "face@0.66",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "wife-0.12",
+   "img": "mary",
+   "kind": "image",
+   "from": "face@0.62",
+   "to": "face@0.66",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "baby-0.12",
+   "img": "chatterton",
+   "kind": "image",
+   "from": "body@1.5",
+   "to": "body@1.62",
+   "gray": 1,
+   "dim": -0.1
+  },
+  {
+   "at": "look-0.12",
+   "img": "chatterton",
+   "from": "faceup@2.2",
+   "to": "faceup@2.3",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "chatterton",
+   "kind": "image",
+   "from": "faceup@1.6",
+   "to": "faceup@1.7",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "painted",
+   "to": "model-0.12",
+   "text": "HENRY WALLIS · 1856"
+  },
+  {
+   "type": "label",
+   "from": "model",
+   "to": "wife-0.12",
+   "text": "GEORGE MEREDITH · C. 1862"
+  },
+  {
+   "type": "label",
+   "from": "wife",
+   "to": "baby-0.12",
+   "text": "MARY ELLEN, BY WALLIS"
+  },
+  {
+   "type": "ring",
+   "at": "poet.5",
+   "to": "poet$+0.3",
+   "img": "chatterton",
+   "point": "bottle",
+   "rx": 90,
+   "ry": 80,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "TATE BRITAIN · LONDON"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "cover": {
+  "question": "Who <i>stole</i> this man's wife?",
+  "name": "HENRY WALLIS",
+  "work": "Chatterton, 1856",
+  "focus": [
+   0.23,
+   0.55
+  ],
+  "span": 0.5,
+  "answered_by": "The painter himself: soon after Meredith posed for the dead poet, his wife Mary Ellen began an affair with Henry Wallis and had his son (1858)"
+ },
+ "facts": [
+  {
+   "claim": "Henry Wallis painted Chatterton (The Death of Chatterton), dated 1856 (painted 1855-56); it is in the Tate collection (N01685)",
+   "source": "https://www.tate.org.uk/art/artworks/wallis-chatterton-n01685 ; https://www.tes.com/magazine/archive/beautiful-and-damned ; https://apollo-magazine.com/?p=945382"
+  },
+  {
+   "claim": "The poet Thomas Chatterton died of arsenic poisoning in a London garret on the night of 24/25 August 1770, aged seventeen (the inquest called it suicide; new research questions that, so the narration only says he died of arsenic)",
+   "source": "https://bristol.ac.uk/news/2004/493.html ; https://www.tes.com/magazine/archive/beautiful-and-damned"
+  },
+  {
+   "claim": "Wallis's model for the dead Chatterton was the young writer George Meredith (then about 28; a young and unappreciated poet). Victorian Web notes this rests on tradition, but Apollo and the TES state it plainly",
+   "source": "https://apollo-magazine.com/?p=945382 ; https://www.tes.com/magazine/archive/beautiful-and-damned ; https://victorianweb.org/painting/wallis/paintings/hickox5.html"
+  },
+  {
+   "claim": "After the sittings, Meredith's wife Mary Ellen (Thomas Love Peacock's daughter) began an affair with Wallis and left her husband for him",
+   "source": "https://www.tes.com/magazine/archive/beautiful-and-damned ; https://apollo-magazine.com/?p=945382 ; https://www.thenation.com/article/culture/lesser-lives-diane-johnson-review"
+  },
+  {
+   "claim": "Mary Ellen had a child with Wallis, 'to great scandal': a boy born 18 April 1858, christened Harold and known as Felix",
+   "source": "https://www.thenation.com/article/culture/lesser-lives-diane-johnson-review ; https://victorianweb.org/painting/wallis/drawings/1.html"
+  },
+  {
+   "claim": "Because she was still legally married, George Meredith was listed as the baby's father on the birth certificate; Wallis took custody after Mary Ellen died on 22 October 1861",
+   "source": "https://victorianweb.org/painting/wallis/drawings/1.html"
+  },
+  {
+   "claim": "Wallis drew Mary Ellen Meredith in pencil (the 1858 drawing is in the Ashmolean Museum, Oxford); Meredith later tried to erase all memory of the affair",
+   "source": "https://victorianweb.org/painting/wallis/drawings/1.html ; https://apollo-magazine.com/?p=945382"
+  }
+ ],
+ "caption": "The man posing as this corpse lost his wife to the painter.\n\nThomas Chatterton was a 17-year-old poet who died of arsenic in a London garret in August 1770. In 1856 Henry Wallis painted his death, and for the dead boy on the bed he used a young, still unknown writer: George Meredith.\n\nSoon after the sittings, Meredith's wife, Mary Ellen (the daughter of the novelist Thomas Love Peacock), began an affair with the painter and left her husband for him. On 18 April 1858 she gave birth to Wallis's son. Because she was still married, the birth certificate named George Meredith as the father. When she died in 1861, Wallis took the boy.\n\nSo look again at the pale young man on the bed: that is the husband.\n\nIt hangs in Tate Britain, in London.\n\nP.S. Meredith went on to become one of the great Victorian novelists, and spent years trying to erase every trace of the affair.\n\n👁️ Would you have posed for him?",
+ "caption_short": "The man posing as this corpse lost his wife to the painter. 👁️",
+ "youtube_title": "Who stole this man's wife? Henry Wallis's Death of Chatterton",
+ "hashtags_instagram": [
+  "#henrywallis",
+  "#chatterton",
+  "#arthistory",
+  "#tatebritain",
+  "#preraphaelite"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#henrywallis",
+  "#chatterton",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#henrywallis",
+  "#chatterton",
+  "#deathofchatterton",
+  "#tatebritain",
+  "#london",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#preraphaelites",
+  "#georgemeredith"
+ ]
+}

@@ -1,0 +1,805 @@
+{
+ "slug": "vangogh-starry-setback",
+ "images": {
+  "starry": {
+   "file": "src/starry.jpg",
+   "commons": "File:Van Gogh - Starry Night - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "star": [
+     0.355,
+     0.525
+    ],
+    "starup": [
+     0.355,
+     0.58
+    ],
+    "moon": [
+     0.9,
+     0.17
+    ],
+    "moonup": [
+     0.9,
+     0.22
+    ],
+    "cypress": [
+     0.24,
+     0.6
+    ],
+    "cypresstop": [
+     0.21,
+     0.3
+    ],
+    "village": [
+     0.62,
+     0.85
+    ],
+    "villageup": [
+     0.62,
+     0.8
+    ],
+    "steeple": [
+     0.57,
+     0.76
+    ],
+    "swirl": [
+     0.55,
+     0.36
+    ],
+    "hills": [
+     0.8,
+     0.62
+    ],
+    "window": [
+     0.55,
+     0.45
+    ]
+   }
+  }
+ },
+ "formula": "F2",
+ "format": "two-minute",
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E3",
+  "arm": "B"
+ },
+ "teaser": "The famous sky Van Gogh called a failure",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.86,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Everyone loves this night sky.",
+     0.35,
+     0.93
+    ],
+    [
+     "Van Gogh thought it was a *failure.*",
+     1.05,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "asylum",
+   "perf": [
+    [
+     "In May 1889,",
+     0.2,
+     0.93
+    ],
+    [
+     "months after cutting his ear,",
+     0.2,
+     0.93
+    ],
+    [
+     "he checks himself into an asylum",
+     0.2,
+     0.93
+    ],
+    [
+     "in the south of France.",
+     0.9500000000000001,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "bars",
+   "perf": [
+    [
+     "He isn't allowed out at night.",
+     0.35,
+     0.93
+    ],
+    [
+     "So he watches the sky",
+     0.15,
+     0.93
+    ],
+    [
+     "through the bars of his bedroom window.",
+     1.05,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "star",
+   "perf": [
+    [
+     "Look at the bright star beside the dark tree.",
+     0.45,
+     0.93
+    ],
+    [
+     "In early June, he writes to his brother:",
+     0.35,
+     0.93
+    ],
+    [
+     "\"This morning I saw the country from my window",
+     0.15,
+     0.93
+    ],
+    [
+     "a long time before sunrise,",
+     0.15,
+     0.93
+    ],
+    [
+     "with nothing but the morning star,",
+     0.15,
+     0.93
+    ],
+    [
+     "which looked very big.\"",
+     0.55,
+     0.93
+    ],
+    [
+     "That star is probably Venus.",
+     0.35,
+     0.93
+    ],
+    [
+     "This isn't midnight.",
+     0.2,
+     0.93
+    ],
+    [
+     "It's the hour before *dawn.*",
+     1.05,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "moon",
+   "perf": [
+    [
+     "Now look up at the moon.",
+     0.35,
+     0.93
+    ],
+    [
+     "He paints a thin crescent.",
+     0.35,
+     0.93
+    ],
+    [
+     "But computer models of that sky in mid-June",
+     0.15,
+     0.93
+    ],
+    [
+     "show a moon more than half *full.*",
+     1.05,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "village",
+   "perf": [
+    [
+     "Look down at the village.",
+     0.35,
+     0.93
+    ],
+    [
+     "He can't see it from his window.",
+     0.35,
+     0.93
+    ],
+    [
+     "He takes it from a pencil sketch",
+     0.15,
+     0.93
+    ],
+    [
+     "made on a hillside above the town,",
+     0.35,
+     0.93
+    ],
+    [
+     "and paints the whole picture in his studio,",
+     0.15,
+     0.93
+    ],
+    [
+     "from imagination.",
+     1.05,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "cypress",
+   "perf": [
+    [
+     "Look at the cypress,",
+     0.2,
+     0.93
+    ],
+    [
+     "a dark flame climbing into the stars.",
+     0.45,
+     0.93
+    ],
+    [
+     "And the sky:",
+     0.2,
+     0.93
+    ],
+    [
+     "wet paint laid into wet paint,",
+     0.2,
+     0.93
+    ],
+    [
+     "painted fast,",
+     0.15,
+     0.93
+    ],
+    [
+     "with startling confidence.",
+     1.05,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "theo",
+   "perf": [
+    [
+     "In September, he sends it to his brother in Paris",
+     0.15,
+     0.93
+    ],
+    [
+     "with eight other canvases.",
+     0.35,
+     0.93
+    ],
+    [
+     "He calls it an exaggeration,",
+     0.2,
+     0.93
+    ],
+    [
+     "its lines \"as warped as old woodcuts.\"",
+     0.55,
+     0.93
+    ],
+    [
+     "His brother's reply praises other paintings.",
+     0.35,
+     0.93
+    ],
+    [
+     "Not this one.",
+     1.05,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "failure",
+   "perf": [
+    [
+     "Two months later, he writes to a painter friend.",
+     0.35,
+     0.93
+    ],
+    [
+     "He had reached for \"stars that are too big.\"",
+     0.45,
+     0.93
+    ],
+    [
+     "\"Another *failure.*\"",
+     1.1,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "coda",
+   "perf": [
+    [
+     "In 1941, it enters the Museum of Modern Art.",
+     0.45,
+     0.93
+    ],
+    [
+     "Today, thousands of people come every day",
+     0.15,
+     0.93
+    ],
+    [
+     "to stand in front of his *failure.*",
+     1.1,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ask",
+   "perf": [
+    [
+     "Had you ever noticed the morning star?",
+     0.9500000000000001,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Museum of Modern Art, in New York.",
+     0.35,
+     0.93
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1889": "eighteen eighty-nine",
+  "1941": "nineteen forty-one"
+ },
+ "ipa": {},
+ "respell": {},
+ "chirp_say": {},
+ "meta": {
+  "painter": "Vincent van Gogh",
+  "born": 1853,
+  "died": 1890,
+  "painting": "The Starry Night",
+  "year": "1889",
+  "museum": "Museum of Modern Art",
+  "city": "New York",
+  "image": "starry",
+  "image_credit": "The Museum of Modern Art, New York (acquired through the Lillie P. Bliss Bequest, 1941), via Google Arts & Culture / Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1890,
+  "note": "Van Gogh d. 1890: public domain. Commons file (Google Art Project, MoMA 472.1941) tagged public domain; used as the 3840 px Commons thumbnail of the 44567 px original."
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "starry",
+   "from": "swirl@2.3",
+   "to": "swirl@2.15",
+   "kind": "image"
+  },
+  {
+   "at": "hook.11-0.05",
+   "img": "starry",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "asylum-0.1",
+   "img": "starry",
+   "from": "center@0.5",
+   "to": "center@0.52",
+   "frame": true,
+   "kind": "image"
+  },
+  {
+   "at": "asylum.8-0.05",
+   "img": "starry",
+   "from": "hills@1.7",
+   "to": "hills@1.85",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "bars-0.1",
+   "img": "starry",
+   "from": "cypress@1.7",
+   "to": "cypress@1.82",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "bars.6-0.05",
+   "img": "starry",
+   "from": "swirl@1.6",
+   "to": "swirl@1.72",
+   "gray": 1
+  },
+  {
+   "at": "star-0.1",
+   "img": "starry",
+   "from": "starup@2.3",
+   "to": "starup@2.45",
+   "kind": "image"
+  },
+  {
+   "at": "star.9-0.05",
+   "img": "starry",
+   "from": "hills@2.0",
+   "to": "hills@2.15",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "star.31-0.05",
+   "img": "starry",
+   "from": "starup@1.6",
+   "to": "starup@1.72",
+   "gray": 1
+  },
+  {
+   "at": "star.41-0.05",
+   "img": "starry",
+   "from": "starup@2.7",
+   "to": "starup@2.85",
+   "kind": "image"
+  },
+  {
+   "at": "star.49-0.05",
+   "img": "starry",
+   "from": "center@1.15",
+   "to": "center@1.2",
+   "sway": 0.006
+  },
+  {
+   "at": "moon-0.1",
+   "img": "starry",
+   "from": "moonup@2.3",
+   "to": "moonup@2.45",
+   "kind": "image"
+  },
+  {
+   "at": "moon.11-0.05",
+   "img": "starry",
+   "from": "moonup@1.5",
+   "to": "moonup@1.6",
+   "kind": "image"
+  },
+  {
+   "at": "village-0.1",
+   "img": "starry",
+   "from": "villageup@2.0",
+   "to": "villageup@2.15",
+   "kind": "image"
+  },
+  {
+   "at": "village.12-0.05",
+   "img": "starry",
+   "from": "steeple@2.6",
+   "to": "steeple@2.75",
+   "kind": "image"
+  },
+  {
+   "at": "village.26-0.05",
+   "img": "starry",
+   "from": "villageup@1.3",
+   "to": "villageup@1.4"
+  },
+  {
+   "at": "cypress-0.1",
+   "img": "starry",
+   "from": "cypresstop@1.6",
+   "to": "cypresstop@1.72"
+  },
+  {
+   "at": "cypress.11-0.05",
+   "img": "starry",
+   "from": "swirl@2.4",
+   "to": "swirl@2.55",
+   "kind": "image"
+  },
+  {
+   "at": "cypress.20-0.05",
+   "img": "starry",
+   "from": "swirl@3.0",
+   "to": "swirl@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "theo-0.1",
+   "img": "starry",
+   "from": "center@0.55",
+   "to": "center@0.57",
+   "frame": true,
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "theo.14-0.05",
+   "img": "starry",
+   "from": "hills@2.2",
+   "to": "hills@2.35",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "theo.26-0.05",
+   "img": "starry",
+   "from": "cypress@1.6",
+   "to": "cypress@1.72",
+   "gray": 1,
+   "dim": 0.1,
+   "kind": "image"
+  },
+  {
+   "at": "failure-0.1",
+   "img": "starry",
+   "from": "starup@2.0",
+   "to": "starup@2.12",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "failure.18-0.05",
+   "img": "starry",
+   "from": "moonup@2.0",
+   "to": "moonup@2.1",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "coda-0.1",
+   "img": "starry",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "sway": 0.006
+  },
+  {
+   "at": "coda.9-0.05",
+   "img": "starry",
+   "from": "swirl@1.5",
+   "to": "swirl@1.6",
+   "kind": "image"
+  },
+  {
+   "at": "ask-0.1",
+   "img": "starry",
+   "from": "starup@2.6",
+   "to": "starup@2.72",
+   "kind": "image"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "starry",
+   "from": "center@1.2",
+   "to": "center@1.26",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "asylum",
+   "to": "bars-0.1",
+   "text": "SAINT-RÉMY · MAY 1889"
+  },
+  {
+   "type": "label",
+   "from": "star.9",
+   "to": "star.41-0.1",
+   "text": "LETTER TO THEO · JUNE 1889"
+  },
+  {
+   "type": "ring",
+   "at": "star.42",
+   "to": "star.49-0.1",
+   "img": "starry",
+   "point": "star",
+   "rx": 150,
+   "ry": 150,
+   "rot": 0
+  },
+  {
+   "type": "ring",
+   "at": "moon.9",
+   "to": "moon.11-0.1",
+   "img": "starry",
+   "point": "moon",
+   "rx": 200,
+   "ry": 200,
+   "rot": 0
+  },
+  {
+   "type": "label",
+   "from": "failure",
+   "to": "coda-0.1",
+   "text": "TO ÉMILE BERNARD · NOV 1889"
+  },
+  {
+   "type": "ring",
+   "at": "ask.5",
+   "to": "ask$+0.4",
+   "img": "starry",
+   "point": "star",
+   "rx": 150,
+   "ry": 150,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "MoMA · NEW YORK"
+  }
+ ],
+ "nocap": [],
+ "music": {
+  "transpose": -2,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "asylum-0.2",
+    "bars$"
+   ],
+   "choir": [
+    "coda-0.1",
+    "ending$+0.8"
+   ]
+  },
+  "heartbeat": [
+   "failure-0.1",
+   "failure.18-0.15"
+  ]
+ },
+ "sfx": [
+  {
+   "at": "failure.18",
+   "fx": "impact",
+   "gain": 0.35
+  }
+ ],
+ "cover": {
+  "question": "He called this a <i>failure?</i>",
+  "name": "VINCENT VAN GOGH",
+  "work": "The Starry Night, 1889",
+  "focus": [
+   0.36,
+   0.6
+  ],
+  "span": 1.0,
+  "answered_by": "Yes: he told Theo its lines were 'as warped as old woodcuts', and wrote to Émile Bernard (Nov 1889) that he had reached for 'stars that are too big' — 'another failure'"
+ },
+ "facts": [
+  {
+   "claim": "Van Gogh painted The Starry Night in mid-June 1889 (between 16 and 18 June) at Saint-Rémy; it is in the Museum of Modern Art, New York, acquired through the Lillie P. Bliss Bequest in 1941",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf ; https://www.moma.org/collection/works/79802"
+  },
+  {
+   "claim": "After mutilating his ear and spending the early months of 1889 in hospital in Arles, he checked himself into the Saint-Paul-de-Mausole asylum at Saint-Rémy in May 1889",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf"
+  },
+  {
+   "claim": "He saw the night sky through the bars of his bedroom window; as an inmate of the asylum he would not have been allowed out at night",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf"
+  },
+  {
+   "claim": "In a letter to Theo probably written on 2 June 1889 he wrote: 'This morning I saw the country from my window a long time before sunrise, with nothing but the morning star, which looked very big.'",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf"
+  },
+  {
+   "claim": "Venus was the morning star and might correspond to the brightly haloed star to the right of the cypresses (hedged in the narration: 'probably')",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf"
+  },
+  {
+   "claim": "Computer modelling of the sky above Saint-Rémy on 16-18 June 1889 shows a gibbous moon (between full and third quarter), not the crescent he painted",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf"
+  },
+  {
+   "claim": "The village could not be seen from his window: he drew on a pencil panorama of Saint-Rémy sketched from the slope above the town, and painted the picture from the imagination in the studio",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf ; https://www.moma.org/learn/moma_learning/vincent-van-gogh-the-starry-night-1889/"
+  },
+  {
+   "claim": "The sky was painted wet on wet, quickly, and executed with 'startling confidence'",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf"
+  },
+  {
+   "claim": "On 19 September 1889 it was one of nine canvases he sent to Theo; he wrote that the Olives, the Moonrise and 'the night effect' were 'exaggerations from the point of view of arrangement, their lines are as warped as old woodcuts'. Theo's reply of 4 October listed the paintings he liked (done from nature) and passed over Starry Night in silence",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf"
+  },
+  {
+   "claim": "In his letter to the painter Émile Bernard (Saint-Rémy, c. 20-26 November 1889) he wrote that he had let himself be 'led astray into reaching for stars that are too big - another failure' (MoMA's translation: 'stars too big, etc., new setback')",
+   "source": "https://webexhibits.org/vangogh/letter/20/B21.htm ; https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf ; https://vangoghletters.org/vg/letters/let822/letter.html"
+  },
+  {
+   "claim": "Today the painting draws thousands of visitors to MoMA every day",
+   "source": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf"
+  }
+ ],
+ "caption": "Everyone loves this night sky. Van Gogh thought it was a failure.\n\nIn May 1889, months after cutting his ear, Vincent van Gogh checked himself into the asylum at Saint-Rémy, in the south of France. He wasn't allowed out at night, so he watched the sky through the bars of his bedroom window. In early June he wrote to his brother Theo: \"This morning I saw the country from my window a long time before sunrise, with nothing but the morning star, which looked very big.\"\n\nLook at the bright star beside the cypress: it is probably Venus, the morning star. Look at the moon: he painted a crescent, but computer models of that sky in mid-June 1889 show a moon more than half full. And the village: he couldn't see it from his window. He took it from a pencil sketch and painted the whole picture in his studio, from imagination.\n\nIn September he sent it to Theo with eight other canvases and called its lines \"as warped as old woodcuts\". Theo praised other paintings, not this one. Two months later Vincent wrote to Émile Bernard that he had reached for \"stars that are too big\": \"another failure\".\n\nIt hangs in the Museum of Modern Art, in New York.\n\n👁️ Had you ever noticed the morning star?",
+ "caption_short": "Everyone loves this night sky. Van Gogh thought it was a failure. 👁️",
+ "youtube_title": "He called this a failure? Van Gogh's The Starry Night",
+ "hashtags_instagram": [
+  "#vangogh",
+  "#starrynight",
+  "#arthistory",
+  "#moma",
+  "#hiddendetails"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#vangogh",
+  "#starrynight",
+  "#mystery"
+ ],
+ "hashtags": [
+  "#vangogh",
+  "#vincentvangogh",
+  "#starrynight",
+  "#moma",
+  "#newyork",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#saintremy",
+  "#postimpressionism"
+ ]
+}
