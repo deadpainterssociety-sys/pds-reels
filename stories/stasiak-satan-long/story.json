@@ -1,0 +1,1159 @@
+{
+ "slug": "stasiak-satan-long",
+ "format": "long",
+ "slot": "2026-12-05",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "sacred-strange",
+ "experiment": {
+  "id": "E4",
+  "arm": "B"
+ },
+ "meta": {
+  "painter": "Ludwik Stasiak",
+  "born": 1858,
+  "died": 1924,
+  "painting": "Allegory of Satan (Lord of the World)",
+  "year": "c. 1900",
+  "museum": "National Museum in Kraków",
+  "city": "Kraków",
+  "image": "satan",
+  "image_credit": "National Museum in Kraków, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1924,
+  "note": "Stasiak d. 1924, Matejko d. 1893: public domain (MNK and MNW files PD/CC0). Music: Saint-Saëns (d. 1921), Chopin (d. 1849); public-domain recordings."
+ },
+ "say": {
+  "1898": "eighteen ninety-eight",
+  "1900": "nineteen hundred",
+  "1901": "nineteen oh one",
+  "1862": "eighteen sixty-two"
+ },
+ "ipa": {
+  "Stasiak": "stˈɑːʃæk",
+  "Stańczyk": "stˈɑːɲtʃɪk",
+  "Bochnia": "bˈɔxɲə",
+  "Kraków": "kɹˈækaʊ",
+  "Kraków's": "kɹˈækaʊz",
+  "Matejko": "mətˈeɪkoʊ",
+  "Ludwik": "lˈuːdvɪk",
+  "Stoss": "stˈɔs",
+  "Veit": "fˈaɪt"
+ },
+ "chirp_say": {
+  "Stasiak": "Stah-shak",
+  "Stańczyk": "Stahn-chik",
+  "Bochnia": "Boh-nyah"
+ },
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "The devil is smiling at *you.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "No fire.",
+     0.39,
+     0.92
+    ],
+    [
+     "No monster.",
+     0.52,
+     0.92
+    ],
+    [
+     "Just a cheerful young man",
+     0.2,
+     0.93
+    ],
+    [
+     "on a throne in the clouds.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "In his hand,",
+     0.2,
+     0.93
+    ],
+    [
+     "a gold coin.",
+     0.52,
+     0.9
+    ],
+    [
+     "At his feet,",
+     0.2,
+     0.93
+    ],
+    [
+     "the skulls of a king and a knight.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "And on top of his staff,",
+     0.26,
+     0.93
+    ],
+    [
+     "a tiny golden head:",
+     0.39,
+     0.92
+    ],
+    [
+     "the most famous jester in Polish history.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold5",
+   "perf": [
+    [
+     "What is the devil doing with *him?*",
+     4.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Stand where the painter put you,",
+     0.26,
+     0.93
+    ],
+    [
+     "down at the bottom of the picture.",
+     0.52,
+     0.93
+    ],
+    [
+     "You are looking up at him.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "The canvas is two metres tall.",
+     0.52,
+     0.94
+    ],
+    [
+     "And it has a second title,",
+     0.26,
+     0.93
+    ],
+    [
+     "which tells you who he thinks he is:",
+     0.39,
+     0.93
+    ],
+    [
+     "*Lord of the World.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1i",
+   "perf": [
+    [
+     "Here is the secret of this painting.",
+     0.65,
+     0.92
+    ],
+    [
+     "This devil doesn't rule the world with fire.",
+     0.39,
+     0.92
+    ],
+    [
+     "He rules it with money.",
+     0.78,
+     0.88
+    ],
+    [
+     "And down here,",
+     0.26,
+     0.92
+    ],
+    [
+     "everyone has taken it.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "Look at his face.",
+     0.65,
+     0.9
+    ],
+    [
+     "Rosy cheeks.",
+     0.39,
+     0.92
+    ],
+    [
+     "White teeth.",
+     0.39,
+     0.92
+    ],
+    [
+     "He looks like the nicest young man in town.",
+     0.65,
+     0.92
+    ],
+    [
+     "That is the problem.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "Now look at his hand.",
+     0.52,
+     0.9
+    ],
+    [
+     "One gold coin,",
+     0.26,
+     0.92
+    ],
+    [
+     "held up between his fingers,",
+     0.39,
+     0.93
+    ],
+    [
+     "the way you show a dog a treat.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Look at his chest.",
+     0.52,
+     0.9
+    ],
+    [
+     "A heavy gold chain,",
+     0.26,
+     0.92
+    ],
+    [
+     "with a medallion,",
+     0.26,
+     0.92
+    ],
+    [
+     "like a mayor's.",
+     1.04,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "Only the wings give him away.",
+     0.52,
+     0.9
+    ],
+    [
+     "Bat wings,",
+     0.26,
+     0.92
+    ],
+    [
+     "spread wide behind the throne.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "Now look at what he sits on.",
+     0.65,
+     0.9
+    ],
+    [
+     "Lions' heads on the arms of the throne.",
+     0.52,
+     0.93
+    ],
+    [
+     "And under him,",
+     0.26,
+     0.92
+    ],
+    [
+     "a box covered in gold coins.",
+     0.78,
+     0.9
+    ],
+    [
+     "His throne stands on money.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "Now look down.",
+     0.78,
+     0.88
+    ],
+    [
+     "The clouds at his feet are full of skulls.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "Look at what they came with.",
+     0.78,
+     0.9
+    ],
+    [
+     "A knight,",
+     0.26,
+     0.92
+    ],
+    [
+     "still in his helmet,",
+     0.26,
+     0.92
+    ],
+    [
+     "his armour sliding off his bones.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "A fur cap,",
+     0.26,
+     0.92
+    ],
+    [
+     "and a red hat with a white plume:",
+     0.39,
+     0.93
+    ],
+    [
+     "the feathered hats of the rich.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "A king.",
+     0.52,
+     0.88
+    ],
+    [
+     "His crown has slipped down",
+     0.2,
+     0.92
+    ],
+    [
+     "over his empty eyes.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "On the other side,",
+     0.26,
+     0.93
+    ],
+    [
+     "a soldier's cap with a red cockade.",
+     0.52,
+     0.93
+    ],
+    [
+     "And plain felt hats,",
+     0.26,
+     0.92
+    ],
+    [
+     "with no feathers at all.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "And between them,",
+     0.26,
+     0.93
+    ],
+    [
+     "a few gold coins,",
+     0.26,
+     0.92
+    ],
+    [
+     "dropped in the clouds like loose change.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "King,",
+     0.39,
+     0.9
+    ],
+    [
+     "knight,",
+     0.39,
+     0.9
+    ],
+    [
+     "soldier,",
+     0.39,
+     0.9
+    ],
+    [
+     "nobody.",
+     0.78,
+     0.88
+    ],
+    [
+     "He paid every one of them.",
+     0.52,
+     0.9
+    ],
+    [
+     "And here they all are.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2h",
+   "perf": [
+    [
+     "That is what Lord of the World means.",
+     0.52,
+     0.9
+    ],
+    [
+     "Not the owner of the land.",
+     0.39,
+     0.9
+    ],
+    [
+     "The owner of the people on it.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "The man who painted this",
+     0.2,
+     0.93
+    ],
+    [
+     "was not a painter of devils.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "Ludwik Stasiak came from Bochnia,",
+     0.26,
+     0.93
+    ],
+    [
+     "a salt-mining town near Kraków,",
+     0.26,
+     0.93
+    ],
+    [
+     "where his father worked in the mine.",
+     0.78,
+     0.92
+    ],
+    [
+     "He studied under Jan Matejko,",
+     0.26,
+     0.93
+    ],
+    [
+     "the great painter of Poland's past,",
+     0.39,
+     0.93
+    ],
+    [
+     "and he painted peasants,",
+     0.26,
+     0.92
+    ],
+    [
+     "pilgrims,",
+     0.26,
+     0.92
+    ],
+    [
+     "and the Virgin Mary.",
+     1.04,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "In 1898,",
+     0.26,
+     0.93
+    ],
+    [
+     "he even set up a press in his home town",
+     0.2,
+     0.94
+    ],
+    [
+     "to print Polish religious pictures.",
+     0.78,
+     0.92
+    ],
+    [
+     "And around 1900,",
+     0.26,
+     0.92
+    ],
+    [
+     "the same man painted this.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "In 1900,",
+     0.26,
+     0.93
+    ],
+    [
+     "there was no Poland on the map.",
+     0.52,
+     0.9
+    ],
+    [
+     "Kraków and Bochnia belonged to Austria.",
+     0.52,
+     0.93
+    ],
+    [
+     "The country lived on as a memory.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "And one of its favourite memories was a jester.",
+     0.65,
+     0.92
+    ],
+    [
+     "Stańczyk served Polish kings",
+     0.2,
+     0.93
+    ],
+    [
+     "five hundred years ago.",
+     0.39,
+     0.92
+    ],
+    [
+     "He was famous for telling them the truths",
+     0.2,
+     0.93
+    ],
+    [
+     "nobody else dared to say.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "Matejko painted him in 1862.",
+     0.52,
+     0.93
+    ],
+    [
+     "Behind him, the court is dancing at a royal ball.",
+     0.39,
+     0.93
+    ],
+    [
+     "Only the jester sits alone,",
+     0.26,
+     0.92
+    ],
+    [
+     "because he knows a city has been lost.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3g",
+   "perf": [
+    [
+     "Now look up,",
+     0.39,
+     0.9
+    ],
+    [
+     "to the top of the devil's staff.",
+     0.78,
+     0.92
+    ],
+    [
+     "The museum's catalogue calls it a crosier,",
+     0.26,
+     0.93
+    ],
+    [
+     "a bishop's staff.",
+     0.65,
+     0.9
+    ],
+    [
+     "And it names the little golden head on top:",
+     0.39,
+     0.92
+    ],
+    [
+     "Stańczyk.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3h",
+   "perf": [
+    [
+     "The man who told kings the truth",
+     0.26,
+     0.92
+    ],
+    [
+     "is now an ornament on the devil's stick.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "Stasiak left no explanation that we know of.",
+     0.65,
+     0.92
+    ],
+    [
+     "After 1901,",
+     0.26,
+     0.93
+    ],
+    [
+     "he painted less and wrote more:",
+     0.39,
+     0.93
+    ],
+    [
+     "novels,",
+     0.26,
+     0.92
+    ],
+    [
+     "and angry polemics.",
+     1.04,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "For years,",
+     0.26,
+     0.93
+    ],
+    [
+     "he wrote book after book to prove",
+     0.2,
+     0.94
+    ],
+    [
+     "that the sculptor of Kraków's great altar,",
+     0.26,
+     0.93
+    ],
+    [
+     "Veit Stoss,",
+     0.26,
+     0.92
+    ],
+    [
+     "was a Pole and not a German.",
+     0.65,
+     0.92
+    ],
+    [
+     "One critic called his attacks insulting.",
+     0.52,
+     0.92
+    ],
+    [
+     "He kept writing.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "Today his devil belongs to the National Museum in Kraków.",
+     0.52,
+     0.93
+    ],
+    [
+     "When it travels,",
+     0.26,
+     0.92
+    ],
+    [
+     "it goes to exhibitions with names like *Fear,*",
+     0.26,
+     0.92
+    ],
+    [
+     "and *Magic and Witchcraft in Poland.*",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "So what is the devil doing with the jester?",
+     0.78,
+     0.9
+    ],
+    [
+     "Showing him off.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "Kings fall.",
+     0.39,
+     0.9
+    ],
+    [
+     "Knights fall.",
+     0.52,
+     0.9
+    ],
+    [
+     "But the one man allowed to laugh at power",
+     0.2,
+     0.92
+    ],
+    [
+     "has been bought,",
+     0.39,
+     0.9
+    ],
+    [
+     "and turned into a decoration.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "This devil doesn't rule the world with fire.",
+     0.39,
+     0.92
+    ],
+    [
+     "He rules it with a coin,",
+     0.26,
+     0.9
+    ],
+    [
+     "and a smile.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "Look at him one last time.",
+     0.65,
+     0.9
+    ],
+    [
+     "The rosy cheeks.",
+     0.39,
+     0.9
+    ],
+    [
+     "The coin,",
+     0.26,
+     0.9
+    ],
+    [
+     "held out to *you.*",
+     1.04,
+     0.86
+    ],
+    [
+     "He is still waiting",
+     0.26,
+     0.9
+    ],
+    [
+     "to see if you'll take it.",
+     0.39,
+     0.86
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "satan": {
+   "file": "src/satan.jpg",
+   "commons": "File:Stasiak, Ludwik (1858-1924) - Alegory of Satan (Lord of the World) - MNK II-b-3252 - National Museum Kraków.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {}
+  },
+  "selfport": {
+   "file": "src/selfport.jpg",
+   "commons": "File:Ludwik Stasiak - Self-portrait - MP 2551 MNW - National Museum in Warsaw.jpg",
+   "points": {}
+  },
+  "photo1909": {
+   "file": "src/photo1909.jpg",
+   "commons": "File:Ludwik Stasiak (-1909).jpg",
+   "points": {}
+  },
+  "alchemist": {
+   "file": "src/alchemist.jpg",
+   "commons": "File:Ludwik Stasiak - Autoportret Alchemik 1923.jpg",
+   "points": {}
+  },
+  "stanczyk": {
+   "file": "src/stanczyk.jpg",
+   "commons": "File:Jan Matejko - Stańczyk - MP 433 - National Museum in Warsaw.jpg",
+   "depth": true,
+   "points": {}
+  },
+  "stanczyk2": {
+   "file": "src/stanczyk2.jpg",
+   "commons": "File:Jan Matejko - Stańczyk Faking a Toothache - MNK IX-6 - National Museum Kraków.jpg",
+   "points": {}
+  },
+  "levoca": {
+   "file": "src/levoca.jpg",
+   "commons": "File:Ludwik Stasiak - Church service in Levoča - MP 1285 MNW - National Museum in Warsaw.jpg",
+   "points": {}
+  },
+  "rynek": {
+   "file": "src/rynek.jpg",
+   "commons": "File:Ludwik Stasiak - Rynek w Bochni w nocy 1896.jpg",
+   "points": {}
+  },
+  "zielna": {
+   "file": "src/zielna.jpg",
+   "commons": "File:Ludwik Stasiak - Matka Boska Zielna.jpg",
+   "points": {}
+  },
+  "matejko": {
+   "file": "src/matejko.jpg",
+   "commons": "File:Jan Matejko - Self-portrait - MP 434 - National Museum in Warsaw.jpg",
+   "points": {}
+  },
+  "oczepiny": {
+   "file": "src/oczepiny.jpg",
+   "commons": "File:Ludwik Stasiak - Oczepiny.jpg",
+   "points": {}
+  },
+  "altar": {
+   "file": "src/altar.jpg",
+   "commons": "File:Leon jan wyczo321kowski high altarpiece by veit stoss in st marys basi061111).jpg",
+   "points": {}
+  }
+ },
+ "shots": [],
+ "overlays": [],
+ "sfx": [],
+ "music": {
+  "tracks": [
+   {
+    "file": "src/music/m_danse.flac",
+    "commons": "File:Saint-Saëns - Danse macabre (Fourestier, 1953).flac",
+    "from": 0,
+    "credit": "x"
+   },
+   {
+    "file": "src/music/m_funeral.ogg",
+    "commons": "File:Chopin Pitman sonata no 2 in b flat minor funeral march III marche funebre lento.ogg",
+    "from": 0,
+    "credit": "x"
+   },
+   {
+    "file": "src/music/m_mazurka.flac",
+    "commons": "File:Chopin - Mazurka No. 13 in A minor, Op. 17 No. 4 (Edward Neeman).flac",
+    "from": 0,
+    "credit": "x"
+   }
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Ludwik Stasiak's Allegory of Satan (Lord of the World), 'Alegoria szatana (Pan świata)', c. 1900, oil on canvas, is in the National Museum in Kraków (MNK II-b-3252), signed lower right 'Ludwik Stasiak'.",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+  },
+  {
+   "claim": "The museum describes a man in a burgundy robe with bat's wings sitting on a throne; the throne stands in the clouds, with peacock feathers on the left and skulls at its foot.",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+  },
+  {
+   "claim": "The canvas is 200 cm high and 145 cm wide (two metres tall).",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+  },
+  {
+   "claim": "Its second title is 'Pan świata' (Lord of the World); in English 'Allegory of Satan (Lord of the World)'.",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353 ; https://www.wikidata.org/wiki/Q104764275"
+  },
+  {
+   "claim": "Visible in the painting (observation, museum high-resolution image): he holds up a single gold coin in his raised hand; a heavy gold chain with a round medallion hangs on his chest; lion heads form the arms of the throne; the throne stands on a box studded with gold coins; gold coins lie scattered among the skulls.",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353 ; https://commons.wikimedia.org/wiki/File:Stasiak,_Ludwik_(1858-1924)_-_Alegory_of_Satan_(Lord_of_the_World)_-_MNK_II-b-3252_-_National_Museum_Krak%C3%B3w.jpg"
+  },
+  {
+   "claim": "Visible among the skulls (observation): a skull in a knight's helmet and armour; a fur cap and a red hat with a white plume; a skull with a jewelled crown slipped over its eye sockets; a cap with a red-and-gold cockade; plain felt hats.",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353 ; https://commons.wikimedia.org/wiki/File:Stasiak,_Ludwik_(1858-1924)_-_Alegory_of_Satan_(Lord_of_the_World)_-_MNK_II-b-3252_-_National_Museum_Krak%C3%B3w.jpg"
+  },
+  {
+   "claim": "The museum's catalogue calls his staff a crosier ('pastorał', a bishop's staff) whose head is the head of Stańczyk ('pastorał z głowicą z głową Stańczyka').",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+  },
+  {
+   "claim": "Stasiak was born in Bochnia (13 August 1858; one newspaper says 1857) and died there on 3 December 1924; the film gives neither year.",
+   "source": "https://nplp.pl/artykul/stasiak-ludwik/ ; https://ampoleagle.com/ludwik-stasiak-a-painter-connected-br-to-polish-soil-and-salt-p9308-215.htm"
+  },
+  {
+   "claim": "His father worked at the Bochnia salt mine.",
+   "source": "https://ampoleagle.com/ludwik-stasiak-a-painter-connected-br-to-polish-soil-and-salt-p9308-215.htm ; https://en.wikipedia.org/wiki/Ludwik_Stasiak"
+  },
+  {
+   "claim": "He studied at the School of Fine Arts in Kraków under Jan Matejko, then in Vienna and Munich.",
+   "source": "https://nplp.pl/artykul/stasiak-ludwik/ ; https://ampoleagle.com/ludwik-stasiak-a-painter-connected-br-to-polish-soil-and-salt-p9308-215.htm ; https://bcs.bydgoszcz.pl/wystawy-bcs/kronikarz-swiatla"
+  },
+  {
+   "claim": "He painted village life, folk religious rites, pilgrimages (a first prize for 'Pilgrimage to Jasna Góra') and religious subjects, including the Virgin.",
+   "source": "https://bcs.bydgoszcz.pl/wystawy-bcs/kronikarz-swiatla ; https://nplp.pl/artykul/stasiak-ludwik/ ; https://commons.wikimedia.org/wiki/File:Ludwik_Stasiak_-_Matka_Boska_Zielna.jpg"
+  },
+  {
+   "claim": "In 1898 he founded a publishing house in Bochnia (renamed Stella in 1908) that printed Polish religious art; many pictures were reproduced as postcards.",
+   "source": "https://nplp.pl/artykul/stasiak-ludwik/ ; https://ampoleagle.com/ludwik-stasiak-a-painter-connected-br-to-polish-soil-and-salt-p9308-215.htm"
+  },
+  {
+   "claim": "Around 1900 Poland was not an independent state: it had been partitioned (1772–1795) until 1918; Kraków was attached to Austrian Galicia in 1846, and western Galicia, including Bochnia, belonged to Austria.",
+   "source": "https://www.britannica.com/event/Partitions-of-Poland ; https://www.britannica.com/print/article/141562 ; https://britannica.com/place/Galicia-historical-region-Eastern-Europe"
+  },
+  {
+   "claim": "Stańczyk (c. 1470/1480 – c. 1560) was a royal jester who served Polish kings (Alexander, Sigismund the Old), known for erudite jokes and bitter irony; Mikołaj Rej praised him for speaking uncomfortable truths; he criticised the king's policies. He is Poland's best-known jester.",
+   "source": "https://www.national-geographic.pl/historia/stanczyk-pojawil-sie-na-plycie-lady-gagi-i-w-paryskim-luwrze-kim-naprawde-byl/ ; https://polskieradio.pl/395/7791/Artykul/3436034,matejko-painting-on-display-at-the-louvre-in-paris"
+  },
+  {
+   "claim": "Jan Matejko painted 'Stańczyk' in 1862 (National Museum in Warsaw): 'Stańczyk during a ball at the court of Queen Bona in the face of the loss of Smolensk'; the jester sits alone while the court dances in the next room.",
+   "source": "https://www.national-geographic.pl/historia/stanczyk-pojawil-sie-na-plycie-lady-gagi-i-w-paryskim-luwrze-kim-naprawde-byl/ ; https://polskieradio.pl/395/7791/Artykul/3436034,matejko-painting-on-display-at-the-louvre-in-paris ; https://artsandculture.google.com/asset/sta%C5%84czyk-jan-matejko/4AHFtRqeObzoRw"
+  },
+  {
+   "claim": "From 1901 Stasiak devoted more time to writing: historical novels, plays, humoresques, feuilletons, and polemics; an obituary praised his 'polemical bite'.",
+   "source": "https://ampoleagle.com/ludwik-stasiak-a-painter-connected-br-to-polish-soil-and-salt-p9308-215.htm ; https://nplp.pl/artykul/stasiak-ludwik/"
+  },
+  {
+   "claim": "For years (books of 1910, 1912, 1913) he argued that the sculptor Wit Stwosz (Veit Stoss), maker of the great altar of St Mary's in Kraków, was a Pole rather than a German; another critic called his polemics insulting.",
+   "source": "https://nplp.pl/artykul/stasiak-ludwik/ ; https://www.britannica.com/biography/Veit-Stoss"
+  },
+  {
+   "claim": "Stasiak left no known statement explaining the painting (none in the museum record or the literature consulted).",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353 ; https://nplp.pl/artykul/stasiak-ludwik/"
+  },
+  {
+   "claim": "The painting was lent to the exhibitions 'Magia i czary w Polsce - prawda i mity' (Magic and Witchcraft in Poland: Truth and Myths, Sosnowiec, 2006), 'Strach' (Fear, National Museum in Kielce, 2019–2020) and 'Jacek Malczewski. Konteksty' (Radom, 2024–2025).",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+  },
+  {
+   "claim": "The museum's record cites Beata Pranke (2003) and the MNK catalogue of modern Polish painting (Kozakowska, Małkiewicz, 1997, p. 441).",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "This Smiling Young Man Is the Devil",
+   "Why Is the Devil Holding a Jester's Head?"
+  ],
+  "description_lead": "Around 1900 the Polish painter Ludwik Stasiak (1858–1924), a pupil of Jan Matejko from the salt-mining town of Bochnia, known for peasants, pilgrimages and holy pictures, painted the devil as a cheerful young man in a burgundy robe: Allegory of Satan (Lord of the World), two metres tall, now in the National Museum in Kraków. He sits on a lion-headed throne set on a box of gold coins, holds up one coin, and at his feet lie the skulls of a king, a knight, the rich and the poor, still in their crowns, helmets and hats. The museum's own catalogue calls his staff a crosier and names the little golden head on top: Stańczyk, the royal jester who told Polish kings the truth, whom Matejko had painted in 1862.",
+  "hashtags": [
+   "#arthistory",
+   "#devil",
+   "#krakow"
+  ],
+  "credits": [
+   "Ludwik Stasiak, Allegory of Satan (Lord of the World), c. 1900, National Museum in Kraków (MNK II-b-3252): public domain, via Wikimedia Commons.",
+   "Ludwik Stasiak, Self-portrait and Church Service in Levoča (National Museum in Warsaw), Matka Boska Zielna, The Market Square in Bochnia at Night (1896), Self-portrait as an Alchemist (1923); photograph of Ludwik Stasiak (before 1909): public domain, via Wikimedia Commons.",
+   "Jan Matejko, Stańczyk (1862) and Self-portrait (National Museum in Warsaw), Stańczyk Faking a Toothache (National Museum in Kraków, CC0): public domain, via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "satan",
+   "focus": [
+    0.485,
+    0.175
+   ],
+   "span": 0.3,
+   "words": "Why Is He SMILING?"
+  },
+  "intro_chapter": "The Smile",
+  "outro_chapter": "The Last Look",
+  "sources": [
+   "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353",
+   "https://nplp.pl/artykul/stasiak-ludwik/",
+   "https://bcs.bydgoszcz.pl/wystawy-bcs/kronikarz-swiatla",
+   "https://ampoleagle.com/ludwik-stasiak-a-painter-connected-br-to-polish-soil-and-salt-p9308-215.htm",
+   "https://www.national-geographic.pl/historia/stanczyk-pojawil-sie-na-plycie-lady-gagi-i-w-paryskim-luwrze-kim-naprawde-byl/",
+   "https://polskieradio.pl/395/7791/Artykul/3436034,matejko-painting-on-display-at-the-louvre-in-paris",
+   "https://artsandculture.google.com/asset/sta%C5%84czyk-jan-matejko/4AHFtRqeObzoRw",
+   "https://www.britannica.com/event/Partitions-of-Poland",
+   "https://britannica.com/place/Galicia-historical-region-Eastern-Europe",
+   "https://www.britannica.com/biography/Veit-Stoss",
+   "https://www.wikidata.org/wiki/Q104764275",
+   "https://en.wikipedia.org/wiki/Ludwik_Stasiak"
+  ],
+  "pinned_comment": "The man who painted this devil also ran a press in his home town that printed Polish religious pictures.\n\nWhich skull at his feet would you have been? 👁️"
+ }
+}
