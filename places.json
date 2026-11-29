@@ -311,5 +311,13 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A97yJtNNGuCHkHmjGVFkY8H\"}}",
   "ig_location_id_checked": "2026-11-27"
+ },
+ "Phoenix Art Museum, Phoenix": {
+  "lat": 33.4667444,
+  "lon": -112.072103,
+  "lat_checked": "2026-11-29",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aj_fJb4w0weAQIoHXl4Wq1N\"}}",
+  "ig_location_id_checked": "2026-11-29"
  }
 }
