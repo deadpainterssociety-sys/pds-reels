@@ -65,8 +65,9 @@ const clean = (w: string) => w.replace(/\.\.\.$/, "…");
 export const Reel: React.FC<{ slug: string }> = ({ slug }) => {
   const S = STORIES[slug] as Story;
   const st: Required<Omit<Style, "fonts">> & { fonts: FontSpec[] } = {
-    bg: "#0B0B0B", ink: "#F4F0E8", accent: "#D8463A", captionFont: "Newsreader", captionWeight: 500, captionSize: 86, captionTop: 1390,
-    captionWords: 3, captionChars: 18, captionUpper: false, titleFont: "Newsreader", uiFont: "Inter", labelFont: "Space Mono", grain: 0.09, fonts: [],
+    // type and colour since 29 Nov 2026 (Gigi): EB Garamond titles and captions, Jost small text, every decorative line white
+    bg: "#0B0B0B", ink: "#F4F0E8", accent: "#F4F0E8", captionFont: "EB Garamond", captionWeight: 600, captionSize: 90, captionTop: 1390,
+    captionWords: 3, captionChars: 18, captionUpper: false, titleFont: "EB Garamond", uiFont: "Jost", labelFont: "Jost", grain: 0.09, fonts: [],
     ...(S.style || {}),
   };
   useFonts(st.fonts);
@@ -112,7 +113,7 @@ export const Reel: React.FC<{ slug: string }> = ({ slug }) => {
 
       {c && !hideCap && (
         <div style={{ position: "absolute", left: 70, right: 70, top: st.captionTop, textAlign: "center", fontFamily: st.captionFont, fontWeight: st.captionWeight,
-          fontSize: st.captionSize, lineHeight: 1.08, letterSpacing: -1.2, textTransform: st.captionUpper ? "uppercase" : "none",
+          fontSize: st.captionSize, lineHeight: 1.08, letterSpacing: -0.4, textTransform: st.captionUpper ? "uppercase" : "none",
           ...(card ? { textWrap: "balance" } : {}) } as React.CSSProperties}>
           {c.words.map((wd, i) => {
             if (card) {   // the whole sentence at once: a quick rise, no word-by-word lighting (there is no voice to follow)
@@ -209,7 +210,7 @@ const Over: React.FC<{ o: Overlay; t: number; pt: (q: { x: number; y: number }) 
       return <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", background: `rgba(8,8,8,${0.45 * k})` }}>
         <div style={{ textAlign: "center", transform: `scale(${0.88 + 0.12 * kk})`, opacity: k, padding: "0 70px" }}>
           {o.kicker && <div style={{ fontFamily: st.uiFont, fontWeight: 600, fontSize: 30, letterSpacing: 8, color: "rgba(244,240,232,0.78)", marginBottom: 24 }}>{o.kicker}</div>}
-          <div style={{ fontFamily: st.titleFont, fontWeight: 500, fontSize: 132, lineHeight: 1.02, letterSpacing: -3, color: st.ink, textShadow: "0 6px 40px rgba(0,0,0,0.85)" }}
+          <div style={{ fontFamily: st.titleFont, fontWeight: 500, fontSize: 132, lineHeight: 1.02, letterSpacing: -0.8, color: st.ink, textShadow: "0 6px 40px rgba(0,0,0,0.85)" }}
             dangerouslySetInnerHTML={{ __html: o.text || "" }} />
           {o.sub && <div style={{ fontFamily: st.titleFont, fontStyle: "italic", fontSize: 48, color: "rgba(244,240,232,0.85)", marginTop: 26 }}>{o.sub}</div>}
         </div>
@@ -220,7 +221,7 @@ const Over: React.FC<{ o: Overlay; t: number; pt: (q: { x: number; y: number }) 
       return <div style={{ position: "absolute", left: 0, right: 0, top: 300, display: "flex", justifyContent: "center", transform: `scale(${kk})` }}>
         <div style={{ padding: "16px 30px", borderRadius: 999, background: "rgba(20,18,15,0.6)", border: "1px solid rgba(255,255,255,0.18)", fontFamily: st.uiFont, fontWeight: 600,
           fontSize: 34, letterSpacing: 5, color: st.ink, display: "flex", gap: 14, alignItems: "center" }}>
-          <svg width="30" height="36" viewBox="0 0 24 30"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20.5 12 30 12 30s12-9.5 12-18.3C24 5.2 18.6 0 12 0z" fill={st.accent} /><circle cx="12" cy="11.5" r="4.5" fill={st.ink} /></svg>
+          <svg width="30" height="36" viewBox="0 0 24 30"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20.5 12 30 12 30s12-9.5 12-18.3C24 5.2 18.6 0 12 0z" fill={st.accent} /><circle cx="12" cy="11.5" r="4.5" fill="#14120F" /></svg>
           {o.text}</div></div>;
     }
     case "ring": {  // hand-drawn ellipse around a detail of the current image (+ optional label)
@@ -244,7 +245,7 @@ const Over: React.FC<{ o: Overlay; t: number; pt: (q: { x: number; y: number }) 
       const col = o.color ?? st.accent; const kd = easeOut(ramp(t, o.t0, o.t0 + 0.8));
       const sh0 = o.shade ?? o.t0 + 0.6; const ks = easeOut(ramp(t, sh0, sh0 + 0.6)); const per = 2 * ((b.x - a.x) + (b.y - a.y));
       return <svg width={W} height={H} style={{ position: "absolute", left: 0, top: 0 }}>
-        <path d={`M${i0.x} ${i0.y}H${i1.x}V${i1.y}H${i0.x}Z M${a.x} ${a.y}V${b.y}H${b.x}V${a.y}Z`} fillRule="evenodd" fill={`rgba(216,70,58,${0.26 * ks})`} />
+        <path d={`M${i0.x} ${i0.y}H${i1.x}V${i1.y}H${i0.x}Z M${a.x} ${a.y}V${b.y}H${b.x}V${a.y}Z`} fillRule="evenodd" fill={`rgba(0,0,0,${0.42 * ks})`} />
         <rect x={a.x} y={a.y} width={b.x - a.x} height={b.y - a.y} fill="none" stroke="rgba(0,0,0,0.55)" strokeWidth={10} strokeDasharray={`${per * kd} ${per}`} />
         <rect x={a.x} y={a.y} width={b.x - a.x} height={b.y - a.y} fill="none" stroke={col} strokeWidth={5} strokeDasharray={`${per * kd} ${per}`} />
         <rect x={a.x} y={a.y} width={b.x - a.x} height={b.y - a.y} fill="none" stroke="#0B0B0B" strokeWidth={5.5} strokeDasharray="20 16"
@@ -267,7 +268,7 @@ const Over: React.FC<{ o: Overlay; t: number; pt: (q: { x: number; y: number }) 
             <div style={{ fontFamily: st.uiFont, fontWeight: 600, fontSize: 30, letterSpacing: 9, color: st.ink }}>{o.kicker ?? "NEXT"}</div>
             <div style={{ width: 70 * kl, height: 3, background: st.accent }} />
           </div>
-          <div style={{ fontFamily: st.titleFont, fontStyle: "italic", fontWeight: 500, fontSize: 74, lineHeight: 1.08, letterSpacing: -1.5, color: st.ink,
+          <div style={{ fontFamily: st.titleFont, fontStyle: "italic", fontWeight: 500, fontSize: 74, lineHeight: 1.08, letterSpacing: -0.4, color: st.ink,
             textShadow: "0 4px 30px rgba(0,0,0,0.9)" }}>{o.text}</div>
         </div>
       </AbsoluteFill>;

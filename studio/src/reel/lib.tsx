@@ -4,6 +4,12 @@ import { AbsoluteFill, staticFile, useCurrentFrame, useVideoConfig, delayRender,
 /* ---------- fonts (files copied from @fontsource by setup.sh into public/fonts) ---------- */
 export type FontSpec = [family: string, file: string, weight: string, style: string];
 export const BASE_FONTS: FontSpec[] = [
+  // the channel's type since 29 Nov 2026 (Gigi): EB Garamond for titles, names and captions; Jost for the small text
+  ["EB Garamond", "eb-garamond-latin-400-normal", "400", "normal"], ["EB Garamond", "eb-garamond-latin-500-normal", "500", "normal"],
+  ["EB Garamond", "eb-garamond-latin-600-normal", "600", "normal"], ["EB Garamond", "eb-garamond-latin-700-normal", "700", "normal"],
+  ["EB Garamond", "eb-garamond-latin-500-italic", "500", "italic"], ["EB Garamond", "eb-garamond-latin-600-italic", "600", "italic"],
+  ["Jost", "jost-latin-400-normal", "400", "normal"], ["Jost", "jost-latin-500-normal", "500", "normal"],
+  ["Jost", "jost-latin-600-normal", "600", "normal"], ["Jost", "jost-latin-700-normal", "700", "normal"],
   ["Newsreader", "newsreader-latin-400-normal", "400", "normal"], ["Newsreader", "newsreader-latin-500-normal", "500", "normal"],
   ["Newsreader", "newsreader-latin-600-normal", "600", "normal"], ["Newsreader", "newsreader-latin-500-italic", "500", "italic"],
   ["Newsreader", "newsreader-latin-600-italic", "600", "italic"],

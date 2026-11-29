@@ -11,7 +11,7 @@ L = [
  ("cold3", [["The friars of the church it was made for", 0.15, 0.94], ["refused it.", 0.9, 0.86]]),
  ("cold4", [["A doctor hinted that the woman who posed for her", 0.15, 0.95], ["was a prostitute.", 1.0, 0.86]]),
  ("cold5", [["So why did a duke,", 0.15, 0.93], ["two kings", 0.15, 0.93], ["and a banker", 0.2, 0.93],
-            ["all want her on their walls?", 2.8, 0.88]]),
+            ["all want her on their walls?", 4.3, 0.88]]),   # the title's own moment, then chapter I (Gigi, 29 Nov)
  # I. Look at Her
  ("c1a", [["Stand in front of her,", 0.2, 0.93], ["the way the friars did.", 0.9, 0.92]]),
  ("c1i", [["Here is the secret of this painting.", 0.5, 0.92], ["Caravaggio took the holiest death in Christianity,", 0.2, 0.94],
@@ -92,8 +92,8 @@ L = [
           ["The same basin.", 0.2, 0.92], ["The same old men who don't know what to do with their hands.", 1.0, 0.9]]),
  ("c5f", [["Caravaggio told them the Mother of God died the way their mothers did.", 0.5, 0.92],
           ["Four hundred years later,", 0.2, 0.93], ["she is still lying there,", 0.3, 0.92],
-          ["her eyes closed,", 0.2, 0.9], ["her arm hanging,", 0.2, 0.9], ["in a room that could be yours.", 1.8, 0.86]]),
- ("ending", [["It hangs in the Louvre, in Paris.", 1.0, 0.92]]),
+          ["her eyes closed,", 0.2, 0.9], ["her arm hanging,", 0.2, 0.9], ["in a room that could be yours.", 0.3, 0.86]]),
+ # no "It hangs in…" line in long videos (Gigi, 29 Nov 2026): the painting alone with the music, then the end screen
 ]
 SAY = {"280": "two hundred and eighty", "1606": "sixteen oh six", "1607": "sixteen oh seven", "1671": "sixteen seventy-one", "28th": "twenty-eighth"}
 IPA = {"Caravaggio": "kˌæɹəvˈɑːdʒioʊ", "Caravaggio's": "kˌæɹəvˈɑːdʒioʊz", "Trastevere": "tɹɑːstˈeɪvəɹeɪ", "Scala": "skˈɑːlə",

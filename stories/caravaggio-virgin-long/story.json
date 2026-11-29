@@ -4,7 +4,7 @@
  "slot": "2026-12-03",
  "voice": "af_heart",
  "speed": 0.94,
- "tail": 22.0,
+ "tail": 26.0,
  "lead": 3.0,
  "hook_type": "sacred-strange",
  "meta": {
@@ -143,7 +143,7 @@
     ],
     [
      "all want her on their walls?",
-     2.8,
+     4.3,
      0.88
     ]
    ]
@@ -1133,18 +1133,8 @@
     ],
     [
      "in a room that could be yours.",
-     2.34,
+     0.39,
      0.86
-    ]
-   ]
-  },
-  {
-   "id": "ending",
-   "perf": [
-    [
-     "It hangs in the Louvre, in Paris.",
-     1.3,
-     0.92
     ]
    ]
   }
@@ -1539,7 +1529,7 @@
    "at": "cold1",
    "img": "virgin",
    "from": "face@2.6",
-   "to": "face@2.45"
+   "to": "face@2.5"
   },
   {
    "at": "cold1.9-0.10",
@@ -1555,198 +1545,135 @@
   {
    "at": "cold2.4-0.10",
    "img": "virgin",
-   "from": "belly@1.8",
-   "to": "belly@1.95",
-   "fade": 0.6
-  },
-  {
-   "at": "cold2.8-0.10",
-   "img": "virgin",
-   "from": "basin@2.2",
-   "to": "basin@2.35",
-   "dim": -0.2,
-   "fade": 0.5
+   "from": "lower@1.5",
+   "to": "lower@1.6",
+   "fade": 0.8
   },
   {
    "at": "cold3",
-   "img": "virgin",
-   "from": "mourners@1.5",
-   "to": "mourners@1.6",
-   "fade": 0.6
-  },
-  {
-   "at": "cold3.9-0.10",
    "img": "church",
    "from": "facade@1.0",
    "to": "facade@1.08",
    "gray": 1,
    "dim": 0.3,
-   "fade": 0.5
+   "fade": 0.8
   },
   {
    "at": "cold4",
    "img": "virgin",
    "from": "face@2.0",
-   "to": "face@2.15",
+   "to": "face@2.12",
    "fade": 0.8
   },
   {
    "at": "cold5",
    "img": "gonzaga",
    "from": "face@1.3",
-   "to": "face@1.4",
-   "fade": 0.5
-  },
-  {
-   "at": "cold5.5-0.10",
-   "img": "charles",
-   "from": "center@1.0",
-   "to": "mid@1.1",
-   "fade": 0.5
-  },
-  {
-   "at": "cold5.9-0.10",
-   "img": "jabach",
-   "from": "face@1.6",
-   "to": "face@1.7",
-   "fade": 0.5
+   "to": "face@1.38",
+   "fade": 0.8
   },
   {
    "at": "cold5.10-0.10",
    "img": "virgin",
    "from": "center@1.0",
-   "to": "center@1.05",
+   "to": "center@1.06",
    "dim": 0.3,
-   "fade": 1.2
+   "fade": 1.0
   },
   {
    "at": "c1a",
    "img": "virgin",
    "from": "upper@1.0",
    "to": "upper@1.06",
+   "fade": 1.2
+  },
+  {
+   "at": "c1i",
+   "img": "virgin",
+   "from": "center@1.0",
+   "to": "center@1.07",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i.26-0.10",
+   "img": "virgin",
+   "from": "face@2.0",
+   "to": "face@2.15",
    "fade": 1.0
   },
   {
    "at": "c1b",
    "img": "virgin",
-   "from": "center@0.62",
-   "to": "center@0.64",
+   "from": "whole@1.0",
+   "to": "whole@1.05",
+   "kind": "image",
    "frame": true,
    "fade": 1.0
   },
   {
-   "at": "c1b.12-0.10",
-   "img": "virgin",
-   "from": "bed@1.6",
-   "to": "bed@1.7",
-   "fade": 0.8
-  },
-  {
    "at": "c1c",
    "img": "virgin",
-   "from": "face@3.0",
-   "to": "face@3.2",
-   "fade": 0.8
-  },
-  {
-   "at": "c1c.15-0.10",
-   "img": "virgin",
-   "from": "face@3.6",
-   "to": "face@3.75",
-   "fade": 0.6
+   "from": "face@2.6",
+   "to": "face@2.8",
+   "fade": 1.0
   },
   {
    "at": "c1d",
    "img": "virgin",
-   "from": "arm@2.6",
-   "to": "hand@2.8",
-   "fade": 0.8
+   "from": "arm@2.4",
+   "to": "hand@2.5",
+   "fade": 1.0
   },
   {
    "at": "c1e",
    "img": "virgin",
-   "from": "belly@2.2",
-   "to": "belly@2.35",
-   "fade": 0.8
+   "from": "belly@2.0",
+   "to": "belly@2.1",
+   "fade": 1.0
   },
   {
    "at": "c1e.11-0.10",
    "img": "virgin",
    "from": "feet@2.2",
-   "to": "feet@2.35",
+   "to": "feet@2.38",
    "dim": -0.25,
-   "fade": 0.8
-  },
-  {
-   "at": "c1f",
-   "img": "virgin",
-   "from": "body@1.6",
-   "to": "body@1.7",
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c1f.7-0.10",
    "img": "virgin",
-   "from": "halo@3.4",
-   "to": "halo@3.6",
-   "fade": 0.6
+   "from": "halo@2.8",
+   "to": "halo@3.0",
+   "fade": 1.0
   },
   {
    "at": "c1g",
    "img": "virgin",
-   "from": "weeper@2.4",
-   "to": "weeper@2.55",
-   "fade": 0.8
-  },
-  {
-   "at": "c1g.10-0.10",
-   "img": "virgin",
-   "from": "john@2.4",
-   "to": "john@2.55",
-   "fade": 0.6
+   "from": "mourners@1.4",
+   "to": "mourners@1.5",
+   "fade": 1.0
   },
   {
    "at": "c1g.16-0.10",
    "img": "magd",
    "from": "head@1.3",
    "to": "lap@1.25",
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c1h",
    "img": "virgin",
-   "from": "basin@2.6",
-   "to": "basin@2.8",
+   "from": "basin@2.4",
+   "to": "basin@2.55",
    "dim": -0.2,
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c1h.8-0.10",
    "img": "virgin",
-   "from": "lower@1.3",
-   "to": "lower@1.4",
-   "fade": 0.8
-  },
-  {
-   "at": "c1i",
-   "img": "virgin",
-   "from": "center@1.0",
-   "to": "center@1.04",
+   "from": "lower@1.4",
+   "to": "lower@1.3",
    "fade": 1.0
-  },
-  {
-   "at": "c1i.14-0.10",
-   "img": "virgin",
-   "from": "mourners@1.3",
-   "to": "mourners@1.4",
-   "fade": 0.8
-  },
-  {
-   "at": "c1i.26-0.10",
-   "img": "virgin",
-   "from": "face@2.2",
-   "to": "face@2.35",
-   "fade": 0.8
   },
   {
    "at": "c2a",
@@ -1755,14 +1682,14 @@
    "to": "body@0.64",
    "frame": true,
    "dim": 0.5,
-   "fade": 1.0
+   "fade": 1.2
   },
   {
    "at": "c2b",
    "img": "goliath",
    "from": "sword@1.5",
    "to": "sword@1.6",
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c2b.13-0.10",
@@ -1770,21 +1697,21 @@
    "from": "face@1.3",
    "to": "face@1.4",
    "gray": 0.5,
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c2c",
    "img": "loreto",
    "from": "center@1.0",
-   "to": "pilgrims@1.1",
+   "to": "center@1.06",
    "fade": 1.0
   },
   {
-   "at": "c2c.20-0.10",
+   "at": "c2c.12-0.10",
    "img": "loreto",
-   "from": "feet@2.0",
-   "to": "feet@2.15",
-   "fade": 0.6
+   "from": "feet@1.8",
+   "to": "feet@1.95",
+   "fade": 1.0
   },
   {
    "at": "c2d.5-0.10",
@@ -1799,22 +1726,22 @@
    "from": "anne@1.6",
    "to": "anne@1.7",
    "gray": 0.5,
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c2e",
    "img": "palaf",
    "from": "madonna@1.8",
    "to": "madonna@1.95",
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c2e.15-0.10",
    "img": "palaf",
-   "from": "madonna@2.4",
-   "to": "madonna@2.5",
+   "from": "madonna@2.0",
+   "to": "madonna@2.15",
    "gray": 0.6,
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c2f",
@@ -1822,7 +1749,7 @@
    "from": "face@1.3",
    "to": "face@1.4",
    "gray": 1,
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c2f.16-0.10",
@@ -1832,31 +1759,23 @@
    "frame": true,
    "gray": 1,
    "dim": 0.2,
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c3a",
    "img": "church",
    "from": "center@1.0",
-   "to": "facade@1.15",
+   "to": "facade@1.12",
    "dim": 0.5,
-   "fade": 1.0
+   "fade": 1.2
   },
   {
-   "at": "c3b.7-0.10",
+   "at": "c3b.11-0.10",
    "img": "virgin",
-   "from": "lfoot@2.2",
-   "to": "lfoot@2.35",
+   "from": "lfoot@2.0",
+   "to": "feet@2.1",
    "dim": -0.2,
-   "fade": 0.8
-  },
-  {
-   "at": "c3b.13-0.10",
-   "img": "virgin",
-   "from": "feet@2.4",
-   "to": "feet@2.55",
-   "dim": -0.25,
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c3c",
@@ -1872,7 +1791,7 @@
    "from": "mourners@1.25",
    "to": "mourners@1.32",
    "gray": 0.7,
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c3d",
@@ -1880,15 +1799,15 @@
    "from": "touch@2.0",
    "to": "touch@2.1",
    "gray": 0.5,
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c3d.20-0.10",
    "img": "virgin",
-   "from": "face@2.8",
-   "to": "face@2.95",
+   "from": "face@2.6",
+   "to": "face@2.75",
    "gray": 0.3,
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c3e",
@@ -1902,8 +1821,8 @@
    "at": "c3e.11-0.10",
    "img": "virgin",
    "from": "belly@1.9",
-   "to": "lower@1.8",
-   "fade": 0.8
+   "to": "belly@2.0",
+   "fade": 1.0
   },
   {
    "at": "c3f",
@@ -1918,13 +1837,13 @@
    "img": "virgin",
    "from": "face@2.4",
    "to": "face@2.55",
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c3g",
    "img": "virgin",
    "from": "hand@2.4",
-   "to": "hand@2.55",
+   "to": "hand@2.5",
    "gray": 0.4,
    "dim": 0.15,
    "fade": 1.0
@@ -1933,16 +1852,16 @@
    "at": "c3g.19-0.10",
    "img": "virgin",
    "from": "mourners@1.3",
-   "to": "mourners@1.38",
+   "to": "mourners@1.36",
    "gray": 0.5,
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c3g.25-0.10",
    "img": "virgin",
    "from": "face@2.2",
-   "to": "face@2.4",
-   "fade": 0.8
+   "to": "face@2.35",
+   "fade": 1.0
   },
   {
    "at": "c3h",
@@ -1950,7 +1869,7 @@
    "from": "face@1.4",
    "to": "face@1.5",
    "gray": 1,
-   "fade": 1.0
+   "fade": 1.2
   },
   {
    "at": "c3h.25-0.10",
@@ -1960,7 +1879,7 @@
    "frame": true,
    "gray": 1,
    "dim": 0.2,
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c3i",
@@ -1974,70 +1893,49 @@
    "at": "c4a",
    "img": "virgin",
    "from": "upper@1.1",
-   "to": "upper@1.15",
-   "fade": 1.0
+   "to": "upper@1.16",
+   "fade": 1.2
   },
   {
    "at": "c4a.18-0.10",
    "img": "rubens",
    "from": "face@1.2",
    "to": "face@1.3",
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c4b.10-0.10",
    "img": "gonzaga",
    "from": "face@1.4",
-   "to": "face@1.5",
-   "fade": 0.8
-  },
-  {
-   "at": "c4b.2-0.10",
-   "img": "gonzaga",
-   "from": "body@1.1",
    "to": "body@1.2",
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c4c",
    "img": "virgin",
    "from": "center@1.0",
-   "to": "center@1.05",
+   "to": "center@1.06",
    "fade": 1.0
   },
   {
    "at": "c4c.20-0.10",
    "img": "virgin",
-   "from": "body@1.4",
-   "to": "body@1.5",
-   "fade": 0.8
-  },
-  {
-   "at": "c4c.30-0.10",
-   "img": "virgin",
-   "from": "mourners@1.2",
-   "to": "mourners@1.3",
-   "fade": 0.6
+   "from": "body@1.35",
+   "to": "body@1.45",
+   "fade": 1.0
   },
   {
    "at": "c4d",
    "img": "virgin",
-   "from": "face@2.4",
-   "to": "face@2.55",
-   "fade": 0.8
-  },
-  {
-   "at": "c4d.8-0.10",
-   "img": "virgin",
-   "from": "curtain@1.3",
-   "to": "curtain@1.4",
-   "fade": 0.5
+   "from": "curtain@1.25",
+   "to": "curtain@1.35",
+   "fade": 1.0
   },
   {
    "at": "c4e",
    "img": "gonzaga",
-   "from": "face@1.6",
-   "to": "face@1.7",
+   "from": "face@1.5",
+   "to": "face@1.6",
    "gray": 0.5,
    "fade": 1.0
   },
@@ -2045,30 +1943,15 @@
    "at": "c4e.11-0.10",
    "img": "charles",
    "from": "center@1.0",
-   "to": "center@1.06",
-   "fade": 0.8
-  },
-  {
-   "at": "c4e.17-0.10",
-   "img": "charles",
-   "from": "mid@1.6",
-   "to": "mid@1.7",
-   "gray": 0.7,
-   "fade": 0.6
+   "to": "center@1.08",
+   "fade": 1.0
   },
   {
    "at": "c4e.22-0.10",
    "img": "jabach",
    "from": "family@1.0",
-   "to": "face@1.3",
-   "fade": 0.8
-  },
-  {
-   "at": "c4f",
-   "img": "jabach",
-   "from": "face@1.6",
-   "to": "face@1.7",
-   "fade": 0.8
+   "to": "face@1.25",
+   "fade": 1.0
   },
   {
    "at": "c4f.7-0.10",
@@ -2076,14 +1959,7 @@
    "from": "body@0.62",
    "to": "body@0.64",
    "frame": true,
-   "fade": 0.8
-  },
-  {
-   "at": "c4f.11-0.10",
-   "img": "louis",
-   "from": "face@1.5",
-   "to": "face@1.6",
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c5a",
@@ -2092,7 +1968,7 @@
    "to": "facade@1.28",
    "gray": 0.6,
    "dim": 0.5,
-   "fade": 1.0
+   "fade": 1.2
   },
   {
    "at": "c5a.21-0.10",
@@ -2100,25 +1976,10 @@
    "from": "center@0.62",
    "to": "center@0.64",
    "frame": true,
-   "fade": 0.8
-  },
-  {
-   "at": "c5a.23-0.10",
-   "img": "saraceni1",
-   "from": "mary@1.3",
-   "to": "mary@1.4",
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c5b",
-   "img": "saraceni",
-   "from": "center@0.62",
-   "to": "center@0.64",
-   "frame": true,
-   "fade": 0.8
-  },
-  {
-   "at": "c5b.5-0.10",
    "img": "virgin",
    "from": "full",
    "to": "full",
@@ -2128,28 +1989,21 @@
     "CARAVAGGIO",
     "SARACENI"
    ],
-   "fade": 0.8
+   "fade": 1.0
   },
   {
-   "at": "c5b.3-0.10",
+   "at": "c5b.12-0.10",
    "img": "saraceni",
-   "from": "mary@1.6",
-   "to": "mary@1.7",
-   "fade": 0.6
-  },
-  {
-   "at": "c5b.18-0.10",
-   "img": "saraceni",
-   "from": "angels@1.4",
+   "from": "mary@1.5",
    "to": "angels@1.5",
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c5b.26-0.10",
    "img": "saraceni",
    "from": "center@1.0",
    "to": "center@1.05",
-   "fade": 0.6
+   "fade": 1.0
   },
   {
    "at": "c5c.7-0.10",
@@ -2163,17 +2017,17 @@
    "img": "virgin",
    "from": "body@1.5",
    "to": "body@1.6",
-   "fade": 0.8
+   "fade": 1.0
   },
   {
    "at": "c5d.16-0.10",
    "img": "virgin",
    "from": "hand@2.0",
    "to": "hand@2.1",
-   "fade": 0.8
+   "fade": 1.0
   },
   {
-   "at": "c5d.3-0.10",
+   "at": "c5d.36-0.10",
    "img": "virgin",
    "from": "center@1.0",
    "to": "center@1.04",
@@ -2187,35 +2041,18 @@
    "fade": 1.0
   },
   {
-   "at": "c5e.15-0.10",
-   "img": "virgin",
-   "from": "basin@2.2",
-   "to": "basin@2.35",
-   "dim": -0.2,
-   "fade": 0.5
-  },
-  {
    "at": "c5e.18-0.10",
    "img": "virgin",
-   "from": "weeper@2.2",
-   "to": "weeper@2.35",
-   "fade": 0.5
+   "from": "weeper@2.0",
+   "to": "weeper@2.15",
+   "fade": 1.0
   },
   {
    "at": "c5f",
    "img": "virgin",
    "from": "magd@1.8",
    "to": "magd@1.9",
-   "fade": 1.0
-  },
-  {
-   "at": "c5f.13-0.10",
-   "img": "galerie",
-   "from": "far@1.0",
-   "to": "far@1.08",
-   "gray": 0.3,
-   "dim": 0.55,
-   "fade": 1.0
+   "fade": 1.2
   },
   {
    "at": "c5f.17-0.10",
@@ -2225,24 +2062,25 @@
    "fade": 1.2
   },
   {
-   "at": "ending",
+   "at": "c5f$+0.30",
    "img": "virgin",
-   "from": "center@1.0",
-   "to": "center@1.04",
-   "fade": 1.2
+   "from": "whole@1.0",
+   "to": "whole@1.05",
+   "kind": "image",
+   "fade": 1.6
   }
  ],
  "overlays": [
   {
    "type": "title",
-   "from": "cold5.10-0.10",
-   "to": "cold5$+1.20",
+   "from": "cold5$+0.20",
+   "to": "cold5$+2.40",
    "kicker": "CARAVAGGIO · 1601–1606",
    "text": "The Death of the Virgin"
   },
   {
    "type": "chapter",
-   "from": "cold5$+0.35",
+   "from": "cold5$+3.20",
    "to": "c1a+1.60",
    "kicker": "CHAPTER I",
    "text": "Look at Her"
@@ -2274,36 +2112,6 @@
    "to": "c5a+1.60",
    "kicker": "CHAPTER V",
    "text": "The Other Virgin"
-  },
-  {
-   "type": "ring",
-   "from": "c1e.22-0.20",
-   "to": "c1e$+0.60",
-   "point": "feet",
-   "img": "virgin",
-   "rx": 180,
-   "ry": 100,
-   "rot": 0
-  },
-  {
-   "type": "ring",
-   "from": "c1f.13-0.20",
-   "to": "c1f$+0.60",
-   "point": "halo",
-   "img": "virgin",
-   "rx": 170,
-   "ry": 110,
-   "rot": 0
-  },
-  {
-   "type": "ring",
-   "from": "c1h.6-0.10",
-   "to": "c1h.8-0.20",
-   "point": "basin",
-   "img": "virgin",
-   "rx": 220,
-   "ry": 90,
-   "rot": 0
   },
   {
    "type": "label",
@@ -2360,14 +2168,14 @@
   {
    "type": "lower",
    "from": "c4a.18+0.10",
-   "to": "c4a$+0.60",
+   "to": "c4b.10-0.40",
    "text": "Peter Paul Rubens",
    "sub": "1577–1640 · SELF-PORTRAIT"
   },
   {
    "type": "lower",
    "from": "c4b.10+0.10",
-   "to": "c4b.2-0.15",
+   "to": "c4b$+0.30",
    "text": "Vincenzo Gonzaga",
    "sub": "DUKE OF MANTUA · BY FRANS POURBUS"
   },
@@ -2378,22 +2186,16 @@
    "text": "SARACENI · FIRST VERSION"
   },
   {
-   "type": "pin",
-   "from": "ending+0.10",
-   "to": "ending$+0.50",
-   "text": "MUSÉE DU LOUVRE · PARIS · DENON WING"
-  },
-  {
    "type": "end",
-   "from": "ending$+1.00",
-   "to": "ending$+21.00",
+   "from": "c5f$+5.60",
+   "to": "c5f$+25.60",
    "kicker": "NEXT",
    "text": ""
   }
  ],
  "sfx": [
   {
-   "at": "cold5$+0.35",
+   "at": "cold5$+3.20",
    "fx": "impact",
    "gain": 0.2
   },
@@ -2442,7 +2244,7 @@
    {
     "file": "src/music/m_aria.ogg",
     "commons": "File:Goldberg Variations 01 Aria.ogg",
-    "from": "cold5$-0.50",
+    "from": "cold5$+2.60",
     "to": "c2a+1.50",
     "start": 1.75,
     "gain_db": 3,
@@ -2515,8 +2317,8 @@
     "c1i"
    ],
    [
-    "c5d.3-0.90",
-    "c5d.3"
+    "c5d.36-0.90",
+    "c5d.36"
    ]
   ]
  },

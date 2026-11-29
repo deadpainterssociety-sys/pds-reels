@@ -17,7 +17,7 @@ echo "== node packages (Remotion)"
 
 echo "== fonts (copied from @fontsource packages)"
 mkdir -p studio/public/fonts
-for fam in newsreader inter space-mono anton playfair-display; do cp studio/node_modules/@fontsource/$fam/files/*-latin-*.woff2 studio/public/fonts/ 2>/dev/null || true; done
+for fam in eb-garamond jost newsreader inter space-mono anton playfair-display; do cp studio/node_modules/@fontsource/$fam/files/*-latin-*.woff2 studio/public/fonts/ 2>/dev/null || true; done
 ls studio/public/fonts | wc -l | xargs echo "font files:"
 
 echo "== models -> $MODELS"

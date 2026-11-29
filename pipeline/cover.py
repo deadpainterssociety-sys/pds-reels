@@ -65,8 +65,8 @@ def render(img_path, cover, question, out_jpg, style=DEFAULT_STYLE):
     up = closeup(img_path, 0, 0, cover.get("focus", [0.5, 0.42]), span, float(cover.get("at", 0.6)), crop)
     if up > 2.4: print(f"!! the close-up is upscaled {up:.1f}x: it may look soft (use a bigger image or a larger span)")
     FF = "".join(f"@font-face{{font-family:'{a}';src:url('file://{FONTS}/{b}.woff2');font-weight:{c};font-style:{d}}}" for a, b, c, d in [
-        ("Newsreader", "newsreader-latin-500-normal", 500, "normal"), ("Newsreader", "newsreader-latin-500-italic", 500, "italic"),
-        ("Inter", "inter-latin-600-normal", 600, "normal")])
+        ("EB Garamond", "eb-garamond-latin-500-normal", 500, "normal"), ("EB Garamond", "eb-garamond-latin-500-italic", 500, "italic"),
+        ("Jost", "jost-latin-500-normal", 500, "normal")])   # the channel's type since 29 Nov 2026 (Gigi)
     end = s["end"]
     blur = (f'<img id="bl" src="file://{crop}" style="position:absolute;left:-60px;top:-60px;width:{W + 120}px;height:{H + 120}px;'
             f'filter:blur({s["blur"]}px);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 {s["hold"]}%,transparent {end - 4}%)">') if s["blur"] else ""
@@ -75,9 +75,9 @@ def render(img_path, cover, question, out_jpg, style=DEFAULT_STYLE):
 #p{{position:absolute;left:0;top:0;width:{W}px;height:{H}px;filter:contrast(1.05)}}
 #veil{{position:absolute;inset:0;background:{veil_css(s)}}}
 .head{{position:absolute;left:90px;right:90px;top:{s['text_top']}px;text-align:center;text-shadow:0 2px 26px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.35)}}
-.q{{font:500 106px/1.06 Newsreader;letter-spacing:-1.5px;text-wrap:balance}} .q i{{font-style:italic}}
-.cr{{margin-bottom:34px}} .name{{font:600 30px Inter;letter-spacing:7px;color:#E2D6BC}}
-.work{{font:italic 500 40px Newsreader;color:#D2C7B2;margin-top:8px}}
+.q{{font:500 110px/1.04 'EB Garamond';letter-spacing:-0.5px;text-wrap:balance}} .q i{{font-style:italic}}
+.cr{{margin-bottom:34px}} .name{{font:500 30px Jost;letter-spacing:7px;color:#E2D6BC}}
+.work{{font:italic 500 42px 'EB Garamond';color:#D2C7B2;margin-top:8px}}
 </style></head><body><img id="p" src="file://{crop}">{blur}<div id="veil"></div>
 <div class="head"><div class="cr"><div class="name">{cover['name']}</div><div class="work">{cover['work']}</div></div><div class="q">{question}</div></div>
 </body></html>"""

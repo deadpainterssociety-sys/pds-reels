@@ -5,7 +5,7 @@ import { DepthImage } from "../reel/DepthImage";
 import { Pose, place } from "../reel/geom";
 import { STORIES } from "../reel/stories";
 
-/* The long-form (16:9) engine: same look as the Shorts (living 2.5D paintings, grain, serif type, red accent),
+/* The long-form (16:9) engine: same look as the Shorts (living 2.5D paintings, grain, serif type, white rules),
    paced for 10+ minutes: crossfades, chapter cards, lower thirds, quotes, a 3D reconstruction of a room, an end screen.
    Data contract = the reel's (pipeline/build_story.py), plus shot kinds "pair" and "room", shot.fade, and these overlays. */
 export const W = 1920, H = 1080;
@@ -26,7 +26,8 @@ const lerpPose = (a: V3, b: V3, p: number): Pose => ({ x: lerp(a[0], b[0], p), y
 
 export const Long: React.FC<{ slug: string }> = ({ slug }) => {
   const S = STORIES[slug] as any;
-  const st = { bg: "#0B0B0B", ink: "#F4F0E8", accent: "#D8463A", titleFont: "Newsreader", uiFont: "Inter", labelFont: "Space Mono", grain: 0.07,
+  // type and colour since 29 Nov 2026 (Gigi): EB Garamond titles and names, Jost small text, every decorative line white
+  const st = { bg: "#0B0B0B", ink: "#F4F0E8", accent: "#F4F0E8", titleFont: "EB Garamond", uiFont: "Jost", labelFont: "Jost", grain: 0.07,
     fonts: [] as FontSpec[], ...(S.style || {}) };
   useFonts(st.fonts);
   const t = useT();
@@ -269,7 +270,7 @@ const Over: React.FC<{ o: Overlay; t: number; pt: (q: { x: number; y: number }) 
             <Rule w={70 * kk} color={st.accent} />
             <div style={{ fontFamily: st.uiFont, fontWeight: 600, fontSize: 24, letterSpacing: 10, color: "rgba(244,240,232,0.86)" }}>{o.kicker}</div>
             <Rule w={70 * kk} color={st.accent} /></div>}
-          <div style={{ fontFamily: st.titleFont, fontWeight: 500, fontSize: big ? 156 : 112, lineHeight: 1.02, letterSpacing: big ? -4 : -2.5, color: st.ink,
+          <div style={{ fontFamily: st.titleFont, fontWeight: 500, fontSize: big ? 156 : 112, lineHeight: 1.02, letterSpacing: big ? -1 : -0.6, color: st.ink,
             textShadow: "0 6px 40px rgba(0,0,0,0.85)" }} dangerouslySetInnerHTML={{ __html: o.text || "" }} />
           {o.sub && <div style={{ fontFamily: st.titleFont, fontStyle: "italic", fontSize: 42, color: "rgba(244,240,232,0.85)", marginTop: 22 }}>{o.sub}</div>}
         </div>
@@ -278,7 +279,7 @@ const Over: React.FC<{ o: Overlay; t: number; pt: (q: { x: number; y: number }) 
     case "quote": { // a sentence in italic serif with its source, over a darkened frame
       return <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", background: `rgba(6,6,6,${0.5 * k})` }}>
         <div style={{ maxWidth: 1340, textAlign: "center", opacity: k, transform: `translateY(${(1 - kin) * 14}px)` }}>
-          <div style={{ fontFamily: st.titleFont, fontStyle: "italic", fontWeight: 500, fontSize: 66, lineHeight: 1.16, letterSpacing: -1, color: st.ink, textShadow: shadow }}
+          <div style={{ fontFamily: st.titleFont, fontStyle: "italic", fontWeight: 500, fontSize: 66, lineHeight: 1.16, letterSpacing: -0.3, color: st.ink, textShadow: shadow }}
             dangerouslySetInnerHTML={{ __html: `“${o.text}”` }} />
           {o.sub && <div style={{ fontFamily: st.uiFont, fontWeight: 600, fontSize: 21, letterSpacing: 6, color: "rgba(233,230,224,0.75)", marginTop: 30 }}>{o.sub}</div>}
         </div>
@@ -293,7 +294,7 @@ const Over: React.FC<{ o: Overlay; t: number; pt: (q: { x: number; y: number }) 
       return <div style={{ position: "absolute", left: 0, right: 0, top: 84, display: "flex", justifyContent: "center", transform: `scale(${kk})`, opacity: kout }}>
         <div style={{ padding: "12px 24px", borderRadius: 999, background: "rgba(20,18,15,0.6)", border: "1px solid rgba(255,255,255,0.18)", fontFamily: st.uiFont,
           fontWeight: 600, fontSize: 24, letterSpacing: 4, color: st.ink, display: "flex", gap: 12, alignItems: "center" }}>
-          <svg width="22" height="27" viewBox="0 0 24 30"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20.5 12 30 12 30s12-9.5 12-18.3C24 5.2 18.6 0 12 0z" fill={st.accent} /><circle cx="12" cy="11.5" r="4.5" fill={st.ink} /></svg>
+          <svg width="22" height="27" viewBox="0 0 24 30"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20.5 12 30 12 30s12-9.5 12-18.3C24 5.2 18.6 0 12 0z" fill={st.accent} /><circle cx="12" cy="11.5" r="4.5" fill="#14120F" /></svg>
           {o.text}</div></div>;
     }
     case "ring": {

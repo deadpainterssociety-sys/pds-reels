@@ -30,7 +30,7 @@ def crop(src, focus, span, at, out):
 
 def render(crop_path, words, out_jpg):
     FF = "".join(f"@font-face{{font-family:'{a}';src:url('file://{FONTS}/{b}.woff2');font-weight:{c};font-style:{d}}}" for a, b, c, d in [
-        ("Newsreader", "newsreader-latin-600-normal", 600, "normal"), ("Newsreader", "newsreader-latin-600-italic", 600, "italic")])
+        ("EB Garamond", "eb-garamond-latin-600-normal", 600, "normal"), ("EB Garamond", "eb-garamond-latin-600-italic", 600, "italic")])   # since 29 Nov 2026
     text = ""
     if words:
         w = words.split(); first, rest = w[0], " ".join(w[1:])
@@ -41,7 +41,7 @@ def render(crop_path, words, out_jpg):
 *{{margin:0;padding:0;box-sizing:border-box}} body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:#0b0a09}}
 #p{{position:absolute;inset:0;width:{W}px;height:{H}px}}
 #v{{position:absolute;inset:0;background:radial-gradient(ellipse 80% 85% at 58% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%), {veil}}}
-.t{{position:absolute;left:70px;top:50%;transform:translateY(-50%);width:520px;color:#F4F0E8;font:600 118px/0.98 Newsreader;letter-spacing:-2px;
+.t{{position:absolute;left:70px;top:50%;transform:translateY(-50%);width:520px;color:#F4F0E8;font:600 122px/0.98 'EB Garamond';letter-spacing:-0.5px;
    text-transform:none;text-shadow:0 4px 28px rgba(0,0,0,.6)}} .t i{{font-style:italic;display:block}}
 </style></head><body><img id="p" src="file://{crop_path}"><div id="v"></div>{text}</body></html>"""
     tmp = tempfile.mkdtemp(); fn = os.path.join(tmp, "t.html"); open(fn, "w").write(html); png = os.path.join(tmp, "t.png")

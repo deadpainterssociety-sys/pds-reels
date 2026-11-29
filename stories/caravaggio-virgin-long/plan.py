@@ -56,7 +56,7 @@ YT = {"titles": ["The Church Refused This Painting of the Virgin Mary", "Caravag
       "pinned_comment": "Caravaggio's patron had paid him 280 scudi for this painting, the highest fee of his Roman career, and the friars still sent it back.\n\nWould you have prayed in front of her, or refused her too? 👁️"}
 
 story = {
- "slug": "caravaggio-virgin-long", "format": "long", "slot": "2026-12-03", "voice": "af_heart", "speed": 0.94, "tail": 22.0, "lead": 3.0,
+ "slug": "caravaggio-virgin-long", "format": "long", "slot": "2026-12-03", "voice": "af_heart", "speed": 0.94, "tail": 26.0, "lead": 3.0,
  "hook_type": "sacred-strange",
  "meta": {"painter": "Caravaggio", "born": 1571, "died": 1610, "painting": "Death of the Virgin", "year": "1601–1606",
           "museum": "Louvre", "city": "Paris", "image": "virgin",
