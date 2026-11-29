@@ -76,6 +76,9 @@ def pose(p, img):
     m = re.fullmatch(r"([\w.,\-]+)(@([\d.]+))?", p)
     key, z = m.group(1), float(m.group(3) or 1)
     if key == "full": return [0.5, 0.5, z]
+    if key == "whole":   # the whole picture inside the frame (contain, not cover): "whole@1.04" = 4 % closer than that
+        im = images[img]; FW, FH = (1920, 1080) if LONG else (1080, 1920)
+        return [0.5, 0.5, round(min(FW / im["w"], FH / im["h"]) / max(FW / im["w"], FH / im["h"]) * z, 4)]
     if "," in key: x, y = key.split(","); return [float(x), float(y), z]
     pts = st["images"][img].get("points", {})
     if key not in pts: raise SystemExit(f"point '{key}' not defined for image '{img}'")
@@ -114,11 +117,13 @@ for a, b in zip(shots, shots[1:]):
 
 # ---------- overlays ----------
 overlays = []
-dropped_years = [ov.get("text", "") for ov in st.get("overlays", []) if LONG and ov["type"] == "year"]
-if dropped_years:   # Gigi, 21 Nov 2026: long videos say dates in the narration, never as big date banners
-    print(f"!! long video: {len(dropped_years)} big date card(s) left out (PLAYBOOK §4, 21 Nov): {', '.join(dropped_years)}")
+# long videos leave out: big date banners (Gigi, 21 Nov 2026: dates go in the narration), detail circles and the museum
+# pin (29 Nov 2026: circles "look very unelegant"; the film ends on a clean frame of the painting) - Shorts keep them
+LONG_DROP = {"year": "big date card", "ring": "detail circle", "hotspot": "detail circle", "pin": "museum pin"}
+dropped = [f"{LONG_DROP[ov['type']]} {ov.get('text') or ov.get('point') or ''}".strip() for ov in st.get("overlays", []) if LONG and ov["type"] in LONG_DROP]
+if dropped: print(f"!! long video: left out {len(dropped)} overlay(s) Shorts-only since 21/29 Nov: {', '.join(dropped)}")
 for ov in st.get("overlays", []):
-    if LONG and ov["type"] == "year": continue
+    if LONG and ov["type"] in LONG_DROP: continue
     o = {k: v for k, v in ov.items() if k not in ("from", "to", "at")}
     o["t0"] = T(ov.get("from", ov.get("at")))
     o["t1"] = T(ov["to"]) if "to" in ov else o["t0"] + 2.5
@@ -126,6 +131,14 @@ for ov in st.get("overlays", []):
     if isinstance(ov.get("point"), str):
         pt = st["images"][ov.get("img", MAIN)]["points"][ov["point"]]; o["point"] = {"x": pt[0], "y": pt[1]}
     overlays.append(o)
+
+if LONG:   # the film's title and a chapter card never share the screen (Gigi, 29 Nov 2026): ≥ 0.8 s between cards
+    cards = sorted((o for o in overlays if o["type"] in ("title", "chapter")), key=lambda o: o["t0"])
+    for a, b in zip(cards, cards[1:]):
+        if b["t0"] < a["t1"] + 0.8:
+            nb = round(a["t1"] + 0.8, 3)
+            print(f"!! long video: {b['type']} '{b.get('text')}' collided with {a['type']} '{a.get('text')}': moved from {b['t0']:.2f} to {nb:.2f} s (give the title its own pause)")
+            b["t1"] = round(max(b["t1"], nb + 2.2), 3); b["t0"] = nb
 
 
 def next_teaser():

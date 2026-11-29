@@ -1,7 +1,7 @@
 """Checks a long video's story before it is voiced and rendered (LONG.md; workflow longform.yml).
 usage: python automation/validate_long.py <slug>      prints the problems; exit 1 if there are any
 """
-import datetime, json, os, re, sys
+import datetime, json, math, os, re, sys
 from common import ROOT, unsourced_facts, source_domains, weak_source
 
 
@@ -37,7 +37,7 @@ def check(slug, light=False):
         first = re.sub(r"[*_]", "", texts[0])
         if words(first) > 12: p.append(f"line 1 has {words(first)} words (≤ 10: one claim about the painting)")
         if re.search(r"\b1\d{3}\b|\b20\d\d\b", first): p.append("line 1 has a date: dates go later")
-        if not re.fullmatch(r"It hangs in the .+, in .+\.", texts[-1].strip()): p.append('last line must be exactly "It hangs in the <Museum>, in <City>."')
+        if re.match(r"\s*It hangs in", texts[-1]): p.append('long videos no longer end on "It hangs in…" (Gigi, 29 Nov 2026: Shorts only): end on the reflective line')
     facts = st.get("facts", [])
     if len(facts) < 18: p.append(f"{len(facts)} facts (want 20–30, one per narrated claim)")
     if any(not f.get("source", "").startswith("http") for f in facts): p.append("a fact without a source URL")
@@ -83,11 +83,40 @@ def check(slug, light=False):
     if any(len((o.get("text") or "").split()) > 4 for o in ch): p.append("a chapter card over 4 words")
     names = {o.get("text") for o in ch}
     if yt.get("outro_chapter") in names: p.append("outro_chapter repeats a chapter name")
-    if not any(o.get("type") == "pin" for o in ov): p.append("no museum pin on the ending")
+    for t in ("ring", "hotspot", "pin"):   # Gigi, 29 Nov 2026: detail circles and the museum pin are Shorts-only
+        if cnt(t) and not light: p.append(f"{cnt(t)} '{t}' overlay(s): not in long videos since 29 Nov (circles look unelegant; the film ends on a clean frame)")
+    if not light: p += built_problems(d, st)
     if not light:
         for f in ("thumb_a.jpg", "thumb_b.jpg"):
             if not os.path.exists(os.path.join(d, "out", f)): p.append(f"out/{f} missing (python pipeline/thumb.py {slug})")
         if not os.path.exists(os.path.join(d, "build", "resolved.json")): p.append("never built (build_story.py)")
+    return p
+
+
+def built_problems(d, st):
+    """checks on the built timing (build/resolved.json + build/timeline.json): Gigi, 29 Nov 2026"""
+    p = []
+    try: rs = json.load(open(os.path.join(d, "build", "resolved.json"))); tl = json.load(open(os.path.join(d, "build", "timeline.json")))
+    except (OSError, ValueError): return p
+    ov, shots, last = rs.get("overlays", []), rs.get("shots", []), tl["lines"][-1]["e"]
+    cards = sorted((o for o in ov if o.get("type") in ("title", "chapter")), key=lambda o: o["t0"])
+    for a, b in zip(cards, cards[1:]):
+        if b["t0"] < a["t1"] + 0.8: p.append(f"'{a.get('text')}' and '{b.get('text')}' share the screen: the title and chapter cards need ≥ 0.8 s between them")
+    end = next((o for o in ov if o.get("type") == "end"), None)
+    if not end: p.append("no end screen overlay")
+    else:   # the closing frame: ~5 s of the painting alone with the music, after the last line and before the end screen
+        if end["t0"] - last < 4.5: p.append(f"only {end['t0'] - last:.1f} s between the last line and the end screen (want 5–6 s: the painting alone with the music)")
+        sh = [x for x in shots if x["t"] < end["t0"] - 0.5]
+        fin = sh[-1] if sh else None
+        if not fin or fin["img"] != st.get("meta", {}).get("image") or fin["t"] > last + 0.8: p.append("the closing frame (from the last line to the end screen) must be ONE shot of the main painting")
+        elif max(fin["from"][2], fin["to"][2]) > 1.15 or fin.get("gray") or fin.get("frame"): p.append("the closing frame shows the whole painting or most of it, in colour (pose \"whole\" or \"full@1.0\")")
+        busy = [o.get("type") for o in ov if o.get("type") not in ("end", "credit") and o["t1"] > last + 0.6 and o["t0"] < end["t0"]]
+        if busy: p.append(f"text on the closing frame: {', '.join(busy)} (it stays clean)")
+    dur = [(b["t"] - a["t"], a) for a, b in zip(shots, shots[1:])]
+    short = [x for x in dur if x[0] < 3.0 and x[1]["t"] > 12]
+    if len(short) > 4: p.append(f"{len(short)} shots under 3 s after the cold open (max 4: let the pictures breathe; 5–8 s is the norm)")
+    fast = [a["t"] for t, a in dur if t > 0 and abs(math.log(a["to"][2] / a["from"][2])) / t > 0.035]
+    if fast: p.append(f"{len(fast)} shot(s) zoom faster than 3.5 %/s (at {', '.join(f'{x:.0f}' for x in fast[:5])} s): slower, gentler moves")
     return p
 
 

@@ -8,7 +8,8 @@ and the whole last section, *Learned from feedback*: Gigi's corrections override
 **The reference is `stories/repin-cossacks-long/`** (Gigi, 21 Nov 2026: "10/10 video. THIS IS THE QUALITY I EXPECT").
 Open its `script.py`, `plan.py`, `visuals.py`, `facts.json` first and copy their structure, density and care. It runs 9:20; ours are now 6–8 minutes, so keep its density and cut a chapter or two, never the care. Your story
 lives in `stories/<painter-keyword>-long/` with the same four files; `plan.py` writes `story.json`. Keep its care, NOT
-its voice: since 28 Nov 2026 our films tell a secret, not a documentary (step 3).
+its voice: since 28 Nov 2026 our films tell a secret, not a documentary (step 3). Don't copy its pre-29 Nov habits
+either: no detail circles, no museum pin, no "It hangs in…" line, fewer and longer shots, the closing frame (step 5).
 
 Your task names the slot: the date it goes public (Monday, Thursday or Saturday, 19:00 Madrid; three a week since 28 Nov 2026). The workflow, not you, voices the
 final narration (Chirp 3 HD "Enceladus"), renders, uploads it as private scheduled, and sends Gigi the preview on
@@ -74,7 +75,7 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   7. *History only as a reveal*: 2–4 sentences, only when it changes how we read the painting, ending back on it.
   8. *One human crack*: a small, sourced anecdote that shows the painter (or the model, the owner) fragile or strange.
   9. *Close the circle*: the last chapter says the idea once more in one sentence and comes back to the cold open's
-     first image for the reflective line, then "It hangs in the …".
+     first image for the reflective line, which is the film's LAST spoken line.
   10. *Few names, plain words*: at most 6 named people in a 4–6-minute film, 8 in 6–8 minutes; everyone else is "a
       critic", "his patron", "a priest". Plain words over academic ones ("paid for", not "commissioned").
   11. *The secret is in the telling, never invented*: no "banned", "hidden", "they don't want you to know" unless a
@@ -83,7 +84,8 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   an emperor."). Then the stakes, the human angle, the promise. (Bosch lost 57 % of viewers in its first 25 s.)
 - 4–6 chapters, each a step of the story with its own small turn; time order; a "Look closely" moment on the painting;
   the twist about two thirds in; the last chapter answers the title and the cold open, then ends with a reflective
-  line and **exactly**: "It hangs in the <Museum>, in <City>."
+  line. **No "It hangs in the …" line and no museum pin in long videos (Gigi, 29 Nov 2026: Shorts only)**: the museum
+  is named in the story where it matters and in the description. After the last line, the painting alone (step 5).
 - Hedges where the facts are legends. Dates said normally; years in `say` ("1891": "eighteen ninety-one").
 - Pauses: 0.15–0.3 between clauses, 0.8–1.2 after a beat lands, 2.8–3.5 at the end of a chapter (the chapter card
   and the music's breath, step 4).
@@ -106,15 +108,28 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
 - `python pipeline/grid.py stories/<slug>/src/<img>.jpg` → Read the jpg; `--crop x0,y0,x1,y1 --step 0.02` to zoom.
   Name the points (faces, hands, the signature, the detail the script talks about). Tall portraits that are shown
   framed (`frame=True`, `z ≈ 0.62`) need a point near the head (`[x, 0.25]`), or the head is cut.
-- About one shot per phrase group (~5 s); slow moves (zoom change ≤ 0.15); hard cuts with `hit="big"` only on the
-  reveal (after line 1) and on the finished painting; `gray=` for the past/backstory, colour for the painting.
+- **Smooth and unhurried (Gigi, 29 Nov 2026: the Caravaggio's "zooms and movements don't feel smooth, I would slightly
+  extend some frames").** One shot per thought, 5–8 s as the norm, never under 3 s after the cold open (≤ 4
+  exceptions); slow moves (zoom change ≤ 0.12 per shot, ≤ 3.5 %/s, zoom ≤ 3.0 on the painting: higher only shows
+  the canvas texture); crossfades `fade=0.8–1.2`; consecutive close-ups of the same painting move in ONE direction
+  (don't zoom in, then out, then in again); hard cuts with `hit="big"` only on the reveal (after line 1) and on the
+  finished painting; `gray=` for the past/backstory, colour for the painting. `validate_long.py` checks lengths and speeds.
+- **The title has its own moment (Gigi, 29 Nov 2026: "The Death of the Virgin" collided with chapter I).** The `title`
+  card shows in the pause after the cold open and is gone ≥ 0.8 s before the chapter I card appears: give the cold
+  open's last phrase a 4–4.5 s pause (title from its last word to +2.2 s, chapter I from +3.0 s). build_story.py moves
+  a colliding card and warns; fix the timing instead.
+- **The closing frame (Gigi, 29 Nov 2026).** After the last spoken line: ~5 s of the painting alone, clean, in colour,
+  the whole picture (`"whole"`, or `"whole@1.04"` for a slow push) or most of it filling the screen (`"full@1.0"`), with
+  the closing music and no voice and no text; THEN the end screen (`end` overlay from `last$+5.5` to `last$+25.5`;
+  `tail` 26). The music swells there and plays out under the end screen.
 - **Bare-minimum text on screen (Gigi, 28 Nov 2026: too much info text "loses class and elegance").** The narration
   carries names and dates; text appears only where the eye needs it. `title` after the cold open; a `chapter` card
   per chapter (≤ 4 words); `lower` thirds for at most 4 people, on their first appearance only, over THAT person's
   picture (check); `label` at most 8 (6 in an arm-B film), ≤ 28 characters (place · year), only on a picture the
   narration doesn't name at that moment, never on the main painting, never twice; `quote` cards ≤ 2; no `stamp`;
-  `ring` on details (no text); `credit` for CC photos (prefer public-domain images, fewer credits); `pin` on the
-  ending; `end` for the end screen. `validate_long.py` counts them.
+  **no detail circles (`ring`, `hotspot`) and no museum `pin` in long videos (Gigi, 29 Nov 2026: circles "look very
+  unelegant"; Shorts keep them)**: the camera and the words point at the detail; `credit` for CC photos (prefer
+  public-domain images, fewer credits); `end` for the end screen. `validate_long.py` counts them.
   **Never a big `year` date card** (Gigi, 21 Nov 2026; build_story.py drops them anyway).
 - Light backgrounds (maps, sketches on paper, skies) get `dim=0.2–0.35` so labels stay readable.
 - Anchors: `A(line, "word", nth)` matches lowercase words: "And"/"The"/"In" often need `nth` > 1 — check each one.

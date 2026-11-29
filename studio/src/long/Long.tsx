@@ -38,7 +38,9 @@ export const Long: React.FC<{ slug: string }> = ({ slug }) => {
   const flash = Math.max(0, ...S.flashes.map((c: number) => pulse(t, c, 0.02, 0.4)));
   const shake = Math.max(0, ...S.shakes.map((c: number) => pulse(t, c, 0.01, 0.28))) * 10;
   const sx = (random(`x${Math.floor(t * 30)}`) - 0.5) * shake, sy = (random(`y${Math.floor(t * 30)}`) - 0.5) * shake;
-  const end = (i: number) => (shots[i + 1] ? shots[i + 1].t : S.duration);
+  // a shot keeps moving until the next one has fully faded in (Gigi, 29 Nov 2026: movements didn't feel smooth: the
+  // outgoing picture used to freeze during the crossfade)
+  const end = (i: number) => (shots[i + 1] ? shots[i + 1].t + (shots[i + 1].fade ?? 0) : S.duration);
   const cur = shotPose(sh, t, end(si));
   const img = S.images[sh.img] as Img;
   const pt = (q: { x: number; y: number }) => { const pl = place(img.w, img.h, cur, true, W, H); return { x: pl.left + q.x * pl.dw, y: pl.top + q.y * pl.dh }; };
@@ -65,7 +67,8 @@ function shotPose(sh: Shot, t: number, te: number): Pose {
   const p = clamp((t - sh.t) / Math.max(0.2, te - sh.t));
   const e = ease(p) * 0.5 + p * 0.5;
   const pose = lerpPose(sh.from, sh.to, e);
-  return { ...pose, z: pose.z * (1 + 0.02 * Math.exp(-(t - sh.t) * 5)) };
+  // a small settle only on hard cuts: on a crossfade it read as a jolt (zoom out, then in) - 29 Nov 2026
+  return sh.fade ? pose : { ...pose, z: pose.z * (1 + 0.02 * Math.exp(-(t - sh.t) * 5)) };
 }
 
 const ShotView: React.FC<{ S: any; sh: Shot; t: number; te: number; st: any }> = ({ S, sh, t, te, st }) => {

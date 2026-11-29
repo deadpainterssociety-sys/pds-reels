@@ -25,7 +25,9 @@ for o in sorted(rs["overlays"], key=lambda o: o["t0"]):
         num = (o.get("kicker") or "").replace("CHAPTER", "").strip()
         ch.append((max(0.0, o["t0"]), f"{num}. {re.sub('<[^>]+>', '', o['text'])}" if num else re.sub("<[^>]+>", "", o["text"])))
 ending = [l for l in tl["lines"] if l["id"].startswith("end")]
-if ending: ch.append((ending[0]["s"] - 0.3, st.get("youtube", {}).get("outro_chapter", "The Dog")))
+# since 29 Nov 2026 the films end on the painting alone (no "It hangs in…" line): the outro chapter is the closing frame
+start = ending[0]["s"] - 0.3 if ending else tl["lines"][-1]["e"] + 0.3
+if ch and start - ch[-1][0] >= 10: ch.append((start, st.get("youtube", {}).get("outro_chapter", "The Painting")))
 chapters = "\n".join(f"{mmss(t)} {name}" for t, name in ch)
 for (a, _), (b, n) in zip(ch, ch[1:]):
     if b - a < 10: print(f"!! chapter '{n}' starts less than 10 s after the previous one")
