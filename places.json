@@ -319,5 +319,13 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aj_fJb4w0weAQIoHXl4Wq1N\"}}",
   "ig_location_id_checked": "2026-11-29"
+ },
+ "Alte Pinakothek, Munich": {
+  "lat": 48.1482838,
+  "lon": 11.5699796,
+  "lat_checked": "2026-11-30",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMBiEE-kOwiLQi_eXvk-TbQ\"}}",
+  "ig_location_id_checked": "2026-11-30"
  }
 }
