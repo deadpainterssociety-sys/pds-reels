@@ -1,0 +1,638 @@
+{
+ "slug": "caravaggio-taking-dublin",
+ "formula": "F1",
+ "format": "reel",
+ "hook_type": "time-gap",
+ "experiment": {
+  "id": "E3",
+  "arm": "B"
+ },
+ "teaser": "The Caravaggio that hung over a dinner table",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "meta": {
+  "painter": "Caravaggio",
+  "born": 1571,
+  "died": 1610,
+  "painting": "The Taking of Christ",
+  "year": "1602",
+  "museum": "National Gallery of Ireland",
+  "city": "Dublin",
+  "image": "taking",
+  "image_credit": "National Gallery of Ireland (on indefinite loan from the Jesuit Community, Leeson St, Dublin), via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1610,
+  "note": "Caravaggio d. 1610, Ottavio Leoni d. 1630, Honthorst d. 1656: all public domain; Commons files tagged public domain."
+ },
+ "say": {
+  "1602": "sixteen oh two",
+  "1802": "eighteen oh two",
+  "1990": "nineteen ninety",
+  "31": "thirty-one",
+  "IRA": "I.R.A."
+ },
+ "ipa": {},
+ "respell": {},
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Priests ate dinner under this Caravaggio for decades.",
+     0.35,
+     0.94
+    ],
+    [
+     "Nobody *knew.*",
+     0.9,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "paint",
+   "perf": [
+    [
+     "Caravaggio painted it in 1602,",
+     0.3,
+     0.95
+    ],
+    [
+     "for a rich Roman marquis.",
+     0.35,
+     0.95
+    ],
+    [
+     "Judas kisses Jesus,",
+     0.25,
+     0.93
+    ],
+    [
+     "and the guards close in.",
+     0.8,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "lantern",
+   "perf": [
+    [
+     "Look at the man with the lantern.",
+     0.35,
+     0.93
+    ],
+    [
+     "That's Caravaggio himself, at 31.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "lost",
+   "perf": [
+    [
+     "In 1802 the family sold it",
+     0.25,
+     0.95
+    ],
+    [
+     "as the work of a Dutch painter.",
+     0.35,
+     0.95
+    ],
+    [
+     "Caravaggio's name was *gone.*",
+     0.85,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "widow",
+   "perf": [
+    [
+     "In Edinburgh, a widow bought it for about eight pounds.",
+     0.35,
+     0.95
+    ],
+    [
+     "The IRA had shot her husband, a police officer.",
+     0.85,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "gift",
+   "perf": [
+    [
+     "She gave it to the Jesuits in Dublin,",
+     0.25,
+     0.95
+    ],
+    [
+     "to thank a priest who comforted her.",
+     0.35,
+     0.95
+    ],
+    [
+     "They hung it in their dining room.",
+     0.85,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "found",
+   "perf": [
+    [
+     "In 1990, a restorer came to look.",
+     0.35,
+     0.95
+    ],
+    [
+     "Under the grime was a lost *Caravaggio.*",
+     0.9,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "Look at the lantern again.",
+     0.3,
+     0.92
+    ],
+    [
+     "He is still holding it up, for *you.*",
+     0.9,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the National Gallery of Ireland, in Dublin.",
+     0.0,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "taking": {
+   "file": "src/taking.jpg",
+   "commons": "File:The Taking of Christ-Caravaggio (c.1602).jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "christ": [
+     0.25,
+     0.32
+    ],
+    "christup": [
+     0.26,
+     0.38
+    ],
+    "kiss": [
+     0.3,
+     0.34
+    ],
+    "kissup": [
+     0.3,
+     0.4
+    ],
+    "john": [
+     0.12,
+     0.3
+    ],
+    "johnhand": [
+     0.08,
+     0.2
+    ],
+    "lantern": [
+     0.635,
+     0.18
+    ],
+    "lanternup": [
+     0.64,
+     0.2
+    ],
+    "self": [
+     0.885,
+     0.225
+    ],
+    "selfup": [
+     0.875,
+     0.29
+    ],
+    "armour": [
+     0.55,
+     0.5
+    ],
+    "soldier": [
+     0.73,
+     0.33
+    ],
+    "soldierup": [
+     0.73,
+     0.4
+    ],
+    "hands": [
+     0.47,
+     0.87
+    ],
+    "handsup": [
+     0.47,
+     0.8
+    ],
+    "group": [
+     0.4,
+     0.45
+    ]
+   }
+  },
+  "leoni": {
+   "file": "src/leoni.jpg",
+   "commons": "File:Ritratto di Caravaggio (Ottavio Leoni).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.55,
+     0.36
+    ],
+    "faceup": [
+     0.55,
+     0.42
+    ]
+   }
+  },
+  "honthorst": {
+   "file": "src/honthorst.jpg",
+   "commons": "File:Gerard van Honthorst - Christ before the High Priest - WGA11650.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "candle": [
+     0.47,
+     0.56
+    ],
+    "christ": [
+     0.8,
+     0.37
+    ],
+    "christup": [
+     0.8,
+     0.45
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "taking",
+   "kind": "image",
+   "from": "kissup@2.5",
+   "to": "kissup@2.35"
+  },
+  {
+   "at": "hook.5-0.05",
+   "img": "taking",
+   "from": "group@1.0",
+   "to": "group@1.06",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "paint-0.1",
+   "img": "leoni",
+   "kind": "image",
+   "from": "faceup@0.75",
+   "to": "faceup@0.8",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "paint.5-0.05",
+   "img": "taking",
+   "from": "armour@1.6",
+   "to": "armour@1.7"
+  },
+  {
+   "at": "paint.10-0.05",
+   "img": "taking",
+   "kind": "image",
+   "from": "center@0.42",
+   "to": "center@0.44",
+   "frame": true
+  },
+  {
+   "at": "paint.13-0.05",
+   "img": "taking",
+   "from": "soldierup@2.0",
+   "to": "soldierup@2.1"
+  },
+  {
+   "at": "lantern-0.1",
+   "img": "taking",
+   "kind": "image",
+   "from": "lanternup@2.2",
+   "to": "lanternup@2.35"
+  },
+  {
+   "at": "lantern.7-0.05",
+   "img": "taking",
+   "from": "selfup@2.8",
+   "to": "selfup@2.95",
+   "hit": "small"
+  },
+  {
+   "at": "lost-0.1",
+   "img": "taking",
+   "kind": "image",
+   "from": "christup@1.8",
+   "to": "christup@1.9",
+   "gray": 1
+  },
+  {
+   "at": "lost.6-0.05",
+   "img": "honthorst",
+   "kind": "image",
+   "from": "christup@1.0",
+   "to": "christup@1.07",
+   "gray": 1
+  },
+  {
+   "at": "lost.13-0.05",
+   "img": "taking",
+   "kind": "image",
+   "from": "selfup@2.4",
+   "to": "selfup@2.55",
+   "gray": 1,
+   "dim": -0.2
+  },
+  {
+   "at": "widow-0.1",
+   "img": "taking",
+   "kind": "image",
+   "from": "johnhand@2.0",
+   "to": "johnhand@2.1",
+   "gray": 1,
+   "dim": -0.2
+  },
+  {
+   "at": "widow.10-0.05",
+   "img": "taking",
+   "kind": "image",
+   "from": "christup@2.4",
+   "to": "christup@2.55",
+   "gray": 1
+  },
+  {
+   "at": "gift-0.1",
+   "img": "taking",
+   "kind": "image",
+   "from": "kissup@1.6",
+   "to": "kissup@1.7",
+   "gray": 1,
+   "dim": -0.1
+  },
+  {
+   "at": "gift.15-0.05",
+   "img": "taking",
+   "kind": "image",
+   "from": "group@1.0",
+   "to": "group@1.06",
+   "gray": 1
+  },
+  {
+   "at": "found-0.1",
+   "img": "taking",
+   "kind": "image",
+   "from": "soldierup@1.8",
+   "to": "soldierup@1.9",
+   "gray": 1
+  },
+  {
+   "at": "found.7-0.05",
+   "img": "taking",
+   "from": "group@1.0",
+   "to": "group@1.06",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "payoff-0.1",
+   "img": "taking",
+   "kind": "image",
+   "from": "lanternup@1.9",
+   "to": "lanternup@2.0"
+  },
+  {
+   "at": "payoff.5-0.05",
+   "img": "taking",
+   "from": "selfup@2.6",
+   "to": "selfup@2.75",
+   "sway": 0.006
+  },
+  {
+   "at": "ending-0.1",
+   "img": "taking",
+   "kind": "image",
+   "from": "kissup@1.8",
+   "to": "kissup@1.9",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "paint",
+   "to": "paint.5-0.1",
+   "text": "CARAVAGGIO, BY LEONI · 1621"
+  },
+  {
+   "type": "ring",
+   "at": "lantern.4",
+   "to": "lantern.7-0.1",
+   "img": "taking",
+   "point": "lantern",
+   "rx": 160,
+   "ry": 160,
+   "rot": 0
+  },
+  {
+   "type": "label",
+   "from": "lost.6",
+   "to": "lost.13-0.1",
+   "text": "A HONTHORST, FOR COMPARISON"
+  },
+  {
+   "type": "label",
+   "from": "found",
+   "to": "found.7-0.1",
+   "text": "DUBLIN · 1990"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "NATIONAL GALLERY OF IRELAND"
+  }
+ ],
+ "nocap": [],
+ "music": {
+  "transpose": -3,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "lost-0.2",
+    "gift$+0.2"
+   ],
+   "choir": [
+    "found.7-0.1",
+    "ending$+0.8"
+   ]
+  },
+  "heartbeat": [
+   "gift.15",
+   "found.7-0.15"
+  ]
+ },
+ "sfx": [
+  {
+   "at": "lantern.8",
+   "fx": "tick",
+   "gain": 0.3
+  }
+ ],
+ "cover": {
+  "question": "How do you lose a <i>Caravaggio</i>?",
+  "name": "CARAVAGGIO",
+  "work": "The Taking of Christ, 1602",
+  "focus": [
+   0.885,
+   0.225
+  ],
+  "span": 0.45,
+  "answered_by": "Sold in 1802 under a Dutch painter's name, bought in Edinburgh for about £8, given to the Dublin Jesuits, who hung it in their dining room until a restorer recognised it in 1990"
+ },
+ "facts": [
+  {
+   "claim": "The painting hung in the dining room of the Jesuit house on Leeson Street, Dublin, from the early 1930s (about sixty years, per the Jesuits) and was not recognised as a Caravaggio",
+   "source": "https://onlinecollection.nationalgallery.ie/objects/2882 ; https://jesuit.ie/?p=18854 ; https://www.rte.ie/culture/2018/1119/1011914-caravaggios-the-taking-of-christ-at-25-the-inside-story"
+  },
+  {
+   "claim": "Caravaggio painted it at the end of 1602 for the Roman Marquis Ciriaco Mattei (paid 125 scudi); Judas identifies Jesus with a kiss as the temple guards move in",
+   "source": "https://onlinecollection.nationalgallery.ie/objects/2882 ; https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-the-arrest-of-christ-what-the-mattei-inventories-reveal"
+  },
+  {
+   "claim": "The man holding the lantern has the features of Caravaggio himself, aged 31",
+   "source": "https://onlinecollection.nationalgallery.ie/objects/2882"
+  },
+  {
+   "claim": "In 1802 Duca Giuseppe Mattei sold it to William Hamilton Nisbet as a work by Gherardo delle Notti (Gerrit van Honthorst, a Dutch follower of Caravaggio)",
+   "source": "https://onlinecollection.nationalgallery.ie/objects/2882 ; https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-the-arrest-of-christ-what-the-mattei-inventories-reveal"
+  },
+  {
+   "claim": "Marie Lea-Wilson bought it in Edinburgh, still attributed to Honthorst, for about £8 (sources give 1921 or about 1924)",
+   "source": "https://jesuit.ie/?p=18854 ; https://womensmuseumofireland.ie/exhibits/dr-marie-lea-wilson ; https://www.rte.ie/culture/2018/1119/1011914-caravaggios-the-taking-of-christ-at-25-the-inside-story"
+  },
+  {
+   "claim": "Her husband, Captain Percival Lea-Wilson, an RIC District Inspector, was shot dead by the IRA in Gorey in June 1920",
+   "source": "https://jesuit.ie/?p=18854 ; https://www.rte.ie/culture/2018/1119/1011914-caravaggios-the-taking-of-christ-at-25-the-inside-story ; https://womensmuseumofireland.ie/exhibits/dr-marie-lea-wilson"
+  },
+  {
+   "claim": "In the early 1930s she gave it to the Jesuits of Leeson Street, Dublin, in thanks to Fr Thomas Finlay SJ, who had comforted her; they hung it in their dining room",
+   "source": "https://jesuit.ie/?p=18854 ; https://womensmuseumofireland.ie/exhibits/dr-marie-lea-wilson ; https://onlinecollection.nationalgallery.ie/objects/2882"
+  },
+  {
+   "claim": "In August 1990 the National Gallery of Ireland's conservator Sergio Benedetti came to assess it; cleaning revealed the lost Caravaggio, unveiled in 1993",
+   "source": "https://onlinecollection.nationalgallery.ie/objects/2882 ; https://jesuit.ie/?p=18854 ; https://www.rte.ie/culture/2018/1119/1011914-caravaggios-the-taking-of-christ-at-25-the-inside-story"
+  },
+  {
+   "claim": "It is on indefinite loan from the Jesuit Community to the National Gallery of Ireland, Dublin",
+   "source": "https://onlinecollection.nationalgallery.ie/objects/2882"
+  }
+ ],
+ "caption": "Priests ate dinner under this Caravaggio for decades. Nobody knew.\n\nCaravaggio painted The Taking of Christ at the end of 1602 for the Roman marquis Ciriaco Mattei: Judas kisses Jesus, and the guards close in. The man holding the lantern on the right is Caravaggio himself, aged 31.\n\nIn 1802 the Mattei family sold it as the work of a Dutch painter, Gerrit van Honthorst. Caravaggio's name was gone. The painting went to Scotland and, over a century later, to auction in Edinburgh, where Marie Lea-Wilson bought it for about £8. Her husband, a police District Inspector, had been shot dead by the IRA in Gorey in 1920.\n\nIn the early 1930s she gave it to the Jesuits of Leeson Street, Dublin, to thank Fr Thomas Finlay, who had comforted her. They hung it in their dining room. In 1990 the National Gallery of Ireland's restorer Sergio Benedetti came to look at it, and under the grime he found Caravaggio's lost masterpiece. It was unveiled in 1993.\n\nIt hangs in the National Gallery of Ireland, in Dublin, on indefinite loan from the Jesuit community.\n\n👁️ What's hanging in your dining room?",
+ "caption_short": "Priests ate dinner under this lost Caravaggio for decades. Nobody knew. 👁️",
+ "youtube_title": "How Do You Lose a Caravaggio? The Taking of Christ",
+ "hashtags_instagram": [
+  "#caravaggio",
+  "#thetakingofchrist",
+  "#arthistory",
+  "#dublin",
+  "#lostart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#caravaggio",
+  "#thetakingofchrist",
+  "#mystery"
+ ],
+ "hashtags": [
+  "#caravaggio",
+  "#thetakingofchrist",
+  "#nationalgalleryofireland",
+  "#dublin",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#lostart",
+  "#baroque"
+ ]
+}

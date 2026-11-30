@@ -1,0 +1,404 @@
+{
+ "slug": "schiele-family",
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "dark",
+ "experiment": {
+  "id": "E3",
+  "arm": "A"
+ },
+ "teaser": "The family Schiele never got to have",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "family": {
+   "file": "src/family.jpg",
+   "commons": "File:Egon Schiele - Kauerndes Menschenpaar (Die Familie) - 4277 - Österreichische Galerie Belvedere.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "egon": [
+     0.4,
+     0.15
+    ],
+    "egonup": [
+     0.4,
+     0.21
+    ],
+    "egonhand": [
+     0.44,
+     0.22
+    ],
+    "eyes": [
+     0.405,
+     0.14
+    ],
+    "child": [
+     0.51,
+     0.7
+    ],
+    "childup": [
+     0.51,
+     0.78
+    ]
+   }
+  },
+  "edith": {
+   "file": "src/edith.jpg",
+   "commons": "File:Egon Schiele - Bildnis der Frau des Künstlers, Edith Schiele - 1991 - Österreichische Galerie Belvedere.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.53,
+     0.14
+    ],
+    "faceup": [
+     0.53,
+     0.22
+    ],
+    "hands": [
+     0.28,
+     0.5
+    ]
+   }
+  },
+  "dying": {
+   "file": "src/dying.jpg",
+   "commons": "File:Schiele - Edith Schiele sterbend - 1918.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.48,
+     0.38
+    ],
+    "date": [
+     0.25,
+     0.9
+    ]
+   }
+  }
+ },
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_asleep.ogg",
+    "commons": "File:Robert Schumann - scenes from childhood, op. 15 - xii. child falling asleep.ogg",
+    "from": 0,
+    "start": 0.27,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Schumann, Scenes from Childhood: Child Falling Asleep · Musopen, public domain"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "The father in this painting never held his own child.",
+     0.75,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "painted",
+   "perf": [
+    [
+     "Egon Schiele painted himself here in 1918.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "edith",
+   "perf": [
+    [
+     "That year, his wife was pregnant.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "flu",
+   "perf": [
+    [
+     "In October, six months pregnant, she died of the Spanish flu.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "drew",
+   "perf": [
+    [
+     "He drew her as she lay dying.",
+     0.6,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "dead",
+   "perf": [
+    [
+     "Three days later, he was dead too, at 28.",
+     0.7,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "name",
+   "perf": [
+    [
+     "Only then did a critic give the painting its name: *The Family.*",
+     0.8,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Belvedere, in Vienna.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1918": "nineteen eighteen",
+  "28": "twenty-eight"
+ },
+ "ipa": {
+  "Schiele": "ʃˈiːlɛ",
+  "Belvedere": "bˈɛlvədɪɹ"
+ },
+ "respell": {
+  "Schiele": "SHEE-luh"
+ },
+ "chirp_say": {},
+ "meta": {
+  "painter": "Egon Schiele",
+  "born": 1890,
+  "died": 1918,
+  "painting": "Squatting Couple (The Family)",
+  "year": "1918",
+  "museum": "Belvedere",
+  "city": "Vienna",
+  "image": "family",
+  "image_credit": "Belvedere, Vienna (inv. 4277), via Wikimedia Commons (public domain)",
+  "nude": true
+ },
+ "rights": {
+  "creator_died": 1918,
+  "note": "Schiele d. 1918: public domain. Commons files tagged public domain (Belvedere inv. 4277 and 1991; Leopold Museum drawing of Edith dying, 1918)."
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "family",
+   "kind": "image",
+   "from": "egonup@2.8",
+   "to": "egonup@2.65"
+  },
+  {
+   "at": "hook.9-0.05",
+   "img": "family",
+   "from": "childup@3.0",
+   "to": "childup@3.1",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "painted-0.12",
+   "img": "family",
+   "from": "egonhand@2.4",
+   "to": "egonhand@2.5"
+  },
+  {
+   "at": "edith-0.12",
+   "img": "edith",
+   "kind": "image",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6",
+   "gray": 1
+  },
+  {
+   "at": "flu-0.12",
+   "img": "edith",
+   "kind": "image",
+   "from": "faceup@2.4",
+   "to": "faceup@2.55",
+   "gray": 1,
+   "dim": -0.1
+  },
+  {
+   "at": "drew-0.12",
+   "img": "dying",
+   "kind": "image",
+   "from": "center@0.62",
+   "to": "center@0.66",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "dead-0.12",
+   "img": "family",
+   "kind": "image",
+   "from": "egonup@3.2",
+   "to": "egonup@3.35",
+   "gray": 1
+  },
+  {
+   "at": "name-0.12",
+   "img": "family",
+   "from": "childup@2.5",
+   "to": "childup@2.75",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "family",
+   "kind": "image",
+   "from": "egonup@2.4",
+   "to": "egonup@2.5",
+   "sway": 0.006,
+   "hit": "small"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "painted",
+   "to": "edith-0.12",
+   "text": "VIENNA · 1918"
+  },
+  {
+   "type": "label",
+   "from": "edith",
+   "to": "flu-0.12",
+   "text": "EDITH SCHIELE, BY EGON"
+  },
+  {
+   "type": "label",
+   "from": "drew",
+   "to": "dead-0.12",
+   "text": "28 OCTOBER 1918"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "BELVEDERE · VIENNA"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "cover": {
+  "question": "What happened to <i>this</i> family?",
+  "name": "EGON SCHIELE",
+  "work": "The Family, 1918",
+  "focus": [
+   0.41,
+   0.15
+  ],
+  "span": 0.38,
+  "answered_by": "Edith, six months pregnant, died of the Spanish flu in October 1918; Schiele died three days later; the baby was never born, and only then was the painting called The Family"
+ },
+ "facts": [
+  {
+   "claim": "Squatting Couple (The Family), 1918, oil on canvas, is in the Belvedere, Vienna (inv. 4277): a crouching couple and a toddler; the man behind them has Schiele's features",
+   "source": "https://www.belvedere.at/en/stories/who-was-egon-schiele ; https://www.belvedere.at/en/press/egon-schiele.md ; https://app.smartify.org/objects/kauerndes-menschenpaar-die-familie"
+  },
+  {
+   "claim": "Schiele's wife Edith (née Harms, married 1915) was six months pregnant in October 1918",
+   "source": "https://www.belvedere.at/en/stories/who-was-egon-schiele ; https://www.leopoldmuseum.org/en/press/news/1403 ; https://www.theartnewspaper.com/2025/02/28/vienna-exhibition-of-egon-schieles-late-works-hints-at-what-could-have-been"
+  },
+  {
+   "claim": "Edith died of the Spanish flu in October 1918 (28 October), six months pregnant",
+   "source": "https://www.belvedere.at/en/stories/who-was-egon-schiele ; https://www.leopoldmuseum.org/en/press/news/1403 ; https://onlinecollection.leopoldmuseum.org/en/object/2523-edith-schiele-dying"
+  },
+  {
+   "claim": "Schiele drew her dying: 'Edith Schiele, Dying', crayon, inscribed 27 October in the evening, dated 28 October 1918 (Leopold Museum)",
+   "source": "https://onlinecollection.leopoldmuseum.org/en/object/2523-edith-schiele-dying ; https://www.theartnewspaper.com/2025/02/28/vienna-exhibition-of-egon-schieles-late-works-hints-at-what-could-have-been"
+  },
+  {
+   "claim": "Egon Schiele died of the Spanish flu three days after Edith (31 October 1918), aged 28",
+   "source": "https://www.belvedere.at/en/stories/who-was-egon-schiele ; https://www.leopoldmuseum.org/en/press/news/1403 ; https://www.theartnewspaper.com/2025/02/28/vienna-exhibition-of-egon-schieles-late-works-hints-at-what-could-have-been"
+  },
+  {
+   "claim": "The painting was first called Squatting Couple; after the deaths the critic Berta Zuckerkandl first used the title 'The Family' (Belvedere's text)",
+   "source": "https://app.smartify.org/objects/kauerndes-menschenpaar-die-familie ; https://www.belvedere.at/en/press/egon-schiele.md ; https://en.wikipedia.org/wiki/The_Family_(Schiele)"
+  }
+ ],
+ "caption": "The father in this painting never held his own child.\n\nIn 1918 Egon Schiele painted himself crouching behind a woman and a small child. The Belvedere catalogues it as \"Squatting Couple\". That year his wife, Edith, was pregnant with their first baby.\n\nThen the Spanish flu reached Vienna. On the evening of 27 October, Schiele drew Edith as she lay dying; the sheet is dated 28 October 1918. She died six months pregnant. Three days later, on 31 October, Schiele was dead too. He was 28.\n\nOnly after their deaths did the critic Berta Zuckerkandl give the painting the name it carries today: The Family.\n\nIt hangs in the Belvedere, in Vienna.\n\nP.S. The drawing of Edith dying is in Vienna's Leopold Museum.\n\n👁️ Would you have seen it as a family?",
+ "caption_short": "Schiele painted himself as a father in 1918. Weeks later, he, his wife and their unborn baby were gone. 👁️",
+ "youtube_title": "What Happened to This Family? Egon Schiele's The Family (1918)",
+ "hashtags_instagram": [
+  "#egonschiele",
+  "#thefamily",
+  "#arthistory",
+  "#belvedere",
+  "#darkhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#egonschiele",
+  "#spanishflu",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#egonschiele",
+  "#schiele",
+  "#thefamily",
+  "#belvedere",
+  "#vienna",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#spanishflu",
+  "#expressionism"
+ ]
+}
