@@ -43,8 +43,8 @@
      0.44
     ],
     "hand": [
-     0.52,
-     0.86
+     0.525,
+     0.845
     ],
     "handup": [
      0.5,
@@ -71,8 +71,8 @@
      0.55
     ],
     "handbottle": [
-     0.5,
-     0.82
+     0.52,
+     0.8
     ]
    }
   },
@@ -256,8 +256,8 @@
    "at": "poet-0.12",
    "img": "chatterton",
    "kind": "image",
-   "from": "handbottle@1.6",
-   "to": "handbottle@1.72",
+   "from": "handbottle@1.25",
+   "to": "handbottle@1.35",
    "dim": -0.3
   },
   {
@@ -336,7 +336,7 @@
    "at": "poet.5",
    "to": "poet$+0.3",
    "img": "chatterton",
-   "point": "bottle",
+   "point": "hand",
    "rx": 90,
    "ry": 80,
    "rot": 0
