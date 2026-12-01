@@ -1,6 +1,6 @@
 {
- "status": "sent",
- "updated": "2026-12-01T20:00:23+01:00",
+ "status": "approved",
+ "updated": "2026-12-01T20:04:22+01:00",
  "validated_at": "2026-11-29T03:38:52+01:00",
  "duration_s": 108.8,
  "review_message": 728,
@@ -8,5 +8,6 @@
  "feedback": [
   "Correct the pronunciation of ‘Van Gogh’, it sounds like Van Goth right now."
  ],
- "nudged": true
+ "nudged": true,
+ "approved_at": "2026-12-01T20:04:22+01:00"
 }
