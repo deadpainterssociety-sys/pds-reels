@@ -1,6 +1,6 @@
 {
- "status": "approved",
- "updated": "2026-12-01T20:04:22+01:00",
+ "status": "posted",
+ "updated": "2026-12-01T21:02:31+01:00",
  "validated_at": "2026-11-29T03:38:52+01:00",
  "duration_s": 108.8,
  "review_message": 728,
@@ -9,5 +9,17 @@
   "Correct the pronunciation of ‘Van Gogh’, it sounds like Van Goth right now."
  ],
  "nudged": true,
- "approved_at": "2026-12-01T20:04:22+01:00"
+ "approved_at": "2026-12-01T20:04:22+01:00",
+ "instagram": {
+  "id": "17932875534179699",
+  "url": "https://www.instagram.com/reel/DgayiSEuWc1/"
+ },
+ "youtube": {
+  "id": "6z35Puy2oys",
+  "url": "https://youtube.com/shorts/6z35Puy2oys"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-01T21:02:31+01:00"
 }
