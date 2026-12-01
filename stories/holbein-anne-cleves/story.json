@@ -1,0 +1,390 @@
+{
+ "slug": "holbein-anne-cleves",
+ "formula": "F3",
+ "format": "caption",
+ "variant": "look-closer",
+ "silent": true,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E3",
+  "arm": "A"
+ },
+ "teaser": "The portrait Henry VIII married",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "anne": {
+   "file": "src/anne.jpg",
+   "commons": "File:Anne de Clèves - Hans Holbein le Jeune - Musée du Louvre Peintures INV 1348 ; MR 756.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.5,
+     0.17
+    ],
+    "face": [
+     0.5,
+     0.2
+    ],
+    "faceup": [
+     0.5,
+     0.26
+    ],
+    "bust": [
+     0.5,
+     0.36
+    ],
+    "brooch": [
+     0.68,
+     0.15
+    ],
+    "broochup": [
+     0.68,
+     0.17
+    ],
+    "band": [
+     0.5,
+     0.065
+    ],
+    "bandup": [
+     0.5,
+     0.13
+    ],
+    "hands": [
+     0.53,
+     0.73
+    ],
+    "handsup": [
+     0.53,
+     0.76
+    ]
+   }
+  }
+ },
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_tallis.ogg",
+    "commons": "File:Tallis - If ye love me.ogg",
+    "from": 0,
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Tallis, If ye love me · Coro Santa Pazienza, CC BY 3.0"
+   }
+  ],
+  "heartbeat": [
+   0.2,
+   "hook.7-0.15"
+  ],
+  "heartbeat_gain": 0.2
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Henry VIII chose his fourth wife from this portrait.",
+     0.75,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "brooch",
+   "perf": [
+    [
+     "Look at her brooch: a betrothed couple, face to face.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "met",
+   "perf": [
+    [
+     "Then he met her, and reportedly cried: I like her not!",
+     0.6,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "annul",
+   "perf": [
+    [
+     "Six months after the wedding, it was annulled.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "cromwell",
+   "perf": [
+    [
+     "That July, the minister who arranged it was beheaded.",
+     0.7,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "band",
+   "perf": [
+    [
+     "Now look at her headband: A bon fine.",
+     0.5,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "motto",
+   "perf": [
+    [
+     "To a good *end.*",
+     0.8,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Louvre, in Paris.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "VIII": "the Eighth"
+ },
+ "ipa": {},
+ "respell": {},
+ "chirp_say": {
+  "VIII": "the Eighth"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "anne",
+   "kind": "image",
+   "from": "faceup@2.4",
+   "to": "faceup@2.3"
+  },
+  {
+   "at": "hook.7-0.05",
+   "img": "anne",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "brooch-0.12",
+   "img": "anne",
+   "kind": "image",
+   "from": "broochup@4.4",
+   "to": "broochup@4.6"
+  },
+  {
+   "at": "met-0.12",
+   "img": "anne",
+   "kind": "image",
+   "from": "faceup@2.1",
+   "to": "faceup@2.2"
+  },
+  {
+   "at": "annul-0.12",
+   "img": "anne",
+   "kind": "image",
+   "from": "handsup@2.2",
+   "to": "handsup@2.35",
+   "gray": 1
+  },
+  {
+   "at": "cromwell-0.12",
+   "img": "anne",
+   "kind": "image",
+   "from": "bust@1.5",
+   "to": "bust@1.6",
+   "gray": 1,
+   "dim": 0.1
+  },
+  {
+   "at": "band-0.12",
+   "img": "anne",
+   "kind": "image",
+   "from": "bandup@2.6",
+   "to": "bandup@2.75"
+  },
+  {
+   "at": "motto-0.12",
+   "img": "anne",
+   "from": "faceup@1.9",
+   "to": "faceup@2.0",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "anne",
+   "kind": "image",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "hook.7",
+   "to": "brooch-0.12",
+   "text": "HANS HOLBEIN · 1539"
+  },
+  {
+   "type": "ring",
+   "at": "brooch.3",
+   "to": "brooch$+0.3",
+   "img": "anne",
+   "point": "brooch",
+   "rx": 150,
+   "ry": 110,
+   "rot": 0
+  },
+  {
+   "type": "ring",
+   "at": "band.4",
+   "to": "band$+0.3",
+   "img": "anne",
+   "point": "band",
+   "rx": 260,
+   "ry": 90,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "LOUVRE · PARIS"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "meta": {
+  "painter": "Hans Holbein the Younger",
+  "born": 1497,
+  "died": 1543,
+  "painting": "Portrait of Anne of Cleves",
+  "year": "1539",
+  "museum": "Louvre",
+  "city": "Paris",
+  "image": "anne",
+  "image_credit": "Musée du Louvre, Paris (INV 1348), via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1543,
+  "note": "Holbein d. 1543: public domain; Louvre photograph tagged public domain on Commons. Music: Tallis, If ye love me, Coro Santa Pazienza, CC BY 3.0 -> credited."
+ },
+ "cover": {
+  "question": "Would <i>Henry VIII</i> marry her?",
+  "name": "HANS HOLBEIN",
+  "work": "Anne of Cleves, 1539",
+  "focus": [
+   0.5,
+   0.2
+  ],
+  "span": 0.42,
+  "answered_by": "Yes, sight unseen, from this portrait: he married her on 6 January 1540, then had the marriage annulled six months later"
+ },
+ "facts": [
+  {
+   "claim": "In 1539 the widowed Henry VIII sent Holbein to Düren to portray the Cleves princesses Anne and Amalia; he chose Anne; he agreed to marry her after viewing Holbein's portrait, without having met her (the Louvre portrait is thought to be that picture, perhaps painted from a sketch in London)",
+   "source": "https://www.louvre.fr/en/portrait-of-anne-of-cleves-by-hans-holbein-the-younger ; https://www.smithsonianmag.com/smart-news/see-the-portrait-that-made-henry-viii-fall-in-love-with-anne-of-cleves-newly-restored-to-its-former-glory-180983987/ ; https://www.smithsonianmag.com/history/the-real-story-behind-wolf-hall-and-the-fall-of-thomas-cromwell-henry-viiis-most-controversial-adviser-180986258/"
+  },
+  {
+   "claim": "Anne of Cleves was Henry VIII's fourth wife (after Catherine of Aragon, Anne Boleyn and Jane Seymour)",
+   "source": "https://www.smithsonianmag.com/smart-news/see-the-portrait-that-made-henry-viii-fall-in-love-with-anne-of-cleves-newly-restored-to-its-former-glory-180983987/ ; https://www.smithsonianmag.com/history/the-real-story-behind-wolf-hall-and-the-fall-of-thomas-cromwell-henry-viiis-most-controversial-adviser-180986258/"
+  },
+  {
+   "claim": "A brooch on her headdress shows a betrothed couple facing each other; her headband bears the motto 'A BON FINE' ('to a good end'), often seen on bridal attire; the Louvre says these details allude to the marriage",
+   "source": "https://www.louvre.fr/en/portrait-of-anne-of-cleves-by-hans-holbein-the-younger"
+  },
+  {
+   "claim": "On meeting her in January 1540 Henry supposedly/reportedly declared 'I like her not! I like her not!'",
+   "source": "https://www.smithsonianmag.com/smart-news/see-the-portrait-that-made-henry-viii-fall-in-love-with-anne-of-cleves-newly-restored-to-its-former-glory-180983987/ ; https://www.smithsonianmag.com/history/the-real-story-behind-wolf-hall-and-the-fall-of-thomas-cromwell-henry-viiis-most-controversial-adviser-180986258/"
+  },
+  {
+   "claim": "They married on 6 January 1540; six months later the marriage was annulled (claimed unconsummated)",
+   "source": "https://www.smithsonianmag.com/smart-news/see-the-portrait-that-made-henry-viii-fall-in-love-with-anne-of-cleves-newly-restored-to-its-former-glory-180983987/ ; https://www.smithsonianmag.com/history/the-real-story-behind-wolf-hall-and-the-fall-of-thomas-cromwell-henry-viiis-most-controversial-adviser-180986258/ ; https://www.louvre.fr/en/portrait-of-anne-of-cleves-by-hans-holbein-the-younger"
+  },
+  {
+   "claim": "Thomas Cromwell, Henry's chief minister, put Anne forward and organised the match; arrested in June 1540, he was beheaded on Tower Hill on 28 July 1540 (historians debate how much the Cleves marriage caused his fall, so the narration only gives the sequence)",
+   "source": "https://www.smithsonianmag.com/history/the-real-story-behind-wolf-hall-and-the-fall-of-thomas-cromwell-henry-viiis-most-controversial-adviser-180986258/ ; https://www.smithsonianmag.com/smart-news/see-the-portrait-that-made-henry-viii-fall-in-love-with-anne-of-cleves-newly-restored-to-its-former-glory-180983987/"
+  }
+ ],
+ "caption": "Henry VIII chose his fourth wife from this portrait.\n\nIn 1539 the widowed king sent his court painter, Hans Holbein, to the German duchy of Cleves to paint two princesses, Anne and Amalia. He picked Anne, sight unseen. Look closely and the picture is already a wedding portrait: a brooch on her headdress shows a betrothed couple facing each other, and her headband carries the motto \"A BON FINE\", to a good end.\n\nWhen Henry finally met her, in January 1540, he reportedly cried: \"I like her not! I like her not!\" He married her anyway, on 6 January. Six months later the marriage was annulled. That July, Thomas Cromwell, the minister who had arranged the match, was beheaded on Tower Hill (historians still argue how much the marriage had to do with it).\n\nIt hangs in the Louvre, in Paris.\n\nP.S. The Louvre restored the portrait recently: under old yellow varnish, the blue background had turned green and her red gown brown.\n\n👁️ Would you have married a portrait?",
+ "caption_short": "Henry VIII chose his fourth wife from this portrait. Then he met her. 👁️",
+ "youtube_title": "Would Henry VIII marry her? Holbein's Anne of Cleves",
+ "hashtags_instagram": [
+  "#holbein",
+  "#anneofcleves",
+  "#arthistory",
+  "#louvre",
+  "#tudorhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#holbein",
+  "#anneofcleves",
+  "#tudors"
+ ],
+ "hashtags": [
+  "#holbein",
+  "#anneofcleves",
+  "#henryviii",
+  "#louvre",
+  "#paris",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#tudors",
+  "#sixwives"
+ ]
+}

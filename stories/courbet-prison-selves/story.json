@@ -1,0 +1,645 @@
+{
+ "slug": "courbet-prison-selves",
+ "formula": "F4",
+ "format": "series",
+ "hook_type": "dark-legend",
+ "experiment": {
+  "id": "E3",
+  "arm": "B"
+ },
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "images": {
+  "pipe": {
+   "file": "src/pipe.jpg",
+   "commons": "File:Courbet - L'Homme à la pipe, Vers 1849, 868.1.18.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.52,
+     0.4
+    ],
+    "face": [
+     0.52,
+     0.45
+    ],
+    "faceup": [
+     0.52,
+     0.5
+    ],
+    "pipe": [
+     0.6,
+     0.55
+    ],
+    "bust": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  "dog": {
+   "file": "src/dog.jpg",
+   "commons": "File:Autoportrait dit Courbet au chien noir, PPP731.jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.42,
+     0.3
+    ],
+    "faceup": [
+     0.42,
+     0.38
+    ],
+    "dog": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "fear": {
+   "file": "src/fear.jpg",
+   "commons": "File:Gustave Courbet - På kanten av stupet - Google Art Project.jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ],
+    "face": [
+     0.5,
+     0.16
+    ],
+    "faceup": [
+     0.5,
+     0.23
+    ],
+    "hand": [
+     0.48,
+     0.42
+    ]
+   }
+  },
+  "belt": {
+   "file": "src/belt.jpg",
+   "commons": "File:The Man with the Leather Belt. Portrait of the Artist (Gustave Courbet)-WUS-08655.jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.53,
+     0.4
+    ],
+    "faceup": [
+     0.53,
+     0.46
+    ]
+   }
+  },
+  "column": {
+   "file": "src/column.jpg",
+   "commons": "File:Ruines de la Commune de Paris. La colonne Vendôme abattue par les insurgés le 16 mai 1871, 1er arrondissement, Paris. PH11054.jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.55,
+     0.58
+    ],
+    "rubble": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  "prison": {
+   "file": "src/prison.jpg",
+   "commons": "File:Gustave Courbet - Autoportrait à Sainte-Pélagie.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.27,
+     0.17
+    ],
+    "faceup": [
+     0.3,
+     0.25
+    ],
+    "bars": [
+     0.55,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "These self-portraits show a proud young painter",
+     0.1,
+     0.96
+    ],
+    [
+     "heading for *prison.*",
+     0.35,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "y1844",
+   "perf": [
+    [
+     "1844.",
+     0.15,
+     0.97
+    ],
+    [
+     "His first Salon: a dandy with a black dog.",
+     0.35,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "fear",
+   "perf": [
+    [
+     "The same year: at a cliff's edge,",
+     0.1,
+     0.97
+    ],
+    [
+     "mad with *fear.*",
+     0.4,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "belt",
+   "perf": [
+    [
+     "Then a dreamer, hand to his head.",
+     0.35,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "y1849",
+   "perf": [
+    [
+     "1849.",
+     0.15,
+     0.97
+    ],
+    [
+     "Eyes half closed, pipe in mouth, sure of himself.",
+     0.35,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "y1871",
+   "perf": [
+    [
+     "1871.",
+     0.15,
+     0.97
+    ],
+    [
+     "The Commune pulls down a column in Paris.",
+     0.2,
+     0.97
+    ],
+    [
+     "Courbet is blamed, unfairly, and *jailed.*",
+     0.45,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "y1872",
+   "perf": [
+    [
+     "1872.",
+     0.15,
+     0.97
+    ],
+    [
+     "In prison, his hand on the window bars.",
+     0.5,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "Ordered to pay for a new column,",
+     0.1,
+     0.96
+    ],
+    [
+     "he fled to Switzerland.",
+     0.25,
+     0.96
+    ],
+    [
+     "He died there in 1877,",
+     0.15,
+     0.95
+    ],
+    [
+     "still hoping to come *home.*",
+     0.6,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Musée Fabre, in Montpellier.",
+     0.3,
+     0.96
+    ]
+   ]
+  }
+ ],
+ "teaser": "The painter jailed for a fallen column",
+ "say": {
+  "1844": "eighteen forty-four",
+  "1849": "eighteen forty-nine",
+  "1871": "eighteen seventy-one",
+  "1872": "eighteen seventy-two",
+  "1877": "eighteen seventy-seven"
+ },
+ "ipa": {
+  "Courbet": "kʊɹbˈeɪ",
+  "Musée": "mjuzˈeɪ",
+  "Fabre": "fˈɑbɹə",
+  "Montpellier": "mˌɔnpɛljˈeɪ"
+ },
+ "respell": {
+  "Courbet": "koor-BAY",
+  "Musée": "mew-ZAY",
+  "Fabre": "FAH-bruh",
+  "Montpellier": "mon-pel-YAY"
+ },
+ "chirp_say": {
+  "Courbet": "Koor-bay"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "pipe",
+   "kind": "image",
+   "from": "eyes@2.6",
+   "to": "eyes@2.45"
+  },
+  {
+   "at": "hook.4-0.05",
+   "img": "pipe",
+   "from": "center@1.12",
+   "to": "center@1.17",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "y1844-0.1",
+   "img": "dog",
+   "kind": "image",
+   "from": "faceup@1.3",
+   "to": "faceup@1.4",
+   "gray": 0.6
+  },
+  {
+   "at": "y1844.5-0.05",
+   "img": "dog",
+   "kind": "image",
+   "from": "dog@0.95",
+   "to": "dog@1.0",
+   "gray": 0.6
+  },
+  {
+   "at": "fear-0.1",
+   "img": "fear",
+   "kind": "image",
+   "from": "faceup@1.6",
+   "to": "faceup@1.75",
+   "dim": -0.2
+  },
+  {
+   "at": "fear.5-0.05",
+   "img": "fear",
+   "kind": "image",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dim": -0.2
+  },
+  {
+   "at": "belt-0.1",
+   "img": "belt",
+   "kind": "image",
+   "from": "faceup@2.4",
+   "to": "faceup@2.55",
+   "dim": -0.2
+  },
+  {
+   "at": "y1849-0.1",
+   "img": "pipe",
+   "kind": "image",
+   "from": "faceup@1.9",
+   "to": "faceup@2.05"
+  },
+  {
+   "at": "y1871-0.1",
+   "img": "column",
+   "kind": "image",
+   "from": "center@1.6",
+   "to": "center@1.7",
+   "gray": 1
+  },
+  {
+   "at": "y1871.9-0.05",
+   "img": "column",
+   "kind": "image",
+   "from": "rubble@2.4",
+   "to": "rubble@2.55",
+   "gray": 1
+  },
+  {
+   "at": "y1872-0.1",
+   "img": "prison",
+   "kind": "image",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6",
+   "dim": -0.2
+  },
+  {
+   "at": "y1872.4-0.05",
+   "img": "prison",
+   "kind": "image",
+   "from": "bars@1.4",
+   "to": "bars@1.5",
+   "dim": -0.2
+  },
+  {
+   "at": "payoff-0.1",
+   "img": "prison",
+   "kind": "image",
+   "from": "center@0.75",
+   "to": "center@0.78",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "payoff.10-0.05",
+   "img": "pipe",
+   "kind": "image",
+   "from": "eyes@2.3",
+   "to": "eyes@2.4",
+   "gray": 1
+  },
+  {
+   "at": "payoff.15-0.05",
+   "img": "pipe",
+   "from": "faceup@1.7",
+   "to": "faceup@1.8",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "pipe",
+   "kind": "image",
+   "from": "faceup@1.4",
+   "to": "faceup@1.5",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "y1844",
+   "to": "fear-0.1",
+   "text": "SALON OF 1844 · PETIT PALAIS"
+  },
+  {
+   "type": "label",
+   "from": "fear",
+   "to": "belt-0.1",
+   "text": "C. 1844 · NASJONALMUSEET"
+  },
+  {
+   "type": "label",
+   "from": "belt",
+   "to": "y1849-0.1",
+   "text": "C. 1845–46 · ORSAY"
+  },
+  {
+   "type": "label",
+   "from": "y1849",
+   "to": "y1871-0.1",
+   "text": "C. 1849 · MUSÉE FABRE"
+  },
+  {
+   "type": "label",
+   "from": "y1871",
+   "to": "y1872-0.1",
+   "text": "PARIS · 16 MAY 1871"
+  },
+  {
+   "type": "label",
+   "from": "y1872",
+   "to": "payoff-0.1",
+   "text": "C. 1872 · MUSÉE COURBET"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "MUSÉE FABRE · MONTPELLIER"
+  }
+ ],
+ "sfx": [
+  {
+   "at": "y1844",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1849",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1871",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1872",
+   "fx": "tick",
+   "gain": 0.35
+  }
+ ],
+ "music": {
+  "transpose": -3,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "y1871-0.2",
+    "payoff.14"
+   ],
+   "choir": [
+    "payoff.15-0.1",
+    "ending$+0.8"
+   ]
+  },
+  "heartbeat": [
+   0.3,
+   "hook.4-0.15"
+  ]
+ },
+ "meta": {
+  "painter": "Gustave Courbet",
+  "born": 1819,
+  "died": 1877,
+  "painting": "Self-Portrait (The Man with a Pipe)",
+  "year": "c. 1849",
+  "museum": "Musée Fabre",
+  "city": "Montpellier",
+  "image": "pipe",
+  "image_credit": "Musée Fabre, Montpellier (868.1.18), via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1877,
+  "note": "Courbet d. 1877: public domain. Commons: Man with a Pipe, Man Mad with Fear (Google Art Project), Man with a Leather Belt, Sainte-Pélagie tagged public domain; Black Dog (Paris Musées) and the 1871 column photograph (Paris Musées PH11054) CC0."
+ },
+ "cover": {
+  "question": "Why did he end up in <i>prison</i>?",
+  "name": "GUSTAVE COURBET",
+  "work": "The Man with a Pipe, c. 1849",
+  "focus": [
+   0.52,
+   0.45
+  ],
+  "span": 0.55,
+  "answered_by": "He was blamed (unfairly, says the Musée Courbet) for the Commune's toppling of the Vendôme Column in 1871 and jailed; later ordered to pay to rebuild it, he fled to Switzerland and died there in 1877"
+ },
+ "facts": [
+  {
+   "claim": "Courbet was accepted at the Salon for the first time in 1844, with Self-portrait with a Black Dog (Paris, Petit Palais; painted 1842)",
+   "source": "https://musee-courbet.fr/?p=1256"
+  },
+  {
+   "claim": "The Man Mad with Fear (c. 1844, Nasjonalmuseet, Oslo) is a self-portrait: Courbet at the edge of a cliff, apparently about to fall into an abyss, his face in despair",
+   "source": "https://nasjonalmuseet.no/en/collection/object/NG.M.02169"
+  },
+  {
+   "claim": "The Man with a Leather Belt (Musée d'Orsay) is one of Courbet's earliest self-portraits, c. 1845–46, his head resting on his hand",
+   "source": "https://www.nationalgallery.org.uk/paintings/after-gustave-courbet-the-man-with-the-leather-belt-portrait-of-the-artist"
+  },
+  {
+   "claim": "The Man with a Pipe, self-portrait, c. 1849, Musée Fabre, Montpellier (inv. 868.1.18)",
+   "source": "https://commons.wikimedia.org/wiki/File:Courbet_-_L%27Homme_%C3%A0_la_pipe,_Vers_1849,_868.1.18.jpg ; https://www.nationalgallery.org.uk/artists/gustave-courbet"
+  },
+  {
+   "claim": "During the Paris Commune (1871) the insurgents pulled down the Napoleonic column in the Place Vendôme (16 May 1871); Courbet, a leading Communard, was held responsible; the Musée Courbet calls the accusation unfounded; he was jailed (six months)",
+   "source": "https://musee-courbet.fr/?p=1256 ; https://artsandculture.google.com/asset/JAEnfjpZC27h5w ; https://www.nationalgallery.org.uk/artists/gustave-courbet"
+  },
+  {
+   "claim": "In prison he painted Self-portrait at Sainte-Pélagie (c. 1872, Musée Courbet, Ornans), seated by a barred window",
+   "source": "https://musee-courbet.fr/?p=1256 ; https://musee-courbet.fr/en/the-museum/the-collection/"
+  },
+  {
+   "claim": "Retried in 1873, he was ordered to pay for the column's reconstruction; in July 1873, fearing further imprisonment, he went into exile in Switzerland",
+   "source": "https://musee-courbet.fr/?p=1256 ; https://artsandculture.google.com/asset/JAEnfjpZC27h5w ; https://www.nationalgallery.org.uk/artists/gustave-courbet"
+  },
+  {
+   "claim": "Hoping until the end to be pardoned and allowed to return to France, he died on 31 December 1877 at La Tour-de-Peilz, Switzerland",
+   "source": "https://musee-courbet.fr/?p=1256"
+  }
+ ],
+ "caption": "These self-portraits show a proud young painter heading for prison.\n\n1844: Gustave Courbet gets into the Paris Salon at last, with a self-portrait as a long-haired dandy with his black dog.\nAbout 1844: he paints himself at the edge of a cliff, mad with fear.\nAbout 1845–46: the dreamer, his head resting on his hand (The Man with a Leather Belt).\nAbout 1849: eyes half closed, a pipe in his mouth, completely sure of himself.\n\n1871: during the Paris Commune, the insurgents pull down the Napoleonic column in the Place Vendôme. Courbet, a leading Communard, is blamed (an unfounded accusation, says the Musée Courbet today) and jailed.\nAbout 1872: in Sainte-Pélagie prison he paints himself again, by a barred window.\n\nIn 1873 he was ordered to pay for a new column. He fled to Switzerland and died there on 31 December 1877, still hoping to be pardoned and come home.\n\nIt hangs in the Musée Fabre, in Montpellier.\n\n👁️ Which of these faces would you trust?",
+ "caption_short": "These self-portraits show a proud young painter heading for prison. Courbet, 1844 → 1872. 👁️",
+ "youtube_title": "Why did he end up in prison? Gustave Courbet's self-portraits",
+ "hashtags_instagram": [
+  "#courbet",
+  "#selfportrait",
+  "#arthistory",
+  "#montpellier",
+  "#pariscommune"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#courbet",
+  "#selfportrait",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#courbet",
+  "#gustavecourbet",
+  "#selfportrait",
+  "#museefabre",
+  "#montpellier",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#pariscommune",
+  "#realism"
+ ]
+}
