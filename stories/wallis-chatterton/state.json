@@ -1,6 +1,6 @@
 {
- "status": "approved",
- "updated": "2026-12-01T20:02:08+01:00",
+ "status": "posted",
+ "updated": "2026-12-01T20:03:48+01:00",
  "validated_at": "2026-11-29T03:38:52+01:00",
  "duration_s": 30.4,
  "review_message": 725,
@@ -8,5 +8,17 @@
  "feedback": [
   "The circle at the beginning is pointing nowhere (the floor), I guess it should be pointing the hand with the arsenic?"
  ],
- "approved_at": "2026-12-01T20:02:08+01:00"
+ "approved_at": "2026-12-01T20:02:08+01:00",
+ "instagram": {
+  "id": "17919641655522476",
+  "url": "https://www.instagram.com/reel/Dgar5NwM0Ls/"
+ },
+ "youtube": {
+  "id": "RCjZBQx_n9Y",
+  "url": "https://youtube.com/shorts/RCjZBQx_n9Y"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-01T20:03:48+01:00"
 }
