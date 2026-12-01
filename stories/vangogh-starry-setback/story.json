@@ -382,7 +382,9 @@
  },
  "ipa": {},
  "respell": {},
- "chirp_say": {},
+ "chirp_say": {
+  "Van Gogh": "Van Go"
+ },
  "meta": {
   "painter": "Vincent van Gogh",
   "born": 1853,
