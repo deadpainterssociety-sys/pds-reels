@@ -1,8 +1,11 @@
 {
- "status": "sent",
- "updated": "2026-12-01T10:23:32+01:00",
+ "status": "revising",
+ "updated": "2026-12-01T17:08:24+01:00",
  "validated_at": "2026-11-29T03:38:52+01:00",
  "duration_s": 30.4,
  "review_message": 713,
- "sent_at": "2026-12-01T10:23:32+01:00"
+ "sent_at": "2026-12-01T10:23:32+01:00",
+ "feedback": [
+  "The circle at the beginning is pointing nowhere (the floor), I guess it should be pointing the hand with the arsenic?"
+ ]
 }
