@@ -24,3 +24,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 automation/metrics.py collect
+
+  listener:
+    # watchdog (1 Dec 2026): if nobody is listening on Telegram (no inbox run queued or running), start a listener
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions: { actions: write }
+    steps:
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/inbox.yml/runs?per_page=10" --jq '[.workflow_runs[] | select(.status != "completed")] | length')
+          if [ "$n" = "0" ]; then gh api -X POST "repos/${{ github.repository }}/actions/workflows/inbox.yml/dispatches" -f ref=main && echo "listener was down: started one"
+          else echo "listener up ($n run(s) queued or running)"; fi
