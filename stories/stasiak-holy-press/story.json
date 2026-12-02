@@ -1,0 +1,493 @@
+{
+ "slug": "stasiak-holy-press",
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "related_long": "stasiak-satan-long",
+ "experiment": {
+  "id": "E3",
+  "arm": "A"
+ },
+ "hook_type": "sacred-strange",
+ "teaser": "The devil painted by a holy-picture printer",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.6,
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "meta": {
+  "painter": "Ludwik Stasiak",
+  "born": 1858,
+  "died": 1924,
+  "painting": "Allegory of Satan (Lord of the World)",
+  "year": "c. 1900",
+  "museum": "National Museum in Kraków",
+  "city": "Kraków",
+  "image": "satan",
+  "image_credit": "National Museum in Kraków, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1924,
+  "note": "Stasiak d. 1924: public domain (EU 70 years; painted c. 1900, so also PD in the US). Supporting images: his own works (PD), a 1914 postcard of his painting (PD). Music: Chopin, Mazurka Op. 17 No. 4, Edward Neeman's recording, public domain on Commons."
+ },
+ "say": {
+  "1898": "eighteen ninety-eight",
+  "1900": "nineteen hundred"
+ },
+ "ipa": {
+  "Kraków": "kɹˈækaʊ"
+ },
+ "respell": {
+  "Stasiak": "STAH-shak",
+  "Bochnia": "BOH-nyah",
+  "Ludwik": "LOOD-vik",
+  "Kraków": "KRAK-ow"
+ },
+ "chirp_say": {
+  "Stasiak": "Stah-shak",
+  "Bochnia": "Boh-nyah",
+  "Ludwik": "Lood-vik"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "The man who painted this devil sold holy pictures.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "painter",
+   "perf": [
+    [
+     "Stasiak was a miner's son from Bochnia, in Poland.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "virgin",
+   "perf": [
+    [
+     "He painted peasants, pilgrims and the Virgin Mary.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "press",
+   "perf": [
+    [
+     "In 1898, he founded a press in his home town.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "name",
+   "perf": [
+    [
+     "Its name: the Publishing House of Pictures of Religious Content.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "postcards",
+   "perf": [
+    [
+     "Many of his paintings were printed as postcards.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "satan",
+   "perf": [
+    [
+     "Around 1900, the same hand painted Satan, smiling.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "film",
+   "perf": [
+    [
+     "The whole story is a film on our channel.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the National Museum, in Kraków.",
+     0.3,
+     0.97
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "satan": {
+   "file": "src/satan.jpg",
+   "commons": "File:Stasiak, Ludwik (1858-1924) - Alegory of Satan (Lord of the World) - MNK II-b-3252 - National Museum Kraków.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "face": [
+     0.465,
+     0.155
+    ],
+    "faceup": [
+     0.465,
+     0.2
+    ],
+    "upper": [
+     0.5,
+     0.3
+    ],
+    "coin": [
+     0.34,
+     0.29
+    ],
+    "chain": [
+     0.49,
+     0.26
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "selfport": {
+   "file": "src/selfport.jpg",
+   "commons": "File:Ludwik Stasiak - Self-portrait - MP 2551 MNW - National Museum in Warsaw.jpg",
+   "points": {
+    "face": [
+     0.33,
+     0.42
+    ],
+    "faceup": [
+     0.33,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "levoca": {
+   "file": "src/levoca.jpg",
+   "commons": "File:Ludwik Stasiak - Church service in Levoča - MP 1285 MNW - National Museum in Warsaw.jpg",
+   "points": {
+    "women": [
+     0.72,
+     0.62
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "zielna": {
+   "file": "src/zielna.jpg",
+   "commons": "File:Ludwik Stasiak - Matka Boska Zielna.jpg",
+   "points": {
+    "face": [
+     0.38,
+     0.2
+    ],
+    "faceup": [
+     0.39,
+     0.27
+    ],
+    "body": [
+     0.4,
+     0.36
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "rynek": {
+   "file": "src/rynek.jpg",
+   "commons": "File:Ludwik Stasiak - Rynek w Bochni w nocy 1896.jpg",
+   "points": {
+    "statue": [
+     0.66,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "pilgrims": {
+   "file": "src/pilgrims.jpg",
+   "commons": "File:Stasiak-Pilgrims.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "flag": [
+     0.72,
+     0.45
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "satan",
+   "kind": "image",
+   "from": "faceup@2.3",
+   "to": "faceup@2.15"
+  },
+  {
+   "at": "hook.5-0.05",
+   "img": "satan",
+   "from": "upper@1.0",
+   "to": "upper@1.05",
+   "dolly": [
+    0,
+    0.15
+   ],
+   "sway": 0.01,
+   "hit": "big"
+  },
+  {
+   "at": "painter-0.12",
+   "img": "selfport",
+   "kind": "image",
+   "from": "faceup@1.25",
+   "to": "faceup@1.35",
+   "gray": 0.7
+  },
+  {
+   "at": "virgin-0.12",
+   "img": "levoca",
+   "kind": "image",
+   "from": "women@1.15",
+   "to": "women@1.25",
+   "gray": 0.7
+  },
+  {
+   "at": "virgin.6-0.05",
+   "img": "zielna",
+   "kind": "image",
+   "from": "body@0.8",
+   "to": "body@0.85",
+   "frame": true
+  },
+  {
+   "at": "press-0.12",
+   "img": "rynek",
+   "kind": "image",
+   "from": "statue@0.72",
+   "to": "statue@0.76",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "name-0.12",
+   "img": "zielna",
+   "kind": "image",
+   "from": "faceup@0.95",
+   "to": "faceup@1.0",
+   "frame": true
+  },
+  {
+   "at": "postcards-0.12",
+   "img": "pilgrims",
+   "kind": "image",
+   "from": "center@0.7",
+   "to": "center@0.73",
+   "frame": true
+  },
+  {
+   "at": "satan-0.12",
+   "img": "satan",
+   "kind": "image",
+   "from": "center@0.75",
+   "to": "center@0.78",
+   "hit": "big"
+  },
+  {
+   "at": "satan.6-0.05",
+   "img": "satan",
+   "kind": "image",
+   "from": "faceup@2.0",
+   "to": "faceup@2.12",
+   "hit": "small"
+  },
+  {
+   "at": "film-0.12",
+   "img": "satan",
+   "kind": "image",
+   "from": "coin@1.8",
+   "to": "coin@1.92"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "satan",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "painter",
+   "to": "virgin-0.12",
+   "text": "LUDWIK STASIAK · 1858–1924"
+  },
+  {
+   "type": "label",
+   "from": "press",
+   "to": "name-0.12",
+   "text": "BOCHNIA · 1896"
+  },
+  {
+   "type": "label",
+   "from": "postcards",
+   "to": "satan-0.12",
+   "text": "POSTCARD · 1914"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "NATIONAL MUSEUM · KRAKÓW"
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_mazurka.flac",
+    "commons": "File:Chopin - Mazurka No. 13 in A minor, Op. 17 No. 4 (Edward Neeman).flac",
+    "from": 0,
+    "start": 1.45,
+    "gain_db": 2,
+    "fade_in": 0.1,
+    "fade_out": 2.0,
+    "credit": "Chopin, Mazurka in A minor, Op. 17 No. 4 · Edward Neeman, public domain, via Wikimedia Commons"
+   }
+  ],
+  "heartbeat": [
+   0.2,
+   "hook.5-0.15"
+  ],
+  "heartbeat_gain": 0.2
+ },
+ "sfx": [],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "cover": {
+  "question": "Who painted this <i>devil?</i>",
+  "name": "LUDWIK STASIAK",
+  "work": "Allegory of Satan (Lord of the World), c. 1900",
+  "focus": [
+   0.465,
+   0.2
+  ],
+  "span": 0.45,
+  "answered_by": "A miner's son from Bochnia who painted peasants, pilgrims and the Virgin, and in 1898 founded a press that printed religious pictures"
+ },
+ "facts": [
+  {
+   "claim": "Ludwik Stasiak, Allegory of Satan (Lord of the World), c. 1900, oil on canvas, National Museum in Kraków (MNK II-b-3252); a smiling young man with bat's wings on a throne",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+  },
+  {
+   "claim": "Stasiak was a miner's son ('syn górnika'); his father worked at the Bochnia salt mine; born in Bochnia (1858), died there 3 December 1924",
+   "source": "https://nplp.pl/artykul/stasiak-ludwik/ ; https://web.archive.org/web/2025/https://nplp.pl/artykul/stasiak-ludwik/ ; https://ampoleagle.com/ludwik-stasiak-a-painter-connected-br-to-polish-soil-and-salt-p9308-215.htm"
+  },
+  {
+   "claim": "He painted religious pictures ('obrazy religijne'), peasant life and folk religious rites, pilgrimages, and the Virgin (Matka Boska Zielna)",
+   "source": "https://nplp.pl/artykul/stasiak-ludwik/ ; https://ampoleagle.com/ludwik-stasiak-a-painter-connected-br-to-polish-soil-and-salt-p9308-215.htm ; https://bcs.bydgoszcz.pl/wystawy-bcs/kronikarz-swiatla"
+  },
+  {
+   "claim": "In 1898 he founded in Bochnia the 'Wydawnictwo Obrazów Treści Religijnej' (Publishing House of Pictures of Religious Content), turned in 1908 into the art publisher 'Stella'",
+   "source": "https://nplp.pl/artykul/stasiak-ludwik/ ; https://web.archive.org/web/2025/https://nplp.pl/artykul/stasiak-ludwik/ ; https://en.wikipedia.org/wiki/Ludwik_Stasiak"
+  },
+  {
+   "claim": "Many of his own paintings were reproduced on popular postcards (e.g. Pilgrims at Jasna Góra, postcard 1914)",
+   "source": "https://ampoleagle.com/ludwik-stasiak-a-painter-connected-br-to-polish-soil-and-salt-p9308-215.htm ; https://commons.wikimedia.org/wiki/File:Stasiak-Pilgrims.jpg"
+  },
+  {
+   "claim": "The Satan painting is dated c. 1900 by the museum ('the same hand' = the same painter, around the same years as the press)",
+   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+  },
+  {
+   "claim": "Rynek w Bochni w nocy (Bochnia's market square at night), 1896, by Stasiak",
+   "source": "https://commons.wikimedia.org/wiki/File:Ludwik_Stasiak_-_Rynek_w_Bochni_w_nocy_1896.jpg ; https://nplp.pl/artykul/stasiak-ludwik/"
+  }
+ ],
+ "caption": "The man who painted this smiling devil sold holy pictures.\n\nLudwik Stasiak (1858–1924) was a miner's son from Bochnia, a salt-mining town near Kraków. A pupil of Jan Matejko, he painted peasants, pilgrimages and the Virgin Mary. In 1898 he founded a publishing house in his home town, with a name that says it all: the Publishing House of Pictures of Religious Content (in 1908 it became the art publisher “Stella”). Many of his paintings were printed as postcards.\n\nAround 1900, the same hand painted Allegory of Satan (Lord of the World): a cheerful young man with bat's wings, two metres tall, now in the National Museum in Kraków.\n\n🎬 The whole story is a film on our YouTube channel: “This Smiling Young Man Is the Devil”\n\n👁️ Would you have bought a holy card from him?",
+ "caption_short": "The man who painted this smiling devil sold holy pictures. 👁️",
+ "youtube_title": "Who painted this devil? Stasiak's Allegory of Satan",
+ "hashtags_instagram": [
+  "#ludwikstasiak",
+  "#allegoryofsatan",
+  "#arthistory",
+  "#krakow",
+  "#darkart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#ludwikstasiak",
+  "#allegoryofsatan",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#ludwikstasiak",
+  "#allegoryofsatan",
+  "#lordoftheworld",
+  "#nationalmuseumkrakow",
+  "#krakow",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#devil",
+  "#polishart"
+ ]
+}

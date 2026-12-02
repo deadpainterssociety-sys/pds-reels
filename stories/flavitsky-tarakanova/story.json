@@ -1,0 +1,411 @@
+{
+ "slug": "flavitsky-tarakanova",
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "experiment": {
+  "id": "E3",
+  "arm": "A"
+ },
+ "hook_type": "hidden",
+ "teaser": "The drowning that never happened",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "meta": {
+  "painter": "Konstantin Flavitsky",
+  "born": 1830,
+  "died": 1866,
+  "painting": "Princess Tarakanova",
+  "year": "1864",
+  "museum": "State Tretyakov Gallery",
+  "city": "Moscow",
+  "image": "tarakanova",
+  "image_credit": "State Tretyakov Gallery, Moscow; photo Anagoria, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1866,
+  "note": "Flavitsky d. 1866: public domain everywhere. Rokotov's Catherine II (1763) and Zubov's engraving (1716) PD. Music: Rachmaninoff playing his own Prelude Op. 3 No. 2 (historic recording), public domain on Commons."
+ },
+ "say": {
+  "1775": "seventeen seventy-five",
+  "1864": "eighteen sixty-four"
+ },
+ "ipa": {},
+ "respell": {
+  "Flavitsky": "flah-VEET-skee"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This prisoner never drowned. Russia believed she did.",
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "claim",
+   "perf": [
+    [
+     "She claimed to be Empress Elizabeth's daughter.",
+     0.45,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "seized",
+   "perf": [
+    [
+     "Catherine the Great had her seized in 1775.",
+     0.45,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "died",
+   "perf": [
+    [
+     "She probably died of tuberculosis that December, in prison.",
+     0.45,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "flood",
+   "perf": [
+    [
+     "The flood came two years later.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "painted",
+   "perf": [
+    [
+     "In 1864, Flavitsky painted her drowning anyway.",
+     0.45,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "tsar",
+   "perf": [
+    [
+     "The Tsar ordered a note: this comes from a novel.",
+     0.5,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "won",
+   "perf": [
+    [
+     "But the legend won.",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the State Tretyakov Gallery, in Moscow.",
+     0.3,
+     0.97
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "tarakanova": {
+   "file": "src/tarakanova.jpg",
+   "commons": "File:1862 Flavitsky Prinzessin Tarakanow anagoria.JPG",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "face": [
+     0.275,
+     0.215
+    ],
+    "faceup": [
+     0.28,
+     0.255
+    ],
+    "water": [
+     0.88,
+     0.55
+    ],
+    "window": [
+     0.92,
+     0.2
+    ],
+    "mice": [
+     0.62,
+     0.62
+    ],
+    "mouse2": [
+     0.72,
+     0.77
+    ],
+    "floor": [
+     0.72,
+     0.86
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "catherine": {
+   "file": "src/catherine.jpg",
+   "commons": "File:Fedor Rokotov - Портрет Екатерины II - Google Art Project.jpg",
+   "points": {
+    "face": [
+     0.47,
+     0.35
+    ],
+    "faceup": [
+     0.48,
+     0.42
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "fortress": {
+   "file": "src/fortress.jpg",
+   "commons": "File:Peter Gate of Peter and Paul Fortress (Zubov).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "tarakanova",
+   "kind": "image",
+   "from": "faceup@2.4",
+   "to": "faceup@2.25"
+  },
+  {
+   "at": "hook.3-0.05",
+   "img": "tarakanova",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dolly": [
+    0,
+    0.15
+   ],
+   "sway": 0.01,
+   "hit": "big"
+  },
+  {
+   "at": "claim-0.12",
+   "img": "tarakanova",
+   "kind": "image",
+   "from": "faceup@1.6",
+   "to": "faceup@1.72"
+  },
+  {
+   "at": "seized-0.12",
+   "img": "catherine",
+   "kind": "image",
+   "from": "faceup@1.3",
+   "to": "faceup@1.4",
+   "gray": 1
+  },
+  {
+   "at": "died-0.12",
+   "img": "fortress",
+   "kind": "image",
+   "from": "center@0.72",
+   "to": "center@0.76",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "flood-0.12",
+   "img": "tarakanova",
+   "kind": "image",
+   "from": "water@1.8",
+   "to": "water@1.92",
+   "hit": "small"
+  },
+  {
+   "at": "painted-0.12",
+   "img": "tarakanova",
+   "kind": "image",
+   "from": "mouse2@1.9",
+   "to": "mouse2@2.02"
+  },
+  {
+   "at": "tsar-0.12",
+   "img": "tarakanova",
+   "kind": "image",
+   "from": "faceup@2.1",
+   "to": "faceup@2.22"
+  },
+  {
+   "at": "won-0.12",
+   "img": "tarakanova",
+   "kind": "image",
+   "from": "center@0.8",
+   "to": "center@0.84",
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "tarakanova",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "died",
+   "to": "flood-0.12",
+   "text": "ST PETERSBURG · 1775"
+  },
+  {
+   "type": "label",
+   "from": "painted",
+   "to": "tsar-0.12",
+   "text": "FLAVITSKY · 1864"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "TRETYAKOV GALLERY · MOSCOW"
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_rach.ogg",
+    "commons": "File:Sergei Rachmaninoff performs Rachmaninoff's Prelude in C sharp minor, Op. 3.ogg",
+    "from": 0,
+    "start": 0.0,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 1.5,
+    "credit": "Rachmaninoff, Prelude in C-sharp minor, Op. 3 No. 2, played by the composer · public domain, via Wikimedia Commons"
+   }
+  ]
+ },
+ "sfx": [],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "cover": {
+  "question": "Did she really <i>drown?</i>",
+  "name": "KONSTANTIN FLAVITSKY",
+  "work": "Princess Tarakanova, 1864",
+  "focus": [
+   0.25,
+   0.215
+  ],
+  "span": 0.34,
+  "answered_by": "No: she probably died of tuberculosis in December 1775; the flood came in 1777, and the Tsar had the painting's subject labelled as taken from a novel"
+ },
+ "facts": [
+  {
+   "claim": "Konstantin Flavitsky (1830–1866), Princess Tarakanova, 1864, oil on canvas, 245 × 187.5 cm, State Tretyakov Gallery, Moscow; water pours through the window, mice climb onto the bed",
+   "source": "https://www.tretyakovgallery.ru/collection/knyazhna-tarakanova/ ; https://www.19thc-artworldwide.org/spring23/chukcheeva-on-konstantin-flavitsky-princess-tarakanova-of-1864"
+  },
+  {
+   "claim": "The legend: she drowned in her cell in the great St Petersburg flood of 10 (21) September 1777; Chukcheeva calls the drowning 'entirely legendary'",
+   "source": "https://www.19thc-artworldwide.org/spring23/chukcheeva-on-konstantin-flavitsky-princess-tarakanova-of-1864 ; https://www.nationalgeographic.com/history/history-magazine/article/catherine-the-great-russia-imposter-heir"
+  },
+  {
+   "claim": "She claimed to be the (illegitimate) daughter of Empress Elizabeth Petrovna",
+   "source": "https://www.19thc-artworldwide.org/spring23/chukcheeva-on-konstantin-flavitsky-princess-tarakanova-of-1864 ; https://www.nationalgeographic.com/history/history-magazine/article/catherine-the-great-russia-imposter-heir ; https://www.tretyakovgallery.ru/collection/knyazhna-tarakanova/"
+  },
+  {
+   "claim": "On Catherine's orders she was seized in Livorno and brought to Russia in May 1775; imprisoned in the Peter and Paul Fortress",
+   "source": "https://www.19thc-artworldwide.org/spring23/chukcheeva-on-konstantin-flavitsky-princess-tarakanova-of-1864 ; https://www.nationalgeographic.com/history/history-magazine/article/catherine-the-great-russia-imposter-heir"
+  },
+  {
+   "claim": "Imprisoned without trial, she 'apparently died of tuberculosis on December 4 (15)' 1775 (hedged: 'probably'); NatGeo: 'likely succumbing to tuberculosis'",
+   "source": "https://www.19thc-artworldwide.org/spring23/chukcheeva-on-konstantin-flavitsky-princess-tarakanova-of-1864 ; https://www.nationalgeographic.com/history/history-magazine/article/catherine-the-great-russia-imposter-heir"
+  },
+  {
+   "claim": "The flood was in 1777, two years after her death",
+   "source": "https://www.19thc-artworldwide.org/spring23/chukcheeva-on-konstantin-flavitsky-princess-tarakanova-of-1864"
+  },
+  {
+   "claim": "By order of Alexander II (letter of the Minister of the Imperial Court, 2 (14) January 1867) the Paris catalogue was to note that 'the subject of this painting is taken from a novel, which contains no historical truth'",
+   "source": "https://www.19thc-artworldwide.org/spring23/chukcheeva-on-konstantin-flavitsky-princess-tarakanova-of-1864 ; https://www.tretyakovgallery.ru/collection/knyazhna-tarakanova/"
+  },
+  {
+   "claim": "The painting 'was also to cement the myth of Tarakanova's death during the great flood' ('the legend won'); Kropotkin repeated the flooded cell in 1874",
+   "source": "https://www.19thc-artworldwide.org/spring23/chukcheeva-on-konstantin-flavitsky-princess-tarakanova-of-1864"
+  }
+ ],
+ "caption": "This prisoner never drowned. Russia believed she did.\n\nKonstantin Flavitsky's Princess Tarakanova (1864) shows a young woman in a cell of St Petersburg's Peter and Paul Fortress as the flood pours through the window and mice climb onto her bed. The real woman claimed to be the daughter of Empress Elizabeth. On Catherine the Great's orders she was seized in Livorno and brought to Russia in May 1775. Held without trial, she apparently died of tuberculosis on 4 December 1775. The great flood came on 10 September 1777, almost two years later.\n\nThe painting was a sensation at the Academy exhibition of 1864–65. When it went to Paris in 1867, Alexander II had a note added to the catalogue: its subject was taken from a novel with no historical truth. It didn't matter: the painting fixed the drowning in Russian memory.\n\nP.S. Pavel Tretyakov bought it after Flavitsky's death, in 1866, for 4,000 silver rubles.\n\n👁️ Which story would you have believed?",
+ "caption_short": "This prisoner never drowned. Russia believed she did. Flavitsky's Princess Tarakanova 👁️",
+ "youtube_title": "Did she really drown? Flavitsky's Princess Tarakanova",
+ "hashtags_instagram": [
+  "#flavitsky",
+  "#princesstarakanova",
+  "#arthistory",
+  "#tretyakovgallery",
+  "#russianhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#flavitsky",
+  "#princesstarakanova",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#flavitsky",
+  "#princesstarakanova",
+  "#tarakanova",
+  "#tretyakovgallery",
+  "#moscow",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#catherinethegreat",
+  "#russianhistory"
+ ]
+}

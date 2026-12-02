@@ -255,5 +255,14 @@
  {
   "date": "2026-12-04",
   "slug": "wood-american-gothic"
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "flavitsky-tarakanova"
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "stasiak-holy-press",
+  "pinned": true
  }
 ]
