@@ -277,3 +277,81 @@ section (1:17); quiet 2–3 s breaths where a section turns (2:08 before "look a
 before the history); a passage with almost no bass under the objects (2:52–3:04), so the piece changes with the
 section; under the voice the bed is steady (no pumping); the last 10 s are music alone. Rules: LONG.md step 5;
 `lead`, `drops` and the long-video duck hold are in the pipeline since 28 Nov.
+
+## 2026-12-02 — fourth safari (scheduled, watched in the built-in browser)
+
+Search (Data API, last 60 days, 625 units) found 39 breakouts from 40 channels; most already studied or not storytelling
+(an airline's plane-painting ad at 27M, 7 "Rate this painting" clips, Tavern Covers' Asia-vs-Europe memes, The Art
+Behind's 6-s text loops, drawing tricks). Watched the 6 best candidates not yet in this notebook, muted (frame sheet + 4
+large frames; none had a YouTube transcript). Two are borderline (a living artist, a compilation) and are flagged.
+
+| Short | channel (subs, median Short) | views | × median | length | voice | frame 1 |
+|---|---|---|---|---|---|---|
+| How Sargent painted these glasses (*Charles Herbert Woodbury*, 1921) | History we know (5.4k, 19.8k) | 3.6M | 181× | 14 s | none, music; sentence captions | the whole portrait + "LOOK CLOSELY… THE GLASSES AREN'T EVEN OUTLINED!" |
+| Historical Paintings That Look Surprisingly Modern! | Revision of History & Art (32.2k, 57.7k) | 3.3M | 57× | 21 s | none, a pop song | Rubens's *Four Studies of a Head* close-up + "These paintings shouldn't look this modern:" |
+| Her Mind Was a Mystery… Her Paintings Were the Clues (Yayoi Kusama) | art decoded (12.9k, 36.4k) | 484k | 13× | 24 s | none, music; sentence captions | Kusama among her polka-dot tentacles + "She turned her darkest fears into beautiful art." |
+| Now I can't unsee the secret in this famous Jesus painting | R3alism (3.24M, 145k) | 1.1M | 7.8× | 59 s | creator on camera (green screen), one-word captions | the Sinai *Christ Pantocrator* behind him + "😨 I can't unsee this", red arrows at 2 s |
+| Monet's Magic: Look Closer at the Details (*Interior, after Dinner*, 1868–69) | History we know | 230k | 11.6× | 15 s | none, music | the whole dark interior + "Look closely at the teapot," |
+| Just One Hour to Paint This Masterpiece! (Fragonard, *Marie-Émilie Coignet de Courson*, 1769) | History we know | 153k | 7.7× | 15 s | none, music | the whole portrait + "Look closely at how Fragonard painted this portrait" |
+
+Per Short:
+- **Sargent's glasses** — premise: the pince-nez are not drawn at all, only a few flicks of white. Full portrait (0–2 s)
+  → hard cut to an extreme macro of the eye (3 s) → "Instead, small white strokes…" → the light catching the frames → your
+  brain completes the shape → back to the full portrait: "That's the brilliance of John Singer Sargent." 14 s, a cut every
+  ~1–2 s, the zoom jumps ×6–8 into the paint texture. Why: VVSA from a dare about a detail everyone can check in the first
+  frame; AVD > 100 % because it's 14 s and the payoff (the glasses dissolve into 3 strokes) makes people rewatch to see it
+  again at full size; 59k likes. The channel's 3 other breakouts this window are the same template.
+- **"Look surprisingly modern"** — a compilation, ~1.4 s per painting, each with only its year in the centre (1614, 1625,
+  1617, 1910, 1834…, 1976 last): no story, no names. The comments argue over which one looks most modern (1.3k). Not
+  storytelling; noted for the year-label rhythm (F4 uses the same device, slower).
+- **Kusama** — the F3 shape exactly: 8 sentence cards over 8 photos (childhood hallucinations → the dots → the rooms →
+  "She transformed her inner nightmares into a world of beauty."), ends where it began (loop). A living artist: outside our
+  rights rules; it confirms "madness turned into art" as a theme (Charnley, 1st safari).
+- **Sinai Christ (R3alism)** — premise: the two halves of the 6th-century icon's face differ (one calm, one stern),
+  human and divine. Creator on camera talking, the icon behind him; 12–30 s the edit mirrors each half of the face into a
+  whole face ("We see His human side."), then the creator covers half the face with his hand. A big channel's modest
+  hit (7.8×), but the "split the face" trick is a pure look-closer device we can do on a public-domain icon.
+- **Monet's teapot** and **Fragonard's lace** — the Sargent template: card 1 "Look closely at…" over the whole painting,
+  3–4 macro zooms (teapot "painted with loose brushstrokes and light touches", the faces "simple colour patches instead of
+  defined features", the glowing lamp; the lace "scratched into wet paint", the pearls), a one-line payoff ("That's
+  Impressionism!", "He reportedly painted portraits like this in about an hour."), last card = title + year over the full
+  painting. 15 s each. Note the hedge "reportedly": even this tiny channel hedges.
+
+Patterns (n = 22 art-history Shorts, four safaris; the compilation and the living artist included, flagged above):
+- Length 6–170 s, median 24.5 s; 14 of 22 ≤ 37 s; 5 of 22 ≤ 16 s (Sargent, Monet, Fragonard, Elizabeth, Naples).
+- Frame 1 states the premise or dares the viewer about the image on screen: 21/22.
+- NEW — **the macro brushstroke ("how was this painted?")**: 4/22 tell the CRAFT at a magnification the eye never
+  sees in a museum (Sargent's glasses, Monet's teapot, Fragonard's lace, Repetti's Vermeer pearl). Card 1 "Look
+  closely at…" over the full painting, then a jump of ×5–8 into the paint, one sentence per macro, the payoff names the
+  trick, and the last shot is the full painting again (the viewer re-sees it: loop + rewatch). One 5.4k-sub channel had 4
+  breakouts in 60 days with it (181×, 11.6×, 7.7×, 5.6×). No dark story, no biography: the reward is seeing.
+- One painting for the whole Short: 10/22 (Rédemption, St Agnes, Saraswati, Munch, Vermeer, UFO Nativities + Sargent,
+  Monet, Fragonard, the Sinai icon). It is now the most common shape among the ≥ 50× breakouts that are not memes.
+- The icon + the turn: 7/22 (the Sinai Christ added).
+- Escalation to a payoff: 18/22.
+- Ending: a loop back to the first image 7/22 (the three macro Shorts end on the full painting); a question to the
+  viewer 5/22; payoff in the comments 2/22.
+- Voice: no voice, music + text 12/22; voice 8/22 (4 with a face on camera).
+
+Not for us (noted so we don't drift): living artists (rights), year-only compilations with no story, creator-on-camera
+reaction formats, ads.
+
+To watch next: History we know's all-time top Shorts (is 181× repeatable or a fluke of the glasses?); Nabasen Vault
+"And When Did You Last See Your Father?" (Yeames, 31 s) and "The Homecoming"; Stories Behind Art's all-time top Shorts;
+Past Cover "Pink and blue" (Then vs now); Spanish-language breakouts.
+
+### Proposals for the lab
+
+**ONE change: F3 "Look closer" gets a craft cut, "The brushstroke" (12–18 s).** For a `craft` story whose payoff is how a
+detail was painted (glasses that are three strokes, lace scratched into wet paint, a pearl of two dabs), an F3 may run
+12–18 s with 4–5 cards (20–40 words): card 1 "Look closely at <the detail>…" over the WHOLE painting (the one F3 case
+where the opening shot may be wide, so the macro jump lands; still the main painting in colour), then 2–3 macro shots at
+zoom ≥ 5 on the brushwork (main image `long` ≥ 6000 px from a museum's high-res file on Commons, never upscaled), one
+sentence each, then the payoff card naming the trick, then the full painting again with the plain ending card ("It hangs
+in the …"), so the reel loops. Facts and hedges as usual ("reportedly in about an hour").
+Evidence: History we know · Sargent's glasses (*Charles Herbert Woodbury*) · 3.6M · 181× · 14 s; History we know ·
+Monet's teapot (*Interior, after Dinner*) · 230k · 11.6× · 15 s; History we know · Fragonard's lace · 153k · 7.7× · 15 s
+(and Sargent's silk, 111k, 5.6×, 14 s); a 5.4k-sub channel, so the reach comes from the format. Our F3 so far: n=5,
+VVSA 52.9 %, the best of our formulas on views.
+Test: the next 2 F3 stories that fit (a `craft` hook), compared with Parmigianino "look closer" (F3) on VVSA and AVD %
+(at 14 s the AVD % should pass 100 % if the loop works).
