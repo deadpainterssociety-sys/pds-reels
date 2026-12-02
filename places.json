@@ -335,5 +335,13 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8YEoaG41Q7EVDFuEekNmEo\"}}",
   "ig_location_id_checked": "2026-12-01"
+ },
+ "National Gallery of Ireland, Dublin": {
+  "lat": 53.3411207,
+  "lon": -6.2526671,
+  "lat_checked": "2026-12-02",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALmxGkQQFR5VejA-Dk2nmIN\"}}",
+  "ig_location_id_checked": "2026-12-02"
  }
 }
