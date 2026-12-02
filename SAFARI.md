@@ -355,3 +355,5 @@ Monet's teapot (*Interior, after Dinner*) · 230k · 11.6× · 15 s; History we 
 VVSA 52.9 %, the best of our formulas on views.
 Test: the next 2 F3 stories that fit (a `craft` hook), compared with Parmigianino "look closer" (F3) on VVSA and AVD %
 (at 14 s the AVD % should pass 100 % if the loop works).
+
+**Approved by Gigi on 2 Dec 2026** (in the safari session): now in FORMULAS.md, "Approved changes", fitted to `validate.py` (≥ 30 words, ≥ 13 s, shot 1 a 1.5× close-up).
