@@ -81,4 +81,4 @@ L = [
 SAY = {"1898": "eighteen ninety-eight", "1900": "nineteen hundred", "1901": "nineteen oh one", "1862": "eighteen sixty-two"}
 IPA = {"Stasiak": "stˈɑːʃæk", "Stańczyk": "stˈɑːɲtʃɪk", "Bochnia": "bˈɔxɲə", "Kraków": "kɹˈækaʊ", "Kraków's": "kɹˈækaʊz",
        "Matejko": "mətˈeɪkoʊ", "Ludwik": "lˈuːdvɪk", "Stoss": "stˈɔs", "Veit": "fˈaɪt"}
-CHIRP = {"Stasiak": "Stah-shak", "Stańczyk": "Stahn-chik", "Bochnia": "Boh-nyah"}
+CHIRP = {"Stasiak": "Stah-shak", "Stańczyk": "Stahn-chik", "Bochnia": "Boh-nyah", "Matejko": "Mah-tay-ko", "Ludwik": "Lood-vik"}

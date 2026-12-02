@@ -46,7 +46,9 @@
  "chirp_say": {
   "Stasiak": "Stah-shak",
   "Stańczyk": "Stahn-chik",
-  "Bochnia": "Boh-nyah"
+  "Bochnia": "Boh-nyah",
+  "Matejko": "Mah-tay-ko",
+  "Ludwik": "Lood-vik"
  },
  "lines": [
   {
@@ -946,88 +948,839 @@
    "commons": "File:Stasiak, Ludwik (1858-1924) - Alegory of Satan (Lord of the World) - MNK II-b-3252 - National Museum Kraków.jpg",
    "depth": true,
    "long": 3840,
-   "points": {}
-  },
-  "selfport": {
-   "file": "src/selfport.jpg",
-   "commons": "File:Ludwik Stasiak - Self-portrait - MP 2551 MNW - National Museum in Warsaw.jpg",
-   "points": {}
+   "points": {
+    "face": [
+     0.475,
+     0.175
+    ],
+    "upper": [
+     0.5,
+     0.27
+    ],
+    "coin": [
+     0.33,
+     0.295
+    ],
+    "chain": [
+     0.49,
+     0.255
+    ],
+    "wingL": [
+     0.17,
+     0.25
+    ],
+    "wingR": [
+     0.83,
+     0.25
+    ],
+    "lionL": [
+     0.31,
+     0.43
+    ],
+    "box": [
+     0.48,
+     0.66
+    ],
+    "throne": [
+     0.5,
+     0.55
+    ],
+    "staff": [
+     0.65,
+     0.16
+    ],
+    "staffhead": [
+     0.665,
+     0.07
+    ],
+    "jester": [
+     0.665,
+     0.045
+    ],
+    "skulls": [
+     0.5,
+     0.85
+    ],
+    "skullsL": [
+     0.25,
+     0.81
+    ],
+    "knight": [
+     0.24,
+     0.75
+    ],
+    "hats": [
+     0.14,
+     0.8
+    ],
+    "crown": [
+     0.38,
+     0.875
+    ],
+    "cockade": [
+     0.69,
+     0.82
+    ],
+    "felt": [
+     0.82,
+     0.89
+    ],
+    "coins": [
+     0.53,
+     0.9
+    ],
+    "lower": [
+     0.5,
+     0.8
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
   },
   "photo1909": {
    "file": "src/photo1909.jpg",
    "commons": "File:Ludwik Stasiak (-1909).jpg",
-   "points": {}
+   "points": {
+    "face": [
+     0.46,
+     0.36
+    ],
+    "body": [
+     0.47,
+     0.3
+    ]
+   }
   },
   "alchemist": {
    "file": "src/alchemist.jpg",
    "commons": "File:Ludwik Stasiak - Autoportret Alchemik 1923.jpg",
-   "points": {}
+   "points": {
+    "face": [
+     0.38,
+     0.33
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
   },
   "stanczyk": {
    "file": "src/stanczyk.jpg",
    "commons": "File:Jan Matejko - Stańczyk - MP 433 - National Museum in Warsaw.jpg",
    "depth": true,
-   "points": {}
+   "points": {
+    "face": [
+     0.505,
+     0.34
+    ],
+    "body": [
+     0.5,
+     0.48
+    ],
+    "ball": [
+     0.9,
+     0.32
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
   },
   "stanczyk2": {
    "file": "src/stanczyk2.jpg",
    "commons": "File:Jan Matejko - Stańczyk Faking a Toothache - MNK IX-6 - National Museum Kraków.jpg",
-   "points": {}
+   "points": {
+    "jester": [
+     0.56,
+     0.35
+    ],
+    "pair": [
+     0.48,
+     0.36
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
   },
   "levoca": {
    "file": "src/levoca.jpg",
    "commons": "File:Ludwik Stasiak - Church service in Levoča - MP 1285 MNW - National Museum in Warsaw.jpg",
-   "points": {}
+   "points": {
+    "women": [
+     0.7,
+     0.45
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
   },
   "rynek": {
    "file": "src/rynek.jpg",
    "commons": "File:Ludwik Stasiak - Rynek w Bochni w nocy 1896.jpg",
-   "points": {}
+   "points": {
+    "statue": [
+     0.62,
+     0.25
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
   },
   "zielna": {
    "file": "src/zielna.jpg",
    "commons": "File:Ludwik Stasiak - Matka Boska Zielna.jpg",
-   "points": {}
+   "points": {
+    "face": [
+     0.37,
+     0.22
+    ],
+    "body": [
+     0.4,
+     0.33
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
   },
   "matejko": {
    "file": "src/matejko.jpg",
    "commons": "File:Jan Matejko - Self-portrait - MP 434 - National Museum in Warsaw.jpg",
-   "points": {}
-  },
-  "oczepiny": {
-   "file": "src/oczepiny.jpg",
-   "commons": "File:Ludwik Stasiak - Oczepiny.jpg",
-   "points": {}
+   "points": {
+    "face": [
+     0.55,
+     0.28
+    ],
+    "body": [
+     0.5,
+     0.3
+    ]
+   }
   },
   "altar": {
    "file": "src/altar.jpg",
    "commons": "File:Leon jan wyczo321kowski high altarpiece by veit stoss in st marys basi061111).jpg",
-   "points": {}
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
   }
  },
- "shots": [],
- "overlays": [],
- "sfx": [],
+ "shots": [
+  {
+   "at": 0,
+   "img": "satan",
+   "from": "face@2.6",
+   "to": "face@2.5"
+  },
+  {
+   "at": "cold1.3-0.10",
+   "img": "satan",
+   "from": "upper@1.0",
+   "to": "upper@1.04",
+   "hit": "big",
+   "dolly": [
+    0,
+    0.03
+   ]
+  },
+  {
+   "at": "cold2.4-0.10",
+   "img": "satan",
+   "from": "face@1.6",
+   "to": "face@1.7",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "satan",
+   "from": "coin@2.2",
+   "to": "coin@2.32",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3.6-0.10",
+   "img": "satan",
+   "from": "skullsL@1.7",
+   "to": "skullsL@1.8",
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "satan",
+   "from": "staffhead@2.2",
+   "to": "jester@2.32",
+   "fade": 0.8
+  },
+  {
+   "at": "cold5",
+   "img": "satan",
+   "from": "face@1.9",
+   "to": "face@2.0",
+   "fade": 0.8
+  },
+  {
+   "at": "cold5$+0.10",
+   "img": "satan",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "dim": 0.3,
+   "fade": 1.2
+  },
+  {
+   "at": "c1a",
+   "img": "satan",
+   "from": "lower@1.0",
+   "to": "upper@1.0",
+   "fade": 1.2
+  },
+  {
+   "at": "c1b",
+   "img": "satan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i",
+   "img": "satan",
+   "from": "coin@1.5",
+   "to": "coin@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i.20-0.10",
+   "img": "satan",
+   "from": "skulls@1.3",
+   "to": "skulls@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "satan",
+   "from": "face@2.2",
+   "to": "face@2.32",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.8-0.10",
+   "img": "satan",
+   "from": "face@2.4",
+   "to": "face@2.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "satan",
+   "from": "coin@2.4",
+   "to": "coin@2.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "satan",
+   "from": "chain@2.2",
+   "to": "chain@2.32",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "satan",
+   "from": "wingL@1.3",
+   "to": "wingR@1.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "satan",
+   "from": "lionL@2.0",
+   "to": "lionL@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.15-0.10",
+   "img": "satan",
+   "from": "box@1.6",
+   "to": "box@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.24-0.10",
+   "img": "satan",
+   "from": "throne@1.15",
+   "to": "throne@1.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "satan",
+   "from": "skulls@1.2",
+   "to": "skulls@1.3",
+   "fade": 1.2
+  },
+  {
+   "at": "c2b",
+   "img": "satan",
+   "from": "knight@2.2",
+   "to": "knight@2.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "satan",
+   "from": "hats@2.2",
+   "to": "hats@2.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "satan",
+   "from": "crown@2.4",
+   "to": "crown@2.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "satan",
+   "from": "cockade@2.2",
+   "to": "cockade@2.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e.11-0.10",
+   "img": "satan",
+   "from": "felt@2.0",
+   "to": "felt@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "satan",
+   "from": "coins@2.2",
+   "to": "coins@2.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "satan",
+   "from": "skulls@1.1",
+   "to": "skulls@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g.4-0.10",
+   "img": "satan",
+   "from": "face@1.6",
+   "to": "face@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c2h",
+   "img": "satan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "satan",
+   "from": "face@1.4",
+   "to": "face@1.5",
+   "gray": 0.4,
+   "dim": 0.3,
+   "fade": 1.2
+  },
+  {
+   "at": "c3b",
+   "img": "photo1909",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.17-0.10",
+   "img": "matejko",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.28-0.10",
+   "img": "levoca",
+   "from": "center@1.0",
+   "to": "women@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "zielna",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.17-0.10",
+   "img": "satan",
+   "from": "face@1.5",
+   "to": "face@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "rynek",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "stanczyk2",
+   "from": "pair@1.2",
+   "to": "jester@1.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "stanczyk",
+   "from": "center@1.0",
+   "to": "body@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.5-0.10",
+   "img": "stanczyk",
+   "from": "ball@1.5",
+   "to": "ball@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.15-0.10",
+   "img": "stanczyk",
+   "from": "face@1.8",
+   "to": "face@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g",
+   "img": "satan",
+   "from": "staff@1.3",
+   "to": "staff@1.4",
+   "fade": 1.2
+  },
+  {
+   "at": "c3g.11-0.10",
+   "img": "satan",
+   "from": "staffhead@2.0",
+   "to": "staffhead@2.12",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g.29-0.10",
+   "img": "satan",
+   "from": "jester@2.7",
+   "to": "jester@2.95",
+   "fade": 0.8
+  },
+  {
+   "at": "c4a",
+   "img": "alchemist",
+   "from": "center@0.7",
+   "to": "center@0.72",
+   "frame": true,
+   "fade": 1.2
+  },
+  {
+   "at": "c4b",
+   "img": "altar",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.25-0.10",
+   "img": "photo1909",
+   "from": "body@0.7",
+   "to": "body@0.72",
+   "frame": true,
+   "gray": 1,
+   "dim": 0.15,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "satan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c4c.10-0.10",
+   "img": "satan",
+   "from": "wingL@1.2",
+   "to": "wingL@1.28",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "satan",
+   "from": "jester@2.2",
+   "to": "jester@2.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.9-0.10",
+   "img": "satan",
+   "from": "upper@1.0",
+   "to": "upper@1.04",
+   "hit": "big"
+  },
+  {
+   "at": "c4e.4-0.10",
+   "img": "satan",
+   "from": "jester@2.4",
+   "to": "jester@2.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "satan",
+   "from": "coin@2.0",
+   "to": "coin@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g",
+   "img": "satan",
+   "from": "face@2.2",
+   "to": "face@2.32",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.9-0.10",
+   "img": "satan",
+   "from": "coin@2.2",
+   "to": "coin@2.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.15-0.10",
+   "img": "satan",
+   "from": "face@2.45",
+   "to": "face@2.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g$+0.30",
+   "img": "satan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold5$+0.20",
+   "to": "cold5$+2.40",
+   "kicker": "LUDWIK STASIAK · c. 1900",
+   "text": "Allegory of Satan"
+  },
+  {
+   "type": "chapter",
+   "from": "cold5$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Lord of the World"
+  },
+  {
+   "type": "chapter",
+   "from": "c1g$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "Now Look Down"
+  },
+  {
+   "type": "chapter",
+   "from": "c2h$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Jester"
+  },
+  {
+   "type": "chapter",
+   "from": "c3h$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "The Coin"
+  },
+  {
+   "type": "lower",
+   "from": "c3b+0.40",
+   "to": "c3b.17-0.30",
+   "text": "Ludwik Stasiak",
+   "sub": "PAINTER · PHOTOGRAPHED BEFORE 1909"
+  },
+  {
+   "type": "lower",
+   "from": "c3b.17+0.30",
+   "to": "c3b.28-0.30",
+   "text": "Jan Matejko",
+   "sub": "1838–1893 · SELF-PORTRAIT"
+  },
+  {
+   "type": "label",
+   "from": "c3b.28+0.20",
+   "to": "c3b$+0.30",
+   "text": "CHURCH SERVICE IN LEVOČA"
+  },
+  {
+   "type": "label",
+   "from": "c3d+0.30",
+   "to": "c3d$+0.40",
+   "text": "BOCHNIA AT NIGHT · 1896"
+  },
+  {
+   "type": "lower",
+   "from": "c3e.9+0.20",
+   "to": "c3e$+0.30",
+   "text": "Stańczyk",
+   "sub": "ROYAL JESTER · BY JAN MATEJKO"
+  },
+  {
+   "type": "label",
+   "from": "c4a+0.30",
+   "to": "c4a$+0.40",
+   "text": "SELF-PORTRAIT · 1923"
+  },
+  {
+   "type": "label",
+   "from": "c4b+0.30",
+   "to": "c4b.25-0.30",
+   "text": "ST MARY'S ALTAR · KRAKÓW"
+  },
+  {
+   "type": "end",
+   "from": "c4g$+5.60",
+   "to": "c4g$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold5$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
  "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (2 Dec 2026): Saint-Saëns' Danse macabre (Death's waltz) opens on the smile and plays the devil's chapter; Chopin's funeral march walks among the skulls; Chopin's A-minor mazurka (Poland that lived on as a memory) carries the painter and the jester; the Danse macabre returns at its climax for the payoff and plays out with its dawn ending under the end screen. Loudness measured in 5-s windows (see DANSE_OPEN / DANSE_END).",
   "tracks": [
    {
     "file": "src/music/m_danse.flac",
     "commons": "File:Saint-Saëns - Danse macabre (Fourestier, 1953).flac",
     "from": 0,
-    "credit": "x"
+    "to": "c2a+1.50",
+    "start": 21.0,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Saint-Saëns, Danse macabre · Louis Fourestier, 1953, public domain"
    },
    {
     "file": "src/music/m_funeral.ogg",
     "commons": "File:Chopin Pitman sonata no 2 in b flat minor funeral march III marche funebre lento.ogg",
-    "from": 0,
-    "credit": "x"
+    "from": "c1g$-0.50",
+    "to": "c3a+1.50",
+    "start": 0.0,
+    "gain_db": 1,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Chopin, Piano Sonata No. 2: Funeral March · Pitman, public domain"
    },
    {
     "file": "src/music/m_mazurka.flac",
     "commons": "File:Chopin - Mazurka No. 13 in A minor, Op. 17 No. 4 (Edward Neeman).flac",
-    "from": 0,
-    "credit": "x"
+    "from": "c2h$-0.50",
+    "to": "c4a+1.50",
+    "start": 0.0,
+    "gain_db": 3,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Chopin, Mazurka in A minor, Op. 17 No. 4 · Edward Neeman, public domain"
+   },
+   {
+    "file": "src/music/m_danse.flac",
+    "commons": "File:Saint-Saëns - Danse macabre (Fourestier, 1953).flac",
+    "from": "c3h$-0.50",
+    "start": 300.0,
+    "gain_db": -1,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Saint-Saëns, Danse macabre · Louis Fourestier, 1953, public domain"
    }
+  ],
+  "drops": [
+   [
+    "cold5-0.90",
+    "cold5"
+   ],
+   [
+    "c3g.29-0.90",
+    "c3g.29"
+   ],
+   [
+    "c4d.9-0.90",
+    "c4d.9"
+   ]
   ]
  },
  "facts": [
@@ -1110,6 +1863,10 @@
   {
    "claim": "The museum's record cites Beata Pranke (2003) and the MNK catalogue of modern Polish painting (Kozakowska, Małkiewicz, 1997, p. 441).",
    "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+  },
+  {
+   "claim": "Pinned comment only: the painter and critic Eligiusz Niewiadomski, who wrote several times on Veit Stoss, was a great admirer of Stasiak's Stoss studies (nplp: 'Wielkim admiratorem prac Stasiaka na temat Wita Stwosza był ... Eligiusz Niewiadomski'); on 16 December 1922 Niewiadomski shot Poland's first president, Gabriel Narutowicz, at the Zachęta gallery in Warsaw.",
+   "source": "https://nplp.pl/artykul/stasiak-ludwik/ ; https://ipn.gov.pl/pl/historia-z-ipn/archiwum/175192,Wspominamy-prezydenta-Gabriela-Narutowicza.pdf ; https://dzieje.pl/node/11631"
   }
  ],
  "next": false,
@@ -1126,13 +1883,15 @@
   ],
   "credits": [
    "Ludwik Stasiak, Allegory of Satan (Lord of the World), c. 1900, National Museum in Kraków (MNK II-b-3252): public domain, via Wikimedia Commons.",
-   "Ludwik Stasiak, Self-portrait and Church Service in Levoča (National Museum in Warsaw), Matka Boska Zielna, The Market Square in Bochnia at Night (1896), Self-portrait as an Alchemist (1923); photograph of Ludwik Stasiak (before 1909): public domain, via Wikimedia Commons.",
+   "Ludwik Stasiak, Church Service in Levoča (National Museum in Warsaw), Matka Boska Zielna, The Market Square in Bochnia at Night (1896), Self-portrait as an Alchemist (1923); photograph of Ludwik Stasiak (before 1909): public domain, via Wikimedia Commons.",
+   "Leon Wyczółkowski, the high altar of Veit Stoss in St Mary's Basilica, Kraków: public domain, via Wikimedia Commons.",
+   "Music: Saint-Saëns, Danse macabre (Louis Fourestier, 1953); Chopin, Piano Sonata No. 2, Funeral March (Pitman); Chopin, Mazurka in A minor, Op. 17 No. 4 (Edward Neeman): public domain, via Wikimedia Commons.",
    "Jan Matejko, Stańczyk (1862) and Self-portrait (National Museum in Warsaw), Stańczyk Faking a Toothache (National Museum in Kraków, CC0): public domain, via Wikimedia Commons."
   ],
   "thumbnail": {
    "image": "satan",
    "focus": [
-    0.485,
+    0.475,
     0.175
    ],
    "span": 0.3,
@@ -1152,8 +1911,9 @@
    "https://britannica.com/place/Galicia-historical-region-Eastern-Europe",
    "https://www.britannica.com/biography/Veit-Stoss",
    "https://www.wikidata.org/wiki/Q104764275",
+   "https://ipn.gov.pl/pl/historia-z-ipn/archiwum/175192,Wspominamy-prezydenta-Gabriela-Narutowicza.pdf",
    "https://en.wikipedia.org/wiki/Ludwik_Stasiak"
   ],
-  "pinned_comment": "The man who painted this devil also ran a press in his home town that printed Polish religious pictures.\n\nWhich skull at his feet would you have been? 👁️"
+  "pinned_comment": "One of the greatest admirers of Stasiak's books on Veit Stoss was the painter Eligiusz Niewiadomski, who in 1922 shot Poland's first president at an art gallery in Warsaw. Which skull at the devil's feet would you have been? 👁️"
  }
 }

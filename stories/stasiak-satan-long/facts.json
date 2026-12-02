@@ -78,5 +78,9 @@
  {
   "claim": "The museum's record cites Beata Pranke (2003) and the MNK catalogue of modern Polish painting (Kozakowska, Małkiewicz, 1997, p. 441).",
   "source": "https://zbiory.mnk.pl/en/search-result/advance/catalog/429353 ; https://api-zbiory.mnk.pl/api/object/429353"
+ },
+ {
+  "claim": "Pinned comment only: the painter and critic Eligiusz Niewiadomski, who wrote several times on Veit Stoss, was a great admirer of Stasiak's Stoss studies (nplp: 'Wielkim admiratorem prac Stasiaka na temat Wita Stwosza był ... Eligiusz Niewiadomski'); on 16 December 1922 Niewiadomski shot Poland's first president, Gabriel Narutowicz, at the Zachęta gallery in Warsaw.",
+  "source": "https://nplp.pl/artykul/stasiak-ludwik/ ; https://ipn.gov.pl/pl/historia-z-ipn/archiwum/175192,Wspominamy-prezydenta-Gabriela-Narutowicza.pdf ; https://dzieje.pl/node/11631"
  }
 ]

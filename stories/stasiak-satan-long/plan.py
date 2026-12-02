@@ -35,9 +35,11 @@ YT = {"titles": ["This Smiling Young Man Is the Devil", "Why Is the Devil Holdin
       "description_lead": "Around 1900 the Polish painter Ludwik Stasiak (1858–1924), a pupil of Jan Matejko from the salt-mining town of Bochnia, known for peasants, pilgrimages and holy pictures, painted the devil as a cheerful young man in a burgundy robe: Allegory of Satan (Lord of the World), two metres tall, now in the National Museum in Kraków. He sits on a lion-headed throne set on a box of gold coins, holds up one coin, and at his feet lie the skulls of a king, a knight, the rich and the poor, still in their crowns, helmets and hats. The museum's own catalogue calls his staff a crosier and names the little golden head on top: Stańczyk, the royal jester who told Polish kings the truth, whom Matejko had painted in 1862.",
       "hashtags": ["#arthistory", "#devil", "#krakow"],
       "credits": ["Ludwik Stasiak, Allegory of Satan (Lord of the World), c. 1900, National Museum in Kraków (MNK II-b-3252): public domain, via Wikimedia Commons.",
-                  "Ludwik Stasiak, Self-portrait and Church Service in Levoča (National Museum in Warsaw), Matka Boska Zielna, The Market Square in Bochnia at Night (1896), Self-portrait as an Alchemist (1923); photograph of Ludwik Stasiak (before 1909): public domain, via Wikimedia Commons.",
+                  "Ludwik Stasiak, Church Service in Levoča (National Museum in Warsaw), Matka Boska Zielna, The Market Square in Bochnia at Night (1896), Self-portrait as an Alchemist (1923); photograph of Ludwik Stasiak (before 1909): public domain, via Wikimedia Commons.",
+                  "Leon Wyczółkowski, the high altar of Veit Stoss in St Mary's Basilica, Kraków: public domain, via Wikimedia Commons.",
+                  "Music: Saint-Saëns, Danse macabre (Louis Fourestier, 1953); Chopin, Piano Sonata No. 2, Funeral March (Pitman); Chopin, Mazurka in A minor, Op. 17 No. 4 (Edward Neeman): public domain, via Wikimedia Commons.",
                   "Jan Matejko, Stańczyk (1862) and Self-portrait (National Museum in Warsaw), Stańczyk Faking a Toothache (National Museum in Kraków, CC0): public domain, via Wikimedia Commons."],
-      "thumbnail": {"image": "satan", "focus": [0.485, 0.175], "span": 0.3, "words": "Why Is He SMILING?"},
+      "thumbnail": {"image": "satan", "focus": [0.475, 0.175], "span": 0.3, "words": "Why Is He SMILING?"},
       "intro_chapter": "The Smile", "outro_chapter": "The Last Look",
       "sources": ["https://zbiory.mnk.pl/en/search-result/advance/catalog/429353",
                   "https://nplp.pl/artykul/stasiak-ludwik/",
@@ -50,8 +52,9 @@ YT = {"titles": ["This Smiling Young Man Is the Devil", "Why Is the Devil Holdin
                   "https://britannica.com/place/Galicia-historical-region-Eastern-Europe",
                   "https://www.britannica.com/biography/Veit-Stoss",
                   "https://www.wikidata.org/wiki/Q104764275",
+                  "https://ipn.gov.pl/pl/historia-z-ipn/archiwum/175192,Wspominamy-prezydenta-Gabriela-Narutowicza.pdf",
                   "https://en.wikipedia.org/wiki/Ludwik_Stasiak"],
-      "pinned_comment": "The man who painted this devil also ran a press in his home town that printed Polish religious pictures.\n\nWhich skull at his feet would you have been? 👁️"}
+      "pinned_comment": "One of the greatest admirers of Stasiak's books on Veit Stoss was the painter Eligiusz Niewiadomski, who in 1922 shot Poland's first president at an art gallery in Warsaw. Which skull at the devil's feet would you have been? 👁️"}
 
 story = {
  "slug": "stasiak-satan-long", "format": "long", "slot": "2026-12-05", "voice": "af_heart", "speed": 0.94, "tail": 26.0, "lead": 3.0,
