@@ -343,5 +343,10 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALmxGkQQFR5VejA-Dk2nmIN\"}}",
   "ig_location_id_checked": "2026-12-02"
+ },
+ "National Museum in Kraków, Kraków": {
+  "lat": 50.0604369,
+  "lon": 19.9236105,
+  "lat_checked": "2026-12-02"
  }
 }
