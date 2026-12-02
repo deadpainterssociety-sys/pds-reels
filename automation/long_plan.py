@@ -127,6 +127,19 @@ def links():
     print("told", len(rows), "link(s)")
 
 
+def recent_run(hours=6):
+    """True when another run of longform.yml was created in the last `hours` (not this one)"""
+    import subprocess
+    try:
+        out = subprocess.run(["gh", "api", f"repos/{os.environ.get('GITHUB_REPOSITORY', '')}/actions/workflows/longform.yml/runs?per_page=6"],
+                             capture_output=True, text=True, timeout=60).stdout
+        cut = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=hours)
+        return any(str(r["id"]) != os.environ.get("RUN_ID") and datetime.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")) >= cut
+                   for r in json.loads(out or "{}").get("workflow_runs", []))
+    except Exception as e:
+        print(f"(could not check earlier runs: {e})"); return False
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "next"
     if cmd == "written": return gh_out(slug=written(sys.argv[2]))
@@ -142,6 +155,9 @@ def main():
         for d in slots(): print(d, *t.get(d, ("-",)))
         return
     want = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None
+    if os.environ.get("EVENT") == "schedule" and not want and recent_run():
+        # GitHub fired a late timer after the heartbeat (automation/heartbeat.py) had already started this job
+        print("another long-video run started in the last 6 h: nothing to do"); return gh_out(need="false", date="", publish_at="", resume="", draft="")
     day, resume, draft = None, "", ""
     for d in ([want] if want else slots()):
         lead = (datetime.datetime.fromisoformat(publish_at(d)) - now()).total_seconds() / 3600

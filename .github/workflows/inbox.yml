@@ -125,8 +125,13 @@ jobs:
     if: always() && needs.poll.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    permissions: { actions: write }
+    permissions: { actions: write, contents: read }
     steps:
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           gh api -X POST "repos/${{ github.repository }}/actions/workflows/inbox.yml/dispatches" -f ref="${{ github.ref_name }}" && echo "next listener started"
+      # heartbeat (2 Dec 2026): GitHub's timer skipped the night stories and the morning build; start whatever it skipped
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: automation/heartbeat.py, sparse-checkout-cone-mode: false }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: python3 automation/heartbeat.py || true
