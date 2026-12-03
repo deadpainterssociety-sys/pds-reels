@@ -357,3 +357,14 @@ Test: the next 2 F3 stories that fit (a `craft` hook), compared with Parmigianin
 (at 14 s the AVD % should pass 100 % if the loop works).
 
 **Approved by Gigi on 2 Dec 2026** (in the safari session): now in FORMULAS.md, "Approved changes", fitted to `validate.py` (≥ 30 words, ≥ 13 s, shot 1 a 1.5× close-up).
+
+## 2026-12-03 — Thursday lab (numbers only)
+
+The runner's 8 dossiers are numbers only (yt-dlp asked for cookies). 38 breakouts in the window; the only art-history
+storytelling one not yet in this notebook: Stories Behind Art · *Lady Godiva* (Edmund Blair Leighton, 1892) · 1.47M ·
+305× · 29 s, the channel's third breakout over 290× after *Rédemption* (1047×, 52 s) and *St Agnes* (296×, 28 s): all
+three a captioned story about one woman in one painting, ~30 s. To watch in an interactive session (does it open on
+her face + a claim, like St Agnes?). Shadow Script's hidden 3D street art (43×) is a living artist: not for us.
+Our formulas on YouTube (last 14 days): F3 n=10, 1,417 views, VVSA 51.4 %, 19 s; F1 n=7, 1,080, 57.9 %; F2 n=5, 539,
+57.8 %; F4 n=6, 903, 47.5 %. F3 is the only formula that regularly breaks our ~1,000 plateau (5 of 8 ≥ 1,400 at 72 h;
+F1 2 of 35), as the caption Shorts do for others. E3 decides on Monday 7 Dec.
