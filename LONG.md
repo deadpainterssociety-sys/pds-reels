@@ -160,10 +160,21 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   answers ("RUDEST Letter in History", "Why Are They LAUGHING?"), never a vague label. The title makes a concrete claim
   about what is on screen BEFORE naming the painting (Inspiraggio's pattern: "This Painting Terrified an Entire
   Government"); title and thumbnail words complement each other, never repeat each other.
+- **Cook the title (Gigi, 3 Dec 2026: "the titles are just not punchy enough"; "The Church Refused This Painting of the
+  Virgin Mary" was far too bland for what the film says; her own line: "This Virgin Was Too Dead for Heaven").** The
+  title is the film's taboo said out loud, in the fewest, hardest words: the forbidden thing, the body, the sin, the
+  money, the corpse, the devil, said plainly, as a claim or a question a stranger can't leave alone. 30–50 characters
+  (mobile cuts around 50). Strong: "This Virgin Mary Was Too Dead for Heaven", "He Painted the Virgin Mary Dead, Then Killed
+  a Man", "The Devil Doesn't Want Your Soul. He Wants to Pay You.", "The Image of God the Pope Banned" (Etternitum).
+  Weak (never again): "The Church Refused This Painting of …", "The Story Behind …", "The Secret of …", any title
+  that only names the painting or describes the event politely. Write **10 candidates** in notes.txt under "Title
+  ideas" (Gigi picks from them on Telegram), each true to the film and its sources (a rumour stays a question:
+  "Was Caravaggio's Virgin Mary a Prostitute?"; no "banned" unless a source says banned), and put your two best in
+  `titles` (A: the boldest claim, B: the strongest question).
 
 ## 7. YouTube fields (`plan.py` → `story["youtube"]`) and checks
-- `titles`: A and B, ≤ 60 characters, a concrete claim or question about what is on screen (see the packaging rule in
-  step 6), no numbers, no "you won't believe"; borrowed fame when there is one. `description_lead` (facts, names), `hashtags` (3), `credits` (all images: PD lines + every CC author/licence),
+- `titles`: A and B, 30–50 characters (≤ 60 at most), the film's taboo as a claim or question (step 6, "Cook the
+  title"; 10 candidates in notes.txt), no numbers, no "you won't believe"; borrowed fame when there is one. `description_lead` (facts, names), `hashtags` (3), `credits` (all images: PD lines + every CC author/licence),
   `sources` (12–18 best public URLs: museums, scholars, archives, newspapers first; at most 2 Wikipedia links, no blogs), `thumbnail`, `intro_chapter`, `outro_chapter` (not a chapter name),
   `pinned_comment` (one line of extra fact + a question, ending with our signature 👁️, never a heart). `"next": False`. Add `"slot": "<YYYY-MM-DD>"` at the top level.
 - `python automation/validate_long.py <slug>` must print no problems. Fix everything it lists and run it again.
