@@ -164,8 +164,10 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   Virgin Mary" was far too bland for what the film says; her own line: "This Virgin Was Too Dead for Heaven").** The
   title is the film's taboo said out loud, in the fewest, hardest words: the forbidden thing, the body, the sin, the
   money, the corpse, the devil, said plainly, as a claim or a question a stranger can't leave alone. 30–50 characters
-  (mobile cuts around 50). Strong: "This Virgin Mary Was Too Dead for Heaven", "He Painted the Virgin Mary Dead, Then Killed
-  a Man", "The Devil Doesn't Want Your Soul. He Wants to Pay You.", "The Image of God the Pope Banned" (Etternitum).
+  (mobile cuts around 50). Gigi's own (3 Dec 2026, the level to reach; she found Claude's first lists "terrible"):
+  "Prostitute, Drowned Corpse… or the Virgin Mary?", "This Virgin Mary Was Too DEAD for Heaven", "The Church Didn't Want
+  You to See Mary Like THIS". What they do: taboo nouns up front (prostitute, corpse, dead), a three-way or forbidden
+  framing that opens a question, one word in caps for the voice. Also: "The Image of God the Pope Banned" (Etternitum).
   Weak (never again): "The Church Refused This Painting of …", "The Story Behind …", "The Secret of …", any title
   that only names the painting or describes the event politely. Write **10 candidates** in notes.txt under "Title
   ideas" (Gigi picks from them on Telegram), each true to the film and its sources (a rumour stays a question:
