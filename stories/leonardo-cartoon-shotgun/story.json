@@ -1,0 +1,698 @@
+{
+ "slug": "leonardo-cartoon-shotgun",
+ "formula": "F1",
+ "format": "reel",
+ "hook_type": "damage",
+ "experiment": {
+  "id": "E3",
+  "arm": "B"
+ },
+ "teaser": "The Leonardo someone shot with a shotgun",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "meta": {
+  "painter": "Leonardo da Vinci",
+  "born": 1452,
+  "died": 1519,
+  "painting": "The Virgin and Child with Saint Anne and Saint John the Baptist (The Burlington House Cartoon)",
+  "year": "about 1506-8",
+  "museum": "National Gallery",
+  "city": "London",
+  "image": "cartoon",
+  "image_credit": "The National Gallery, London, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1519,
+  "note": "Leonardo d. 1519, Melzi d. c. 1570, Photochrom print 1890s (Library of Congress): public domain. Burlington House photo by Tony Hisgett, CC BY 2.0: credited."
+ },
+ "say": {
+  "1962": "nineteen sixty-two",
+  "1987": "nineteen eighty-seven",
+  "1989": "nineteen eighty-nine",
+  "17": "seventeen"
+ },
+ "ipa": {},
+ "respell": {},
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Someone fired a shotgun at *this.*",
+     0.9,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "paper",
+   "perf": [
+    [
+     "It isn't even a painting.",
+     0.35,
+     0.93
+    ],
+    [
+     "It's Leonardo's charcoal and chalk, on *paper.*",
+     0.9,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "look",
+   "perf": [
+    [
+     "Mary sits on her mother's lap.",
+     0.35,
+     0.93
+    ],
+    [
+     "Anne points to heaven.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "sale",
+   "perf": [
+    [
+     "In 1962,",
+     0.3,
+     0.95
+    ],
+    [
+     "Britain paid a fortune",
+     0.3,
+     0.93
+    ],
+    [
+     "to keep it in the *country.*",
+     0.9,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "attack",
+   "perf": [
+    [
+     "On 17 July 1987,",
+     0.3,
+     0.94
+    ],
+    [
+     "a man raised a sawed-off shotgun,",
+     0.3,
+     0.93
+    ],
+    [
+     "and fired from about seven feet,",
+     0.35,
+     0.93
+    ],
+    [
+     "at Mary's *breast.*",
+     1.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "twist",
+   "perf": [
+    [
+     "Not one pellet touched Leonardo.",
+     0.4,
+     0.88
+    ],
+    [
+     "They hit the glass,",
+     0.3,
+     0.93
+    ],
+    [
+     "and bounced back into the room.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "glass",
+   "perf": [
+    [
+     "The glass did the damage.",
+     0.35,
+     0.88
+    ],
+    [
+     "It shattered into the drawing,",
+     0.3,
+     0.93
+    ],
+    [
+     "and the paper tore in *rings.*",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "repair",
+   "perf": [
+    [
+     "Restorers picked up the fragments",
+     0.3,
+     0.93
+    ],
+    [
+     "at the bottom of the frame.",
+     0.4,
+     0.93
+    ],
+    [
+     "She went back on show in May 1989.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "Look at her now.",
+     0.4,
+     0.9
+    ],
+    [
+     "The gun never touched her.",
+     0.4,
+     0.88
+    ],
+    [
+     "The glass meant to keep her safe",
+     0.2,
+     0.9
+    ],
+    [
+     "*did.*",
+     0.9,
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the National Gallery, in London.",
+     0.0,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Burlington House Cartoon is a drawing, not a painting: charcoal with white chalk on paper, mounted on canvas, about 1506-8; the only surviving large-scale drawing by Leonardo; drawn on eight sheets of paper",
+   "source": "https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-burlington-house-cartoon ; https://www.nationalgallery.org.uk/research/research-resources/technical-bulletin/the-restoration-of-the-leonardo-cartoon"
+  },
+  {
+   "claim": "The Virgin Mary sits on her mother's (Saint Anne's) lap; Anne points upwards to the heavens",
+   "source": "https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-burlington-house-cartoon"
+  },
+  {
+   "claim": "In 1962 the Royal Academy, which had owned it since the late 18th century, put it in the hands of an auction house; the sale was withdrawn at the Prime Minister's request for a public appeal (National Art Collections Fund) so that it could stay in England; the government provided the balance",
+   "source": "https://chronicle250.com/1962 ; https://apollo-magazine.com/royal-academy-leonardo-da-vinci/"
+  },
+  {
+   "claim": "Presented to the National Gallery by the National Art-Collections Fund in 1962 after a public appeal towards 'what then seemed an almost unattainable sum (£800,000)'",
+   "source": "https://www.nationalgallery.org.uk/research/research-resources/technical-bulletin/the-restoration-of-the-leonardo-cartoon (Braham, National Gallery Technical Bulletin 13, 1989, p. 5) ; https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-burlington-house-cartoon"
+  },
+  {
+   "claim": "On 17 July 1987 the Cartoon was seriously damaged by a blast from a sawn-off shotgun fired from approximately seven feet, aimed at the breast of the Virgin (the man is not named in the narration)",
+   "source": "https://www.nationalgallery.org.uk/research/research-resources/technical-bulletin/the-restoration-of-the-leonardo-cartoon (Braham p. 5; Harding/Wyld 'The recent damage') ; https://www.nationalgallery.org.uk/research/research-centre/archive/record/NG24/1987/5"
+  },
+  {
+   "claim": "The 'unbreakable' laminated glass partly withstood the pellets: none penetrated the Cartoon itself; the pellets bounced back into the room",
+   "source": "https://www.nationalgallery.org.uk/research/research-resources/technical-bulletin/the-restoration-of-the-leonardo-cartoon (National Gallery Technical Bulletin 13, 1989, 'The recent damage')"
+  },
+  {
+   "claim": "The inner layer of glass was shattered, pulverized and pushed into the Cartoon, striking a sharp blow on the Virgin's breast in an area about 150 mm across; the brittle paper tore in a series of concentric tears and some paper became detached",
+   "source": "https://www.nationalgallery.org.uk/research/research-resources/technical-bulletin/the-restoration-of-the-leonardo-cartoon (National Gallery Technical Bulletin 13, 1989, 'The recent damage')"
+  },
+  {
+   "claim": "Many detached fragments of paper were recovered from between the glass and the mount at the bottom of the frame",
+   "source": "https://www.nationalgallery.org.uk/research/research-resources/technical-bulletin/the-restoration-of-the-leonardo-cartoon (National Gallery Technical Bulletin 13, 1989, 'The recent damage')"
+  },
+  {
+   "claim": "After restoration the Cartoon went on show to the public again in May 1989",
+   "source": "https://www.nationalgallery.org.uk/research/research-resources/technical-bulletin/the-restoration-of-the-leonardo-cartoon (Braham, Introduction, p. 5)"
+  },
+  {
+   "claim": "It hangs in the National Gallery, London (Room 51a)",
+   "source": "https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-burlington-house-cartoon"
+  },
+  {
+   "claim": "P.S.: during the recent repair, the old patch in the top left corner on the back of the paper was discovered to be a print of the heads of Roman emperors",
+   "source": "https://www.nationalgallery.org.uk/research/research-resources/technical-bulletin/the-restoration-of-the-leonardo-cartoon (National Gallery Technical Bulletin 13, 1989)"
+  }
+ ],
+ "images": {
+  "cartoon": {
+   "file": "src/cartoon.jpg",
+   "commons": "File:The Burlington House Cartoon by Leonardo da Vinci.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "maryface": [
+     0.37,
+     0.165
+    ],
+    "maryup": [
+     0.37,
+     0.21
+    ],
+    "anneface": [
+     0.5,
+     0.17
+    ],
+    "heads": [
+     0.44,
+     0.24
+    ],
+    "annehand": [
+     0.7,
+     0.21
+    ],
+    "breast": [
+     0.37,
+     0.3
+    ],
+    "breastup": [
+     0.37,
+     0.33
+    ],
+    "child": [
+     0.6,
+     0.3
+    ],
+    "bottom": [
+     0.5,
+     0.9
+    ],
+    "group": [
+     0.5,
+     0.42
+    ],
+    "edge": [
+     0.2,
+     0.05
+    ],
+    "bottomedge": [
+     0.5,
+     0.96
+    ]
+   }
+  },
+  "melzi": {
+   "file": "src/melzi.jpg",
+   "commons": "File:Francesco Melzi - Portrait of Leonardo.png",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.2,
+     0.33
+    ],
+    "faceup": [
+     0.24,
+     0.42
+    ]
+   }
+  },
+  "burlington": {
+   "file": "src/burlington.jpg",
+   "commons": "File:Burlington House (5125727595).jpg",
+   "credit": "Burlington House: photo by Tony Hisgett, CC BY 2.0, via Wikimedia Commons",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "arch": [
+     0.6,
+     0.55
+    ]
+   }
+  },
+  "ngallery": {
+   "file": "src/ngallery.jpg",
+   "commons": "File:Trafalgar Square and National Gallery, London, England-LCCN2002696934.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "gallery": [
+     0.22,
+     0.66
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "cartoon",
+   "kind": "image",
+   "from": "maryup@2.5",
+   "to": "maryup@2.35"
+  },
+  {
+   "at": "hook.5-0.05",
+   "img": "cartoon",
+   "from": "group@1.0",
+   "to": "group@1.06",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "paper-0.1",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "child@2.4",
+   "to": "child@2.55"
+  },
+  {
+   "at": "paper.6-0.05",
+   "img": "melzi",
+   "kind": "image",
+   "from": "faceup@0.8",
+   "to": "faceup@0.85",
+   "frame": true
+  },
+  {
+   "at": "paper.10-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "edge@2.0",
+   "to": "edge@2.1"
+  },
+  {
+   "at": "look-0.1",
+   "img": "cartoon",
+   "from": "heads@1.7",
+   "to": "heads@1.8"
+  },
+  {
+   "at": "look.6-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "annehand@1.9",
+   "to": "annehand@2.0"
+  },
+  {
+   "at": "sale-0.1",
+   "img": "burlington",
+   "kind": "image",
+   "from": "arch@1.0",
+   "to": "arch@1.06",
+   "gray": 1
+  },
+  {
+   "at": "sale.4-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "center@0.6",
+   "to": "center@0.63",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "attack-0.1",
+   "img": "ngallery",
+   "kind": "image",
+   "from": "gallery@1.6",
+   "to": "gallery@1.7",
+   "gray": 1
+  },
+  {
+   "at": "attack.4-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "maryup@1.8",
+   "to": "maryup@1.9",
+   "gray": 1
+  },
+  {
+   "at": "attack.10-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "breastup@2.0",
+   "to": "breastup@2.15",
+   "gray": 1
+  },
+  {
+   "at": "attack.16-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "breastup@2.8",
+   "to": "breastup@2.9",
+   "gray": 1,
+   "hit": "small"
+  },
+  {
+   "at": "twist-0.1",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "maryup@2.2",
+   "to": "maryup@2.35",
+   "gray": 1
+  },
+  {
+   "at": "twist.5-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "group@1.15",
+   "to": "group@1.25",
+   "gray": 1
+  },
+  {
+   "at": "glass-0.1",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "breastup@3.0",
+   "to": "breastup@3.15",
+   "gray": 1
+  },
+  {
+   "at": "glass.10-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "breastup@3.6",
+   "to": "breastup@3.75",
+   "gray": 1
+  },
+  {
+   "at": "repair-0.1",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "center@0.6",
+   "to": "center@0.63",
+   "gray": 1,
+   "frame": true
+  },
+  {
+   "at": "repair.11-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "heads@1.5",
+   "to": "heads@1.6",
+   "gray": 1
+  },
+  {
+   "at": "payoff-0.1",
+   "img": "cartoon",
+   "from": "group@1.0",
+   "to": "group@1.06",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "payoff.4-0.05",
+   "img": "cartoon",
+   "from": "maryup@2.0",
+   "to": "maryup@2.15"
+  },
+  {
+   "at": "payoff.9-0.05",
+   "img": "cartoon",
+   "kind": "image",
+   "from": "breastup@2.2",
+   "to": "breastup@2.35"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "cartoon",
+   "from": "maryup@1.7",
+   "to": "maryup@1.8",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "sale",
+   "to": "sale.4-0.1",
+   "text": "BURLINGTON HOUSE · 1962"
+  },
+  {
+   "type": "credit",
+   "from": "sale",
+   "to": "sale.4-0.1",
+   "text": "PHOTO: TONY HISGETT · CC BY 2.0"
+  },
+  {
+   "type": "label",
+   "from": "attack",
+   "to": "attack.4-0.1",
+   "text": "NATIONAL GALLERY · 1987"
+  },
+  {
+   "type": "ring",
+   "at": "attack.17",
+   "to": "attack$+0.4",
+   "img": "cartoon",
+   "point": "breast",
+   "rx": 170,
+   "ry": 170,
+   "rot": 0
+  },
+  {
+   "type": "ring",
+   "at": "glass.13",
+   "to": "glass$+0.3",
+   "img": "cartoon",
+   "point": "breast",
+   "rx": 220,
+   "ry": 220,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "NATIONAL GALLERY, LONDON"
+  }
+ ],
+ "nocap": [],
+ "music": {
+  "transpose": -1,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "sale-0.2",
+    "repair$+0.2"
+   ],
+   "choir": [
+    "payoff-0.1",
+    "ending$+0.8"
+   ]
+  },
+  "heartbeat": [
+   "attack.10",
+   "attack.17-0.15"
+  ]
+ },
+ "sfx": [
+  {
+   "at": "attack.17",
+   "fx": "impact",
+   "gain": 0.35
+  }
+ ],
+ "cover": {
+  "question": "What really <i>wounded</i> her?",
+  "name": "LEONARDO DA VINCI",
+  "work": "The Burlington House Cartoon, c. 1506–8",
+  "focus": [
+   0.37,
+   0.2
+  ],
+  "span": 0.45,
+  "answered_by": "Not the shotgun: on 17 July 1987 the pellets bounced off the laminated glass; the glass itself shattered into the drawing at Mary's breast and the paper tore in rings"
+ },
+ "caption": "Someone fired a shotgun at this Leonardo.\n\nIt isn't even a painting: the Burlington House Cartoon is charcoal and white chalk on eight sheets of paper, drawn around 1506–8, the only large-scale drawing by Leonardo that survives. Mary sits on her mother Anne's lap; Anne points to heaven.\n\nIn 1962 its owner, the Royal Academy, put it up for sale. A public appeal and the government found £800,000 to keep it in Britain, and it went to the National Gallery.\n\nOn 17 July 1987 a man fired a sawn-off shotgun at it from about seven feet, aimed at Mary's breast. Not one pellet went through: the laminated glass held, and the pellets bounced back into the room. But the glass's inner layer shattered and was driven into the drawing. The brittle paper tore in rings around the impact, and restorers recovered loose fragments at the bottom of the frame. It went back on show in May 1989.\n\nP.S. During the repair, one of the old patches on the back turned out to be a print of the heads of Roman emperors.\n\n👁️ Would you have guessed the glass did the damage?",
+ "caption_short": "Someone fired a shotgun at this Leonardo in 1987. Not one pellet touched it. The glass did the damage. 👁️",
+ "youtube_title": "Someone Fired a Shotgun at This Leonardo | Burlington House Cartoon",
+ "hashtags_instagram": [
+  "#leonardodavinci",
+  "#burlingtonhousecartoon",
+  "#arthistory",
+  "#nationalgallery",
+  "#artcrime"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#leonardodavinci",
+  "#burlingtonhousecartoon",
+  "#truecrime"
+ ],
+ "hashtags": [
+  "#leonardodavinci",
+  "#burlingtonhousecartoon",
+  "#nationalgallery",
+  "#london",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#artcrime",
+  "#renaissance"
+ ]
+}
