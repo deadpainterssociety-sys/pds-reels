@@ -348,5 +348,13 @@
   "lat": 50.0604369,
   "lon": 19.9236105,
   "lat_checked": "2026-12-02"
+ },
+ "Musée Fabre, Montpellier": {
+  "lat": 43.6117542,
+  "lon": 3.8801274,
+  "lat_checked": "2026-12-03",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ak-_k8P8RXyC_XMjICkp438\"}}",
+  "ig_location_id_checked": "2026-12-03"
  }
 }
