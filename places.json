@@ -364,5 +364,13 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Apr-1sYrspyS0Ub-McQJy8u\"}}",
   "ig_location_id_checked": "2026-12-04"
+ },
+ "Art Institute of Chicago, Chicago": {
+  "lat": 41.879605,
+  "lon": -87.6230716,
+  "lat_checked": "2026-12-04",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUUy5yrZ-XEAVIyWnAuss8e\"}}",
+  "ig_location_id_checked": "2026-12-04"
  }
 }
