@@ -1,0 +1,665 @@
+{
+ "slug": "corinth-stroke-selves",
+ "formula": "F4",
+ "format": "series",
+ "hook_type": "dark-legend",
+ "experiment": {
+  "id": "E3",
+  "arm": "B"
+ },
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "images": {
+  "last": {
+   "file": "src/last.jpg",
+   "commons": "File:Lovis Corinth Letztes Selbstporträt 1925.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.34,
+     0.29
+    ],
+    "face": [
+     0.34,
+     0.33
+    ],
+    "faceup": [
+     0.34,
+     0.4
+    ],
+    "other": [
+     0.8,
+     0.33
+    ]
+   }
+  },
+  "skeleton": {
+   "file": "src/skeleton.jpg",
+   "commons": "File:Corinth, Lovis - Selfportrait with skeleton - Google Art Project.jpg",
+   "long": 3061,
+   "points": {
+    "center": [
+     0.45,
+     0.5
+    ],
+    "face": [
+     0.635,
+     0.4
+    ],
+    "faceup": [
+     0.635,
+     0.47
+    ],
+    "skull": [
+     0.21,
+     0.42
+    ],
+    "pair": [
+     0.45,
+     0.45
+    ]
+   }
+  },
+  "hat": {
+   "file": "src/hat.jpg",
+   "commons": "File:Corint, Lovis - Self-Portrait with Hat and Coat - Cleveland Museum of Art.jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ],
+    "eyes": [
+     0.48,
+     0.26
+    ],
+    "face": [
+     0.48,
+     0.29
+    ],
+    "faceup": [
+     0.48,
+     0.36
+    ]
+   }
+  },
+  "easel": {
+   "file": "src/easel.jpg",
+   "commons": "File:Alte Nationalgalerie-Corinth-Selbstbildnis vor der Staffelei DSC7979.jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.52,
+     0.5
+    ],
+    "face": [
+     0.53,
+     0.23
+    ],
+    "faceup": [
+     0.53,
+     0.38
+    ],
+    "bust": [
+     0.53,
+     0.4
+    ]
+   }
+  },
+  "straw": {
+   "file": "src/straw.jpg",
+   "commons": "File:Lovis Corinth Selbstbildnis mit dem Strohhut.jpg",
+   "long": 2347,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.47,
+     0.32
+    ],
+    "face": [
+     0.47,
+     0.37
+    ],
+    "faceup": [
+     0.47,
+     0.45
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "These self-portraits show a painter",
+     0.1,
+     0.97
+    ],
+    [
+     "watching his own body *fail.*",
+     0.35,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "y1896",
+   "perf": [
+    [
+     "1896.",
+     0.1,
+     0.98
+    ],
+    [
+     "Strong, beside a skeleton.",
+     0.2,
+     0.97
+    ],
+    [
+     "Death is a *prop.*",
+     0.32,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "stroke",
+   "perf": [
+    [
+     "December 1911.",
+     0.1,
+     0.97
+    ],
+    [
+     "A stroke leaves him partly *paralyzed.*",
+     0.37,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "y1915",
+   "perf": [
+    [
+     "1915.",
+     0.1,
+     0.98
+    ],
+    [
+     "He keeps painting himself.",
+     0.3,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "y1919",
+   "perf": [
+    [
+     "1919.",
+     0.1,
+     0.98
+    ],
+    [
+     "No costumes.",
+     0.1,
+     0.97
+    ],
+    [
+     "Just a man of sixty.",
+     0.3,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "y1923",
+   "perf": [
+    [
+     "1923.",
+     0.1,
+     0.98
+    ],
+    [
+     "One every birthday.",
+     0.2,
+     0.97
+    ],
+    [
+     "More fear of *death.*",
+     0.32,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "y1925",
+   "perf": [
+    [
+     "May 1925.",
+     0.1,
+     0.97
+    ],
+    [
+     "His last.",
+     0.25,
+     0.92
+    ],
+    [
+     "He dies that July,",
+     0.1,
+     0.97
+    ],
+    [
+     "four days before his *birthday.*",
+     0.37,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "In 1937, the Nazis seized 359 of his works.",
+     0.25,
+     0.97
+    ],
+    [
+     "Branded *degenerate.*",
+     0.35,
+     0.92
+    ],
+    [
+     "Most came after the *stroke.*",
+     0.42,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Kunsthaus Zürich, in Zurich.",
+     0.3,
+     0.97
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "img": "last",
+   "kind": "image",
+   "from": "eyes@2.0",
+   "to": "eyes@1.88"
+  },
+  {
+   "at": "hook.5-0.05",
+   "img": "last",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "y1896-0.1",
+   "img": "skeleton",
+   "kind": "image",
+   "from": "faceup@1.35",
+   "to": "faceup@1.45"
+  },
+  {
+   "at": "y1896.5-0.05",
+   "img": "skeleton",
+   "kind": "image",
+   "from": "skull@1.5",
+   "to": "skull@1.6"
+  },
+  {
+   "at": "stroke-0.1",
+   "img": "skeleton",
+   "kind": "image",
+   "from": "skull@2.1",
+   "to": "skull@2.25",
+   "gray": 1
+  },
+  {
+   "at": "stroke.2-0.05",
+   "img": "last",
+   "kind": "image",
+   "from": "faceup@1.6",
+   "to": "faceup@1.72",
+   "gray": 1
+  },
+  {
+   "at": "y1915-0.1",
+   "img": "hat",
+   "kind": "image",
+   "from": "faceup@1.3",
+   "to": "faceup@1.4"
+  },
+  {
+   "at": "y1915.2-0.05",
+   "img": "hat",
+   "kind": "image",
+   "from": "eyes@2.0",
+   "to": "eyes@2.15"
+  },
+  {
+   "at": "y1919-0.1",
+   "img": "easel",
+   "kind": "image",
+   "from": "faceup@1.8",
+   "to": "faceup@1.9"
+  },
+  {
+   "at": "y1919.3-0.05",
+   "img": "easel",
+   "kind": "image",
+   "from": "center@1.12",
+   "to": "center@1.17"
+  },
+  {
+   "at": "y1923-0.1",
+   "img": "straw",
+   "kind": "image",
+   "from": "faceup@1.25",
+   "to": "faceup@1.35"
+  },
+  {
+   "at": "y1923.4-0.05",
+   "img": "straw",
+   "kind": "image",
+   "from": "eyes@1.7",
+   "to": "eyes@1.82"
+  },
+  {
+   "at": "y1925-0.1",
+   "img": "last",
+   "kind": "image",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6"
+  },
+  {
+   "at": "y1925.4-0.05",
+   "img": "last",
+   "kind": "image",
+   "from": "eyes@1.75",
+   "to": "eyes@1.88",
+   "gray": 0.5
+  },
+  {
+   "at": "payoff-0.1",
+   "img": "straw",
+   "kind": "image",
+   "from": "center@1.1",
+   "to": "center@1.15",
+   "gray": 1
+  },
+  {
+   "at": "payoff.9-0.05",
+   "img": "hat",
+   "kind": "image",
+   "from": "faceup@1.4",
+   "to": "faceup@1.5",
+   "gray": 1
+  },
+  {
+   "at": "payoff.11-0.05",
+   "img": "last",
+   "from": "faceup@1.6",
+   "to": "faceup@1.7",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "last",
+   "kind": "image",
+   "from": "faceup@1.4",
+   "to": "faceup@1.5",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "y1896",
+   "to": "stroke-0.1",
+   "text": "1896 · LENBACHHAUS, MUNICH"
+  },
+  {
+   "type": "label",
+   "from": "y1915",
+   "to": "y1919-0.1",
+   "text": "1915 · CLEVELAND"
+  },
+  {
+   "type": "label",
+   "from": "y1919",
+   "to": "y1923-0.1",
+   "text": "1919 · NATIONALGALERIE"
+  },
+  {
+   "type": "label",
+   "from": "y1923",
+   "to": "y1925-0.1",
+   "text": "1923 · KUNSTMUSEUM BERN"
+  },
+  {
+   "type": "label",
+   "from": "y1925",
+   "to": "payoff-0.1",
+   "text": "MAY 1925 · KUNSTHAUS ZÜRICH"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "KUNSTHAUS ZÜRICH · ZURICH"
+  }
+ ],
+ "say": {
+  "1896": "eighteen ninety-six",
+  "1911": "nineteen eleven",
+  "1915": "nineteen fifteen",
+  "1919": "nineteen nineteen",
+  "1923": "nineteen twenty-three",
+  "1925": "nineteen twenty-five",
+  "1937": "nineteen thirty-seven",
+  "359": "three hundred and fifty-nine"
+ },
+ "ipa": {
+  "Kunsthaus": "kˈʊnsthaʊs",
+  "Zürich": "zˈʊɹɪk"
+ },
+ "respell": {
+  "Kunsthaus": "KOONST-house",
+  "Zürich": "ZOO-rik"
+ },
+ "teaser": "The painter who watched his own body fail",
+ "sfx": [
+  {
+   "at": "y1896",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1915",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1919",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1923",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1925",
+   "fx": "tick",
+   "gain": 0.35
+  }
+ ],
+ "music": {
+  "transpose": -4,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "stroke-0.2",
+    "payoff.10"
+   ],
+   "choir": [
+    "payoff.11-0.1",
+    "ending$+0.8"
+   ]
+  },
+  "heartbeat": [
+   0.3,
+   "hook.5-0.15"
+  ]
+ },
+ "meta": {
+  "painter": "Lovis Corinth",
+  "born": 1858,
+  "died": 1925,
+  "painting": "The Last Self-Portrait",
+  "year": "1925",
+  "museum": "Kunsthaus Zürich",
+  "city": "Zurich",
+  "image": "last",
+  "image_credit": "Kunsthaus Zürich (inv. 1867), via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1925,
+  "note": "Corinth d. 1925: public domain worldwide (EU 70 years; all works published before 1931 in the US). Commons files all tagged public domain: Last Self-Portrait (1925), Self-Portrait with Skeleton (Google Art Project, Lenbachhaus), Self-Portrait with Hat and Coat (Cleveland Museum of Art open access), Self-Portrait at the Easel (photo of the PD painting, Alte Nationalgalerie), Self-Portrait with Straw Hat (1923)."
+ },
+ "cover": {
+  "question": "What was he so <i>afraid</i> of?",
+  "name": "LOVIS CORINTH",
+  "work": "The Last Self-Portrait, 1925",
+  "focus": [
+   0.38,
+   0.38
+  ],
+  "span": 0.75,
+  "answered_by": "Death: after a stroke in December 1911 left him partly paralysed, Corinth painted himself every year, showing his weakness and fear of death; his last self-portrait came two months before he died, four days before his birthday"
+ },
+ "facts": [
+  {
+   "claim": "Self-Portrait with Skeleton, 1896, oil on canvas, Lenbachhaus, Munich: Corinth beside a hanging skeleton",
+   "source": "https://artsandculture.google.com/asset/vgHTe-VzNrj3FQ"
+  },
+  {
+   "claim": "On 19 December 1911 Corinth suffered a stroke; the closeness of death stayed with him afterwards",
+   "source": "https://www.kunstforum.net/fileadmin/user_upload/2_PM_Lovis_Corinth_-_Bildrausch.pdf ; https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2025/07/06_ANG_Corinth_Labeltexte_DE.pdf"
+  },
+  {
+   "claim": "The stroke left him partly (one-sidedly) paralysed, temporarily; it nearly killed him",
+   "source": "https://sammlung.buchheimmuseum.de/kuenstler/corinth-lovis ; https://www.staatsgalerie.de/de/sammlung-digital/selbstbildnis-palette ; https://www.clevelandart.org/art/1979.14"
+  },
+  {
+   "claim": "After the stroke he painted many self-portraits; Self-Portrait with Hat and Coat, 1915, Cleveland Museum of Art",
+   "source": "https://www.clevelandart.org/art/1979.14"
+  },
+  {
+   "claim": "Self-Portrait at the Easel, 1919 (Nationalgalerie, Berlin): after years of posing in costume (knight, bacchant), his later self-portraits are plainer; it shows him as a 60-year-old painter at work",
+   "source": "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2025/07/06_ANG_Corinth_Labeltexte_DE.pdf ; https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2025/07/06_ANG_Corinth_Label_Texts_EN.pdf"
+  },
+  {
+   "claim": "Corinth used to paint a self-portrait on his birthday, 21 July; after the 1911 stroke he increasingly showed his physical weakness and fear of death",
+   "source": "https://collection.kunsthaus.ch/en/collection/item/5381/ ; https://www.kunsthalle-karlsruhe.de/kunstwerke/Lovis-Corinth/Selbstbildnis/951DA44C4FB3B22C64C0579877C82226/"
+  },
+  {
+   "claim": "Self-Portrait with Straw Hat is dated 21 July 1923; the Nationalgalerie bought it, it was seized as 'degenerate' in 1937, sold in 1939, now Kunstmuseum Bern",
+   "source": "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2025/07/06_ANG_Corinth_Labeltexte_DE.pdf"
+  },
+  {
+   "claim": "The Last Self-Portrait was painted in Berlin in May 1925 (signed 7 May 1925), shortly before he left for Holland, where he died four days before his birthday",
+   "source": "https://collection.kunsthaus.ch/en/collection/item/5381/"
+  },
+  {
+   "claim": "Corinth died of pneumonia on 17 July 1925 in Zandvoort near Amsterdam",
+   "source": "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2025/07/06_ANG_Corinth_Labeltexte_DE.pdf"
+  },
+  {
+   "claim": "In 1937 the Nazis seized 359 of Corinth's works as 'degenerate'; most were from the especially defamed period after 1911",
+   "source": "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2025/07/06_ANG_Corinth_Labeltexte_DE.pdf"
+  },
+  {
+   "claim": "The Last Self-Portrait hangs in the Kunsthaus Zürich (inv. 1867), bought in 1928 from his widow Charlotte Berend-Corinth",
+   "source": "https://collection.kunsthaus.ch/en/collection/item/5381/"
+  }
+ ],
+ "caption": "These self-portraits show a painter watching his own body fail.\n\n1896: Lovis Corinth, strong and sure of himself, poses beside a skeleton.\nDecember 1911: a stroke nearly kills him and leaves him partly paralysed.\n1915: he keeps turning the brush on himself (Self-Portrait with Hat and Coat).\n1919: no more costumes, no more knights and bacchants. Just a man of sixty at his easel.\n1923: he paints himself every year on his birthday, 21 July, and every year shows more weakness and more fear of death.\nMay 1925: his last self-portrait. He died in Zandvoort, in Holland, on 17 July 1925, four days before his 67th birthday.\n\nIn 1937 the Nazis seized 359 of his works as \"degenerate\". Most of them were painted after the stroke.\n\nP.S. His 1923 straw-hat self-portrait was one of them: Berlin's National Gallery had bought it straight from him; today it is in Bern.\n\nIt hangs in the Kunsthaus Zürich, in Zurich.\n\n👁️ Which face would you paint on your last birthday?",
+ "caption_short": "These self-portraits show a painter watching his own body fail. Lovis Corinth, 1896 → 1925. 👁️",
+ "youtube_title": "What was he so afraid of? Lovis Corinth's self-portraits",
+ "hashtags_instagram": [
+  "#loviscorinth",
+  "#selfportrait",
+  "#arthistory",
+  "#zurich",
+  "#darkart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#loviscorinth",
+  "#selfportrait",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#loviscorinth",
+  "#corinth",
+  "#selfportrait",
+  "#kunsthauszurich",
+  "#zurich",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#expressionism",
+  "#degenerateart"
+ ]
+}
