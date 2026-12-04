@@ -356,5 +356,13 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ak-_k8P8RXyC_XMjICkp438\"}}",
   "ig_location_id_checked": "2026-12-03"
+ },
+ "Prado Museum, Madrid": {
+  "lat": 40.4137925,
+  "lon": -3.6920407,
+  "lat_checked": "2026-12-04",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Apr-1sYrspyS0Ub-McQJy8u\"}}",
+  "ig_location_id_checked": "2026-12-04"
  }
 }
