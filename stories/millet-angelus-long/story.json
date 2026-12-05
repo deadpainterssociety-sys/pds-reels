@@ -1,0 +1,2530 @@
+{
+ "slug": "millet-angelus-long",
+ "format": "long",
+ "slot": "2026-12-07",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "dark-legend",
+ "experiment": {
+  "id": "E4",
+  "arm": "A"
+ },
+ "meta": {
+  "painter": "Jean-François Millet",
+  "born": 1814,
+  "died": 1875,
+  "painting": "The Angelus",
+  "year": "1857–1859",
+  "museum": "Musée d'Orsay",
+  "city": "Paris",
+  "image": "angelus",
+  "image_credit": "Musée d'Orsay, Paris, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1875,
+  "note": "Millet d. 1875, Waltner d. 1925, Ziem d. 1911, Nadar d. 1910, Agence Rol and Photoglob photographs (1889–1932, PD per BnF/Commons), Vidal d. 1922, Jardine 1840: public domain. Dalí (d. 1989) is narrated, never shown. Music: Gounod, Satie, Chopin (composers d. before 1926); recordings CC0/PD/CC BY/CC BY-SA by their uploaders (credited), no famous performers or label transfers."
+ },
+ "say": {
+  "1849": "eighteen forty-nine",
+  "1857": "eighteen fifty-seven",
+  "1859": "eighteen fifty-nine",
+  "1875": "eighteen seventy-five",
+  "1889": "eighteen eighty-nine",
+  "1909": "nineteen oh nine",
+  "1932": "nineteen thirty-two",
+  "553,000": "five hundred and fifty-three thousand",
+  "750,000": "seven hundred and fifty thousand"
+ },
+ "ipa": {
+  "Millet": "mɪlˈeɪ",
+  "Millet's": "mɪlˈeɪz",
+  "Dalí": "dɑːlˈiː",
+  "Gala": "ɡˈɑːlə",
+  "Chauchard": "ʃoʊʃˈɑːɹ",
+  "Barbizon": "bɑːɹbizˈɔːn",
+  "Jean-François": "ʒˈɑːn fɹɑːnswˈɑː",
+  "Vive": "vˈiːv",
+  "Gogh": "ɡˈoʊ"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "Salvador Dalí was sure this painting hid a dead child.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "Look at it.",
+     0.52,
+     0.9
+    ],
+    [
+     "Two farmers.",
+     0.26,
+     0.92
+    ],
+    [
+     "A field.",
+     0.26,
+     0.92
+    ],
+    [
+     "An evening bell.",
+     0.65,
+     0.9
+    ],
+    [
+     "The calmest picture in France.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "It was sold for a fortune,",
+     0.26,
+     0.93
+    ],
+    [
+     "slashed with a knife,",
+     0.26,
+     0.92
+    ],
+    [
+     "and X-rayed because of one man's nightmare.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "So what are these two really praying for?",
+     4.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Stand in front of it,",
+     0.26,
+     0.93
+    ],
+    [
+     "the way millions of people have.",
+     1.17,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Here is the secret of this painting.",
+     0.65,
+     0.92
+    ],
+    [
+     "It looks like a picture of peace.",
+     0.52,
+     0.92
+    ],
+    [
+     "It is a prayer for the dead.",
+     1.43,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "The painter said so himself,",
+     0.26,
+     0.93
+    ],
+    [
+     "in a letter.",
+     0.52,
+     0.92
+    ],
+    [
+     "When he was a boy, working in the fields,",
+     0.26,
+     0.94
+    ],
+    [
+     "his grandmother heard the church bell",
+     0.26,
+     0.94
+    ],
+    [
+     "and made everyone stop work",
+     0.26,
+     0.93
+    ],
+    [
+     "to pray for the poor dead.",
+     1.43,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Look at the light.",
+     0.52,
+     0.92
+    ],
+    [
+     "The sun has just gone down behind you.",
+     0.52,
+     0.93
+    ],
+    [
+     "Far away on the horizon,",
+     0.26,
+     0.93
+    ],
+    [
+     "a small church tower.",
+     0.65,
+     0.92
+    ],
+    [
+     "Its bell is ringing.",
+     0.52,
+     0.9
+    ],
+    [
+     "You can't hear it.",
+     0.39,
+     0.92
+    ],
+    [
+     "The painter wanted you to.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "Now look at the man.",
+     0.52,
+     0.92
+    ],
+    [
+     "He has taken off his hat,",
+     0.26,
+     0.93
+    ],
+    [
+     "and holds it against his body.",
+     0.78,
+     0.92
+    ],
+    [
+     "The woman has pressed her hands together",
+     0.26,
+     0.94
+    ],
+    [
+     "and bowed her head.",
+     0.78,
+     0.92
+    ],
+    [
+     "They are saying the Angelus,",
+     0.26,
+     0.92
+    ],
+    [
+     "the old Catholic prayer said when the church bell rings.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "Look for their faces.",
+     0.52,
+     0.92
+    ],
+    [
+     "You can barely see them.",
+     0.39,
+     0.92
+    ],
+    [
+     "He left them in shadow.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1h",
+   "perf": [
+    [
+     "Now look down.",
+     0.65,
+     0.9
+    ],
+    [
+     "A pitchfork, stuck in the earth.",
+     0.39,
+     0.92
+    ],
+    [
+     "A wheelbarrow with sacks.",
+     0.65,
+     0.92
+    ],
+    [
+     "And between them,",
+     0.26,
+     0.92
+    ],
+    [
+     "at their feet,",
+     0.39,
+     0.9
+    ],
+    [
+     "a basket of potatoes.",
+     0.65,
+     0.9
+    ],
+    [
+     "They were digging them out of the ground",
+     0.2,
+     0.94
+    ],
+    [
+     "when the bell rang.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1i",
+   "perf": [
+    [
+     "For a hundred years,",
+     0.26,
+     0.93
+    ],
+    [
+     "this picture was everywhere.",
+     0.52,
+     0.92
+    ],
+    [
+     "On calendars,",
+     0.26,
+     0.92
+    ],
+    [
+     "on souvenirs,",
+     0.26,
+     0.92
+    ],
+    [
+     "on boxes of chocolates.",
+     1.04,
+     0.9
+    ],
+    [
+     "A prayer for the dead,",
+     0.39,
+     0.88
+    ],
+    [
+     "on a box of chocolates.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "The man who painted it was Jean-François Millet,",
+     0.26,
+     0.94
+    ],
+    [
+     "a farmer's son from the coast of Normandy.",
+     1.17,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "In 1849 he moved to Barbizon,",
+     0.26,
+     0.94
+    ],
+    [
+     "a village south of Paris,",
+     0.39,
+     0.93
+    ],
+    [
+     "and painted the people who worked its fields.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "And here is a strange thing.",
+     0.52,
+     0.92
+    ],
+    [
+     "The museum that owns this prayer",
+     0.2,
+     0.94
+    ],
+    [
+     "says Millet himself was not a churchgoer.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "Around 1857,",
+     0.26,
+     0.94
+    ],
+    [
+     "a rich American visiting Paris ordered the painting.",
+     0.52,
+     0.94
+    ],
+    [
+     "He never came back for it.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "Millet finished it in December 1859.",
+     0.52,
+     0.94
+    ],
+    [
+     "A dealer came back to look at it ten times",
+     0.26,
+     0.94
+    ],
+    [
+     "before anyone would pay.",
+     0.52,
+     0.92
+    ],
+    [
+     "It sold,",
+     0.26,
+     0.92
+    ],
+    [
+     "the museum's curators say,",
+     0.26,
+     0.93
+    ],
+    [
+     "for a thousand francs.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "One of them,",
+     0.26,
+     0.92
+    ],
+    [
+     "a Belgian minister,",
+     0.39,
+     0.92
+    ],
+    [
+     "traded it away.",
+     0.65,
+     0.9
+    ],
+    [
+     "He said that in front of it,",
+     0.26,
+     0.93
+    ],
+    [
+     "everyone thinks they hear the bell of the nearby church,",
+     0.39,
+     0.94
+    ],
+    [
+     "and that this endless ringing had ended up bothering him.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "A painting you can hear.",
+     0.65,
+     0.88
+    ],
+    [
+     "He couldn't stand it.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2h",
+   "perf": [
+    [
+     "Millet died in January 1875.",
+     0.52,
+     0.92
+    ],
+    [
+     "He never saw what happened next.",
+     3.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "On the first of July, 1889,",
+     0.26,
+     0.94
+    ],
+    [
+     "the Angelus came up for auction in Paris.",
+     0.65,
+     0.93
+    ],
+    [
+     "People queued in the street to get in.",
+     0.52,
+     0.93
+    ],
+    [
+     "When the painting was carried out,",
+     0.26,
+     0.93
+    ],
+    [
+     "the whole room rose to its feet.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "The French state wanted it for the Louvre.",
+     0.39,
+     0.93
+    ],
+    [
+     "An American art association wanted it too.",
+     0.78,
+     0.93
+    ],
+    [
+     "The hammer fell on the French bid.",
+     0.52,
+     0.92
+    ],
+    [
+     "Then the American agent said",
+     0.2,
+     0.93
+    ],
+    [
+     "he had bid a thousand francs more.",
+     0.52,
+     0.92
+    ],
+    [
+     "So it started again.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "It ended at 553,000 francs,",
+     0.39,
+     0.9
+    ],
+    [
+     "the highest price ever paid for a modern painting.",
+     0.65,
+     0.92
+    ],
+    [
+     "The room shouted,",
+     0.26,
+     0.92
+    ],
+    [
+     "*Vive la France!*",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "Vincent van Gogh called the price",
+     0.2,
+     0.93
+    ],
+    [
+     "*enough to make one dizzy.*",
+     0.78,
+     0.88
+    ],
+    [
+     "A Paris writer said nobody knew any more",
+     0.2,
+     0.94
+    ],
+    [
+     "whether it was a painting at all,",
+     0.26,
+     0.93
+    ],
+    [
+     "or a piece of France torn away by the enemy.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "Then the French government refused to pay.",
+     0.65,
+     0.9
+    ],
+    [
+     "The prayer for the dead crossed the ocean",
+     0.26,
+     0.93
+    ],
+    [
+     "and toured the United States.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "Less than a year later,",
+     0.26,
+     0.93
+    ],
+    [
+     "a French businessman bought it back",
+     0.26,
+     0.93
+    ],
+    [
+     "for 750,000 francs.",
+     0.65,
+     0.9
+    ],
+    [
+     "His name was Alfred Chauchard.",
+     0.52,
+     0.92
+    ],
+    [
+     "When he died in 1909,",
+     0.26,
+     0.93
+    ],
+    [
+     "he left it to the Louvre.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3g",
+   "perf": [
+    [
+     "By then,",
+     0.26,
+     0.92
+    ],
+    [
+     "two poor farmers praying for the dead",
+     0.26,
+     0.92
+    ],
+    [
+     "had become perhaps the most famous painting in the West,",
+     0.26,
+     0.93
+    ],
+    [
+     "after the Mona Lisa.",
+     3.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "In a school in Spain,",
+     0.26,
+     0.93
+    ],
+    [
+     "a copy of it hung in a corridor.",
+     0.52,
+     0.93
+    ],
+    [
+     "A small boy could see it from his classroom,",
+     0.26,
+     0.94
+    ],
+    [
+     "through a glass door.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "The boy was Salvador Dalí.",
+     0.65,
+     0.9
+    ],
+    [
+     "He wrote that it gave him",
+     0.2,
+     0.93
+    ],
+    [
+     "*an obscure anguish,*",
+     0.39,
+     0.86
+    ],
+    [
+     "and that those two motionless figures",
+     0.2,
+     0.93
+    ],
+    [
+     "pursued him for years.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "Then, in June 1932,",
+     0.26,
+     0.93
+    ],
+    [
+     "he says the image came back to him,",
+     0.26,
+     0.93
+    ],
+    [
+     "suddenly,",
+     0.26,
+     0.9
+    ],
+    [
+     "out of nowhere.",
+     0.65,
+     0.9
+    ],
+    [
+     "And it would not leave.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "That August,",
+     0.26,
+     0.93
+    ],
+    [
+     "a man walked into the Louvre with a knife",
+     0.26,
+     0.93
+    ],
+    [
+     "and slashed the Angelus.",
+     0.65,
+     0.9
+    ],
+    [
+     "A guard overpowered him.",
+     0.39,
+     0.92
+    ],
+    [
+     "He was judged insane.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "Dalí did something stranger.",
+     0.52,
+     0.9
+    ],
+    [
+     "He wrote a whole book about this painting.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "Look at the woman again,",
+     0.26,
+     0.92
+    ],
+    [
+     "the way he did.",
+     0.65,
+     0.9
+    ],
+    [
+     "Her head bowed.",
+     0.39,
+     0.9
+    ],
+    [
+     "Her hands pressed together.",
+     0.65,
+     0.9
+    ],
+    [
+     "Dalí saw a praying mantis,",
+     0.39,
+     0.9
+    ],
+    [
+     "the insect that eats the male.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "And the man?",
+     0.52,
+     0.9
+    ],
+    [
+     "Dalí saw him as already dead.",
+     0.65,
+     0.88
+    ],
+    [
+     "The hat in his hands,",
+     0.26,
+     0.92
+    ],
+    [
+     "he said,",
+     0.26,
+     0.92
+    ],
+    [
+     "was hiding his desire.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4i",
+   "perf": [
+    [
+     "But one idea mattered more than all the others.",
+     0.65,
+     0.92
+    ],
+    [
+     "Look at the ground at their feet,",
+     0.26,
+     0.92
+    ],
+    [
+     "by the basket.",
+     0.78,
+     0.9
+    ],
+    [
+     "Dalí believed something had been painted out of that spot.",
+     0.65,
+     0.93
+    ],
+    [
+     "A small coffin.",
+     0.78,
+     0.86
+    ],
+    [
+     "Their dead son.",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4j",
+   "perf": [
+    [
+     "They were not praying over potatoes,",
+     0.26,
+     0.9
+    ],
+    [
+     "he believed.",
+     0.52,
+     0.9
+    ],
+    [
+     "They were praying over a grave.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "Dalí asked the Louvre to look under the paint.",
+     0.52,
+     0.92
+    ],
+    [
+     "And the Louvre made an X-ray.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "In the ground at the farmers' feet,",
+     0.39,
+     0.9
+    ],
+    [
+     "the X-ray shows a dark shape.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "Dalí said it was the coffin.",
+     0.52,
+     0.9
+    ],
+    [
+     "Millet,",
+     0.26,
+     0.9
+    ],
+    [
+     "he claimed,",
+     0.26,
+     0.9
+    ],
+    [
+     "had been persuaded to paint it over.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "Is he right?",
+     0.78,
+     0.88
+    ],
+    [
+     "Nobody has proven it.",
+     0.52,
+     0.9
+    ],
+    [
+     "The museum's own record of the painting says nothing about a coffin.",
+     0.65,
+     0.93
+    ],
+    [
+     "And Dalí loved a legend.",
+     0.52,
+     0.9
+    ],
+    [
+     "He claimed the manuscript of his book",
+     0.2,
+     0.93
+    ],
+    [
+     "had been lost in the war.",
+     0.52,
+     0.92
+    ],
+    [
+     "A scholar has shown it never was.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5e",
+   "perf": [
+    [
+     "Even his wife,",
+     0.26,
+     0.92
+    ],
+    [
+     "Gala,",
+     0.39,
+     0.9
+    ],
+    [
+     "put it best.",
+     0.65,
+     0.9
+    ],
+    [
+     "If the X-ray was proof,",
+     0.26,
+     0.92
+    ],
+    [
+     "she said,",
+     0.26,
+     0.92
+    ],
+    [
+     "it would be marvellous.",
+     0.65,
+     0.9
+    ],
+    [
+     "But if the whole book was only an invention of the mind,",
+     0.39,
+     0.93
+    ],
+    [
+     "it would be sublime.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5f",
+   "perf": [
+    [
+     "But you don't need an X-ray to find the dead in this painting.",
+     0.65,
+     0.9
+    ],
+    [
+     "Millet told us who the prayer is for.",
+     0.52,
+     0.9
+    ],
+    [
+     "His grandmother's poor dead.",
+     0.65,
+     0.88
+    ],
+    [
+     "Dalí didn't put them there.",
+     0.52,
+     0.9
+    ],
+    [
+     "They were always there.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5g",
+   "perf": [
+    [
+     "Look at them one more time.",
+     0.65,
+     0.9
+    ],
+    [
+     "The bell is still ringing.",
+     0.52,
+     0.9
+    ],
+    [
+     "The man holds his hat.",
+     0.39,
+     0.9
+    ],
+    [
+     "The woman bows her head.",
+     0.52,
+     0.9
+    ],
+    [
+     "And at their feet,",
+     0.26,
+     0.9
+    ],
+    [
+     "in the dark earth,",
+     0.39,
+     0.88
+    ],
+    [
+     "the basket.",
+     1.56,
+     0.86
+    ],
+    [
+     "Every evening,",
+     0.39,
+     0.88
+    ],
+    [
+     "they are still praying for someone we cannot see.",
+     0.39,
+     0.84
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "angelus": {
+   "file": "src/angelus.jpg",
+   "commons": "File:Jean-François Millet - The Angelus - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "mface": [
+     0.335,
+     0.235
+    ],
+    "mhat": [
+     0.36,
+     0.42
+    ],
+    "man": [
+     0.36,
+     0.4
+    ],
+    "wface": [
+     0.585,
+     0.29
+    ],
+    "whands": [
+     0.595,
+     0.37
+    ],
+    "woman": [
+     0.63,
+     0.45
+    ],
+    "couple": [
+     0.47,
+     0.4
+    ],
+    "basket": [
+     0.535,
+     0.83
+    ],
+    "feet": [
+     0.47,
+     0.82
+    ],
+    "ground": [
+     0.5,
+     0.8
+    ],
+    "fork": [
+     0.21,
+     0.72
+    ],
+    "barrow": [
+     0.88,
+     0.62
+    ],
+    "steeple": [
+     0.745,
+     0.3
+    ],
+    "sky": [
+     0.55,
+     0.15
+    ],
+    "center": [
+     0.5,
+     0.5
+    ],
+    "upper": [
+     0.5,
+     0.38
+    ],
+    "lower": [
+     0.5,
+     0.65
+    ]
+   }
+  },
+  "nadar": {
+   "file": "src/nadar.jpg",
+   "commons": "File:Millet - btv1b105356825.jpg",
+   "points": {
+    "face": [
+     0.47,
+     0.25
+    ],
+    "body": [
+     0.47,
+     0.42
+    ]
+   }
+  },
+  "gleaners": {
+   "file": "src/gleaners.jpg",
+   "commons": "File:Jean-François Millet - Gleaners - Google Art Project.jpg",
+   "depth": true,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "women": [
+     0.55,
+     0.55
+    ]
+   }
+  },
+  "sower": {
+   "file": "src/sower.jpg",
+   "commons": "File:Jean-François Millet - The Sower - Google Art Project.jpg",
+   "depth": true,
+   "points": {
+    "face": [
+     0.48,
+     0.14
+    ],
+    "center": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  "hoe": {
+   "file": "src/hoe.jpg",
+   "commons": "File:Millet, Jean-François - Man with a Hoe - Google Art Project.jpg",
+   "depth": true,
+   "points": {
+    "face": [
+     0.45,
+     0.16
+    ],
+    "center": [
+     0.45,
+     0.45
+    ]
+   }
+  },
+  "potato": {
+   "file": "src/potato.jpg",
+   "commons": "File:Jean-François Millet - Potato Planters - Google Art Project.jpg",
+   "depth": true,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "waltner": {
+   "file": "src/waltner.jpg",
+   "commons": "File:Angelus MET DP827872.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.48
+    ],
+    "couple": [
+     0.45,
+     0.38
+    ]
+   }
+  },
+  "print1867": {
+   "file": "src/print1867.jpg",
+   "commons": "File:Angelus, RP-P-1902-A-22813.jpg",
+   "points": {
+    "print": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "funeral": {
+   "file": "src/funeral.jpg",
+   "commons": "File:(Obsèques d'Alfred) Chauchard, 10 juin 1909 (convoi mortuaire) - btv1b53109997v.jpg",
+   "points": {
+    "hearse": [
+     0.4,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  "barbizon": {
+   "file": "src/barbizon.jpg",
+   "commons": "File:Barbizon, le crépuscule, près de la porte aux Vaches, PPP337.jpg",
+   "points": {
+    "horizon": [
+     0.5,
+     0.6
+    ]
+   }
+  },
+  "louvre32": {
+   "file": "src/louvre32.jpg",
+   "commons": "File:Pigeons au Louvre - btv1b53261968f.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ],
+    "facade": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "gruchy": {
+   "file": "src/gruchy.jpg",
+   "commons": "File:Jean-François Millet - Millet's Family Home at Gruchy - 93.1461 - Museum of Fine Arts.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "greville": {
+   "file": "src/greville.jpg",
+   "commons": "File:Jean-François Millet, L'Eglise de Gréville.jpg",
+   "points": {
+    "church": [
+     0.55,
+     0.45
+    ]
+   }
+  },
+  "mantis": {
+   "file": "src/mantis.jpg",
+   "commons": "File:Jardine Naturalist's library Entomology Plate 8.jpg",
+   "points": {
+    "mantis": [
+     0.48,
+     0.55
+    ],
+    "head": [
+     0.38,
+     0.45
+    ]
+   }
+  },
+  "figueres": {
+   "file": "src/figueres.jpg",
+   "commons": "File:Entrada al passeig de Figueres.jpeg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "expo": {
+   "file": "src/expo.jpg",
+   "commons": "File:Exposition Universal, 1889, Paris, France 3.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": "cold1",
+   "img": "angelus",
+   "from": "wface@2.6",
+   "to": "wface@2.45"
+  },
+  {
+   "at": "cold2",
+   "img": "angelus",
+   "from": "full@1.0",
+   "to": "full@1.04",
+   "hit": "big",
+   "dolly": [
+    0,
+    0.03
+   ]
+  },
+  {
+   "at": "cold2.10-0.10",
+   "img": "angelus",
+   "from": "steeple@1.6",
+   "to": "steeple@1.7",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "expo",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "gray": 0.7,
+   "fade": 0.8
+  },
+  {
+   "at": "cold3.10-0.10",
+   "img": "angelus",
+   "from": "basket@2.0",
+   "to": "basket@2.12",
+   "gray": 1,
+   "dim": -0.4,
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "angelus",
+   "from": "couple@1.3",
+   "to": "couple@1.38",
+   "fade": 0.8
+  },
+  {
+   "at": "c1a",
+   "img": "angelus",
+   "from": "upper@1.05",
+   "to": "upper@1.12",
+   "fade": 1.2
+  },
+  {
+   "at": "c1b",
+   "img": "angelus",
+   "from": "couple@1.4",
+   "to": "couple@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.14-0.10",
+   "img": "angelus",
+   "from": "wface@2.2",
+   "to": "wface@2.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.8-0.10",
+   "img": "greville",
+   "from": "church@1.0",
+   "to": "church@1.08",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.23-0.10",
+   "img": "angelus",
+   "from": "ground@1.5",
+   "to": "ground@1.6",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "angelus",
+   "from": "sky@1.4",
+   "to": "sky@1.5",
+   "fade": 1.2
+  },
+  {
+   "at": "c1e.12-0.10",
+   "img": "angelus",
+   "from": "steeple@2.2",
+   "to": "steeple@2.45",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "angelus",
+   "from": "man@1.6",
+   "to": "man@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f.17-0.10",
+   "img": "angelus",
+   "from": "woman@1.6",
+   "to": "woman@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f.28-0.10",
+   "img": "angelus",
+   "from": "couple@1.3",
+   "to": "couple@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "angelus",
+   "from": "wface@2.5",
+   "to": "wface@2.7",
+   "dim": -0.15,
+   "fade": 1.0
+  },
+  {
+   "at": "c1h",
+   "img": "angelus",
+   "from": "fork@2.0",
+   "to": "fork@2.15",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c1h.13-0.10",
+   "img": "angelus",
+   "from": "basket@2.2",
+   "to": "basket@2.4",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c1h.23-0.10",
+   "img": "angelus",
+   "from": "feet@1.6",
+   "to": "feet@1.7",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c1i",
+   "img": "waltner",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "gray": 0.3,
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c1i.8-0.10",
+   "img": "print1867",
+   "from": "print@2.2",
+   "to": "print@2.32",
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c1i.16-0.10",
+   "img": "angelus",
+   "from": "full@1.0",
+   "to": "full@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "nadar",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "dim": 0.3,
+   "fade": 1.2
+  },
+  {
+   "at": "c2a.8-0.10",
+   "img": "gruchy",
+   "from": "center@0.8",
+   "to": "center@0.83",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b",
+   "img": "barbizon",
+   "from": "horizon@1.0",
+   "to": "horizon@1.07",
+   "dim": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.11-0.10",
+   "img": "gleaners",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "hoe",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c.12-0.10",
+   "img": "nadar",
+   "from": "face@1.3",
+   "to": "face@1.4",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "angelus",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "angelus",
+   "from": "whole@0.9",
+   "to": "whole@0.93",
+   "kind": "image",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e.20-0.10",
+   "img": "angelus",
+   "from": "basket@1.8",
+   "to": "basket@1.9",
+   "gray": 0.4,
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "angelus",
+   "from": "upper@1.2",
+   "to": "upper@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.16-0.10",
+   "img": "angelus",
+   "from": "steeple@1.8",
+   "to": "steeple@1.95",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "angelus",
+   "from": "steeple@2.3",
+   "to": "steeple@2.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c2h",
+   "img": "nadar",
+   "from": "face@1.4",
+   "to": "face@1.5",
+   "gray": 1,
+   "fade": 1.2
+  },
+  {
+   "at": "c3a",
+   "img": "expo",
+   "from": "center@1.0",
+   "to": "center@1.07",
+   "gray": 0.6,
+   "fade": 1.2
+  },
+  {
+   "at": "c3a.22-0.10",
+   "img": "angelus",
+   "from": "full@1.0",
+   "to": "full@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3b",
+   "img": "angelus",
+   "from": "couple@1.25",
+   "to": "couple@1.33",
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.15-0.10",
+   "img": "angelus",
+   "from": "mhat@1.9",
+   "to": "mhat@2.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "angelus",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.14-0.10",
+   "img": "angelus",
+   "from": "upper@1.2",
+   "to": "upper@1.27",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "angelus",
+   "from": "wface@1.9",
+   "to": "wface@2.02",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.11-0.10",
+   "img": "angelus",
+   "from": "barrow@1.6",
+   "to": "barrow@1.7",
+   "dim": -0.1,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e.7-0.10",
+   "img": "angelus",
+   "from": "sky@1.3",
+   "to": "sky@1.4",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "angelus",
+   "from": "couple@1.2",
+   "to": "couple@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.14-0.10",
+   "img": "funeral",
+   "from": "center@1.0",
+   "to": "hearse@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g",
+   "img": "angelus",
+   "from": "full@1.0",
+   "to": "full@1.05",
+   "fade": 1.2
+  },
+  {
+   "at": "c4a",
+   "img": "figueres",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "gray": 1,
+   "fade": 1.2
+  },
+  {
+   "at": "c4a.13-0.10",
+   "img": "waltner",
+   "from": "center@1.0",
+   "to": "couple@1.12",
+   "gray": 0.6,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b",
+   "img": "angelus",
+   "from": "couple@1.3",
+   "to": "couple@1.38",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.14-0.10",
+   "img": "angelus",
+   "from": "couple@1.4",
+   "to": "couple@1.48",
+   "gray": 0.6,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "angelus",
+   "from": "mface@1.9",
+   "to": "mface@2.05",
+   "dim": 0.1,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "louvre32",
+   "from": "facade@1.0",
+   "to": "facade@1.07",
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "angelus",
+   "from": "couple@1.3",
+   "to": "couple@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "angelus",
+   "from": "woman@1.6",
+   "to": "woman@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.16-0.10",
+   "img": "mantis",
+   "from": "mantis@1.0",
+   "to": "mantis@1.08",
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c4g",
+   "img": "angelus",
+   "from": "man@1.6",
+   "to": "man@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.9-0.10",
+   "img": "angelus",
+   "from": "mhat@2.2",
+   "to": "mhat@2.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c4i",
+   "img": "angelus",
+   "from": "lower@1.1",
+   "to": "lower@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c4i.9-0.10",
+   "img": "angelus",
+   "from": "ground@1.7",
+   "to": "ground@1.85",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c4i.19-0.10",
+   "img": "angelus",
+   "from": "basket@2.3",
+   "to": "basket@2.5",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c4i.29-0.10",
+   "img": "angelus",
+   "from": "basket@2.6",
+   "to": "basket@2.8",
+   "gray": 0.3,
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c4j",
+   "img": "angelus",
+   "from": "feet@1.7",
+   "to": "feet@1.8",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c5a",
+   "img": "angelus",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "gray": 1,
+   "dim": 0.2,
+   "fade": 1.2
+  },
+  {
+   "at": "c5b",
+   "img": "angelus",
+   "from": "basket@2.2",
+   "to": "basket@2.4",
+   "gray": 1,
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c5c",
+   "img": "angelus",
+   "from": "feet@1.6",
+   "to": "feet@1.7",
+   "gray": 0.6,
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c5d",
+   "img": "angelus",
+   "from": "full@1.0",
+   "to": "full@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.7-0.10",
+   "img": "angelus",
+   "from": "lower@1.2",
+   "to": "lower@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.19-0.10",
+   "img": "angelus",
+   "from": "wface@1.8",
+   "to": "wface@1.92",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c5e",
+   "img": "angelus",
+   "from": "couple@1.3",
+   "to": "couple@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e.18-0.10",
+   "img": "angelus",
+   "from": "sky@1.4",
+   "to": "sky@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f",
+   "img": "angelus",
+   "from": "ground@1.4",
+   "to": "ground@1.5",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.13-0.10",
+   "img": "angelus",
+   "from": "whands@2.2",
+   "to": "whands@2.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.25-0.10",
+   "img": "angelus",
+   "from": "basket@1.8",
+   "to": "basket@1.92",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.30-0.10",
+   "img": "angelus",
+   "from": "full@1.0",
+   "to": "full@1.04",
+   "hit": "big"
+  },
+  {
+   "at": "c5g",
+   "img": "angelus",
+   "from": "couple@1.3",
+   "to": "couple@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g.21-0.10",
+   "img": "angelus",
+   "from": "basket@2.0",
+   "to": "basket@2.12",
+   "dim": -0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c5g.31-0.10",
+   "img": "angelus",
+   "from": "steeple@1.7",
+   "to": "steeple@1.6",
+   "fade": 1.2
+  },
+  {
+   "at": "c5g$+0.30",
+   "img": "angelus",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold4$+0.20",
+   "to": "cold4$+2.40",
+   "kicker": "JEAN-FRANÇOIS MILLET · 1857–1859",
+   "text": "The Angelus"
+  },
+  {
+   "type": "chapter",
+   "from": "cold4$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "The Evening Bell"
+  },
+  {
+   "type": "chapter",
+   "from": "c1i$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "Nobody Wanted It"
+  },
+  {
+   "type": "chapter",
+   "from": "c2h$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Price of Prayer"
+  },
+  {
+   "type": "chapter",
+   "from": "c3g$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "Dalí's Nightmare"
+  },
+  {
+   "type": "chapter",
+   "from": "c4j$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "Under the Paint"
+  },
+  {
+   "type": "quote",
+   "from": "c1c.28-0.30",
+   "to": "c1c$+1.20",
+   "text": "To recite the Angelus in honour of those poor dead souls.",
+   "sub": "JEAN-FRANÇOIS MILLET · LETTER, 1865"
+  },
+  {
+   "type": "label",
+   "from": "c1c.8+0.30",
+   "to": "c1c.23-0.30",
+   "text": "GRÉVILLE · PAINTED BY MILLET"
+  },
+  {
+   "type": "label",
+   "from": "c1i+0.30",
+   "to": "c1i.8-0.30",
+   "text": "ETCHING BY WALTNER · 1881"
+  },
+  {
+   "type": "label",
+   "from": "c1i.8+0.30",
+   "to": "c1i.16-0.30",
+   "text": "PRINT · 1867"
+  },
+  {
+   "type": "lower",
+   "from": "c2a+0.60",
+   "to": "c2a.8-0.30",
+   "text": "Jean-François Millet",
+   "sub": "1814–1875 · PHOTOGRAPHED BY NADAR"
+  },
+  {
+   "type": "label",
+   "from": "c2a.8+0.30",
+   "to": "c2a$+0.60",
+   "text": "HIS FAMILY HOME · GRUCHY"
+  },
+  {
+   "type": "label",
+   "from": "c2c+0.30",
+   "to": "c2c.12-0.30",
+   "text": "MAN WITH A HOE · 1860–62"
+  },
+  {
+   "type": "label",
+   "from": "c3a+0.40",
+   "to": "c3a.22-0.30",
+   "text": "WORLD'S FAIR · PARIS 1889"
+  },
+  {
+   "type": "label",
+   "from": "c3f.14+0.40",
+   "to": "c3f$+0.30",
+   "text": "CHAUCHARD'S FUNERAL · 1909"
+  },
+  {
+   "type": "label",
+   "from": "c4a+0.40",
+   "to": "c4a.13-0.30",
+   "text": "FIGUERES · 1900s"
+  },
+  {
+   "type": "quote",
+   "from": "c4b.5-0.20",
+   "to": "c4b$+0.90",
+   "text": "This painting produced in me an obscure anguish, so poignant that the memory of those two motionless silhouettes pursued me for several years.",
+   "sub": "SALVADOR DALÍ · THE SECRET LIFE, 1942"
+  },
+  {
+   "type": "end",
+   "from": "c5g$+5.60",
+   "to": "c5g$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold4$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4j$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (5 Dec 2026): Gounod's Ave Maria (Paris, 1853: the prayer the couple are saying) opens on her bowed face and carries the looking; Satie's first Gymnopédie (written in 1888, the year before the sale) for the painter; Chopin's C-minor nocturne for the auction and the fortune; Satie's first Gnossienne for Dalí's nightmare; Chopin's E-minor prelude for the X-ray and the doubt; the Ave Maria returns for the circle and plays out under the end screen. Loudness measured in 5-s windows: all steady (Ave −17…−22 dB, Gymnopédie −19…−22, Nocturne −15…−24, Gnossienne −18 flat, Prelude −30…−35 with its swell at 55–70 s, hence +9 dB).",
+  "tracks": [
+   {
+    "file": "src/music/m_ave.ogg",
+    "commons": "File:Gounod's Ave Maria for Chorus.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0.05,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Gounod, Ave Maria (choir) · Jgmo30, CC0"
+   },
+   {
+    "file": "src/music/m_gymno.flac",
+    "commons": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
+    "from": "c1i$-0.50",
+    "to": "c3a+1.50",
+    "start": 0.1,
+    "gain_db": 1,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Satie, Gymnopédie No. 1 · Michael Laucke, public domain"
+   },
+   {
+    "file": "src/music/m_nocturne.flac",
+    "commons": "File:Chopin - Nocturne No. 21 in C minor, B. 108 (Diana Hughes).flac",
+    "from": "c2h$-0.50",
+    "to": "c4a+1.50",
+    "start": 0.65,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Chopin, Nocturne in C minor, B. 108 · Diana Hughes, public domain"
+   },
+   {
+    "file": "src/music/m_gnoss.ogg",
+    "commons": "File:Erik Satie - Gnossienne no 1.ogg",
+    "from": "c3g$-0.50",
+    "to": "c5a+1.50",
+    "start": 0.0,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Satie, Gnossienne No. 1 · Jmfayard, CC BY-SA 3.0"
+   },
+   {
+    "file": "src/music/m_prelude.ogg",
+    "commons": "File:Ivan Ilić-Chopin Prelude Opus 28 n.4.ogg",
+    "from": "c4j$-0.50",
+    "to": "c5f+1.50",
+    "start": 0.55,
+    "gain_db": 9,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Chopin, Prelude in E minor, Op. 28 No. 4 · Ivan Ilić, CC BY 3.0"
+   },
+   {
+    "file": "src/music/m_ave.ogg",
+    "commons": "File:Gounod's Ave Maria for Chorus.ogg",
+    "from": "c5e$-0.50",
+    "start": 30.0,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Gounod, Ave Maria (choir) · Jgmo30, CC0"
+   }
+  ],
+  "drops": [
+   [
+    "c1b-0.90",
+    "c1b"
+   ],
+   [
+    "c5b-0.90",
+    "c5b"
+   ],
+   [
+    "c5f.30-0.90",
+    "c5f.30"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Salvador Dalí believed the painting hid a dead child: he claimed the dark shape in the ground at the peasants' feet (seen in the X-ray the Louvre made at his request) represented a coffin, that of the dead son, which Millet was persuaded to paint over",
+   "source": "https://thedali.org/wp-content/uploads/2016/11/proceedings-ADES-en_edits_11.25.16_final.pdf ; https://prod.centrepompidou.fr/media/document/cb/a5/cba53af99502c04e87e30cffa7754821/normal.pdf"
+  },
+  {
+   "claim": "The Angelus shows two peasants in a field interrupting the potato harvest to pray at the sound of the evening bell; fork, basket, sacks and wheelbarrow; the faces are left in shadow",
+   "source": "https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345 ; https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt"
+  },
+  {
+   "claim": "The painting was sold at auction for a record price (553,000 francs, 1889), slashed with a knife by an unbalanced man in 1932, and X-rayed by the Louvre at Dalí's request",
+   "source": "https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345 ; https://time.com/archive/6767119/art-stabbed-at-prayers/ ; https://thedali.org/wp-content/uploads/2016/11/proceedings-ADES-en_edits_11.25.16_final.pdf ; https://www.vangoghmuseum.nl/en/about/news-and-press/press-releases/jean-francois-millets-the-angelus-for-the-first-time-in-the-netherlands"
+  },
+  {
+   "claim": "Millet's letter to Siméon Luce, 16 March 1865: he painted it thinking of how, working in the fields long ago, his grandmother, on hearing the bell, never failed to make them stop work to say the Angelus 'pour ces pauvres morts' ('in honour of those poor dead souls'), hat in hand",
+   "source": "https://pba.lille.fr/var/www/storage/original/application/293d69e2460e4b29ca4133dc4e11b937.pdf ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345 ; https://www.napoleon.org/en/essential_napoleon/key_painting/files/476631.asp"
+  },
+  {
+   "claim": "Setting: the plain of Chailly near Barbizon at dusk; the little church of Chailly rises against the sky on the horizon",
+   "source": "https://www.napoleon.org/histoire-des-2-empires/tableaux/langelus/ ; https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt"
+  },
+  {
+   "claim": "Millet on the bell: when Sensier said 'c'est l'Angélus!', Millet replied 'Oui, c'est bien cela; c'est écrit, on entend la cloche… je suis content, vous avez compris' (narrated: the painter wanted you to hear it)",
+   "source": "https://archive.org/download/lavieetloeuvrede00sensuoft/lavieetloeuvrede00sensuoft_djvu.txt"
+  },
+  {
+   "claim": "The Angelus is a Catholic devotion said three times a day (morning, noon, evening) at the sound of the bell",
+   "source": "https://www.newadvent.org/cathen/01486b.htm ; https://www.britannica.com/topic/Angelus-devotion"
+  },
+  {
+   "claim": "Widely reproduced: 'De la boîte de chocolats au bibelot-souvenir en passant par le calendrier des Postes' (chocolate boxes, souvenirs, the Post Office calendar); widely reproduced in books, prints and photographs",
+   "source": "https://www.napoleon.org/histoire-des-2-empires/tableaux/langelus/ ; https://www.slam.org/explore-the-collection/millet-and-modern-art/"
+  },
+  {
+   "claim": "Jean-François Millet was born on 4 October 1814 in the hamlet of Gruchy (Gréville, Cotentin peninsula, Normandy coast) to a peasant family, and worked in the fields as a boy; he lived in Barbizon from 1849",
+   "source": "https://pba.lille.fr/var/www/storage/original/application/293d69e2460e4b29ca4133dc4e11b937.pdf ; https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345"
+  },
+  {
+   "claim": "The Musée d'Orsay notes that Millet was not a practising Catholic ('n'est d'ailleurs pas pratiquant')",
+   "source": "https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345"
+  },
+  {
+   "claim": "Ordered around 1857 by Thomas Gold Appleton, an American passing through Paris, who never took delivery ('qui n'en prend pas livraison')",
+   "source": "https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345 ; https://www.napoleon.org/histoire-des-2-empires/tableaux/langelus/"
+  },
+  {
+   "claim": "Millet finished the painting in December 1859; it was sold for 1,000 francs (Lille/Orsay curators; Cartwright gives 2,500, Millet's own letter is unsure: the narration says 'the museum's curators say')",
+   "source": "https://pba.lille.fr/var/www/storage/original/application/293d69e2460e4b29ca4133dc4e11b937.pdf ; https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt"
+  },
+  {
+   "claim": "The dealer (Arthur Stevens) 'revint dix fois voir l'Angélus' (came back ten times) during two months of visits and talks before a buyer was found",
+   "source": "https://archive.org/download/lavieetloeuvrede00sensuoft/lavieetloeuvrede00sensuoft_djvu.txt"
+  },
+  {
+   "claim": "A Belgian minister (Van Praet) who owned it traded it away, saying that in front of the two peasants everyone thinks they hear the bell of the nearby church, 'et cette éternelle sonnerie avait fini par me gêner'",
+   "source": "https://www.napoleon.org/histoire-des-2-empires/tableaux/langelus/ ; https://www.napoleon.org/en/essential_napoleon/key_painting/files/476631.asp ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345"
+  },
+  {
+   "claim": "Millet died on 20 January 1875 in Barbizon",
+   "source": "https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345"
+  },
+  {
+   "claim": "Secrétan sale, Paris (galerie Sedelmeyer), 1 July 1889, lot 63; crowds queued in the street; the whole assembly rose to their feet when the painting was brought out",
+   "source": "https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345 ; https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt"
+  },
+  {
+   "claim": "The French state (Antonin Proust, for the Louvre) and the American Art Association bid; it was knocked down to Proust, then the American agent said he had bid 1,000 francs more and bidding reopened",
+   "source": "https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt ; https://openbibart.fr/vibad/index.php?action=getRecordDetail&idt=oba_1130682"
+  },
+  {
+   "claim": "Final price 553,000 francs, the highest amount ever paid for a modern artwork, to cries of 'Vive la France!'",
+   "source": "https://www.vangoghmuseum.nl/en/about/news-and-press/press-releases/jean-francois-millets-the-angelus-for-the-first-time-in-the-netherlands ; https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt"
+  },
+  {
+   "claim": "Van Gogh called the price 'enough to make one dizzy'",
+   "source": "https://www.theartnewspaper.com/2019/10/04/the-artist-whom-van-gogh-most-admiredand-whose-work-fetched-record-prices"
+  },
+  {
+   "claim": "Octave Mirbeau (L'Écho de Paris): nobody knew any more whether the Angelus was a painting, or a territory violently torn from France by the enemy",
+   "source": "https://pba.lille.fr/var/www/storage/original/application/293d69e2460e4b29ca4133dc4e11b937.pdf"
+  },
+  {
+   "claim": "The French government declined to ratify the purchase; the painting went to the American Art Association and was shown in the United States (1889–1890)",
+   "source": "https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345 ; https://openbibart.fr/vibad/index.php?action=getRecordDetail&idt=oba_1130682"
+  },
+  {
+   "claim": "Less than a year later it was sold to a French businessman, Alfred Chauchard, for 750,000 francs; he owned it 1890–1909 and left it to the state (the Louvre); it went to the Musée d'Orsay in 1986",
+   "source": "https://www.vangoghmuseum.nl/en/about/news-and-press/press-releases/jean-francois-millets-the-angelus-for-the-first-time-in-the-netherlands ; https://www.theartnewspaper.com/2019/10/04/the-artist-whom-van-gogh-most-admiredand-whose-work-fetched-record-prices ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345"
+  },
+  {
+   "claim": "'Probably the most famous painting in western art after the Mona Lisa' (narrated: perhaps)",
+   "source": "https://pba.lille.fr/var/www/storage/original/application/293d69e2460e4b29ca4133dc4e11b937.pdf"
+  },
+  {
+   "claim": "Dalí saw a copy of Millet's Angelus in the corridor of the Christian Brothers' School in Figueres through the glass door of his classroom; it 'produced in me an obscure anguish, so poignant that the memory of those two motionless silhouettes pursued me for several years' (Secret Life, 1942)",
+   "source": "https://archive.org/download/in.ernet.dli.2015.76092/2015.76092.The-Secret-Life-Of-Salvador-Dali_djvu.txt ; https://www.slam.org/explore-the-collection/millet-and-modern-art/"
+  },
+  {
+   "claim": "Dalí: 'En juin 1932 se présente subitement à mon esprit, sans aucun souvenir proche ni association consciente… l'image de l'Angélus de Millet'",
+   "source": "https://thedali.org/wp-content/uploads/2016/11/proceedings-ADES-en_edits_11.25.16_final.pdf ; https://www.slam.org/explore-the-collection/millet-and-modern-art/"
+  },
+  {
+   "claim": "In August 1932 a man slashed the Angelus at the Louvre with a knife; he was overcome by a guard and judged insane; the damage could largely be made invisible (Time, 22 Aug 1932; Orsay: 'lacérée par un déséquilibré en 1932')",
+   "source": "https://time.com/archive/6767119/art-stabbed-at-prayers/ ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345"
+  },
+  {
+   "claim": "Dalí wrote a book on it, Le Mythe tragique de l'Angélus de Millet (completed c. 1933–34, published 1963 by Pauvert), and painted it many times (Millet's Architectonic Angelus 1933; Archaeological Reminiscence c. 1934; The Spectre of the Angelus c. 1934)",
+   "source": "https://thedali.org/wp-content/uploads/2016/11/proceedings-ADES-en_edits_11.25.16_final.pdf ; https://museoreinasofia.es/en/collections/artwork/angelus-arquitectonico-de-millet-millets-architectonic-angelus ; https://salvador-dali.org/en/artwork/catalogue-raisonne-paintings/obra/400/print/archaeological-reminiscence-of-millet-s-angelus"
+  },
+  {
+   "claim": "Dalí identified the woman with the praying mantis, which devours the male; he saw the man as already dead; the hat hides his sex ('dont le chapeau cache le sexe')",
+   "source": "https://thedali.org/wp-content/uploads/2016/11/proceedings-ADES-en_edits_11.25.16_final.pdf ; https://prod.centrepompidou.fr/media/document/cb/a5/cba53af99502c04e87e30cffa7754821/normal.pdf"
+  },
+  {
+   "claim": "The X-ray photograph made by the Louvre on Dalí's request reveals a dark shape in the ground at the feet of the peasants; Dalí claims this represented a coffin, that of the dead son, which Millet was persuaded to paint over (Adès: 'Dalí claims'); the Orsay record mentions no coffin",
+   "source": "https://thedali.org/wp-content/uploads/2016/11/proceedings-ADES-en_edits_11.25.16_final.pdf ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345"
+  },
+  {
+   "claim": "Dalí's 1963 prologue says the manuscript was lost leaving Arcachon in 1940; Dawn Adès shows 'the manuscript was not lost at all'",
+   "source": "https://thedali.org/wp-content/uploads/2016/11/proceedings-ADES-en_edits_11.25.16_final.pdf"
+  },
+  {
+   "claim": "Gala on the X-ray: 'Si ce résultat fait preuve, ce sera assez merveilleux; mais si tout le livre n'était qu'une pure construction de l'esprit, alors ce serait sublime!'",
+   "source": "https://thedali.org/wp-content/uploads/2016/11/proceedings-ADES-en_edits_11.25.16_final.pdf ; https://revistas.uma.es/index.php/boletin-de-arte/article/download/7978/14027"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "Dalí Was Sure This Painting Hid a Dead Child",
+   "Are These Farmers Praying Over a Coffin?"
+  ],
+  "description_lead": "Jean-François Millet's The Angelus (1857–1859, Musée d'Orsay, Paris) looks like the calmest picture in France: two farmers stop digging potatoes at dusk to pray when the church bell of Chailly rings. In a letter of 1865 Millet said he painted it remembering how his grandmother made them stop work in the fields to say the Angelus for the poor dead. Ordered around 1857 by the American Thomas Gold Appleton, who never collected it, it sold for about a thousand francs; a Belgian owner traded it away because its 'eternal ringing' bothered him. On 1 July 1889 the Louvre and the American Art Association fought over it at the Secrétan sale: 553,000 francs, a record for a modern painting, to cries of 'Vive la France!'. The government refused to pay, the painting toured the United States, and Alfred Chauchard bought it back for 750,000 francs and left it to the Louvre (1909). In August 1932 a man slashed it with a knife. That June, Salvador Dalí, who had stared at a copy of it as a schoolboy in Figueres, says the image came back to him; he wrote The Tragic Myth of Millet's Angelus, saw the woman as a praying mantis and became sure the two were praying over their dead son's coffin. The X-ray the Louvre made at his request shows a dark shape in the ground at their feet; Dalí said it was the coffin. Nobody has proven it (Dawn Adès, The Dalí Museum's Avant-garde Studies, 2016).",
+  "hashtags": [
+   "#arthistory",
+   "#millet",
+   "#dali"
+  ],
+  "credits": [
+   "Jean-François Millet, The Angelus (Musée d'Orsay, Paris), The Gleaners (Musée d'Orsay), Man with a Hoe (J. Paul Getty Museum), Millet's Family Home at Gruchy (Museum of Fine Arts, Boston), The Church at Gréville (Musée d'Orsay): public domain, via Wikimedia Commons.",
+   "Charles Albert Waltner, The Angelus, etching after Millet, 1881 (The Metropolitan Museum of Art, CC0); print after The Angelus, 1867 (Rijksmuseum, CC0); Félix Ziem, Barbizon, twilight (Petit Palais / Paris Musées, CC0): via Wikimedia Commons.",
+   "Photographs: Nadar, Jean-François Millet, 1856–1858 (Bibliothèque nationale de France); Agence Rol, the funeral of Alfred Chauchard, 1909, and the Louvre, 1932 (BnF / Gallica); Photoglob Co., Exposition Universelle, Paris, 1889; Lluís Marià Vidal, Figueres, 1900s (Arxiu del Centre Excursionista de Catalunya): public domain, via Wikimedia Commons.",
+   "Sir William Jardine, The Naturalist's Library, Entomology, plate 8 (Mantis religiosa), 1840: public domain, via Wikimedia Commons.",
+   "Music: Gounod, Ave Maria (choir recording by Jgmo30, CC0); Satie, Gymnopédie No. 1 (Michael Laucke, public domain); Chopin, Nocturne in C minor, B. 108 (Diana Hughes, public domain); Satie, Gnossienne No. 1 (Jmfayard, CC BY-SA 3.0); Chopin, Prelude in E minor, Op. 28 No. 4 (Ivan Ilić, CC BY 3.0): via Wikimedia Commons.",
+   "Salvador Dalí's paintings and photographs of him are still in copyright and are not shown."
+  ],
+  "thumbnail": {
+   "image": "angelus",
+   "focus": [
+    0.585,
+    0.29
+   ],
+   "span": 0.155
+  },
+  "intro_chapter": "The Calmest Picture in France",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://www.musee-orsay.fr/fr/oeuvres/langelus-345",
+   "https://pba.lille.fr/var/www/storage/original/application/293d69e2460e4b29ca4133dc4e11b937.pdf",
+   "https://www.napoleon.org/histoire-des-2-empires/tableaux/langelus/",
+   "https://www.napoleon.org/en/essential_napoleon/key_painting/files/476631.asp",
+   "https://thedali.org/wp-content/uploads/2016/11/proceedings-ADES-en_edits_11.25.16_final.pdf",
+   "https://www.vangoghmuseum.nl/en/about/news-and-press/press-releases/jean-francois-millets-the-angelus-for-the-first-time-in-the-netherlands",
+   "https://www.theartnewspaper.com/2019/10/04/the-artist-whom-van-gogh-most-admiredand-whose-work-fetched-record-prices",
+   "https://time.com/archive/6767119/art-stabbed-at-prayers/",
+   "https://www.slam.org/explore-the-collection/millet-and-modern-art/",
+   "https://archive.org/details/lavieetloeuvrede00sensuoft",
+   "https://archive.org/details/gri_33125007586635",
+   "https://archive.org/details/in.ernet.dli.2015.76092",
+   "https://prod.centrepompidou.fr/media/document/cb/a5/cba53af99502c04e87e30cffa7754821/normal.pdf",
+   "https://museoreinasofia.es/en/collections/artwork/angelus-arquitectonico-de-millet-millets-architectonic-angelus",
+   "https://revistas.uma.es/index.php/boletin-de-arte/article/download/7978/14027",
+   "https://www.newadvent.org/cathen/01486b.htm"
+  ],
+  "pinned_comment": "When Millet's friend first saw the finished painting and said \"It's the Angelus!\", Millet answered: \"Yes, that's it… you can hear the bell.\"\n\nDo you see a basket of potatoes, or a grave? 👁️"
+ },
+ "chirp_ipa": {
+  "Millet": "mɪˈleɪ",
+  "Dalí": "dɑːˈliː",
+  "Gala": "ˈɡɑːlə",
+  "Chauchard": "ʃoʊˈʃɑːr",
+  "Barbizon": "bɑːrbiˈzɒn",
+  "Jean-François": "ʒɒn frɒnˈswɑː",
+  "Vive": "ˈviːv",
+  "Gogh": "ˈɡoʊ",
+  "François": "frɒnˈswɑː",
+  "Salvador": "ˈsælvədɔːr"
+ }
+}

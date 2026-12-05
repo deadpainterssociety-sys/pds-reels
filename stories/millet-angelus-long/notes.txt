@@ -1,0 +1,15 @@
+Story: Millet's Angelus looks like the calmest picture in France, but Millet's own 1865 letter says it is a prayer "for the poor dead"; the world made it a chocolate-box image and a record fortune (553,000 francs in 1889, America, Chauchard's 750,000 and his bequest to the Louvre), a man slashed it in August 1932, and Dalí, haunted by a copy since school, became sure the farmers were praying over their dead son's coffin. The Louvre's X-ray at his request shows a dark shape at their feet; nobody has proven it was a coffin, but the dead were always in the painting. Demand: Gigi's pick (22 Nov); I found no single ≥ 300k YouTube video on it via search (the X-ray/coffin story is widely shared online), so treat it as a borrowed-fame (Dalí) topic rather than a proven one.
+Unsure / please check: the X-ray is told as Dawn Adès (Dalí Museum, 2016) tells it, "a dark shape in the ground at the feet of the peasants", and the coffin is only Dalí's claim (the Orsay record says nothing about a coffin); the first sale price is disputed (1,000 francs per the Orsay curators' Lille catalogue, 2,500 per Cartwright), so the film says "the museum's curators say"; the 1932 attacker's name differs between papers, so he is not named; Gala's line is our paraphrase of her French. Please listen to Millet / Dalí / Chauchard / Barbizon / "Vive la France" in Chirp (chirp_ipa set). Runs ≈ 8:00 with the end screen in Kokoro (1,026 words; Chirp ~5 % faster). Dalí's works and photos are never shown (copyright).
+Trailer: pinned for 2026-12-08 (millet-price-war): the 1889 auction price war, "Vive la France!", and the government that then refused to pay.
+
+Title ideas (A and B are in story.json):
+1. Dalí Was Sure This Painting Hid a Dead Child  (A)
+2. Are These Farmers Praying Over a Coffin?  (B)
+3. Is There a COFFIN Under This Famous Painting?
+4. Dalí Got the Louvre to X-Ray This Painting
+5. The Calmest Painting in France Is a FUNERAL
+6. A Prayer for the Dead… on a Box of Chocolates
+7. Dalí Saw a Dead Child Under These Potatoes
+8. What Is Buried at These Farmers' Feet?
+9. The Painting That Haunted Dalí Since Childhood
+10. A Man Stabbed It, Dalí Had It X-Rayed: Why?
