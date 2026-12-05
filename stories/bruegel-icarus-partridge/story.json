@@ -1,0 +1,999 @@
+{
+ "slug": "bruegel-icarus-partridge",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.88,
+ "tail": 2.2,
+ "images": {
+  "icarus": {
+   "file": "src/icarus.jpg",
+   "commons": "File:Pieter Bruegel the Elder - Landscape with the Fall of Icarus - Brussels, Royal Museums of Fine Arts of Belgium - Google Arts & Culture.jpg",
+   "depth": true,
+   "long": 8000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "wide": [
+     0.6,
+     0.55
+    ],
+    "legs": [
+     0.845,
+     0.758
+    ],
+    "partridge": [
+     0.81,
+     0.835
+    ],
+    "branch": [
+     0.81,
+     0.8
+    ],
+    "angler": [
+     0.865,
+     0.905
+    ],
+    "line": [
+     0.885,
+     0.89
+    ],
+    "plowman": [
+     0.42,
+     0.62
+    ],
+    "plowface": [
+     0.41,
+     0.56
+    ],
+    "shepherd": [
+     0.515,
+     0.57
+    ],
+    "shepherdsky": [
+     0.53,
+     0.44
+    ],
+    "ship": [
+     0.83,
+     0.56
+    ],
+    "sails": [
+     0.79,
+     0.46
+    ],
+    "shipwater": [
+     0.83,
+     0.66
+    ],
+    "sun": [
+     0.655,
+     0.26
+    ],
+    "sky": [
+     0.6,
+     0.2
+    ],
+    "sea": [
+     0.8,
+     0.7
+    ],
+    "bushes": [
+     0.12,
+     0.56
+    ],
+    "deadhead": [
+     0.087,
+     0.535
+    ],
+    "plow": [
+     0.3,
+     0.75
+    ],
+    "trio": [
+     0.62,
+     0.66
+    ],
+    "city": [
+     0.38,
+     0.28
+    ],
+    "cliff": [
+     0.22,
+     0.2
+    ],
+    "right": [
+     0.78,
+     0.76
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Everyone in this painting ignores a boy who is drowning.",
+     0.35,
+     0.93
+    ],
+    [
+     "Except *one.*",
+     1.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "intro",
+   "perf": [
+    [
+     "This is Landscape with the Fall of Icarus,",
+     0.2,
+     0.93
+    ],
+    [
+     "a design by Pieter Bruegel.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "myth",
+   "perf": [
+    [
+     "In the myth, Daedalus builds wings of feathers and wax,",
+     0.2,
+     0.93
+    ],
+    [
+     "for himself and his son, Icarus.",
+     0.35,
+     0.93
+    ],
+    [
+     "The boy flies too close to the sun.",
+     0.3,
+     0.93
+    ],
+    [
+     "The wax melts.",
+     0.3,
+     0.9
+    ],
+    [
+     "He falls into the sea.",
+     0.9,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "plough",
+   "perf": [
+    [
+     "Look at the plowman.",
+     0.3,
+     0.93
+    ],
+    [
+     "He fills the front of the painting,",
+     0.2,
+     0.93
+    ],
+    [
+     "and his eyes are on the ground.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "shepherd",
+   "perf": [
+    [
+     "Now look at the shepherd.",
+     0.3,
+     0.93
+    ],
+    [
+     "He is looking up,",
+     0.2,
+     0.93
+    ],
+    [
+     "but at the empty sky.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "angler",
+   "perf": [
+    [
+     "Look at the man fishing, down by the water.",
+     0.3,
+     0.93
+    ],
+    [
+     "He is staring at his line.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "ovid",
+   "perf": [
+    [
+     "The poet Ovid put all three in his story.",
+     0.3,
+     0.93
+    ],
+    [
+     "In his version, they look up in amazement,",
+     0.2,
+     0.93
+    ],
+    [
+     "and take the flyers for *gods.*",
+     0.4,
+     0.9
+    ],
+    [
+     "Here, nobody looks up.",
+     0.9,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ship",
+   "perf": [
+    [
+     "Look at the ship.",
+     0.3,
+     0.93
+    ],
+    [
+     "Its sails are full,",
+     0.2,
+     0.93
+    ],
+    [
+     "and it is heading for port.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "legs",
+   "perf": [
+    [
+     "Now look at the water, just below it.",
+     0.4,
+     0.93
+    ],
+    [
+     "Two pale legs, kicking.",
+     0.4,
+     0.9
+    ],
+    [
+     "That is *Icarus.*",
+     1.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "head",
+   "perf": [
+    [
+     "Look in the bushes on the left.",
+     0.3,
+     0.93
+    ],
+    [
+     "A man's face, half hidden.",
+     0.35,
+     0.93
+    ],
+    [
+     "It may point to an old saying:",
+     0.2,
+     0.93
+    ],
+    [
+     "no plow stops for a dying man.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "bird",
+   "perf": [
+    [
+     "So who is watching?",
+     0.4,
+     0.9
+    ],
+    [
+     "Look at the branch above the fisherman.",
+     0.35,
+     0.93
+    ],
+    [
+     "A *partridge.*",
+     1.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "talus",
+   "perf": [
+    [
+     "In Ovid, this bird was once a boy,",
+     0.2,
+     0.93
+    ],
+    [
+     "the nephew of Daedalus, twelve years old.",
+     0.35,
+     0.93
+    ],
+    [
+     "He invented the saw.",
+     0.35,
+     0.93
+    ],
+    [
+     "His jealous uncle threw him from a citadel.",
+     0.3,
+     0.93
+    ],
+    [
+     "The goddess Minerva caught him,",
+     0.2,
+     0.93
+    ],
+    [
+     "and turned him into a partridge.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "burial",
+   "perf": [
+    [
+     "When Daedalus buried his son,",
+     0.2,
+     0.93
+    ],
+    [
+     "a partridge looked on from a ditch,",
+     0.2,
+     0.93
+    ],
+    [
+     "cackling for *joy.*",
+     1.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "witness",
+   "perf": [
+    [
+     "The one witness to the fall",
+     0.2,
+     0.93
+    ],
+    [
+     "is the boy Daedalus tried to *kill.*",
+     1.1,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "coda",
+   "perf": [
+    [
+     "The painting surfaced in 1912,",
+     0.2,
+     0.93
+    ],
+    [
+     "and experts still argue",
+     0.2,
+     0.93
+    ],
+    [
+     "whether Bruegel's own hand painted it.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "reflect",
+   "perf": [
+    [
+     "The world keeps plowing.",
+     0.35,
+     0.9
+    ],
+    [
+     "Only the bird *remembers.*",
+     1.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Royal Museums of Fine Arts of Belgium, in Brussels.",
+     0.35,
+     0.93
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1912": "nineteen twelve"
+ },
+ "ipa": {
+  "Bruegel": "bɹˈɔɪɡəl",
+  "Pieter": "pˈiːtəɹ",
+  "Daedalus": "dˈɛdələs",
+  "Icarus": "ˈɪkəɹəs",
+  "Ovid": "ˈɑvɪd",
+  "Minerva": "mɪnˈɜːɹvə"
+ },
+ "respell": {
+  "Bruegel": "BROY-gul",
+  "Daedalus": "DED-uh-lus",
+  "Icarus": "IK-uh-rus"
+ },
+ "chirp_say": {
+  "Bruegel": "Broygel"
+ },
+ "formula": "F2",
+ "format": "two-minute",
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E3",
+  "arm": "B"
+ },
+ "teaser": "The only witness to the fall of Icarus",
+ "shots": [
+  {
+   "at": 0,
+   "img": "icarus",
+   "from": "legs@3.6",
+   "to": "legs@3.45",
+   "kind": "image"
+  },
+  {
+   "at": "hook.9-0.05",
+   "img": "icarus",
+   "from": "wide@1.0",
+   "to": "wide@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "intro-0.1",
+   "img": "icarus",
+   "from": "whole@1.0",
+   "to": "whole@1.02",
+   "frame": true,
+   "kind": "image"
+  },
+  {
+   "at": "myth-0.1",
+   "img": "icarus",
+   "from": "sky@1.6",
+   "to": "sky@1.7",
+   "gray": 1,
+   "kind": "image",
+   "dim": 0.15
+  },
+  {
+   "at": "myth.16-0.05",
+   "img": "icarus",
+   "from": "sun@3.0",
+   "to": "sun@3.2",
+   "gray": 1,
+   "kind": "image",
+   "dim": 0.15
+  },
+  {
+   "at": "myth.24-0.05",
+   "img": "icarus",
+   "from": "sun@4.2",
+   "to": "sun@4.4",
+   "gray": 1,
+   "kind": "image",
+   "dim": 0.15
+  },
+  {
+   "at": "myth.27-0.05",
+   "img": "icarus",
+   "from": "sea@2.0",
+   "to": "sea@2.15",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "plough-0.1",
+   "img": "icarus",
+   "from": "plowman@1.8",
+   "to": "plowman@1.95",
+   "kind": "image"
+  },
+  {
+   "at": "plough.11-0.05",
+   "img": "icarus",
+   "from": "plowface@3.0",
+   "to": "plowface@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "shepherd-0.1",
+   "img": "icarus",
+   "from": "shepherd@2.6",
+   "to": "shepherd@2.75",
+   "kind": "image"
+  },
+  {
+   "at": "shepherd.9-0.05",
+   "img": "icarus",
+   "from": "shepherdsky@1.8",
+   "to": "shepherdsky@1.9",
+   "kind": "image"
+  },
+  {
+   "at": "angler-0.1",
+   "img": "icarus",
+   "from": "angler@3.0",
+   "to": "angler@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "angler.9-0.05",
+   "img": "icarus",
+   "from": "line@4.2",
+   "to": "line@4.35",
+   "kind": "image"
+  },
+  {
+   "at": "ovid-0.1",
+   "img": "icarus",
+   "from": "whole@1.0",
+   "to": "whole@1.02",
+   "gray": 1,
+   "kind": "image",
+   "frame": true
+  },
+  {
+   "at": "ovid.9-0.05",
+   "img": "icarus",
+   "from": "sky@1.5",
+   "to": "sky@1.6",
+   "gray": 1,
+   "kind": "image",
+   "dim": 0.15
+  },
+  {
+   "at": "ovid.23-0.05",
+   "img": "icarus",
+   "from": "plowface@2.4",
+   "to": "plowface@2.5",
+   "kind": "image"
+  },
+  {
+   "at": "ship-0.1",
+   "img": "icarus",
+   "from": "ship@2.2",
+   "to": "ship@2.35",
+   "kind": "image"
+  },
+  {
+   "at": "ship.4-0.05",
+   "img": "icarus",
+   "from": "sails@3.0",
+   "to": "sails@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "legs-0.1",
+   "img": "icarus",
+   "from": "shipwater@2.2",
+   "to": "shipwater@2.35",
+   "kind": "image"
+  },
+  {
+   "at": "legs.8-0.05",
+   "img": "icarus",
+   "from": "legs@4.0",
+   "to": "legs@4.2",
+   "kind": "image"
+  },
+  {
+   "at": "legs.12-0.05",
+   "img": "icarus",
+   "from": "legs@4.4",
+   "to": "legs@4.6",
+   "hit": "small",
+   "kind": "image"
+  },
+  {
+   "at": "head-0.1",
+   "img": "icarus",
+   "from": "bushes@2.2",
+   "to": "bushes@2.35",
+   "kind": "image"
+  },
+  {
+   "at": "head.7-0.05",
+   "img": "icarus",
+   "from": "deadhead@5.0",
+   "to": "deadhead@4.4",
+   "dim": -0.2,
+   "kind": "image"
+  },
+  {
+   "at": "head.12-0.05",
+   "img": "icarus",
+   "from": "plow@2.2",
+   "to": "plow@2.35",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "head.19-0.05",
+   "img": "icarus",
+   "from": "plowman@1.6",
+   "to": "plowman@1.7",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "bird-0.1",
+   "img": "icarus",
+   "from": "right@1.6",
+   "to": "right@1.7",
+   "kind": "image"
+  },
+  {
+   "at": "bird.4-0.05",
+   "img": "icarus",
+   "from": "branch@3.2",
+   "to": "branch@3.4",
+   "kind": "image"
+  },
+  {
+   "at": "bird.11-0.05",
+   "img": "icarus",
+   "from": "partridge@4.8",
+   "to": "partridge@5.0",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "talus-0.1",
+   "img": "icarus",
+   "from": "partridge@4.2",
+   "to": "partridge@4.35",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "talus.15-0.05",
+   "img": "icarus",
+   "from": "city@2.4",
+   "to": "city@2.55",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "talus.19-0.05",
+   "img": "icarus",
+   "from": "cliff@2.6",
+   "to": "cliff@2.75",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "talus.27-0.05",
+   "img": "icarus",
+   "from": "partridge@4.8",
+   "to": "partridge@4.95",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "burial-0.1",
+   "img": "icarus",
+   "from": "legs@3.4",
+   "to": "legs@3.55",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "burial.5-0.05",
+   "img": "icarus",
+   "from": "partridge@5.2",
+   "to": "partridge@5.4",
+   "kind": "image"
+  },
+  {
+   "at": "witness-0.1",
+   "img": "icarus",
+   "from": "branch@2.4",
+   "to": "branch@2.55",
+   "kind": "image"
+  },
+  {
+   "at": "witness.6-0.05",
+   "img": "icarus",
+   "from": "partridge@4.4",
+   "to": "partridge@4.6",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "coda-0.1",
+   "img": "icarus",
+   "from": "whole@1.0",
+   "to": "whole@1.02",
+   "frame": true,
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "coda.5-0.05",
+   "img": "icarus",
+   "from": "plowman@1.4",
+   "to": "plowman@1.5",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "reflect-0.1",
+   "img": "icarus",
+   "from": "plowman@1.9",
+   "to": "plowman@2.0",
+   "kind": "image"
+  },
+  {
+   "at": "reflect.4-0.05",
+   "img": "icarus",
+   "from": "partridge@3.4",
+   "to": "partridge@3.55",
+   "kind": "image"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "icarus",
+   "from": "wide@1.05",
+   "to": "wide@1.1",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "ovid",
+   "to": "ovid.23-0.1",
+   "text": "OVID · METAMORPHOSES"
+  },
+  {
+   "type": "ring",
+   "at": "legs.9",
+   "to": "legs$+0.3",
+   "img": "icarus",
+   "point": "legs",
+   "rx": 150,
+   "ry": 110,
+   "rot": -20
+  },
+  {
+   "type": "ring",
+   "at": "head.8",
+   "to": "head.12-0.1",
+   "img": "icarus",
+   "point": "deadhead",
+   "rx": 120,
+   "ry": 120,
+   "rot": 0
+  },
+  {
+   "type": "ring",
+   "at": "bird.12",
+   "to": "bird$+0.6",
+   "img": "icarus",
+   "point": "partridge",
+   "rx": 200,
+   "ry": 150,
+   "rot": 0
+  },
+  {
+   "type": "label",
+   "from": "coda",
+   "to": "coda.5-0.1",
+   "text": "BRUSSELS · 1912"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "FINE ARTS MUSEUM · BRUSSELS"
+  }
+ ],
+ "nocap": [],
+ "sfx": [
+  {
+   "at": "bird.12",
+   "fx": "impact",
+   "gain": 0.3
+  }
+ ],
+ "music": {
+  "transpose": -2,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "myth-0.2",
+    "myth$+0.5"
+   ],
+   "heartbeat": [
+    "bird.4-0.1",
+    "bird.11-0.15"
+   ],
+   "choir": [
+    "bird.11-0.1",
+    "witness$+0.8"
+   ],
+   "drop": [
+    "ovid.23-0.2",
+    "ovid$+0.4"
+   ]
+  }
+ },
+ "meta": {
+  "painter": "Pieter Bruegel the Elder",
+  "born": 1525,
+  "died": 1569,
+  "painting": "Landscape with the Fall of Icarus",
+  "year": "c. 1560",
+  "museum": "Royal Museums of Fine Arts of Belgium",
+  "city": "Brussels",
+  "image": "icarus",
+  "image_credit": "Royal Museums of Fine Arts of Belgium, Brussels, via Google Arts & Culture and Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1569,
+  "note": "Bruegel d. 1569 (any later copyist also long dead: the canvas dates 1555-1635 per the museum): public domain. Commons file from Google Arts & Culture, tagged public domain."
+ },
+ "cover": {
+  "question": "Who's <i>watching</i> him drown?",
+  "name": "PIETER BRUEGEL",
+  "work": "Landscape with the Fall of Icarus",
+  "focus": [
+   0.82,
+   0.8
+  ],
+  "span": 0.42,
+  "answered_by": "Nobody human: the only witness is the partridge on the branch, in Ovid the boy Talus whom Daedalus threw from a citadel, who cackled for joy at Icarus's burial"
+ },
+ "facts": [
+  {
+   "claim": "Landscape with the Fall of Icarus, Royal Museums of Fine Arts of Belgium, Brussels; oil on canvas; the composition is Bruegel's design, the execution is uncertain ('Pieter Bruegel the Elder (after?)')",
+   "source": "https://artsandculture.google.com/asset/landscape-with-the-fall-of-icarus-pieter-bruegel-the-elder-after/6gGkgMwPyiEqUQ ; https://artsandculture.google.com/story/ewUxXpmuNdcLJg ; https://www.britannica.com/topic/Landscape-with-the-Fall-of-Icarus"
+  },
+  {
+   "claim": "In Ovid's Metamorphoses (Book VIII), Daedalus makes wings of feathers and wax for himself and Icarus; Icarus flies too near the sun, the wax melts and he falls into the sea",
+   "source": "https://ovid.lib.virginia.edu/trans/Metamorph8.htm"
+  },
+  {
+   "claim": "In the foreground a ploughman steers his plough without a care for Icarus; a shepherd gazes at the sky; the fisherman pays no attention to Icarus in the water",
+   "source": "https://artsandculture.google.com/exhibit/landscape-with-the-fall-of-icarus/MgIyXpmuNdcLJg"
+  },
+  {
+   "claim": "Ovid names an angler, a shepherd and a ploughman who saw Daedalus and Icarus and stood amazed, believing them gods",
+   "source": "https://ovid.lib.virginia.edu/trans/Metamorph8.htm"
+  },
+  {
+   "claim": "The ship sails with wind-filled sails towards the port; only Icarus's legs can be seen flailing above the water",
+   "source": "https://artsandculture.google.com/exhibit/landscape-with-the-fall-of-icarus/MgIyXpmuNdcLJg"
+  },
+  {
+   "claim": "The head of a man in the undergrowth may reference the proverb 'No plough will stop for a dying man'",
+   "source": "https://artsandculture.google.com/exhibit/landscape-with-the-fall-of-icarus/MgIyXpmuNdcLJg"
+  },
+  {
+   "claim": "The partridge above the fisherman refers to an earlier part of the Metamorphoses: Daedalus's attempt to kill his nephew, whom Pallas turned into a bird",
+   "source": "https://artsandculture.google.com/exhibit/landscape-with-the-fall-of-icarus/MgIyXpmuNdcLJg ; https://ovid.lib.virginia.edu/trans/Metamorph8.htm"
+  },
+  {
+   "claim": "Ovid: Daedalus's nephew (Talus, son of his sister Perdix), twelve years old, invented the saw; jealous Daedalus hurled him from Minerva's sacred citadel; Minerva caught him and turned him into the partridge",
+   "source": "https://ovid.lib.virginia.edu/trans/Metamorph8.htm"
+  },
+  {
+   "claim": "Ovid: as Daedalus laid his son in the grave, a partridge poked its head out from a muddy ditch, cackling joyfully, with whirring wings",
+   "source": "https://ovid.lib.virginia.edu/trans/Metamorph8.htm"
+  },
+  {
+   "claim": "The painting entered the Royal Museums' collection in 1912, the year it appeared on the art market; its authorship is contested and technical studies have not reached a consensus",
+   "source": "https://artsandculture.google.com/story/ewUxXpmuNdcLJg ; https://www.codart.nl/research-study/quot-landscape-with-the-fall ; https://www.britannica.com/topic/Landscape-with-the-Fall-of-Icarus"
+  }
+ ],
+ "caption": "Everyone in this painting ignores a boy who is drowning. Except one.\n\nLandscape with the Fall of Icarus is a design by Pieter Bruegel. In Ovid's Metamorphoses, Daedalus builds wings of feathers and wax for himself and his son; Icarus flies too close to the sun, the wax melts, and he falls into the sea. Ovid even describes a ploughman, a shepherd and an angler who look up in amazement and take the flyers for gods.\n\nHere nobody looks up. The ploughman watches his furrow, the shepherd stares at the empty sky, the fisherman at his line, and the ship sails on to port. Icarus is two pale legs in the water.\n\nThe only witness sits on the branch above the fisherman: a partridge. In Ovid it was once a boy, Daedalus's twelve-year-old nephew, who invented the saw. His jealous uncle threw him from a citadel, and Minerva turned him into a bird. When Daedalus buried his son, a partridge watched from a ditch, cackling for joy.\n\nP.S. The painting surfaced in 1912, and experts still argue whether Bruegel's own hand painted it.\n\nIt hangs in the Royal Museums of Fine Arts of Belgium, in Brussels.\n\n👁️ Had you ever noticed the bird?",
+ "caption_short": "Everyone in this painting ignores a drowning boy. Except one witness. Bruegel's Fall of Icarus 👁️",
+ "youtube_title": "Who's Watching Him Drown? Bruegel's Fall of Icarus",
+ "hashtags_instagram": [
+  "#bruegel",
+  "#icarus",
+  "#arthistory",
+  "#brussels",
+  "#mythology"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#bruegel",
+  "#icarus",
+  "#mythology"
+ ],
+ "hashtags": [
+  "#bruegel",
+  "#icarus",
+  "#falloficarus",
+  "#finearts",
+  "#brussels",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#mythology",
+  "#ovid"
+ ]
+}

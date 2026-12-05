@@ -1,0 +1,402 @@
+{
+ "slug": "rossetti-beata-beatrix",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "images": {
+  "beatrix": {
+   "file": "src/beatrix.jpg",
+   "commons": "File:Dante Gabriel Rossetti - Beata Beatrix - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.53,
+     0.22
+    ],
+    "faceup": [
+     0.53,
+     0.3
+    ],
+    "bird": [
+     0.72,
+     0.68
+    ],
+    "beak": [
+     0.645,
+     0.69
+    ],
+    "poppy": [
+     0.645,
+     0.765
+    ],
+    "poppyring": [
+     0.64,
+     0.72
+    ],
+    "hands": [
+     0.78,
+     0.86
+    ],
+    "handsup": [
+     0.74,
+     0.8
+    ],
+    "dante": [
+     0.83,
+     0.25
+    ],
+    "bust": [
+     0.5,
+     0.4
+    ]
+   }
+  }
+ },
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_nocturne.ogg",
+    "commons": "File:Chopin Nocturne in Em, Op. posth. 72.ogg",
+    "from": 0,
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Chopin, Nocturne in E minor, Op. posth. 72 · Wikimedia Commons, CC0"
+   }
+  ],
+  "heartbeat": [
+   0.2,
+   "hook.10-0.15"
+  ],
+  "heartbeat_gain": 0.2
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "He finished this portrait after his wife died of an overdose.",
+     0.75,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "bird",
+   "perf": [
+    [
+     "Look at the red bird: he called her his Dove.",
+     0.6,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "poppy",
+   "perf": [
+    [
+     "In its beak, a white poppy: the source of her laudanum.",
+     0.6,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "coffin",
+   "perf": [
+    [
+     "When she died, he buried his poems in her coffin.",
+     0.55,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "grave",
+   "perf": [
+    [
+     "Seven years later, he had her grave dug up to get them back.",
+     0.7,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "swore",
+   "perf": [
+    [
+     "Yet he insisted this painting does not show her death.",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "trance",
+   "perf": [
+    [
+     "Only a *trance.*",
+     0.8,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in Tate Britain, in London.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "formula": "F3",
+ "format": "caption",
+ "variant": "look-closer",
+ "silent": true,
+ "hook_type": "dark",
+ "experiment": {
+  "id": "E3",
+  "arm": "A"
+ },
+ "teaser": "His dead wife, painted in a trance",
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "say": {},
+ "ipa": {
+  "Rossetti": "ɹoʊzˈɛti"
+ },
+ "respell": {
+  "Rossetti": "roh-ZET-ee"
+ },
+ "chirp_say": {},
+ "shots": [
+  {
+   "at": 0,
+   "img": "beatrix",
+   "from": "faceup@2.4",
+   "to": "faceup@2.3",
+   "kind": "image",
+   "dim": -0.15
+  },
+  {
+   "at": "hook.10-0.05",
+   "img": "beatrix",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big",
+   "dim": -0.2
+  },
+  {
+   "at": "bird-0.12",
+   "img": "beatrix",
+   "from": "bird@2.6",
+   "to": "bird@2.75",
+   "kind": "image",
+   "dim": -0.2
+  },
+  {
+   "at": "poppy-0.12",
+   "img": "beatrix",
+   "from": "poppy@3.6",
+   "to": "poppy@3.8",
+   "kind": "image",
+   "dim": -0.2
+  },
+  {
+   "at": "coffin-0.12",
+   "img": "beatrix",
+   "from": "handsup@2.2",
+   "to": "handsup@2.35",
+   "kind": "image",
+   "gray": 1,
+   "dim": -0.2
+  },
+  {
+   "at": "grave-0.12",
+   "img": "beatrix",
+   "from": "bust@1.5",
+   "to": "bust@1.6",
+   "kind": "image",
+   "gray": 1,
+   "dim": -0.1
+  },
+  {
+   "at": "swore-0.12",
+   "img": "beatrix",
+   "from": "faceup@2.0",
+   "to": "faceup@2.12",
+   "kind": "image",
+   "dim": -0.15
+  },
+  {
+   "at": "trance-0.12",
+   "img": "beatrix",
+   "from": "face@2.6",
+   "to": "face@2.75",
+   "sway": 0.006,
+   "hit": "big",
+   "dim": -0.15
+  },
+  {
+   "at": "ending-0.12",
+   "img": "beatrix",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6",
+   "kind": "image",
+   "sway": 0.006,
+   "dim": -0.2
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "hook.10",
+   "to": "bird-0.12",
+   "text": "D. G. ROSSETTI · 1864–70"
+  },
+  {
+   "type": "ring",
+   "at": "bird.3",
+   "to": "bird$+0.3",
+   "img": "beatrix",
+   "point": "beak",
+   "rx": 150,
+   "ry": 120,
+   "rot": 0
+  },
+  {
+   "type": "ring",
+   "at": "poppy.4",
+   "to": "poppy$+0.3",
+   "img": "beatrix",
+   "point": "poppy",
+   "rx": 170,
+   "ry": 150,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "TATE BRITAIN · LONDON"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "meta": {
+  "painter": "Dante Gabriel Rossetti",
+  "born": 1828,
+  "died": 1882,
+  "painting": "Beata Beatrix",
+  "year": "c. 1864–70",
+  "museum": "Tate Britain",
+  "city": "London",
+  "image": "beatrix",
+  "image_credit": "Tate, London (N01279), via Google Arts & Culture and Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1882,
+  "note": "Rossetti d. 1882: public domain. Commons file from Google Art Project, tagged public domain. Music: Chopin (d. 1849) recording tagged CC0 on Commons."
+ },
+ "cover": {
+  "question": "Dead, or <i>dreaming?</i>",
+  "name": "DANTE GABRIEL ROSSETTI",
+  "work": "Beata Beatrix, c. 1864–70",
+  "focus": [
+   0.53,
+   0.22
+  ],
+  "span": 0.6,
+  "answered_by": "Rossetti insisted it is not her death but a trance: Beatrice (his wife Elizabeth Siddal) lifted towards heaven; the bird and the white poppy point to her laudanum overdose"
+ },
+ "facts": [
+  {
+   "claim": "Beata Beatrix, Tate (N01279), c. 1864–70, oil on canvas; a memorial to Rossetti's wife Elizabeth Siddal, the model for Beatrice, who died in 1862",
+   "source": "https://www.tate.org.uk/art/research-publications/the-sublime/dante-gabriel-rossetti-beata-beatrix-r1104876 ; https://www.tate.org.uk/art/artworks/rossetti-beata-beatrix-n01279"
+  },
+  {
+   "claim": "He had begun studies and a painting of Siddal as Beatrice before her death in early 1862; he took it up again in 1863-64 and completed it in 1870",
+   "source": "https://rossettiarchive.iath.virginia.edu/docs/s168.rap.html"
+  },
+  {
+   "claim": "Siddal died of a laudanum overdose (probable suicide) on 11 February 1862",
+   "source": "https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/ ; https://api.artic.edu/api/v1/artworks/16551"
+  },
+  {
+   "claim": "'The Dove' was Rossetti's nickname for Siddal; the dove (painted red, non-naturalistic) delivers a white poppy, a symbol of the laudanum that killed her",
+   "source": "https://api.artic.edu/api/v1/artworks/16551 ; https://rossettiarchive.iath.virginia.edu/docs/s168.rap.html ; https://www.tate.org.uk/art/research-publications/the-sublime/dante-gabriel-rossetti-beata-beatrix-r1104876"
+  },
+  {
+   "claim": "Rossetti put the manuscript of his unpublished poems in Siddal's coffin at her funeral in 1862",
+   "source": "https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/ ; https://www.tate.org.uk/art/research-publications/the-sublime/dante-gabriel-rossetti-beata-beatrix-r1104876"
+  },
+  {
+   "claim": "Seven and a half years later, encouraged by Charles Augustus Howell, he had the poems exhumed at Highgate Cemetery on the night of 5 October 1869; they were published in Poems (1870)",
+   "source": "https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/ ; https://rossettiarchive.iath.virginia.edu/docs/1-1870.exhum.raw.html"
+  },
+  {
+   "claim": "Rossetti was adamant that the painting does not represent her death, but shows her in a trance or spiritual state",
+   "source": "https://api.artic.edu/api/v1/artworks/16551 ; https://rossettiarchive.iath.virginia.edu/docs/s168.rap.html"
+  }
+ ],
+ "caption": "He finished this portrait after his wife died of an overdose.\n\nDante Gabriel Rossetti had begun painting his wife, Elizabeth Siddal, as Dante's Beatrice before she died of a laudanum overdose in February 1862. He took the picture up again in 1864 and finished it in 1870.\n\nLook at the red bird: 'the Dove' was his pet name for her. In its beak it carries a white poppy, the flower opium (and her laudanum) comes from.\n\nAt her funeral, Rossetti laid the manuscript of his unpublished poems in her coffin. Seven and a half years later, on the night of 5 October 1869, he had them dug up at Highgate Cemetery and published them in 1870.\n\nYet he insisted this painting does not show her death. Only a trance: Beatrice lifted from earth to heaven.\n\nIt hangs in Tate Britain, in London.\n\n👁️ Death, or a trance: what do you see?",
+ "caption_short": "He finished this portrait after his wife died of an overdose. Look at the bird. 👁️",
+ "youtube_title": "Dead, or Dreaming? Rossetti's Beata Beatrix and His Wife's Overdose",
+ "hashtags_instagram": [
+  "#rossetti",
+  "#beatabeatrix",
+  "#arthistory",
+  "#tatebritain",
+  "#darkart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#rossetti",
+  "#beatabeatrix",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#rossetti",
+  "#beatabeatrix",
+  "#elizabethsiddal",
+  "#tatebritain",
+  "#london",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#preraphaelite",
+  "#darkhistory"
+ ]
+}
