@@ -85,7 +85,7 @@ def tell(slug):
     titles = yt.get("titles", ["", ""]) + ["", ""]
     when = datetime.datetime.fromisoformat(r.get("publish_at") or publish_at(st["slot"])).strftime("%a %d %b, %H:%M")
     notes = open(os.path.join(d, "notes.txt")).read().strip() if os.path.exists(os.path.join(d, "notes.txt")) else ""
-    T.album(chat, [(os.path.join(out, "thumb_a.jpg"), "Thumbnail A (set)"), (os.path.join(out, "thumb_b.jpg"), f"Thumbnail B: {html.escape(yt.get('thumbnail', {}).get('words', ''))}")])
+    T.call("sendPhoto", {"chat_id": chat, "caption": "Thumbnail (set): the face close-up, no text"}, {"photo": os.path.join(out, "thumb_a.jpg")})
     prev = os.path.join(out, f"{slug}_review_720p.mp4")
     if os.path.exists(prev) and os.path.getsize(prev) > 48e6:     # Telegram bots send up to 50 MB
         small = os.path.join(out, f"{slug}_tg.mp4")
@@ -97,9 +97,9 @@ def tell(slug):
            f"Goes public <b>{when}</b> (private until then) · {words} words · {len(st.get('facts', []))} sourced facts")
     T.call("sendVideo", {"chat_id": chat, "caption": cap[:1024], "parse_mode": "HTML", "supports_streaming": "true", "width": 960, "height": 540},
            {"video": prev}, timeout=600)
-    T.send(chat, (f"<b>Title B</b> (Test &amp; compare): {html.escape(titles[1])}\n"
+    T.send(chat, (f"<b>Title B</b> (for a title test, if you want one): {html.escape(titles[1])}\n"
                   + (f"\n<b>Claude's notes</b>\n{html.escape(notes)}\n" if notes else "")
-                  + f"\nIn Studio before it goes public: Test &amp; compare (title B + thumbnail B) and the end screen; pin the comment after it posts.\n"
+                  + f"\nIn Studio before it goes public: the end screen (and a title test if you want one); pin the comment after it posts.\n"
                   f"Something wrong? Set it to Private in Studio and tell Claude in a chat.\n{r.get('studio', '')}"))
 
 

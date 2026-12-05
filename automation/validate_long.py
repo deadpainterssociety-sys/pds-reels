@@ -2,7 +2,7 @@
 usage: python automation/validate_long.py <slug>      prints the problems; exit 1 if there are any
 """
 import datetime, json, math, os, re, sys
-from common import ROOT, unsourced_facts, source_domains, weak_source
+from common import ROOT, unsourced_facts, source_domains, weak_source, risky_music, missing_chirp_ipa, hyphen_respellings
 
 
 def words(t): return len(re.sub(r"[*_]", "", t).split())
@@ -41,6 +41,13 @@ def check(slug, light=False):
     facts = st.get("facts", [])
     if len(facts) < 18: p.append(f"{len(facts)} facts (want 20–30, one per narrated claim)")
     if any(not f.get("source", "").startswith("http") for f in facts): p.append("a fact without a source URL")
+    # Gigi, 5 Dec 2026: pronunciation and music copyright
+    miss = missing_chirp_ipa(st)
+    if miss: p.append(f"no chirp_ipa for {', '.join(miss[:8])}: give every non-English name its IPA (BE VERY CAREFUL WITH PRONUNCIATION)")
+    hy = hyphen_respellings(st)
+    if hy: p.append(f"hyphenated chirp_say respelling for {', '.join(hy)}: Chirp spells those out letter by letter; use chirp_ipa")
+    rm = risky_music(st)
+    if rm: p.append(f"recording at risk of a copyright claim: {rm[0][:90]} (famous performer/label transfer; pipeline/music_blocklist.json)")
     weak = unsourced_facts(facts)   # Gigi, 28 Nov 2026: reliable sources first, Wikipedia only as a pointer (LONG.md step 2)
     if weak: p.append(f"{len(weak)} fact(s) rest only on Wikipedia/blogs/social media: add a museum, scholar, archive, catalogue or serious newspaper URL, or cut the claim (first: {weak[0][:70]})")
     imgs = st.get("images", {})

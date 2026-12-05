@@ -47,7 +47,7 @@ jobs:
           print(f"🎬 <b>Long video scheduled</b>: {html.escape(titles[0] if titles else os.environ['SLUG'])}\n"
                 f"Goes public {html.escape(r['publish_at'])} (private until then).\n"
                 + "".join(f"• {html.escape(n)}\n" for n in r["notes"]) +
-                f"\nIn Studio before then: Test &amp; compare (title B: {html.escape(titles[1] if len(titles) > 1 else '-')}, thumbnail B) and the end screen.\n"
+                f"\nIn Studio before then: the end screen (and a title test if you want one: title B: {html.escape(titles[1] if len(titles) > 1 else '-')}).\n"
                 f"{r['studio']}")
           PY
           python3 automation/bot.py say "$(cat msg.html)"

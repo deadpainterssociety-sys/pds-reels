@@ -1,0 +1,12 @@
+{
+ "_why": "Gigi, 5 Dec 2026: the Flavitsky Short was blocked in some regions by a Content ID claim on a public-domain recording. Labels register remasters of historical recordings, so recordings by famous performers/conductors/orchestras and transfers of commercial records are out, even when public domain. Add every recording that gets a claim to 'claimed'.",
+ "claimed": [
+  "File:Sergei Rachmaninoff performs Rachmaninoff's Prelude in C sharp minor, Op. 3.ogg"
+ ],
+ "risky_patterns": [
+  "\\bperforms\\b", "European Archive", "Philharmoniker", "Philharmonic", "Staatsoper", "\\([^)]*,\\s*19[0-8]\\d\\)",
+  "Toscanini", "Bruno Walter", "Karajan", "Furtw", "Stokowski", "Klemperer", "Mengelberg", "Fourestier", "Caruso",
+  "Heifetz", "Kreisler", "Horowitz", "Cortot", "Paderewski", "Casals", "Schnabel", "Gieseking", "Victor", "HMV",
+  "Columbia", "Grammophon", "Decca", "Odeon", "Pathé"
+ ]
+}

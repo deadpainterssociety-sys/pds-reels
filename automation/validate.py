@@ -6,7 +6,7 @@ step output: ok=<slugs> rejected=<json [{slug, problems}]>
 """
 import datetime, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import CONFIG, ROOT, now, gh_output, save_schedule, schedule, set_state, state, story, unsourced_facts
+from common import CONFIG, ROOT, now, gh_output, save_schedule, schedule, set_state, state, story, unsourced_facts, risky_music, missing_chirp_ipa, hyphen_respellings
 
 MIN_YEARS = 70
 HOOK_TYPES = ("dark", "time-gap", "craft", "sacred-strange", "dark-legend", "damage", "hidden")   # PLAYBOOK §2
@@ -79,6 +79,13 @@ def problems(slug):
     facts = st.get("facts", [])
     if len(facts) < 4: p.append(f"only {len(facts)} facts listed")
     if any("http" not in f.get("source", "") and "Wikipedia" not in f.get("source", "") for f in facts): p.append("a fact without a source URL")
+    # Gigi, 5 Dec 2026: pronunciation and music copyright
+    miss = missing_chirp_ipa(st)
+    if miss: p.append(f"no chirp_ipa for {', '.join(miss[:8])}: give every non-English name its IPA (BE VERY CAREFUL WITH PRONUNCIATION)")
+    hy = hyphen_respellings(st)
+    if hy: p.append(f"hyphenated chirp_say respelling for {', '.join(hy)}: Chirp spells those out letter by letter; use chirp_ipa")
+    rm = risky_music(st)
+    if rm: p.append(f"recording at risk of a copyright claim: {rm[0][:90]} (famous performer/label transfer; pipeline/music_blocklist.json)")
     weak = unsourced_facts(facts)   # Gigi, 28 Nov 2026: reliable sources first, Wikipedia only as a pointer (CLAUDE.md step 2)
     if weak: p.append(f"{len(weak)} fact(s) rest only on Wikipedia/blogs/social media: add a museum, scholar, archive, catalogue or serious newspaper URL, or cut the claim (first: {weak[0][:70]})")
     labels = [o for o in st.get("overlays", []) if o.get("type") == "label"]   # bare-minimum text on screen (Gigi, 28 Nov 2026)

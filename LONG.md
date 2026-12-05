@@ -90,13 +90,22 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
 - Pauses: 0.15–0.3 between clauses, 0.8–1.2 after a beat lands, 2.8–3.5 at the end of a chapter (the chapter card
   and the music's breath, step 4).
 - `"lead": 3.0` in the story (plan.py): 3 s of music alone on the painting before line 1 (step 4).
-- `chirp_say`: plain respellings for names Chirp may anglicise ("Yavornytsky": "Yavor-nitsky"); `ipa` for Kokoro.
+- **BE VERY CAREFUL WITH PRONUNCIATION (Gigi, 5 Dec 2026: "Stasiak" came out "S-T-A-shak" in the film).** Every
+  non-English name (every `ipa` key, every word with an accent or a foreign cluster) gets `chirp_ipa` in the story:
+  standard IPA with English sounds only and a stress mark, from the name's real pronunciation (Wiktionary IPA, Forvo,
+  museum audio): `{"Stasiak": "ˈstɑːʃæk", "Stańczyk": "ˈstɑːntʃɪk"}`. tts_chirp.py sends it as SSML `<phoneme>`. No
+  hyphenated `chirp_say` respellings (Chirp spells them out). `ipa` stays for the Kokoro check. `validate_long.py` checks.
 
 ## 4. Images and music (CI downloads directly: be patient, give these Bash calls a 1800000 ms timeout)
 - `python pipeline/commons.py search "<query>" 10` and `info "File:…"` (licence, author, size). 20–30 images: the
   painting (≥ 3000 px, `depth: True`, `long: 3840`), its versions and studies, the people (portraits/photos), places,
   documents, other works mentioned. Public domain preferred; CC BY/BY-SA only with the author's name: image `credit`,
   an on-screen `credit` overlay, and a line in `youtube.credits`.
+- **No recordings that get claimed (Gigi, 5 Dec 2026: the Flavitsky Short was blocked in some regions by a claim on
+  "Sergei Rachmaninoff performs…").** Never a famous performer, conductor or orchestra, or a transfer of a commercial
+  record (European Archive LPs, "(Conductor, 1953)"), even when public domain: labels register remasters in Content ID.
+  Prefer Musopen, U.S. military bands and recordings their performer released under CC0/CC BY. `pipeline/music_blocklist.json`
+  lists claimed recordings and risky patterns; `validate_long.py` rejects them.
 - Music: 4–8 public-domain recordings from Commons (Musopen and similar; composer died before 1956, check the
   recording's licence) that fit the country/period/mood; declare them in `MUSIC["tracks"]` with `commons` titles
   (3–5 for an E4 arm-B film).
@@ -152,8 +161,10 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   `build/resolved.json`), assemble contact sheets of 20 and **Read every sheet**. Check: faces not cut, the right person
   under each lower third, labels readable, nothing blurry/black/empty, CC credits present, no awkward crops. Fix and
   re-check the fixed shots. Expect two or three rounds.
-- `python pipeline/thumb.py <slug>`: thumb A (no text) and B (`youtube.thumbnail.words`, ≤ 4 words, one in caps).
-  Read both: a close-up on the most expressive face(s), span ≈ 0.3–0.45, nothing cut awkwardly.
+- `python pipeline/thumb.py <slug>`: ONE thumbnail, no text (Gigi, 5 Dec 2026: the no-text close-ups were "clear
+  winners"; "zoom 2" for every video): the main face filling the frame at 15.5 % of the painting's height, from the
+  full-resolution original. Set `youtube.thumbnail.focus` on that face (eyes about the middle); `words` and `span` are no
+  longer used. Look at it: the face sharp, not cut by the edge, the expression readable at phone size.
 - **Packaging sells a question, not a mood (Gigi, 25 Nov 2026: Repin's "These Men Are Laughing at an Emperor" +
   "INSULTING an Empire" got 147 impressions and 0 clicks).** The thumbnail shows ONE action or oddity a stranger can
   read at phone size (the scribe writing the letter, not a crowd), and its words pose the question or claim the video

@@ -54,7 +54,13 @@
    "Dostoevsky": "doss-tuh-YEF-skee",
    "Fyodor": "FYOH-dor"
   },
-  "_respell": "Cloned voice only (pipeline/tts_clone.py): Chatterbox reads plain text, so a name it says wrong is written the way it sounds. Kokoro uses `ipa` instead."
+  "_respell": "Cloned voice only (pipeline/tts_clone.py): Chatterbox reads plain text, so a name it says wrong is written the way it sounds. Kokoro uses `ipa` instead.",
+  "chirp_ipa": {
+   "Stasiak": "ˈstɑːʃæk",
+   "Stańczyk": "ˈstɑːntʃɪk",
+   "Matejko": "mɑːˈteɪkoʊ",
+   "Bochnia": "ˈbɒknjə"
+  }
  },
  "es": {
   "say": {},

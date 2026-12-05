@@ -7,7 +7,10 @@ checks keep the fast Kokoro voice with VOICE=kokoro). Same output as tts.py: bui
 - Phrase by phrase, exactly like tts.py: our pauses, our order, each phrase's speed multiplier sent as Chirp's own
   speakingRate (base rate × multiplier ÷ 0.95), so no time-stretching.
 - Plain text: Chirp knows most painter names. `say` applies; `ipa` and `respell` (made for Kokoro and Chatterbox) don't.
-  A name it gets wrong: story.json "chirp_say": {"Gautreau": "Go-tro"} rewrites it for this voice only.
+- Names: story.json "chirp_ipa": {"Stasiak": "ˈstaɕak"} (standard IPA) is sent as SSML <phoneme> (Chirp 3 HD reads SSML
+  since Oct 2025); pipeline/pronounce.json en-us "chirp_ipa" holds the reusable ones. Gigi, 5 Dec 2026: the respelling
+  "Stah-shak" came out letter by letter ("S-T-A-shak"), so hyphenated respellings are out. If Google refuses the SSML,
+  the phrase falls back to plain text with "chirp_say".
 - Chirp is deterministic, so every phrase is cached in src/voice-chirp/ (kept with the images in the private release):
   the morning build and a revision reuse what was already voiced and only pay for changed phrases.
 - The recogniser checks each new phrase; a weak one is reported (a retry would sound the same).
@@ -31,8 +34,8 @@ def engine(lang):
     return e if e and e.get("engine") == "chirp" else None
 
 
-def synth(voice, text, rate):
-    body = {"input": {"text": text}, "voice": {"languageCode": voice.split("-Chirp")[0], "name": voice},
+def synth(voice, text, rate, ssml=None):
+    body = {"input": {"ssml": ssml} if ssml else {"text": text}, "voice": {"languageCode": voice.split("-Chirp")[0], "name": voice},
             "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": round(rate, 3)}}
     rq = urllib.request.Request(URL, data=json.dumps(body).encode(),
                                 headers={"Content-Type": "application/json", "X-Goog-Api-Key": os.environ["GOOGLE_TTS_KEY"]})
@@ -48,8 +51,9 @@ def synth(voice, text, rate):
 
 
 class Voice:
-    def __init__(self, cfg, cache, say, chirp_say, lang):
+    def __init__(self, cfg, cache, say, chirp_say, lang, chirp_ipa=None):
         self.cfg, self.cache, self.say, self.cs, self.lang = cfg, cache, say, chirp_say, lang
+        self.ipa = {k: v for k, v in (chirp_ipa or {}).items() if v}
         self.made = self.cached = self.chars = 0; os.makedirs(cache, exist_ok=True)
 
     def text(self, t):
@@ -57,13 +61,29 @@ class Voice:
         for k, v in {**self.say, **self.cs}.items(): t = re.sub(rf"\b{re.escape(k)}\b", v, t)
         return t
 
+    def ssml(self, raw):
+        """the phrase as SSML with a <phoneme> for every chirp_ipa name in it, or None when it has none"""
+        t = raw.replace("*", "").replace("…", "...")
+        for k, v in self.say.items(): t = re.sub(rf"\b{re.escape(k)}\b", v, t)
+        hits = [k for k in sorted(self.ipa, key=len, reverse=True) if re.search(rf"(?<!\w){re.escape(k)}(?!\w)", t)]
+        if not hits: return None
+        t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+        for k in hits:
+            ph = self.ipa[k].replace('"', "")
+            t = re.sub(rf"(?<!\w){re.escape(k)}(?!\w)", f'<phoneme alphabet="ipa" ph="{ph}">{k}</phoneme>', t)
+        return f"<speak>{t}</speak>"
+
     def phrase(self, raw, sp):
         rate = float(self.cfg.get("rate", 1.0)) * max(0.8, min(1.1, float(sp) / 0.95))
-        t = self.text(raw); voice = self.cfg["voice"]
-        key = hashlib.sha1(json.dumps([VERSION, voice, round(rate, 3), t]).encode()).hexdigest()[:16]
+        t = self.text(raw); voice = self.cfg["voice"]; ss = self.ssml(raw)
+        key = hashlib.sha1(json.dumps([VERSION, voice, round(rate, 3), ss or t]).encode()).hexdigest()[:16]
         path = os.path.join(self.cache, key + ".wav")
         if os.path.exists(path): self.cached += 1; return sf.read(path, dtype="float32")[0], None
-        a = C.trim(synth(voice, t, rate)); sf.write(path, a, SR); self.made += 1; self.chars += len(t)
+        try: a = synth(voice, t, rate, ssml=ss)
+        except RuntimeError as e:
+            if not ss: raise
+            print(f"  (SSML refused for {raw!r}: {str(e)[:120]}; plain text with chirp_say instead)"); a = synth(voice, t, rate)
+        a = C.trim(a); sf.write(path, a, SR); self.made += 1; self.chars += len(ss or t)
         check = None
         if self.lang.startswith("en"):
             s, h = C.score(a, [t, raw.replace("*", "")], set(), t); check = (s, h)
@@ -76,7 +96,8 @@ def story_voice(slug):
     if not cfg: sys.exit(f"no chirp voice configured for {lang} (config.json voice_engine)")
     G = json.load(open(os.path.join(PIPE, "pronounce.json"))).get(lang, {})
     say = {**G.get("say", {}), **st.get("say", {})}
-    v = Voice(cfg, os.path.join(sdir, "src", "voice-chirp"), say, st.get("chirp_say", {}), lang)
+    v = Voice(cfg, os.path.join(sdir, "src", "voice-chirp"), say, st.get("chirp_say", {}), lang,
+              {**G.get("chirp_ipa", {}), **st.get("chirp_ipa", {})})
     out = os.path.join(sdir, "build"); os.makedirs(out, exist_ok=True)
     lead = float(st.get("lead", 0.2)); audio = [np.zeros(int(lead * SR), np.float32)]; t = lead; tl = []; weak = []; t0 = time.time()   # "lead": music alone on the painting before line 1 (long videos 2.5–3.5 s, 28 Nov 2026)
     for ln in st["lines"]:
@@ -104,7 +125,7 @@ def story_voice(slug):
     nw = sum(len(l["words"]) for l in tl)
     print(f"voice chirp:{cfg['voice']} ({lang}): {len(full) / SR:.1f} s, {nw} words, {nw / (len(full) / SR) * 60:.0f} wpm overall · "
           f"{v.made} phrases voiced ({v.chars} characters), {v.cached} from cache, {time.time() - t0:.0f} s")
-    for lid, text, s, h in weak: print(f"  ⚠ {lid}: {s:.2f} for {text!r} — heard {h!r} (add a chirp_say respelling, or rephrase)")
+    for lid, text, s, h in weak: print(f"  ⚠ {lid}: {s:.2f} for {text!r} — heard {h!r} (add a chirp_ipa entry, or rephrase)")
 
 
 if __name__ == "__main__":

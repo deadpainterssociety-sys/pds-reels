@@ -2,7 +2,11 @@
 Variant A: no text (what the leaders' top videos use). Variant B: the same close-up with at most three words in the
 DPS serif, on a long translucent veil from the left. Test both with YouTube's Test & Compare.
 
-usage: python pipeline/thumb.py <story>   -> out/thumb_a.jpg, out/thumb_b.jpg
+Since 5 Dec 2026 (Gigi: "zoom 2 is the thumbnail close-up I want for all videos"; the no-text ones were "clear
+winners"): ONE thumbnail, no text, the face filling the frame: span 0.155 of the painting's height (Caravaggio 0.15, the
+devil 0.16), cut from the full-resolution original in src/. thumb_b.jpg is the same picture (the text test is over).
+
+usage: python pipeline/thumb.py <story>   -> out/thumb_a.jpg (= out/thumb_b.jpg)
 story.json "youtube": {"thumbnail": {"image": key, "focus": [x, y], "span": 0.2 (share of the painting's height shown),
                                      "at": [0.62, 0.45] (where the focus lands in the frame), "words": "HIS DINING ROOM"}}
 """
@@ -53,11 +57,12 @@ def render(crop_path, words, out_jpg):
 
 if __name__ == "__main__":
     sdir = story_dir(sys.argv[1]); st = json.load(open(f"{sdir}/story.json")); th = st["youtube"]["thumbnail"]
-    rs = json.load(open(f"{sdir}/build/resolved.json"))
-    src = os.path.join(PUBLIC, rs["images"][th["image"]]["src"])
+    orig = os.path.join(sdir, st.get("images", {}).get(th["image"], {}).get("file", "-"))
+    if os.path.exists(orig): src = orig            # the full-resolution original: sharp at a tight zoom
+    else:
+        rs = json.load(open(f"{sdir}/build/resolved.json")); src = os.path.join(PUBLIC, rs["images"][th["image"]]["src"])
     out = f"{sdir}/out"; os.makedirs(out, exist_ok=True); tmp = tempfile.mkdtemp()
-    a = os.path.join(tmp, "a.jpg"); up = crop(src, th["focus"], th.get("span", 0.22), th.get("at", [0.5, 0.42]), a)
+    a = os.path.join(tmp, "a.jpg"); up = crop(src, th["focus"], 0.155, th.get("at", [0.5, 0.42]), a)   # "zoom 2" (Gigi, 5 Dec 2026)
     render(a, "", f"{out}/thumb_a.jpg")
-    b = os.path.join(tmp, "b.jpg"); crop(src, th["focus"], th.get("span", 0.22), th.get("at_b", [0.7, 0.42]), b)
-    render(b, th.get("words", ""), f"{out}/thumb_b.jpg")
-    print(f"thumbnails -> {out}/thumb_a.jpg, thumb_b.jpg (close-up upscaled {up:.1f}x)")
+    import shutil; shutil.copyfile(f"{out}/thumb_a.jpg", f"{out}/thumb_b.jpg")   # no B any more: the no-text close-up won
+    print(f"thumbnail -> {out}/thumb_a.jpg (close-up scaled {up:.1f}x)")

@@ -108,7 +108,14 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
 - **The final voice is Google's Chirp 3 HD "Enceladus" (British, male; Gigi's pick, 12 Nov 2026)**, made at the morning build
   (`pipeline/tts_chirp.py`). Your checks here still use the fast Kokoro voice. Chirp reads plain text with its own pace:
   keep the phrase structure, pauses and per-phrase speeds as usual (they become Chirp's speaking rate); `ipa` and `respell`
-  don't apply to it. A name Chirp may get wrong goes in story.json `"chirp_say": {"Gautreau": "Go-tro"}` (plain spelling).
+  don't apply to it.
+- **BE VERY CAREFUL WITH PRONUNCIATION (Gigi, 5 Dec 2026: "Stasiak" came out "S-T-A-shak", and not for the first
+  time).** Every name that isn't plain English (every key in `ipa`, every word with an accent or a foreign letter
+  cluster: cz, sz, rz, ij, ł, ñ, é, ö…) gets a `chirp_ipa` entry in story.json: standard IPA with English sounds only
+  (ʃ not ɕ, tʃ not ʈʂ, x → k) and a stress mark, built from the name's real pronunciation (Wiktionary's IPA, Forvo, a
+  museum's audio guide), e.g. `"chirp_ipa": {"Stasiak": "ˈstɑːʃæk", "Velázquez": "vəˈlæskwɛθ"}`. It goes to Chirp as SSML
+  `<phoneme>`. Reusable ones go to `pipeline/pronounce.json` → `en-us` → `chirp_ipa`. Never a hyphenated respelling
+  in `chirp_say` ("Stah-shak" is read letter by letter). `validate.py` checks.
 - **Cloned voice** (`config.json` → `voice_clone.enabled: true`, Gigi's own pick): your voice checks here still use the fast
   Kokoro voice (the workflow sets `VOICE=kokoro`), and the final reel is voiced in the cloned voice (Chatterbox,
   `pipeline/tts_clone.py`) at the morning build. Chatterbox reads plain text and ignores `ipa`, so for EVERY name that has
@@ -137,6 +144,10 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   characters, at most 3 per reel; F4 series: one per work), `pin` (museum, on the ending), `title` (a name worth
   reading; add its span to `nocap`), `ring`/`hotspot` (point at a detail), `cut` (dashed keep-line + tinted removed
   strips), `stamp` (max one per reel, usually none), `credit` (CC photos, required). `validate.py` counts labels.
+- Recordings (F3 and any reel with `music.tracks`): never a famous performer, conductor or orchestra, or a transfer of a
+  commercial record, even when public domain (Gigi, 5 Dec 2026: the Flavitsky Short was blocked in some regions by a
+  claim on "Sergei Rachmaninoff performs…"). Musopen, U.S. military bands, performer-released CC0/CC BY recordings, or
+  our own score. `pipeline/music_blocklist.json` + `validate.py` check.
 - Music: change `transpose` vs. the last three stories; sections `cold` (backstory), `drop` (a comic beat), `choir`
   (the payoff), `heartbeat` (before the reveal). SFX on key words: `snip`, `tick`, `shutter`, `impact`, `chime`, `pop`.
 - Dark paintings or copies: brighten that shot with `"dim": -0.3`.

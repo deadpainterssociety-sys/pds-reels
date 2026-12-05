@@ -191,6 +191,34 @@ def unsourced_facts(facts):
     return [f.get("claim", "?") for f in facts if not any(not weak_source(u) for u in source_domains(f.get("source", "")))]
 
 
+def risky_music(st):
+    """recordings that risk a Content ID claim (pipeline/music_blocklist.json; Gigi, 5 Dec 2026)"""
+    b = json.load(open(os.path.join(ROOT, "pipeline", "music_blocklist.json")))
+    out = []
+    for t in (st.get("music") or {}).get("tracks", []):
+        c = t.get("commons", "") or ""
+        if c in b["claimed"] or any(re.search(p, c, re.I) for p in b["risky_patterns"]): out.append(c)
+    return out
+
+
+def missing_chirp_ipa(st):
+    """names the final voice may mangle with no chirp_ipa (Gigi, 5 Dec 2026: "Stasiak" came out "S-T-A-shak"):
+    every ipa key and every word with a non-English letter, minus story/global chirp_ipa"""
+    g = (json.load(open(os.path.join(ROOT, "pipeline", "pronounce.json"))).get("en-us") or {}).get("chirp_ipa", {})
+    have = {**g, **(st.get("chirp_ipa") or {})}
+    names = set(st.get("ipa") or {})
+    for l in st.get("lines", []):
+        for ph in l.get("perf", []):
+            for w in re.findall(r"[^\W\d_][\w'’-]*", ph[0].replace("*", "")):
+                w = re.sub(r"['’]s$", "", w)
+                if any(ord(c) > 127 and c.isalpha() for c in w): names.add(w)
+    return sorted(n for n in names if n not in have and re.sub(r"['’]s$", "", n) not in have)
+
+
+def hyphen_respellings(st):
+    return [k for k, v in (st.get("chirp_say") or {}).items() if re.search(r"[A-Za-z]-[A-Za-z]", v or "")]
+
+
 def env(name, required=True):
     v = os.environ.get(name, "").strip()
     if required and not v: raise SystemExit(f"missing secret/env {name}")

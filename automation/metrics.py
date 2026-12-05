@@ -68,10 +68,13 @@ def youtube_numbers(ids, notes, es=False):
     tok = Y.token(es); H = {"Authorization": f"Bearer {tok}"}; out = {i: {} for i in ids}
     global _H; _H = H
     for k in range(0, len(ids), 50):
-        r = Y.http("GET", f"{Y.API}/youtube/v3/videos?part=statistics&id={','.join(ids[k:k + 50])}", H)
+        r = Y.http("GET", f"{Y.API}/youtube/v3/videos?part=statistics,contentDetails&id={','.join(ids[k:k + 50])}", H)
         for it in r.get("items", []):
             st = it.get("statistics", {})
             out[it["id"]].update(views=int(st.get("viewCount", 0)), likes=int(st.get("likeCount", 0)), comments=int(st.get("commentCount", 0)))
+            rr = (it.get("contentDetails") or {}).get("regionRestriction") or {}   # 5 Dec 2026: copyright blocks (music claims)
+            if rr.get("blocked") or "allowed" in rr:
+                out[it["id"]]["blocked_regions"] = len(rr["blocked"]) if rr.get("blocked") else 249 - len(rr.get("allowed", []))
     base = "views,averageViewPercentage,averageViewDuration,shares,subscribersGained,likes,comments"
     try:
         try: r = analytics(H, "video", base + ",engagedViews,estimatedMinutesWatched", "video==" + ",".join(ids[:200]), maxResults=200)
@@ -348,6 +351,14 @@ def collect():
         age = (t - _parse(r["features"]["posted_at"])).total_seconds() / 3600
         r["instagram"].setdefault("snapshots", []).append({"at": _iso(t), "age_h": round(age, 1), **nums})
     alerts = hits(m)
+    told = m.setdefault("blocked_told", {})   # a video blocked somewhere (usually a music claim): tell Gigi once per change
+    for vid, nums in yt.items():
+        n = nums.get("blocked_regions") or 0
+        if n and told.get(vid) != n:
+            slug = long_ids.get(vid) or yt_ids.get(vid); told[vid] = n
+            alerts.append(f"⚠️ <b>{slug}</b> (youtu.be/{vid}) is blocked in {n} countries: a copyright claim, usually the music. "
+                          "Studio → Content → Restrictions shows the claim; Editor → Audio can mute, replace or trim the claimed part. "
+                          "Add the recording to pipeline/music_blocklist.json so it is never used again.")
     save(m)
     print(f"collected {len(slugs)} reels + {len(longs)} long videos · notes: {notes or 'none'}")
     if alerts and os.environ.get("TELEGRAM_BOT_TOKEN"):
