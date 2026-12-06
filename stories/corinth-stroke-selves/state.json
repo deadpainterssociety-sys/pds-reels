@@ -1,6 +1,6 @@
 {
- "status": "approved",
- "updated": "2026-12-06T21:02:18+01:00",
+ "status": "posted",
+ "updated": "2026-12-06T21:03:15+01:00",
  "validated_at": "2026-12-04T03:11:53+01:00",
  "duration_s": 43.6,
  "review_message": 853,
@@ -8,7 +8,7 @@
  "approved_at": "2026-12-06T11:09:52+01:00",
  "instagram": {
   "error": "no public URL for the video",
-  "attempts": 2
+  "attempts": 3
  },
  "youtube": {
   "id": "mnJEchaC9mA",
@@ -16,5 +16,6 @@
  },
  "tiktok": {
   "skipped": "turned off in config.json"
- }
+ },
+ "posted_at": "2026-12-06T21:03:15+01:00"
 }
