@@ -1,9 +1,22 @@
 {
- "status": "approved",
- "updated": "2026-12-06T11:09:06+01:00",
+ "status": "posted",
+ "updated": "2026-12-06T17:02:10+01:00",
  "validated_at": "2026-12-03T00:00:50+01:00",
  "duration_s": 34.2,
  "review_message": 850,
  "sent_at": "2026-12-06T09:16:38+01:00",
- "approved_at": "2026-12-06T11:09:06+01:00"
+ "approved_at": "2026-12-06T11:09:06+01:00",
+ "instagram": {
+  "id": "18225599185350419",
+  "url": "https://www.instagram.com/reel/DgnPD24zwIq/"
+ },
+ "youtube": {
+  "id": "aYN6vD_hqFg",
+  "url": "https://youtube.com/shorts/aYN6vD_hqFg"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-06T17:02:10+01:00",
+ "related_told": "stasiak-satan-long"
 }
