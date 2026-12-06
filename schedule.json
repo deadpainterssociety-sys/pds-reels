@@ -280,5 +280,14 @@
  {
   "date": "2026-12-07",
   "slug": "bruegel-icarus-partridge"
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "millet-price-war",
+  "pinned": true
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "vermeer-love-letter-theft"
  }
 ]

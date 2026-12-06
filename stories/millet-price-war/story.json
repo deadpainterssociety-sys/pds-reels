@@ -1,0 +1,417 @@
+{
+ "slug": "millet-price-war",
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "related_long": "millet-angelus-long",
+ "experiment": {
+  "id": "E3",
+  "arm": "A"
+ },
+ "hook_type": "time-gap",
+ "teaser": "The painting France won, then refused to buy",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.6,
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "meta": {
+  "painter": "Jean-François Millet",
+  "born": 1814,
+  "died": 1875,
+  "painting": "The Angelus",
+  "year": "1857–1859",
+  "museum": "Musée d'Orsay",
+  "city": "Paris",
+  "image": "angelus",
+  "image_credit": "Musée d'Orsay, Paris, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1875,
+  "note": "Millet d. 1875: public domain. Manet (d. 1883), portrait of Antonin Proust (1880, Toledo Museum of Art): public domain. Exposition Universelle 1889 photograph: public domain. Music: Chopin, Nocturne in C minor B. 108, Diana Hughes (Musopen), public domain on Commons (the long film's auction cue)."
+ },
+ "say": {
+  "1889": "eighteen eighty-nine",
+  "1,000": "a thousand",
+  "553,000": "five hundred and fifty-three thousand"
+ },
+ "ipa": {
+  "Vive": "vˈiːv",
+  "Musée": "mjuzˈeɪ",
+  "Orsay": "ɔːɹsˈeɪ"
+ },
+ "respell": {
+  "Vive": "VEEV",
+  "Musée": "mew-ZAY",
+  "d'Orsay": "dor-SAY"
+ },
+ "chirp_ipa": {
+  "Vive": "ˈviːv",
+  "Musée": "mjuːˈzeɪ",
+  "Orsay": "ɔːrˈseɪ"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "France won this painting at auction, then refused to pay.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "room",
+   "perf": [
+    [
+     "In 1889, the whole room stood up for it.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "hammer",
+   "perf": [
+    [
+     "The hammer fell for France, to cries of \"Vive la France!\"",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "agent",
+   "perf": [
+    [
+     "An American agent said he'd bid 1,000 francs more.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "record",
+   "perf": [
+    [
+     "France won again, at a record 553,000 francs.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "refuse",
+   "perf": [
+    [
+     "The government refused to pay, and it sailed to America.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "film",
+   "perf": [
+    [
+     "The whole story is a film on our channel.",
+     0.42,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Musée d'Orsay, in Paris.",
+     0.3,
+     0.97
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "angelus": {
+   "file": "src/angelus.jpg",
+   "commons": "File:Jean-François Millet - The Angelus - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "wface": [
+     0.585,
+     0.29
+    ],
+    "wfaceup": [
+     0.585,
+     0.34
+    ],
+    "whands": [
+     0.595,
+     0.37
+    ],
+    "mface": [
+     0.335,
+     0.235
+    ],
+    "mhat": [
+     0.36,
+     0.42
+    ],
+    "couple": [
+     0.47,
+     0.4
+    ],
+    "basket": [
+     0.535,
+     0.83
+    ],
+    "steeple": [
+     0.745,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "expo": {
+   "file": "src/expo.jpg",
+   "commons": "File:Exposition Universal, 1889, Paris, France 3.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "street": [
+     0.42,
+     0.62
+    ]
+   }
+  },
+  "proust": {
+   "file": "src/proust.jpg",
+   "commons": "File:Édouard Manet - Antonin Proust - Google Art Project.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.22
+    ],
+    "faceup": [
+     0.5,
+     0.29
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "angelus",
+   "kind": "image",
+   "from": "wfaceup@2.4",
+   "to": "wfaceup@2.25"
+  },
+  {
+   "at": "hook.7-0.05",
+   "img": "angelus",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dolly": [
+    0,
+    0.15
+   ],
+   "sway": 0.01,
+   "hit": "big"
+  },
+  {
+   "at": "room-0.12",
+   "img": "expo",
+   "kind": "image",
+   "from": "street@1.05",
+   "to": "street@1.15",
+   "gray": 1
+  },
+  {
+   "at": "hammer-0.12",
+   "img": "proust",
+   "kind": "image",
+   "from": "faceup@1.3",
+   "to": "faceup@1.4",
+   "gray": 0.6
+  },
+  {
+   "at": "agent-0.12",
+   "img": "angelus",
+   "kind": "image",
+   "from": "mhat@1.9",
+   "to": "mhat@2.05",
+   "gray": 0.8
+  },
+  {
+   "at": "record-0.12",
+   "img": "angelus",
+   "from": "center@0.66",
+   "to": "center@0.69",
+   "hit": "big",
+   "kind": "image",
+   "frame": true
+  },
+  {
+   "at": "refuse-0.12",
+   "img": "angelus",
+   "kind": "image",
+   "from": "steeple@1.8",
+   "to": "steeple@1.95",
+   "gray": 0.7
+  },
+  {
+   "at": "film-0.12",
+   "img": "angelus",
+   "kind": "image",
+   "from": "basket@1.6",
+   "to": "basket@1.75"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "angelus",
+   "from": "wfaceup@1.7",
+   "to": "wfaceup@1.8",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "room",
+   "to": "hammer-0.12",
+   "text": "PARIS · 1 JULY 1889"
+  },
+  {
+   "type": "label",
+   "from": "hammer",
+   "to": "agent-0.12",
+   "text": "ANTONIN PROUST · FOR FRANCE"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "MUSÉE D'ORSAY · PARIS"
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_nocturne.flac",
+    "commons": "File:Chopin - Nocturne No. 21 in C minor, B. 108 (Diana Hughes).flac",
+    "from": 0,
+    "start": 0.63,
+    "gain_db": 2,
+    "fade_in": 0.1,
+    "fade_out": 2.0,
+    "credit": "Chopin, Nocturne in C minor, B. 108 · Diana Hughes, public domain, via Wikimedia Commons"
+   }
+  ],
+  "heartbeat": [
+   0.2,
+   "hook.7-0.15"
+  ],
+  "heartbeat_gain": 0.2
+ },
+ "sfx": [],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "cover": {
+  "question": "Who <i>outbid</i> France?",
+  "name": "JEAN-FRANÇOIS MILLET",
+  "work": "The Angelus, 1857–1859",
+  "focus": [
+   0.585,
+   0.33
+  ],
+  "span": 0.45,
+  "answered_by": "An American agent (for the American Art Association) claimed a higher bid; France won again at 553,000 francs, then the government refused to pay and the painting went to America"
+ },
+ "facts": [
+  {
+   "claim": "The Angelus was sold at the Secrétan sale, Paris (galerie Sedelmeyer), on 1 July 1889, lot 63",
+   "source": "https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345 ; https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt"
+  },
+  {
+   "claim": "When the Angelus was brought forward, the whole assembly rose to their feet (Cartwright, Jean François Millet: His Life and Letters, 1896, p. 367)",
+   "source": "https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt"
+  },
+  {
+   "claim": "Antonin Proust, Director of Fine Arts, bid for the French government; at 504,000 francs the Angelus was knocked down to him and cries of 'Vive la France!' rent the air",
+   "source": "https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt ; https://openbibart.fr/vibad/index.php?action=getRecordDetail&idt=oba_1130682"
+  },
+  {
+   "claim": "One of the American agents, bidding for an Art Association, came forward and explained he had offered 1,000 francs more; after some discussion the bidding began again",
+   "source": "https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt"
+  },
+  {
+   "claim": "Proust reached 553,000 francs and the hammer fell for France; 553,000 francs was the highest amount ever paid for a modern artwork",
+   "source": "https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt ; https://www.vangoghmuseum.nl/en/about/news-and-press/press-releases/jean-francois-millets-the-angelus-for-the-first-time-in-the-netherlands"
+  },
+  {
+   "claim": "The French government declined to ratify the purchase; the painting went to the American Art Association (1889–1890) and was exhibited in the United States",
+   "source": "https://archive.org/download/gri_33125007586635/gri_33125007586635_djvu.txt ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345"
+  },
+  {
+   "claim": "Less than a year later it was sold to a French businessman (Alfred Chauchard) for 750,000 francs; he left it to the state (1910); it hangs in the Musée d'Orsay (since 1986)",
+   "source": "https://www.vangoghmuseum.nl/en/about/news-and-press/press-releases/jean-francois-millets-the-angelus-for-the-first-time-in-the-netherlands ; https://web.archive.org/web/20250114230509/https://www.musee-orsay.fr/fr/oeuvres/langelus-345"
+  }
+ ],
+ "caption": "France won this painting at auction. Then it refused to pay.\n\nParis, 1 July 1889: the Secrétan sale. Crowds queued in the street from early morning, and when Millet's Angelus was carried in, the whole room rose to its feet. Antonin Proust bid for the French state against American dealers, and at 504,000 francs the hammer fell for France, to cries of “Vive la France!” Then an American agent, bidding for the American Art Association, said he had offered 1,000 francs more. The bidding started again. France won a second time, at 553,000 francs: the highest price ever paid for a modern painting.\n\nThen the government declined to ratify the purchase, and the little painting (55.5 × 66 cm) sailed to the United States. Less than a year later, a French businessman, Alfred Chauchard, bought it for 750,000 francs, and left it to the nation. It hangs in the Musée d'Orsay.\n\n🎬 The whole story is a film on our YouTube channel: “Dalí Was Sure This Painting Hid a Dead Child”\n\n👁️ Would you have paid that much for two praying peasants?",
+ "caption_short": "France won this painting at auction, then refused to pay. 👁️ Millet's Angelus, 1889",
+ "youtube_title": "Who outbid France? Millet's The Angelus",
+ "hashtags_instagram": [
+  "#millet",
+  "#theangelus",
+  "#arthistory",
+  "#museedorsay",
+  "#artmarket"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#millet",
+  "#theangelus",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#millet",
+  "#theangelus",
+  "#jeanfrancoismillet",
+  "#museedorsay",
+  "#paris",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#auction",
+  "#artmarket"
+ ]
+}

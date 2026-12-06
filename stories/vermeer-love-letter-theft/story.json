@@ -1,0 +1,658 @@
+{
+ "slug": "vermeer-love-letter-theft",
+ "formula": "F1",
+ "format": "reel",
+ "experiment": {
+  "id": "E3",
+  "arm": "B"
+ },
+ "hook_type": "damage",
+ "teaser": "The Vermeer cut out with a linoleum knife",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "meta": {
+  "painter": "Johannes Vermeer",
+  "born": 1632,
+  "died": 1675,
+  "painting": "The Love Letter",
+  "year": "c. 1669–1670",
+  "museum": "Rijksmuseum",
+  "city": "Amsterdam",
+  "image": "letter",
+  "image_credit": "Rijksmuseum, Amsterdam (SK-A-1595), via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1675,
+  "note": "Vermeer d. 1675: public domain. 1971–72 press photos: Nationaal Archief / Anefo, CC0. Palais des Beaux-Arts photo: CC0."
+ },
+ "say": {
+  "1971": "nineteen seventy-one",
+  "200": "two hundred",
+  "21": "twenty-one"
+ },
+ "ipa": {},
+ "chirp_ipa": {
+  "Vermeer": "vərˈmɪər",
+  "Rijksmuseum": "ˈraɪksmjuːˌzeɪəm",
+  "linoleum": "lɪˈnoʊliəm"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This Vermeer was cut from its frame",
+     0.25,
+     0.94
+    ],
+    [
+     "and hidden under a *mattress.*",
+     0.8,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "look",
+   "perf": [
+    [
+     "Look at her.",
+     0.35,
+     0.9
+    ],
+    [
+     "A maid has just handed her a letter.",
+     0.8,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "loan",
+   "perf": [
+    [
+     "In 1971, she was lent to Brussels,",
+     0.25,
+     0.94
+    ],
+    [
+     "for a Rembrandt show.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "hide",
+   "perf": [
+    [
+     "A young man hid inside until closing.",
+     0.8,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "knife",
+   "perf": [
+    [
+     "The frame wouldn't fit through his window.",
+     0.35,
+     0.93
+    ],
+    [
+     "So he cut her out,",
+     0.25,
+     0.9
+    ],
+    [
+     "with a linoleum *knife.*",
+     0.8,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "trousers",
+   "perf": [
+    [
+     "He tucked her into the back of his trousers.",
+     0.8,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "demand",
+   "perf": [
+    [
+     "He demanded 200 million Belgian francs,",
+     0.25,
+     0.93
+    ],
+    [
+     "for refugees from East Pakistan.",
+     0.8,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "phone",
+   "perf": [
+    [
+     "He phoned the radio from a petrol station.",
+     0.3,
+     0.93
+    ],
+    [
+     "The owner listened in.",
+     0.8,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "found",
+   "perf": [
+    [
+     "He was 21, a trainee waiter.",
+     0.35,
+     0.93
+    ],
+    [
+     "She was under his *mattress.*",
+     0.8,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "damage",
+   "perf": [
+    [
+     "Paint was lost all around her *edges.*",
+     0.8,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "symbol",
+   "perf": [
+    [
+     "Some artists said: leave her wounded,",
+     0.25,
+     0.92
+    ],
+    [
+     "a symbol of a troubled world.",
+     0.8,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "repair",
+   "perf": [
+    [
+     "The museum said no.",
+     0.35,
+     0.88
+    ],
+    [
+     "It took almost a year to heal her.",
+     0.8,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Rijksmuseum, in Amsterdam.",
+     0.3,
+     0.93
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "letter": {
+   "file": "src/letter.jpg",
+   "commons": "File:De liefdesbrief Rijksmuseum SK-A-1595.jpeg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "wface": [
+     0.48,
+     0.43
+    ],
+    "wfaceup": [
+     0.48,
+     0.48
+    ],
+    "maid": [
+     0.37,
+     0.33
+    ],
+    "letterhand": [
+     0.43,
+     0.51
+    ],
+    "scene": [
+     0.47,
+     0.55
+    ],
+    "door": [
+     0.12,
+     0.5
+    ],
+    "rightedge": [
+     0.86,
+     0.5
+    ],
+    "slippers": [
+     0.42,
+     0.93
+    ],
+    "curtain": [
+     0.7,
+     0.12
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "palais": {
+   "file": "src/palais.jpg",
+   "commons": "File:Palais des Beaux Arts (Rue Ravenstein, 23, 1000, Brussels).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "entrance": [
+     0.49,
+     0.66
+    ]
+   }
+  },
+  "returned": {
+   "file": "src/returned.jpg",
+   "commons": "File:Schilderij Liefdesbrief van Vermeer weer in Rijksmuseum Amsterdam, L Kuiper (, Bestanddeelnr 925-0262.jpg",
+   "points": {
+    "box": [
+     0.5,
+     0.47
+    ],
+    "stretcher": [
+     0.65,
+     0.83
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "partial": {
+   "file": "src/partial.jpg",
+   "commons": "File:Restauratie schilderij De Liefdesbrief van Johannes Vermeer , het gedeeltelijk, Bestanddeelnr 925-3564.jpg",
+   "points": {
+    "painting": [
+     0.58,
+     0.58
+    ],
+    "wedge": [
+     0.7,
+     0.555
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "kuiper": {
+   "file": "src/kuiper.jpg",
+   "commons": "File:Restauratie schilderij De Liefdesbrief van Johannes Vermeer , heer Kuiper toon, Bestanddeelnr 925-3566.jpg",
+   "points": {
+    "painting": [
+     0.45,
+     0.33
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "letter",
+   "kind": "image",
+   "from": "wfaceup@2.5",
+   "to": "wfaceup@2.35"
+  },
+  {
+   "at": "hook.6-0.05",
+   "img": "letter",
+   "from": "scene@1.0",
+   "to": "scene@1.06",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "look-0.1",
+   "img": "letter",
+   "kind": "image",
+   "from": "letterhand@2.2",
+   "to": "letterhand@2.35"
+  },
+  {
+   "at": "look.4-0.05",
+   "img": "letter",
+   "kind": "image",
+   "from": "maid@2.1",
+   "to": "maid@2.2"
+  },
+  {
+   "at": "loan-0.1",
+   "img": "palais",
+   "kind": "image",
+   "from": "entrance@1.0",
+   "to": "entrance@1.1",
+   "gray": 1
+  },
+  {
+   "at": "hide-0.1",
+   "img": "letter",
+   "kind": "image",
+   "from": "door@1.7",
+   "to": "door@1.8",
+   "gray": 0.8,
+   "dim": -0.5
+  },
+  {
+   "at": "knife-0.1",
+   "img": "returned",
+   "kind": "image",
+   "from": "stretcher@1.5",
+   "to": "stretcher@1.6",
+   "gray": 1
+  },
+  {
+   "at": "knife.7-0.05",
+   "img": "letter",
+   "kind": "image",
+   "from": "wface@1.7",
+   "to": "wface@1.85",
+   "hit": "small"
+  },
+  {
+   "at": "trousers-0.1",
+   "img": "letter",
+   "kind": "image",
+   "from": "center@0.7",
+   "to": "center@0.66",
+   "frame": true,
+   "gray": 0.6
+  },
+  {
+   "at": "demand-0.1",
+   "img": "letter",
+   "kind": "image",
+   "from": "wface@2.6",
+   "to": "wface@2.75",
+   "gray": 0.7
+  },
+  {
+   "at": "phone-0.1",
+   "img": "letter",
+   "kind": "image",
+   "from": "maid@2.3",
+   "to": "maid@2.45",
+   "gray": 0.7
+  },
+  {
+   "at": "found-0.1",
+   "img": "returned",
+   "kind": "image",
+   "from": "center@1.0",
+   "to": "center@1.08",
+   "gray": 1
+  },
+  {
+   "at": "found.6-0.05",
+   "img": "returned",
+   "kind": "image",
+   "from": "box@1.7",
+   "to": "box@1.85",
+   "gray": 1
+  },
+  {
+   "at": "damage-0.1",
+   "img": "partial",
+   "kind": "image",
+   "from": "painting@1.5",
+   "to": "painting@1.6",
+   "gray": 1
+  },
+  {
+   "at": "symbol-0.1",
+   "img": "kuiper",
+   "kind": "image",
+   "from": "painting@1.6",
+   "to": "painting@1.7",
+   "gray": 1
+  },
+  {
+   "at": "repair-0.1",
+   "img": "letter",
+   "from": "scene@1.0",
+   "to": "scene@1.06",
+   "dolly": [
+    0,
+    0.1
+   ],
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "repair.4-0.05",
+   "img": "letter",
+   "kind": "image",
+   "from": "center@0.72",
+   "to": "center@0.75",
+   "frame": true
+  },
+  {
+   "at": "ending-0.1",
+   "img": "letter",
+   "from": "wfaceup@1.8",
+   "to": "wfaceup@1.9",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "loan",
+   "to": "hide-0.1",
+   "text": "BRUSSELS · SEPTEMBER 1971"
+  },
+  {
+   "type": "label",
+   "from": "found",
+   "to": "damage-0.1",
+   "text": "AMSTERDAM · OCTOBER 1971"
+  },
+  {
+   "type": "ring",
+   "at": "damage.2",
+   "to": "damage$+0.3",
+   "img": "partial",
+   "point": "wedge",
+   "rx": 150,
+   "ry": 100,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "RIJKSMUSEUM · AMSTERDAM"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Johannes Vermeer, The Love Letter, c. 1669–1670, Rijksmuseum (SK-A-1595): an elegantly dressed woman looks up at a maidservant who has just handed her a letter",
+   "source": "https://www.rijksmuseum.nl/en/collection/SK-A-1595"
+  },
+  {
+   "claim": "Stolen during the night of 23–24 September 1971 from the Palais des Beaux-Arts, Brussels, where it was on loan to the exhibition 'Rembrandt and His Age' (Europalia 71)",
+   "source": "https://bulletin.rijksmuseum.nl/article/view/21070 ; https://bulletin.rijksmuseum.nl/article/download/21069/22690/51495"
+  },
+  {
+   "claim": "The thief had hidden in the building until after it was closed",
+   "source": "https://bulletin.rijksmuseum.nl/article/view/21070"
+  },
+  {
+   "claim": "He could not get the picture, frame and all, through the small window of his getaway, so he cut it from the front with several slashes of his linoleum knife",
+   "source": "https://bulletin.rijksmuseum.nl/article/view/21070"
+  },
+  {
+   "claim": "He tucked the picture into the back of his trousers, which caused further cracks and paint loss",
+   "source": "https://bulletin.rijksmuseum.nl/article/view/21070"
+  },
+  {
+   "claim": "His demands: 200 million Belgian francs to Caritas Catholica for the Bengali refugees who had fled East Pakistan to India (plus hunger campaigns by the Rijksmuseum and the Palais)",
+   "source": "https://bulletin.rijksmuseum.nl/article/view/21070 ; https://www.vrt.be/vrtnws/nl/2023/02/07/gestolen-vastgeplakt-of-nagemaakt-de-spannende-avonturen-van-d/"
+  },
+  {
+   "claim": "Arrested on 6 October about an hour after a telephone conversation with the news service of Belgian Radio from a petrol station at Kuringen near Zolder; the owner listened in and raised the alarm",
+   "source": "https://bulletin.rijksmuseum.nl/article/view/21070 ; https://www.vrt.be/vrtnws/nl/2023/02/07/gestolen-vastgeplakt-of-nagemaakt-de-spannende-avonturen-van-d/"
+  },
+  {
+   "claim": "The thief, Mario Pierre Roymans, was 21 and a trainee waiter; the painting was found the same day, in a pillow-case under the mattress of his bed in a hotel in Zolder",
+   "source": "https://bulletin.rijksmuseum.nl/article/view/21070"
+  },
+  {
+   "claim": "Damage: paint lost in a band 2 to 5 mm wide round all four sides, a wedge-shaped loss on the right side, a 10 cm horizontal crack",
+   "source": "https://bulletin.rijksmuseum.nl/article/download/21071/22692/51499 ; https://bulletin.rijksmuseum.nl/article/view/21070"
+  },
+  {
+   "claim": "Work Group P2, a group of artists and sociologists, said the picture should not be restored at all; the restoration committee kept its view despite a plea to leave it showing the damages as a symbol of the disturbed state of the world",
+   "source": "https://bulletin.rijksmuseum.nl/article/view/21070"
+  },
+  {
+   "claim": "The restoration took almost a year; the painting was shown again from 28 September 1972",
+   "source": "https://bulletin.rijksmuseum.nl/article/view/21070 ; https://bulletin.rijksmuseum.nl/article/download/21069/22690/51495"
+  }
+ ],
+ "music": {
+  "transpose": 1,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "loan-0.2",
+    "found$+0.2"
+   ],
+   "choir": [
+    "repair-0.1",
+    "ending$+0.8"
+   ]
+  },
+  "heartbeat": [
+   "symbol",
+   "repair-0.15"
+  ]
+ },
+ "sfx": [
+  {
+   "at": "knife.9",
+   "fx": "snip",
+   "gain": 0.6
+  },
+  {
+   "at": "knife.15",
+   "fx": "snip",
+   "gain": 0.5
+  }
+ ],
+ "cover": {
+  "question": "Who <i>slashed</i> this Vermeer?",
+  "name": "JOHANNES VERMEER",
+  "work": "The Love Letter, c. 1669–1670",
+  "focus": [
+   0.46,
+   0.45
+  ],
+  "span": 0.45,
+  "answered_by": "A 21-year-old trainee waiter, Mario Roymans, who cut it out with a linoleum knife in Brussels in 1971 and demanded 200 million Belgian francs for refugees from East Pakistan"
+ },
+ "caption": "This Vermeer was cut from its frame and hidden under a mattress.\n\nOn the night of 23–24 September 1971, The Love Letter was on loan to the exhibition “Rembrandt and His Age” at the Palais des Beaux-Arts in Brussels. A young man hid in the building until closing time. The frame wouldn't fit through his small escape window, so he slashed the canvas out with a linoleum knife and tucked it into the back of his trousers.\n\nCalling himself “Tijl van Limburg”, after the Flemish folk hero Tijl Uilenspiegel, he demanded 200 million Belgian francs for the Bengali refugees who had fled East Pakistan. On 6 October he phoned Belgian Radio from a petrol station; the owner listened in and raised the alarm. Mario Roymans was 21, a trainee waiter. The Vermeer was under the mattress of his hotel bed, in a pillowcase.\n\nPaint was lost all around the edges. A group of artists and sociologists asked the museum not to restore it at all, and to hang it damaged as a symbol of a troubled world. The museum said no: the restoration took almost a year.\n\nP.S. Some of his compatriots saw the theft as an act of heroism (Rijksmuseum Bulletin, 1972).\n\n👁️ Would you have left her wounded?",
+ "caption_short": "This Vermeer was cut from its frame and hidden under a mattress. 👁️ The Love Letter, 1971",
+ "youtube_title": "Who slashed this Vermeer? The Love Letter theft, 1971",
+ "hashtags_instagram": [
+  "#vermeer",
+  "#theloveletter",
+  "#arthistory",
+  "#rijksmuseum",
+  "#truecrime"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#vermeer",
+  "#theloveletter",
+  "#truecrime"
+ ],
+ "hashtags": [
+  "#vermeer",
+  "#theloveletter",
+  "#rijksmuseum",
+  "#amsterdam",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#arttheft",
+  "#truecrime"
+ ]
+}
