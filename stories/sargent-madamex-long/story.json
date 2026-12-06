@@ -1,0 +1,2505 @@
+{
+ "slug": "sargent-madamex-long",
+ "format": "long",
+ "slot": "2026-12-10",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E4",
+  "arm": "A"
+ },
+ "meta": {
+  "painter": "John Singer Sargent",
+  "born": 1856,
+  "died": 1925,
+  "painting": "Madame X (Virginie Amélie Avegno Gautreau)",
+  "year": "1883–1884",
+  "museum": "Metropolitan Museum of Art",
+  "city": "New York",
+  "image": "mx",
+  "image_credit": "The Metropolitan Museum of Art, New York (Open Access, CC0), via Wikimedia Commons"
+ },
+ "rights": {
+  "creator_died": 1925,
+  "note": "Sargent d. 1925, Courtois d. 1923, La Gandara d. 1917, Béraud d. 1935, Léveillé d. 1900, Neurdein and Giraudon photographs (19th c.), T. H. Voigt photograph 1905, anonymous photograph c. 1878: public domain (Met images CC0). Music: Fauré, Debussy, Satie, Chopin, Massenet (composers d. before 1925); recordings PD/CC0/CC BY/CC BY-SA by their performers (credited), no famous performers or label transfers."
+ },
+ "say": {
+  "1859": "eighteen fifty-nine",
+  "1884": "eighteen eighty-four",
+  "1905": "nineteen oh five",
+  "1915": "nineteen fifteen"
+ },
+ "ipa": {
+  "Gautreau": "ɡoʊtɹˈoʊ",
+  "Champs-Élysées": "ʃˈɑːnz eɪlizˈeɪ"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "One fallen strap made this woman a scandal.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "Look at her.",
+     0.52,
+     0.9
+    ],
+    [
+     "Black satin.",
+     0.26,
+     0.92
+    ],
+    [
+     "Powdered skin.",
+     0.26,
+     0.92
+    ],
+    [
+     "A face turned away from you.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "Paris laughed at her.",
+     0.39,
+     0.92
+    ],
+    [
+     "Her mother cried that she was lost.",
+     0.39,
+     0.92
+    ],
+    [
+     "The painter left the city.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "And when he finally sold her,",
+     0.26,
+     0.93
+    ],
+    [
+     "he asked them to take away her name.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold5",
+   "perf": [
+    [
+     "So what did this woman do wrong?",
+     4.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Stand in front of her.",
+     0.39,
+     0.92
+    ],
+    [
+     "The canvas is taller than a man.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Here is the secret of this painting.",
+     0.65,
+     0.92
+    ],
+    [
+     "It is not about a dress.",
+     0.52,
+     0.92
+    ],
+    [
+     "It is about a woman who made her own beauty her career,",
+     0.39,
+     0.93
+    ],
+    [
+     "and a city that made her pay for it.",
+     1.43,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "Paris had a name for women like her.",
+     0.39,
+     0.92
+    ],
+    [
+     "A professional beauty.",
+     0.78,
+     0.88
+    ],
+    [
+     "A woman who used her looks to become famous,",
+     0.26,
+     0.93
+    ],
+    [
+     "and to climb.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "Look at her skin.",
+     0.52,
+     0.92
+    ],
+    [
+     "It isn't pink.",
+     0.39,
+     0.92
+    ],
+    [
+     "It is almost lavender.",
+     0.78,
+     0.9
+    ],
+    [
+     "She powdered it that way.",
+     0.52,
+     0.92
+    ],
+    [
+     "The painter wrote that she was",
+     0.2,
+     0.93
+    ],
+    [
+     "*a uniform lavender or blotting-paper colour all over.*",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Now look at her ear.",
+     0.52,
+     0.92
+    ],
+    [
+     "It's pink.",
+     0.39,
+     0.92
+    ],
+    [
+     "She coloured that too.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "In her hair,",
+     0.26,
+     0.93
+    ],
+    [
+     "a tiny diamond crescent:",
+     0.39,
+     0.92
+    ],
+    [
+     "the sign of Diana,",
+     0.26,
+     0.92
+    ],
+    [
+     "the huntress.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "Now her left hand.",
+     0.52,
+     0.92
+    ],
+    [
+     "A folded fan.",
+     0.39,
+     0.92
+    ],
+    [
+     "And a wedding ring.",
+     0.78,
+     0.9
+    ],
+    [
+     "She is a married woman,",
+     0.26,
+     0.92
+    ],
+    [
+     "standing like this,",
+     0.26,
+     0.92
+    ],
+    [
+     "for everyone to see.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1h",
+   "perf": [
+    [
+     "And now look at her shoulders.",
+     0.52,
+     0.92
+    ],
+    [
+     "Two thin straps of jewels hold up the dress.",
+     0.78,
+     0.92
+    ],
+    [
+     "When Paris first saw her,",
+     0.26,
+     0.92
+    ],
+    [
+     "one of them had fallen.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "She was born in New Orleans in 1859.",
+     0.39,
+     0.93
+    ],
+    [
+     "Her father died in the American Civil War.",
+     0.52,
+     0.93
+    ],
+    [
+     "Her mother took her to Paris as a girl,",
+     0.26,
+     0.93
+    ],
+    [
+     "and she married a banker",
+     0.2,
+     0.93
+    ],
+    [
+     "more than twice her age.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "By her twenties,",
+     0.26,
+     0.93
+    ],
+    [
+     "she was a celebrity in Paris society.",
+     0.52,
+     0.93
+    ],
+    [
+     "An American painter in Paris remembered:",
+     0.26,
+     0.93
+    ],
+    [
+     "*every artist wanted to make her in marble or paint.*",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "The painter was John Singer Sargent.",
+     0.39,
+     0.92
+    ],
+    [
+     "An American,",
+     0.26,
+     0.92
+    ],
+    [
+     "born in Florence,",
+     0.26,
+     0.92
+    ],
+    [
+     "not yet thirty,",
+     0.26,
+     0.92
+    ],
+    [
+     "and hungry to be famous too.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "Nobody paid him to paint her.",
+     0.52,
+     0.9
+    ],
+    [
+     "He asked.",
+     0.78,
+     0.9
+    ],
+    [
+     "He wrote to a friend",
+     0.2,
+     0.93
+    ],
+    [
+     "that she was waiting for someone",
+     0.2,
+     0.93
+    ],
+    [
+     "to propose this homage to her beauty.",
+     0.52,
+     0.9
+    ],
+    [
+     "*Tell her,*",
+     0.26,
+     0.9
+    ],
+    [
+     "he added,",
+     0.26,
+     0.92
+    ],
+    [
+     "*that I am a man of prodigious talent.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "She said yes.",
+     0.52,
+     0.9
+    ],
+    [
+     "And then he suffered.",
+     0.78,
+     0.9
+    ],
+    [
+     "From her family's country house in Brittany,",
+     0.26,
+     0.93
+    ],
+    [
+     "he complained of her",
+     0.2,
+     0.92
+    ],
+    [
+     "*unpaintable beauty and hopeless laziness.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "He chose the black dress.",
+     0.52,
+     0.92
+    ],
+    [
+     "And with her agreement,",
+     0.26,
+     0.92
+    ],
+    [
+     "he let the right strap slip off her shoulder.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "Just before the great exhibition,",
+     0.26,
+     0.93
+    ],
+    [
+     "he wrote,",
+     0.26,
+     0.92
+    ],
+    [
+     "*I have made up my mind to be refused.*",
+     1.04,
+     0.88
+    ],
+    [
+     "He wasn't.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "May 1884.",
+     0.39,
+     0.92
+    ],
+    [
+     "The Salon,",
+     0.26,
+     0.92
+    ],
+    [
+     "the biggest art show in Paris.",
+     0.65,
+     0.92
+    ],
+    [
+     "The chestnut trees on the Champs-Élysées are in flower.",
+     0.65,
+     0.93
+    ],
+    [
+     "The label beside her gives no name.",
+     0.52,
+     0.92
+    ],
+    [
+     "It doesn't need one.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "A painter friend of Sargent's walks through the crowd.",
+     0.39,
+     0.93
+    ],
+    [
+     "Everyone is asking the same thing:",
+     0.26,
+     0.92
+    ],
+    [
+     "*where is the Gautreau portrait?*",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "He finds Sargent hiding,",
+     0.26,
+     0.92
+    ],
+    [
+     "dodging behind doors",
+     0.2,
+     0.93
+    ],
+    [
+     "to avoid his friends.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "In front of the painting,",
+     0.26,
+     0.92
+    ],
+    [
+     "the women jeer.",
+     0.52,
+     0.9
+    ],
+    [
+     "*There's the beauty!*",
+     0.39,
+     0.9
+    ],
+    [
+     "*Oh, what a fright!*",
+     0.78,
+     0.88
+    ],
+    [
+     "The friend writes home that she looks",
+     0.2,
+     0.93
+    ],
+    [
+     "*decomposed.*",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "A critic in a Paris paper joked about the dress.",
+     0.39,
+     0.93
+    ],
+    [
+     "*One more struggle,*",
+     0.26,
+     0.9
+    ],
+    [
+     "*and the lady will be free.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "Notice what they are mocking.",
+     0.52,
+     0.92
+    ],
+    [
+     "Not him.",
+     0.52,
+     0.9
+    ],
+    [
+     "Her.",
+     0.78,
+     0.86
+    ],
+    [
+     "Her skin,",
+     0.26,
+     0.92
+    ],
+    [
+     "her powder,",
+     0.26,
+     0.92
+    ],
+    [
+     "her dress,",
+     0.26,
+     0.92
+    ],
+    [
+     "her nerve.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3g",
+   "perf": [
+    [
+     "That afternoon,",
+     0.26,
+     0.92
+    ],
+    [
+     "she and her mother come to his studio,",
+     0.26,
+     0.93
+    ],
+    [
+     "in tears.",
+     0.78,
+     0.88
+    ],
+    [
+     "Her mother makes a terrible scene.",
+     0.52,
+     0.92
+    ],
+    [
+     "*My daughter is lost.*",
+     0.39,
+     0.88
+    ],
+    [
+     "*All Paris is laughing at her.*",
+     0.39,
+     0.88
+    ],
+    [
+     "*She will die of grief.*",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3h",
+   "perf": [
+    [
+     "Take it down,",
+     0.26,
+     0.9
+    ],
+    [
+     "they beg.",
+     0.52,
+     0.9
+    ],
+    [
+     "Sargent refuses.",
+     0.52,
+     0.9
+    ],
+    [
+     "He says he painted her",
+     0.2,
+     0.93
+    ],
+    [
+     "exactly as she was dressed.",
+     3.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "When the Salon closed,",
+     0.26,
+     0.93
+    ],
+    [
+     "Sargent did something small.",
+     0.52,
+     0.92
+    ],
+    [
+     "He painted the strap back up onto her shoulder.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "Look at it now.",
+     0.52,
+     0.92
+    ],
+    [
+     "See how neatly it sits.",
+     0.52,
+     0.92
+    ],
+    [
+     "The scandal,",
+     0.39,
+     0.9
+    ],
+    [
+     "painted over.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "Her family didn't want the picture.",
+     0.52,
+     0.92
+    ],
+    [
+     "So he kept her.",
+     0.52,
+     0.9
+    ],
+    [
+     "He told his friend he wanted to get out of Paris for a while.",
+     0.52,
+     0.93
+    ],
+    [
+     "The uproar may have helped push him to London.",
+     0.39,
+     0.93
+    ],
+    [
+     "He stayed there for the rest of his life.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "For more than twenty years,",
+     0.26,
+     0.93
+    ],
+    [
+     "she stood in his studio,",
+     0.26,
+     0.92
+    ],
+    [
+     "and he would not show her in public.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "But here is what nobody expects.",
+     0.65,
+     0.92
+    ],
+    [
+     "She was not ashamed.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "Seven years later,",
+     0.26,
+     0.93
+    ],
+    [
+     "she paid another painter to paint her.",
+     0.52,
+     0.92
+    ],
+    [
+     "The same sharp profile.",
+     0.39,
+     0.92
+    ],
+    [
+     "The same bare shoulders.",
+     0.78,
+     0.9
+    ],
+    [
+     "This time,",
+     0.26,
+     0.92
+    ],
+    [
+     "Paris said nothing at all.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "And in 1905,",
+     0.26,
+     0.93
+    ],
+    [
+     "she wrote to Sargent about a matter of vital importance.",
+     0.52,
+     0.93
+    ],
+    [
+     "The German Kaiser,",
+     0.26,
+     0.92
+    ],
+    [
+     "she said,",
+     0.26,
+     0.92
+    ],
+    [
+     "thought her portrait the most fascinating likeness of a woman he had ever seen.",
+     0.78,
+     0.93
+    ],
+    [
+     "He wanted Sargent to hold a show in Berlin.",
+     0.52,
+     0.93
+    ],
+    [
+     "Sargent asked a friend to talk her out of it.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4h",
+   "perf": [
+    [
+     "The painting that was supposed to have ruined her,",
+     0.26,
+     0.92
+    ],
+    [
+     "she now wanted shown to an emperor.",
+     0.78,
+     0.9
+    ],
+    [
+     "Now Sargent was the one saying no.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "As she grew older,",
+     0.26,
+     0.93
+    ],
+    [
+     "the story goes,",
+     0.26,
+     0.92
+    ],
+    [
+     "she took down her mirrors",
+     0.26,
+     0.92
+    ],
+    [
+     "and went out only at night.",
+     0.65,
+     0.9
+    ],
+    [
+     "It may be only a legend.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "What is certain is that she died in 1915.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "A few months later,",
+     0.26,
+     0.93
+    ],
+    [
+     "Sargent wrote to the director of the Metropolitan Museum in New York.",
+     0.52,
+     0.94
+    ],
+    [
+     "He offered him the portrait",
+     0.2,
+     0.93
+    ],
+    [
+     "for a thousand pounds.",
+     0.65,
+     0.92
+    ],
+    [
+     "*I suppose it is the best thing I have done.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "Then he added one wish.",
+     0.52,
+     0.9
+    ],
+    [
+     "*On account of the row I had with the lady years ago,*",
+     0.39,
+     0.9
+    ],
+    [
+     "the picture should not be called by her name.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5e",
+   "perf": [
+    [
+     "So the museum called her Madame X.",
+     0.78,
+     0.88
+    ],
+    [
+     "A New York paper ran the headline:",
+     0.26,
+     0.93
+    ],
+    [
+     "*Sargent masterpiece rejected by subject now acquired by museum.*",
+     1.56,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5f",
+   "perf": [
+    [
+     "So what did she do wrong?",
+     0.65,
+     0.88
+    ],
+    [
+     "She turned her own beauty into her fame,",
+     0.39,
+     0.9
+    ],
+    [
+     "and she let a young man paint it,",
+     0.26,
+     0.92
+    ],
+    [
+     "exactly as it was.",
+     0.78,
+     0.88
+    ],
+    [
+     "He became one of the great portrait painters of his time.",
+     0.65,
+     0.92
+    ],
+    [
+     "She lost her name.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5g",
+   "perf": [
+    [
+     "Look at her one more time.",
+     0.65,
+     0.9
+    ],
+    [
+     "The strap is up.",
+     0.52,
+     0.9
+    ],
+    [
+     "The powder,",
+     0.26,
+     0.9
+    ],
+    [
+     "the crescent,",
+     0.26,
+     0.9
+    ],
+    [
+     "the ring.",
+     0.78,
+     0.88
+    ],
+    [
+     "Today the museum prints her real name again,",
+     0.26,
+     0.92
+    ],
+    [
+     "after the X.",
+     1.04,
+     0.88
+    ],
+    [
+     "And she is still looking away,",
+     0.39,
+     0.86
+    ],
+    [
+     "as if Paris were not worth her time.",
+     0.39,
+     0.84
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "mx": {
+   "file": "src/mx.jpg",
+   "commons": "File:Madame X (Madame Pierre Gautreau) MET DT278076.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "face": [
+     0.535,
+     0.19
+    ],
+    "eye": [
+     0.545,
+     0.183
+    ],
+    "ear": [
+     0.475,
+     0.185
+    ],
+    "crescent": [
+     0.5,
+     0.13
+    ],
+    "head": [
+     0.5,
+     0.17
+    ],
+    "lips": [
+     0.555,
+     0.21
+    ],
+    "neck": [
+     0.5,
+     0.245
+    ],
+    "rstrap": [
+     0.35,
+     0.29
+    ],
+    "lstrap": [
+     0.585,
+     0.28
+    ],
+    "shoulders": [
+     0.47,
+     0.29
+    ],
+    "bust": [
+     0.47,
+     0.31
+    ],
+    "waist": [
+     0.48,
+     0.42
+    ],
+    "rhand": [
+     0.25,
+     0.535
+    ],
+    "lhand": [
+     0.68,
+     0.55
+    ],
+    "table": [
+     0.17,
+     0.6
+    ],
+    "upper": [
+     0.48,
+     0.27
+    ],
+    "center": [
+     0.5,
+     0.5
+    ],
+    "skirt": [
+     0.55,
+     0.75
+    ],
+    "sig": [
+     0.85,
+     0.96
+    ]
+   }
+  },
+  "sketch1": {
+   "file": "src/sketch1.jpg",
+   "commons": "File:Madame X (Madame Pierre Gautreau) MET DT225562.jpg",
+   "points": {
+    "face": [
+     0.62,
+     0.33
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "salon84": {
+   "file": "src/salon84.jpg",
+   "commons": "File:Portrait of Madame X (original hanging strap).jpg",
+   "points": {
+    "face": [
+     0.55,
+     0.16
+    ],
+    "strap": [
+     0.33,
+     0.29
+    ],
+    "body": [
+     0.5,
+     0.35
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "study": {
+   "file": "src/study.jpg",
+   "commons": "File:John Singer Sargent, Study of Mme Gautreau.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.2
+    ],
+    "body": [
+     0.5,
+     0.35
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "toast": {
+   "file": "src/toast.jpg",
+   "commons": "File:Madame Gautreau Drinking a Toast.jpg",
+   "points": {
+    "face": [
+     0.62,
+     0.32
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "courtois": {
+   "file": "src/courtois.jpg",
+   "commons": "File:Gustave Courtois - Portrait de Mme Gautreau.jpg",
+   "points": {
+    "face": [
+     0.45,
+     0.18
+    ],
+    "shoulder": [
+     0.48,
+     0.3
+    ],
+    "body": [
+     0.5,
+     0.35
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "gandara": {
+   "file": "src/gandara.jpg",
+   "commons": "File:Antoniodelagandara- Madame Pierre Gautreau 1898.jpg",
+   "points": {
+    "face": [
+     0.6,
+     0.15
+    ],
+    "body": [
+     0.5,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "young": {
+   "file": "src/young.jpg",
+   "commons": "File:Virginie-avegno-1878-pd-photo.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.2
+    ],
+    "body": [
+     0.5,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "self86": {
+   "file": "src/self86.jpg",
+   "commons": "File:Self-portrait - 1886 - John Singer Sargent.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.4
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "self07": {
+   "file": "src/self07.jpg",
+   "commons": "File:Sargent, John SInger (1856-1925) - Self-Portrait 1907 b.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "atelier": {
+   "file": "src/atelier.jpg",
+   "commons": "File:John Singer Sargent in atelier.jpg",
+   "points": {
+    "man": [
+     0.77,
+     0.45
+    ],
+    "painting": [
+     0.65,
+     0.38
+    ],
+    "pface": [
+     0.655,
+     0.25
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "sortie": {
+   "file": "src/sortie.jpg",
+   "commons": "File:Béraud - La sortie du Salon, au Palais de l'Industrie, Vers 1890.jpg",
+   "points": {
+    "crowd": [
+     0.4,
+     0.6
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "peristyle": {
+   "file": "src/peristyle.jpg",
+   "commons": "File:Salon de 1884. Le péristyle du premier étage du Palais de l'Industrie. QB.841.jpg",
+   "points": {
+    "crowd": [
+     0.5,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "champs": {
+   "file": "src/champs.jpg",
+   "commons": "File:Paris, l'Avenue des Champs Elysees, vue prise de l'Arc, c1885-90.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "avenue": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  "kaiser": {
+   "file": "src/kaiser.jpg",
+   "commons": "File:Kaiser Wilhelm II in spanischer Uniform, 1905. Foto T. H. Voigt.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.2
+    ],
+    "body": [
+     0.5,
+     0.35
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "met266": {
+   "file": "src/met266.jpg",
+   "commons": "File:Madame X (Madame Pierre Gautreau) MET 266150.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "met192": {
+   "file": "src/met192.jpg",
+   "commons": "File:Madame X (Madame Pierre Gautreau) MET 192614.jpg",
+   "points": {
+    "head": [
+     0.58,
+     0.25
+    ],
+    "figure": [
+     0.55,
+     0.42
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "met202": {
+   "file": "src/met202.jpg",
+   "commons": "File:Madame X (Madame Pierre Gautreau) MET DT202019.jpg",
+   "points": {
+    "head": [
+     0.55,
+     0.2
+    ],
+    "figure": [
+     0.5,
+     0.45
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": "cold1",
+   "img": "mx",
+   "from": "face@2.3",
+   "to": "face@2.2"
+  },
+  {
+   "at": "cold2",
+   "img": "mx",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold2.5-0.10",
+   "img": "mx",
+   "from": "shoulders@1.6",
+   "to": "shoulders@1.7",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "salon84",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 0.8
+  },
+  {
+   "at": "cold3.11-0.10",
+   "img": "champs",
+   "from": "avenue@1.0",
+   "to": "avenue@1.06",
+   "gray": 1,
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "mx",
+   "from": "face@1.6",
+   "to": "face@1.7",
+   "fade": 0.8
+  },
+  {
+   "at": "cold5",
+   "img": "mx",
+   "from": "upper@1.0",
+   "to": "upper@1.05",
+   "fade": 0.8
+  },
+  {
+   "at": "c1a",
+   "img": "mx",
+   "from": "whole@0.96",
+   "to": "whole@1.0",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c1b",
+   "img": "mx",
+   "from": "upper@1.0",
+   "to": "upper@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.13-0.10",
+   "img": "mx",
+   "from": "face@1.5",
+   "to": "face@1.62",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "mx",
+   "from": "upper@1.15",
+   "to": "upper@1.25",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.11-0.10",
+   "img": "mx",
+   "from": "neck@1.4",
+   "to": "neck@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "mx",
+   "from": "shoulders@1.6",
+   "to": "shoulders@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.16-0.10",
+   "img": "mx",
+   "from": "neck@1.85",
+   "to": "neck@1.97",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "mx",
+   "from": "ear@2.4",
+   "to": "ear@2.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "mx",
+   "from": "crescent@2.4",
+   "to": "crescent@2.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "mx",
+   "from": "lhand@1.8",
+   "to": "lhand@1.95",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.11-0.10",
+   "img": "mx",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h",
+   "img": "mx",
+   "from": "shoulders@1.4",
+   "to": "shoulders@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h.15-0.10",
+   "img": "mx",
+   "from": "rstrap@2.0",
+   "to": "rstrap@2.15",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "young",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.2
+  },
+  {
+   "at": "c2a.16-0.10",
+   "img": "met202",
+   "from": "figure@1.0",
+   "to": "figure@1.06",
+   "dim": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b",
+   "img": "toast",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.10-0.10",
+   "img": "toast",
+   "from": "face@1.3",
+   "to": "face@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "self86",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "sketch1",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "dim": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.26-0.10",
+   "img": "met266",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "dim": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "met192",
+   "from": "figure@1.0",
+   "to": "figure@1.06",
+   "dim": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e.14-0.10",
+   "img": "met192",
+   "from": "head@1.3",
+   "to": "head@1.4",
+   "dim": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "study",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.9-0.10",
+   "img": "salon84",
+   "from": "strap@0.62",
+   "to": "strap@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "mx",
+   "from": "face@1.3",
+   "to": "face@1.4",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "peristyle",
+   "from": "center@1.0",
+   "to": "center@1.07",
+   "gray": 1,
+   "dim": 0.2,
+   "fade": 1.2
+  },
+  {
+   "at": "c3a.10-0.10",
+   "img": "sortie",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a.19-0.10",
+   "img": "salon84",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c3b",
+   "img": "sortie",
+   "from": "crowd@1.2",
+   "to": "crowd@1.3",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "mx",
+   "from": "upper@1.1",
+   "to": "upper@1.18",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "mx",
+   "from": "face@1.8",
+   "to": "face@1.92",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.9-0.10",
+   "img": "mx",
+   "from": "neck@2.0",
+   "to": "neck@2.12",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "mx",
+   "from": "rstrap@1.9",
+   "to": "rstrap@2.02",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "mx",
+   "from": "face@1.5",
+   "to": "face@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.8-0.10",
+   "img": "mx",
+   "from": "shoulders@1.6",
+   "to": "shoulders@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g",
+   "img": "young",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3g.18-0.10",
+   "img": "mx",
+   "from": "face@2.0",
+   "to": "face@2.15",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c3h",
+   "img": "self86",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c3h.7-0.10",
+   "img": "mx",
+   "from": "whole@0.95",
+   "to": "whole@0.98",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "mx",
+   "from": "rstrap@1.6",
+   "to": "rstrap@1.72",
+   "fade": 1.2
+  },
+  {
+   "at": "c4b",
+   "img": "mx",
+   "from": "rstrap@2.1",
+   "to": "rstrap@2.25",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "atelier",
+   "from": "painting@1.0",
+   "to": "painting@1.07",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.24-0.10",
+   "img": "atelier",
+   "from": "man@1.2",
+   "to": "man@1.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "atelier",
+   "from": "pface@1.5",
+   "to": "pface@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "mx",
+   "from": "face@1.6",
+   "to": "face@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "courtois",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.10-0.10",
+   "img": "courtois",
+   "from": "face@1.0",
+   "to": "face@1.07",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g",
+   "img": "gandara",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.13-0.10",
+   "img": "kaiser",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.32-0.10",
+   "img": "self07",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4h",
+   "img": "mx",
+   "from": "face@1.4",
+   "to": "face@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c4h.10-0.10",
+   "img": "mx",
+   "from": "upper@1.0",
+   "to": "upper@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5a",
+   "img": "mx",
+   "from": "face@1.6",
+   "to": "face@1.7",
+   "gray": 0.7,
+   "dim": 0.2,
+   "fade": 1.2
+  },
+  {
+   "at": "c5b",
+   "img": "sketch1",
+   "from": "face@1.1",
+   "to": "face@1.16",
+   "dim": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c5c",
+   "img": "self07",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c5c.25-0.10",
+   "img": "mx",
+   "from": "whole@0.95",
+   "to": "whole@0.98",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d",
+   "img": "mx",
+   "from": "face@1.5",
+   "to": "face@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e",
+   "img": "mx",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f",
+   "img": "mx",
+   "from": "face@1.6",
+   "to": "face@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.26-0.10",
+   "img": "mx",
+   "from": "rhand@1.6",
+   "to": "rhand@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.15-0.10",
+   "img": "mx",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c5g",
+   "img": "mx",
+   "from": "rstrap@1.8",
+   "to": "rstrap@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g.10-0.10",
+   "img": "mx",
+   "from": "neck@1.6",
+   "to": "neck@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g.16-0.10",
+   "img": "mx",
+   "from": "upper@1.1",
+   "to": "upper@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g.27-0.10",
+   "img": "mx",
+   "from": "face@1.7",
+   "to": "face@1.8",
+   "fade": 1.2
+  },
+  {
+   "at": "c5g$+0.30",
+   "img": "mx",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold5$+0.20",
+   "to": "cold5$+2.40",
+   "kicker": "JOHN SINGER SARGENT · 1883–1884",
+   "text": "Madame X"
+  },
+  {
+   "type": "chapter",
+   "from": "cold5$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "The Professional Beauty"
+  },
+  {
+   "type": "chapter",
+   "from": "c1h$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "Prodigious Talent"
+  },
+  {
+   "type": "chapter",
+   "from": "c2g$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Salon"
+  },
+  {
+   "type": "chapter",
+   "from": "c3h$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "The Strap Goes Up"
+  },
+  {
+   "type": "chapter",
+   "from": "c4h$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "Her Name"
+  },
+  {
+   "type": "lower",
+   "from": "c2a+0.60",
+   "to": "c2a.16-0.30",
+   "text": "Virginie Amélie Gautreau",
+   "sub": "1859–1915 · PHOTOGRAPHED c. 1878"
+  },
+  {
+   "type": "label",
+   "from": "c2b+0.30",
+   "to": "c2b.10-0.30",
+   "text": "SARGENT · HER TOAST · 1883"
+  },
+  {
+   "type": "lower",
+   "from": "c2c+0.60",
+   "to": "c2c$+0.60",
+   "text": "John Singer Sargent",
+   "sub": "1856–1925 · SELF-PORTRAIT, 1886"
+  },
+  {
+   "type": "label",
+   "from": "c2d+0.30",
+   "to": "c2d.26-0.30",
+   "text": "SARGENT'S SKETCH OF HER"
+  },
+  {
+   "type": "label",
+   "from": "c2f+0.30",
+   "to": "c2f.9-0.30",
+   "text": "UNFINISHED STUDY · TATE"
+  },
+  {
+   "type": "label",
+   "from": "c2f.9+0.30",
+   "to": "c2f$+0.60",
+   "text": "AT THE SALON · 1884"
+  },
+  {
+   "type": "label",
+   "from": "c3a+0.40",
+   "to": "c3a.10-0.30",
+   "text": "THE SALON · PARIS 1884"
+  },
+  {
+   "type": "quote",
+   "from": "c3d.9-0.20",
+   "to": "c3d$+1.00",
+   "text": "I was disappointed in the colour. She looks decomposed. All the women jeer.",
+   "sub": "RALPH CURTIS · LETTER, 1884"
+  },
+  {
+   "type": "label",
+   "from": "c4c+0.40",
+   "to": "c4c.24-0.30",
+   "text": "SARGENT'S STUDIO · c. 1885"
+  },
+  {
+   "type": "label",
+   "from": "c4f+0.40",
+   "to": "c4f.10-0.30",
+   "text": "GUSTAVE COURTOIS · 1891"
+  },
+  {
+   "type": "label",
+   "from": "c4g+0.40",
+   "to": "c4g.13-0.30",
+   "text": "LA GANDARA · 1898"
+  },
+  {
+   "type": "lower",
+   "from": "c4g.13+0.40",
+   "to": "c4g.32-0.30",
+   "text": "Wilhelm II",
+   "sub": "GERMAN EMPEROR · 1888–1918"
+  },
+  {
+   "type": "quote",
+   "from": "c5c.25-0.20",
+   "to": "c5c$+1.00",
+   "text": "I suppose it is the best thing I have done.",
+   "sub": "JOHN SINGER SARGENT · TO THE MET, 1916"
+  },
+  {
+   "type": "end",
+   "from": "c5g$+5.60",
+   "to": "c5g$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold5$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (6 Dec 2026): Fauré's Élégie (Paris, 1880: her city, the years of the portrait) opens on her profile and carries the looking; Debussy's first Arabesque for the young painter and his letters; Satie's third Gnossienne, strange and mocking, for the Salon; Chopin's F-minor nocturne, Op. 55 No. 1 (Musopen) for the strap, the studio and her pride; Massenet's Méditation from Thaïs (1894, a courtesan's change of heart) for the sale and the name, its climax set on the payoff, and it plays out under the end screen. Loudness in 5-s windows: Élégie −18…−33 dB, Arabesque −28…−39 (+8), Gnossienne −29…−46 (+12), Nocturne −28…−35 (+7), Méditation −12…−30 (−6).",
+  "tracks": [
+   {
+    "file": "src/music/m_elegie.ogg",
+    "commons": "File:Faure - Elegie.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 3.1,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Fauré, Élégie · Hans Goldstein (cello), Eli Kalman (piano), CC BY-SA 2.0"
+   },
+   {
+    "file": "src/music/m_arabesque.ogg",
+    "commons": "File:Claude Debussy - Première Arabesque - Patrizia Prati.ogg",
+    "from": "c1h$-0.50",
+    "to": "c3a+1.50",
+    "start": 2.3,
+    "gain_db": 8,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Debussy, Première Arabesque · Patrizia Prati, CC BY-SA 4.0"
+   },
+   {
+    "file": "src/music/m_gnoss3.ogg",
+    "commons": "File:Gnossienne 3 (Satie).ogg",
+    "from": "c2g$-0.50",
+    "to": "c4a+1.50",
+    "start": 0.0,
+    "gain_db": 11,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Satie, Gnossienne No. 3 · La Pianista, CC BY-SA 3.0"
+   },
+   {
+    "file": "src/music/m_nocturne.ogg",
+    "commons": "File:Chopin - Nocturne-op-55-no-1.ogg",
+    "from": "c3h$-0.50",
+    "to": "c5a+1.50",
+    "start": 2.55,
+    "gain_db": 7,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Chopin, Nocturne in F minor, Op. 55 No. 1 · Luke Faulkner (Musopen), CC0"
+   },
+   {
+    "file": "src/music/m_medit.ogg",
+    "commons": "File:Jules Massenet - Meditation from Thais - David Hernando Vitores - Kayoko Morimoto (Wasei Duo).ogg",
+    "from": "c4h$-0.50",
+    "start": 35.0,
+    "gain_db": -6,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Massenet, Méditation from Thaïs · David Hernando Vitores, Kayoko Morimoto (Wasei Duo), CC BY-SA 4.0"
+   }
+  ],
+  "drops": [
+   [
+    "c1b-0.90",
+    "c1b"
+   ],
+   [
+    "c4e-0.90",
+    "c4e"
+   ],
+   [
+    "c5f.15-0.90",
+    "c5f.15"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Sargent originally painted the right (jeweled) strap of her gown slipping off her shoulder; at the Salon of 1884 the portrait received more ridicule than praise and created an uproar",
+   "source": "https://www.metmuseum.org/art/collection/search/12127 ; https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met"
+  },
+  {
+   "claim": "Her mother made a scene in Sargent's studio: 'Ma fille est perdue — tout Paris se moque d'elle ... Elle mourira de chagrin' (narrated: 'My daughter is lost. All Paris is laughing at her. She will die of grief.'); Gautreau and her mother came 'bathed in tears'",
+   "source": "https://archive.org/details/johnsargent00char ; https://www.metmuseum.org/essays/revealing-madame-x"
+  },
+  {
+   "claim": "When Sargent offered the portrait to the Met in 1916 he wrote 'I should prefer, on account of the row I had with the lady years ago, that this picture should not be called by her name'; in the paperwork she became Madame X",
+   "source": "https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met ; https://www.metmuseum.org/essays/revealing-madame-x"
+  },
+  {
+   "claim": "The canvas measures 208.6 × 109.9 cm (82 1/8 × 43 1/4 in.), taller than a man",
+   "source": "https://www.metmuseum.org/art/collection/search/12127 ; https://collectionapi.metmuseum.org/public/collection/v1/objects/12127"
+  },
+  {
+   "claim": "The scandal: viewers were shocked by her haughty demeanor, provocative dress and cosmetics; Sargent had portrayed the 'professional beauty', a woman who audaciously used her appearance to gain celebrity and advance her social standing (Charteris: the professional beauty had a definite role in society; Mme Gautreau occupied it in Paris)",
+   "source": "https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met ; https://archive.org/details/johnsargent00char"
+  },
+  {
+   "claim": "Sargent to Vernon Lee, 10 February 1883, on his sitter: 'fardées' to the extent of being 'a uniform lavender or blotting-paper colour all over'; she reputedly used chlorate of potash powder; her lavender-toned skin and rouged ears",
+   "source": "https://www.metmuseum.org/essays/revealing-madame-x ; https://archive.org/details/johnsargent00char ; https://www.metmuseum.org/art/collection/search/12127"
+  },
+  {
+   "claim": "She wears a diamond crescent in her hair, the symbol of the huntress Diana",
+   "source": "https://smarthistory.org/sargent-madame-x-madame-pierre-gautreau/ ; https://web.archive.org/web/20141007112348/http://smarthistory.khanacademy.org/sargents-madame-x-madame-pierre-gautreau.html"
+  },
+  {
+   "claim": "Her right hand rests on a table; her left hand, with a wedding ring, holds a folded fan; the bare shoulder plus the wedding ring made a scandalous combination",
+   "source": "https://www.bbc.com/culture/article/20141222-who-was-the-mysterious-madame-x"
+  },
+  {
+   "claim": "Born Virginie Amélie Avegno in Louisiana (New Orleans) in 1859; her father died in the Civil War (1862); her widowed mother took her to Paris in 1867; she married the banker Pierre Gautreau, more than twice her age",
+   "source": "https://www.bbc.com/culture/article/20141222-who-was-the-mysterious-madame-x ; https://www.metmuseum.org/art/collection/search/12127"
+  },
+  {
+   "claim": "She was a notable society celebrity in Paris; the painter Edward Simmons recalled 'Every artist wanted to make her in marble or paint'",
+   "source": "https://www.metmuseum.org/art/collection/search/12127 ; https://www.bbc.com/culture/article/20141222-who-was-the-mysterious-madame-x"
+  },
+  {
+   "claim": "John Singer Sargent: American, born in Florence in 1856, died in London in 1925; twenty-eight at the Salon of 1884; he hoped to enhance his reputation with the portrait",
+   "source": "https://www.metmuseum.org/art/collection/search/12127 ; https://www.metmuseum.org/essays/john-singer-sargent-1856-1925 ; https://archive.org/details/johnsargent00char"
+  },
+  {
+   "claim": "The portrait was not a commission: Sargent asked to paint her, writing to del Castillo that she 'is waiting for someone to propose this homage to her beauty ... you might tell her that I am a man of prodigious talent'",
+   "source": "https://archive.org/details/johnsargent00char ; https://www.metmuseum.org/art/collection/search/12127"
+  },
+  {
+   "claim": "From the country house Les Chênes at Paramé (Brittany), Sargent wrote to Vernon Lee that he was 'struggling with the unpaintable beauty and hopeless laziness of Madame Gautreau'",
+   "source": "https://archive.org/details/johnsargent00char"
+  },
+  {
+   "claim": "Sargent chose the dress; he showed the strap slipping 'with his sitter's complicity'",
+   "source": "https://www.bbc.com/culture/article/20141222-who-was-the-mysterious-madame-x ; https://www.metmuseum.org/art/collection/search/12127"
+  },
+  {
+   "claim": "Nearing completion, Sargent wrote to Castillo: 'I have made up my mind to be refused'; the picture was accepted for the Salon of 1884",
+   "source": "https://archive.org/details/johnsargent00char"
+  },
+  {
+   "claim": "The Salon opened in May 1884 (Ralph Curtis: chestnuts in full flower on the Champs-Élysées; everyone asking 'où est le portrait Gautreau?'); the sitter was not named, but everyone recognized her",
+   "source": "https://archive.org/details/johnsargent00char ; https://www.metmuseum.org/art/collection/search/12127"
+  },
+  {
+   "claim": "Ralph Curtis's letter to his parents: Sargent 'dodging behind doors to avoid friends who looked grave'; 'She looks decomposed. All the women jeer. Ah voilà la belle! Oh quel horreur!' (the Met translates 'Oh there is the beauty! Oh what a fright!')",
+   "source": "https://www.metmuseum.org/essays/revealing-madame-x ; https://archive.org/details/johnsargent00char"
+  },
+  {
+   "claim": "Albert Wolff wrote in Le Figaro of the dress: 'One more struggle and the lady will be free' (Charteris's translation)",
+   "source": "https://archive.org/details/johnsargent00char"
+  },
+  {
+   "claim": "Sargent refused to withdraw it: 'it was against all laws to retire a picture. He had painted her exactly as she was dressed'; she and her mother had begged him to remove it",
+   "source": "https://archive.org/details/johnsargent00char ; https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met"
+  },
+  {
+   "claim": "At the close of the Salon he repainted the shoulder strap (an 1885 studio photograph records the change)",
+   "source": "https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met ; https://www.metmuseum.org/essays/revealing-madame-x"
+  },
+  {
+   "claim": "Her family was in no mood to buy; he kept the painting in his studio, declining to exhibit it publicly for more than twenty years (until 1905)",
+   "source": "https://www.bbc.com/culture/article/20141222-who-was-the-mysterious-madame-x ; https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met"
+  },
+  {
+   "claim": "Curtis: 'He says he wants to get out of Paris for a time'; the uproar may have influenced Sargent's decision to move to London for the rest of his life",
+   "source": "https://archive.org/details/johnsargent00char ; https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met"
+  },
+  {
+   "claim": "In 1891 she was painted by Gustave Courtois (a portrait she commissioned), again in direct profile and with 'very much the same openness of attire'; it was 'accepted by the public without comment' (Musée d'Orsay, RF 3760)",
+   "source": "https://archive.org/details/johnsargent00char ; https://www.bbc.com/culture/article/20141222-who-was-the-mysterious-madame-x ; https://www.musee-orsay.fr/fr/artistes/oeuvres/134423/M"
+  },
+  {
+   "claim": "Sargent's letter of 3 October 1906: Mme Gautreau had written him 'last year' (1905) of 'a matter of vital importance': the Kaiser 'thought her portrait the most fascinating woman's likeness that he has ever seen' and wished Sargent to have an exhibition in Berlin; Sargent asked Roller to 'discourage her'",
+   "source": "https://archive.org/details/johnsargent00char"
+  },
+  {
+   "claim": "Legend (hedged): one biographer suggests that in her later years she took down her mirrors and went out only at night",
+   "source": "https://www.bbc.com/culture/article/20141222-who-was-the-mysterious-madame-x"
+  },
+  {
+   "claim": "She died in 1915; on 8 January 1916 Sargent offered the portrait to Met director Edward Robinson for £1,000: 'I suppose it is the best thing I have done'",
+   "source": "https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met ; https://www.metmuseum.org/art/collection/search/12127"
+  },
+  {
+   "claim": "The New York Herald headline: 'Sargent Masterpiece Rejected by Subject Now Acquired by Museum'",
+   "source": "https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met"
+  },
+  {
+   "claim": "By the late 1890s Sargent was widely recognized as one of the leading portrait painters of his generation",
+   "source": "https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met"
+  },
+  {
+   "claim": "Today the Met titles the painting 'Madame X (Virginie Amélie Avegno Gautreau)'",
+   "source": "https://www.metmuseum.org/art/collection/search/12127 ; https://collectionapi.metmuseum.org/public/collection/v1/objects/12127"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "One Fallen Strap Destroyed This Woman's Name",
+   "Why Did Paris Laugh at This Woman's Body?"
+  ],
+  "description_lead": "John Singer Sargent's Madame X (1883–84, The Metropolitan Museum of Art, New York) is a portrait of Virginie Amélie Avegno Gautreau (1859–1915), a Louisiana-born 'professional beauty' of Paris society, famous for her lavender-powdered skin and rouged ears. Nobody paid Sargent to paint her: he asked, writing that she was 'waiting for someone to propose this homage to her beauty'. With her agreement he painted the right jeweled strap of her gown slipping off her shoulder. At the Salon of May 1884 the portrait was mocked: his friend Ralph Curtis wrote that 'she looks decomposed. All the women jeer', Le Figaro joked 'One more struggle and the lady will be free', and her mother made a scene in his studio: 'My daughter is lost, all Paris mocks her, she will die of grief.' Sargent refused to withdraw it, repainted the strap after the Salon, kept the picture in his studio for more than twenty years and settled in London. Gautreau sat again with bare shoulders for Gustave Courtois (1891) and in 1905 told Sargent the Kaiser thought her portrait the most fascinating likeness of a woman he had ever seen. In January 1916, after her death, Sargent offered the painting to the Met for £1,000 ('I suppose it is the best thing I have done') and asked that it not be called by her name: she became Madame X.",
+  "hashtags": [
+   "#arthistory",
+   "#sargent",
+   "#madamex"
+  ],
+  "credits": [
+   "John Singer Sargent, Madame X (Madame Pierre Gautreau), 1883–84, and his drawings of Madame Gautreau (The Metropolitan Museum of Art, Open Access, CC0); Madame Gautreau Drinking a Toast (Isabella Stewart Gardner Museum); Study of Mme Gautreau (Tate); Self-Portrait, 1886 (Aberdeen Art Gallery); Self-Portrait, 1907 (Uffizi): public domain, via Wikimedia Commons.",
+   "Gustave Courtois, Madame Gautreau, 1891 (Musée d'Orsay); Antonio de La Gandara, Madame Pierre Gautreau, 1898; Jean Béraud, Leaving the Salon at the Palais de l'Industrie, c. 1890 (Musée Carnavalet): public domain, via Wikimedia Commons.",
+   "Photographs: Madame X at the Salon of 1884; Adolphe Giraudon, Sargent in his studio, c. 1885; Virginie Avegno, c. 1878; Neurdein, the Champs-Élysées, c. 1885–90; T. H. Voigt, Wilhelm II, 1905; Auguste Léveillé, Salon de 1884 (Paris Musées, CC0): public domain, via Wikimedia Commons.",
+   "Music: Fauré, Élégie (Hans Goldstein, cello, Eli Kalman, piano, CC BY-SA 2.0); Debussy, Première Arabesque (Patrizia Prati, CC BY-SA 4.0); Satie, Gnossienne No. 3 (La Pianista, CC BY-SA 3.0); Chopin, Nocturne Op. 55 No. 1 (Luke Faulkner, Musopen, CC0); Massenet, Méditation from Thaïs (Wasei Duo: David Hernando Vitores, Kayoko Morimoto, CC BY-SA 4.0): via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "mx",
+   "focus": [
+    0.52,
+    0.178
+   ]
+  },
+  "intro_chapter": "The Woman in Black",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://www.metmuseum.org/art/collection/search/12127",
+   "https://www.metmuseum.org/perspectives/how-madame-x-came-to-the-met",
+   "https://www.metmuseum.org/essays/revealing-madame-x",
+   "https://archive.org/details/johnsargent00char",
+   "https://www.bbc.com/culture/article/20141222-who-was-the-mysterious-madame-x",
+   "https://smarthistory.org/sargent-madame-x-madame-pierre-gautreau/",
+   "https://www.musee-orsay.fr/fr/artistes/oeuvres/134423/M",
+   "https://www.metmuseum.org/essays/john-singer-sargent-1856-1925",
+   "https://www.metmuseum.org/art/collection/search/20012492",
+   "https://collectionapi.metmuseum.org/public/collection/v1/objects/12127",
+   "https://archive.org/download/johnsargent00char/johnsargent00char_djvu.txt",
+   "https://web.archive.org/web/20141007112348/http://smarthistory.khanacademy.org/sargents-madame-x-madame-pierre-gautreau.html",
+   "https://en.wikipedia.org/wiki/Portrait_of_Madame_X"
+  ],
+  "pinned_comment": "In a letter to a friend, Sargent described his sitter's skin as \"a uniform lavender or blotting-paper colour all over\"… and still called her \"the Portrait of a Great Beauty\".\n\nWas the scandal about the strap, or about her? 👁️"
+ },
+ "chirp_ipa": {
+  "Gautreau": "ɡoʊˈtroʊ",
+  "Champs-Élysées": "ʃɒnz eɪliˈzeɪ",
+  "Élysées": "eɪliˈzeɪ"
+ }
+}

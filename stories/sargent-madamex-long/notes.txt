@@ -1,0 +1,15 @@
+Story: Madame X is not about a dress but about a "professional beauty" who made her looks her career (the Met's own phrase), and Paris punished her, not the painter: the jeers at the 1884 Salon ("she looks decomposed", Le Figaro's "one more struggle and the lady will be free"), her mother's "my daughter is lost", the strap painted back up, Sargent off to London; the twist is that she wasn't ashamed (bare shoulders again for Courtois in 1891, the Kaiser boast of 1905), and the payoff is that he sold it in 1916 as "the best thing I have done" and asked that it not carry her name. Demand: I found no ≥ 300k YouTube video on it via search, so count it as the one-in-three "discovery" slot (a famous painting, sexual taboo told safely; no nudity). The Ghent row before it was skipped: a heist, not a taboo.
+Unsure / please check: the letters (Curtis's Salon-day letter, the mother's words, "prodigious talent", "unpaintable beauty", the Kaiser letter) come from Charteris's 1927 biography and the Met's two essays; the mother's lines are my English of Curtis's French ("Ma fille est perdue — tout Paris se moque d'elle… Elle mourira de chagrin"). The mirrors story is told as a legend (BBC: "a little romantically"). "The crescent of Diana" comes from Smarthistory only. Main image: the Met's DT278076 photo, frame cropped off locally (1588×3122). Runs ≈ 7:40 of voice in Kokoro (974 words; Chirp ≈ 5 % faster). Please listen to Gautreau and Champs-Élysées in Chirp (chirp_ipa set). I dropped a Commons "Chopin nocturne" whose page says it matches a Duchâble/WMG recording (Content ID risk); worth adding to music_blocklist.json.
+Trailer: our Short sargent-madamex (5 Nov) already covers this painting, so it links to the film (no new trailer row).
+
+Title ideas (A and B are in story.json):
+1. One Fallen Strap Destroyed This Woman's Name  (A)
+2. Why Did Paris Laugh at This Woman's Body?  (B)
+3. Paris Jeered at Her Body. He Erased Her Name.
+4. Her Mother Cried: "My Daughter Is LOST"
+5. The Fallen Strap That Shamed a Married Woman
+6. Why Is This Woman Only Called "X"?
+7. Paris Called Her a Fright. She Wasn't Ashamed.
+8. The Portrait That Made All Paris JEER
+9. She Wasn't Ashamed. The Painter Was.
+10. One Strap Off Her Shoulder… and Paris Exploded
