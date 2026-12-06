@@ -375,5 +375,13 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUUy5yrZ-XEAVIyWnAuss8e\"}}",
   "ig_location_id_checked": "2026-12-04"
+ },
+ "Kunsthaus Zürich, Zurich": {
+  "lat": 47.3702241,
+  "lon": 8.5479797,
+  "lat_checked": "2026-12-06",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwIA447H1POsIa92EClDE8G\"}}",
+  "ig_location_id_checked": "2026-12-06"
  }
 }
