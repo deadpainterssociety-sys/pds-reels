@@ -1,10 +1,10 @@
 {
- "status": "revising",
- "updated": "2026-12-07T13:01:29+01:00",
+ "status": "sent",
+ "updated": "2026-12-07T13:15:09+01:00",
  "validated_at": "2026-12-05T03:48:12+01:00",
  "duration_s": 29.3,
- "review_message": 872,
- "sent_at": "2026-12-07T09:20:08+01:00",
+ "review_message": 887,
+ "sent_at": "2026-12-07T13:15:09+01:00",
  "feedback": [
   "Classical music begins too late, like three seconds late, it should start as soon as the video starts"
  ]

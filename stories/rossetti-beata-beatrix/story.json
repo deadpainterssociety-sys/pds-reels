@@ -69,9 +69,9 @@
     "file": "src/music/m_nocturne.ogg",
     "commons": "File:Chopin Nocturne in Em, Op. posth. 72.ogg",
     "from": 0,
-    "start": 0,
+    "start": 2.78,
     "gain_db": 0,
-    "fade_in": 0.1,
+    "fade_in": 0.05,
     "fade_out": 2.5,
     "credit": "Chopin, Nocturne in E minor, Op. posth. 72 · Wikimedia Commons, CC0"
    }
@@ -188,6 +188,9 @@
   "Rossetti": "roh-ZET-ee"
  },
  "chirp_say": {},
+ "chirp_ipa": {
+  "Rossetti": "rəˈzɛti"
+ },
  "shots": [
   {
    "at": 0,
