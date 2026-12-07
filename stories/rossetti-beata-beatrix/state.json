@@ -1,6 +1,6 @@
 {
- "status": "approved",
- "updated": "2026-12-07T13:28:02+01:00",
+ "status": "posted",
+ "updated": "2026-12-07T17:04:03+01:00",
  "validated_at": "2026-12-05T03:48:12+01:00",
  "duration_s": 29.3,
  "review_message": 887,
@@ -8,5 +8,17 @@
  "feedback": [
   "Classical music begins too late, like three seconds late, it should start as soon as the video starts"
  ],
- "approved_at": "2026-12-07T13:28:02+01:00"
+ "approved_at": "2026-12-07T13:28:02+01:00",
+ "instagram": {
+  "id": "18109977871997032",
+  "url": "https://www.instagram.com/reel/Dgp0GU-zWCp/"
+ },
+ "youtube": {
+  "id": "t4j5WbtQc0o",
+  "url": "https://youtube.com/shorts/t4j5WbtQc0o"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-07T17:04:03+01:00"
 }
