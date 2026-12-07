@@ -92,9 +92,12 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
 - `"lead": 3.0` in the story (plan.py): 3 s of music alone on the painting before line 1 (step 4).
 - **BE VERY CAREFUL WITH PRONUNCIATION (Gigi, 5 Dec 2026: "Stasiak" came out "S-T-A-shak" in the film).** Every
   non-English name (every `ipa` key, every word with an accent or a foreign cluster) gets `chirp_ipa` in the story:
-  standard IPA with English sounds only and a stress mark, from the name's real pronunciation (Wiktionary IPA, Forvo,
-  museum audio): `{"Stasiak": "ˈstɑːʃæk", "Stańczyk": "ˈstɑːntʃɪk"}`. tts_chirp.py sends it as SSML `<phoneme>`. No
-  hyphenated `chirp_say` respellings (Chirp spells them out). `ipa` stays for the Kokoro check. `validate_long.py` checks.
+  its pronunciation **in its own language** (Wiktionary's IPA for that language; an English accent is fine, English
+  pronunciation never: Gigi, 7 Dec 2026, "Jean-François Millet" came out "Jean Millais" from the English-dictionary
+  IPA mɪˈleɪ). French names are French (`"Millet": "miˈlɛ"`), Spanish Spanish (`"Velázquez": "beˈlaθkeθ"`).
+  `pipeline/pronounce.json` → `en-us` → `chirp_ipa` holds checked ones: use them, never contradict them (the validator
+  rejects it); add new ones there. tts_chirp.py sends them as SSML `<phoneme>`. No hyphenated `chirp_say` respellings.
+  `ipa` stays for the Kokoro check.
 
 ## 4. Images and music (CI downloads directly: be patient, give these Bash calls a 1800000 ms timeout)
 - `python pipeline/commons.py search "<query>" 10` and `info "File:…"` (licence, author, size). 20–30 images: the
@@ -162,9 +165,11 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   under each lower third, labels readable, nothing blurry/black/empty, CC credits present, no awkward crops. Fix and
   re-check the fixed shots. Expect two or three rounds.
 - `python pipeline/thumb.py <slug>`: ONE thumbnail, no text (Gigi, 5 Dec 2026: the no-text close-ups were "clear
-  winners"; "zoom 2" for every video): the main face filling the frame at 15.5 % of the painting's height, from the
-  full-resolution original. Set `youtube.thumbnail.focus` on that face (eyes about the middle); `words` and `span` are no
-  longer used. Look at it: the face sharp, not cut by the edge, the expression readable at phone size.
+  winners"), a **medium-high zoom on the main scene of interest**, never a face fragment (Gigi, 7 Dec 2026: "I don't mean
+  super zoomed face"): the main figure(s) and what they do fill the frame. `youtube.thumbnail.focus` = the centre of
+  that scene, `span` = the share of the painting's height shown: one figure in a big crowded picture, head to chest
+  (Caravaggio's Virgin 0.15, the devil 0.16); one figure, head to waist (Madame X 0.30); two figures, both head to waist
+  (the Angelus 0.42: man, woman, the steeple). Look at it at phone size: the scene reads, nothing important cut.
 - **Packaging sells a question, not a mood (Gigi, 25 Nov 2026: Repin's "These Men Are Laughing at an Emperor" +
   "INSULTING an Empire" got 147 impressions and 0 clicks).** The thumbnail shows ONE action or oddity a stranger can
   read at phone size (the scribe writing the letter, not a crowd), and its words pose the question or claim the video

@@ -2,9 +2,12 @@
 Variant A: no text (what the leaders' top videos use). Variant B: the same close-up with at most three words in the
 DPS serif, on a long translucent veil from the left. Test both with YouTube's Test & Compare.
 
-Since 5 Dec 2026 (Gigi: "zoom 2 is the thumbnail close-up I want for all videos"; the no-text ones were "clear
-winners"): ONE thumbnail, no text, the face filling the frame: span 0.155 of the painting's height (Caravaggio 0.15, the
-devil 0.16), cut from the full-resolution original in src/. thumb_b.jpg is the same picture (the text test is over).
+Since 5 Dec 2026 (Gigi: the no-text close-ups were "clear winners"): ONE thumbnail, no text, cut from the
+full-resolution original in src/; thumb_b.jpg is the same picture (the text test is over). The framing is a MEDIUM-HIGH
+zoom on the main scene of interest, not a face fragment (Gigi, 7 Dec 2026: "I don't mean super zoomed face"): story
+`youtube.thumbnail.span` = the share of the painting's height shown, chosen for the subject: Caravaggio's Virgin 0.15 and
+the devil 0.16 (one figure in a big picture, head to chest), Madame X 0.30 (head to waist), the Angelus 0.42 (both
+figures, head to waist, the steeple). Clamped to 0.12–0.6; default 0.3.
 
 usage: python pipeline/thumb.py <story>   -> out/thumb_a.jpg (= out/thumb_b.jpg)
 story.json "youtube": {"thumbnail": {"image": key, "focus": [x, y], "span": 0.2 (share of the painting's height shown),
@@ -62,7 +65,8 @@ if __name__ == "__main__":
     else:
         rs = json.load(open(f"{sdir}/build/resolved.json")); src = os.path.join(PUBLIC, rs["images"][th["image"]]["src"])
     out = f"{sdir}/out"; os.makedirs(out, exist_ok=True); tmp = tempfile.mkdtemp()
-    a = os.path.join(tmp, "a.jpg"); up = crop(src, th["focus"], 0.155, th.get("at", [0.5, 0.42]), a)   # "zoom 2" (Gigi, 5 Dec 2026)
+    span = min(0.6, max(0.12, float(th.get("span", 0.3))))
+    a = os.path.join(tmp, "a.jpg"); up = crop(src, th["focus"], span, th.get("at", [0.5, 0.5]), a)
     render(a, "", f"{out}/thumb_a.jpg")
     import shutil; shutil.copyfile(f"{out}/thumb_a.jpg", f"{out}/thumb_b.jpg")   # no B any more: the no-text close-up won
     print(f"thumbnail -> {out}/thumb_a.jpg (close-up scaled {up:.1f}x)")

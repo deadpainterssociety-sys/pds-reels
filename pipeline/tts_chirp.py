@@ -7,10 +7,12 @@ checks keep the fast Kokoro voice with VOICE=kokoro). Same output as tts.py: bui
 - Phrase by phrase, exactly like tts.py: our pauses, our order, each phrase's speed multiplier sent as Chirp's own
   speakingRate (base rate × multiplier ÷ 0.95), so no time-stretching.
 - Plain text: Chirp knows most painter names. `say` applies; `ipa` and `respell` (made for Kokoro and Chatterbox) don't.
-- Names: story.json "chirp_ipa": {"Stasiak": "ˈstaɕak"} (standard IPA) is sent as SSML <phoneme> (Chirp 3 HD reads SSML
-  since Oct 2025); pipeline/pronounce.json en-us "chirp_ipa" holds the reusable ones. Gigi, 5 Dec 2026: the respelling
-  "Stah-shak" came out letter by letter ("S-T-A-shak"), so hyphenated respellings are out. If Google refuses the SSML,
-  the phrase falls back to plain text with "chirp_say".
+- Names: "chirp_ipa" {"Millet": "miˈlɛ"} = the name's pronunciation IN ITS OWN LANGUAGE (Wiktionary IPA), sent as SSML
+  <phoneme> (Chirp 3 HD reads SSML since Oct 2025). pipeline/pronounce.json en-us "chirp_ipa" holds checked ones, and
+  they win over a story's. Gigi, 5 Dec 2026: the respelling "Stah-shak" came out "S-T-A-shak"; 7 Dec: "Jean-François
+  Millet" came out "Jean Millais" (an anglicised IPA, mɪˈleɪ, and a phoneme nested inside another, which dropped
+  "François"). If Google refuses the native phonemes, the phrase is retried with the closest English sounds, then as
+  plain text with "chirp_say".
 - Chirp is deterministic, so every phrase is cached in src/voice-chirp/ (kept with the images in the private release):
   the morning build and a revision reuse what was already voiced and only pay for changed phrases.
 - The recogniser checks each new phrase; a weak one is reported (a retry would sound the same).
@@ -53,7 +55,7 @@ def synth(voice, text, rate, ssml=None):
 class Voice:
     def __init__(self, cfg, cache, say, chirp_say, lang, chirp_ipa=None):
         self.cfg, self.cache, self.say, self.cs, self.lang = cfg, cache, say, chirp_say, lang
-        self.ipa = {k: v for k, v in (chirp_ipa or {}).items() if v}
+        self.ipa = {k: v for k, v in (chirp_ipa or {}).items() if v and not k.startswith("_")}
         self.made = self.cached = self.chars = 0; os.makedirs(cache, exist_ok=True)
 
     def text(self, t):
@@ -61,17 +63,31 @@ class Voice:
         for k, v in {**self.say, **self.cs}.items(): t = re.sub(rf"\b{re.escape(k)}\b", v, t)
         return t
 
-    def ssml(self, raw):
-        """the phrase as SSML with a <phoneme> for every chirp_ipa name in it, or None when it has none"""
+    # closest English sounds for phonemes an English voice may refuse (used only when Google rejects the native ones)
+    ENGLISH = [("t͡ʂ", "tʃ"), ("t͡ɕ", "tʃ"), ("d͡ʐ", "dʒ"), ("ɑ̃", "ɒn"), ("ɔ̃", "ɒn"), ("ɛ̃", "æn"), ("œ̃", "ɜːn"), ("ʁ", "r"),
+               ("ʀ", "r"), ("ɕ", "ʃ"), ("ʂ", "ʃ"), ("ʑ", "ʒ"), ("ʐ", "ʒ"), ("ɲ", "nj"), ("ʎ", "lj"), ("x", "k"), ("ç", "h"),
+               ("y", "uː"), ("ø", "ɜː"), ("œ", "ɜː"), ("ɨ", "ɪ"), ("β", "v"), ("ɣ", "ɡ"), ("ɾ", "r"), ("ʝ", "j"), ("͡", "")]
+
+    def ssml(self, raw, english=False):
+        """the phrase as SSML with a <phoneme> for every chirp_ipa name in it (one pass: longest name first, never a
+        phoneme inside another), or None when it has none"""
         t = raw.replace("*", "").replace("…", "...")
         for k, v in self.say.items(): t = re.sub(rf"\b{re.escape(k)}\b", v, t)
-        hits = [k for k in sorted(self.ipa, key=len, reverse=True) if re.search(rf"(?<!\w){re.escape(k)}(?!\w)", t)]
-        if not hits: return None
-        t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-        for k in hits:
-            ph = self.ipa[k].replace('"', "")
-            t = re.sub(rf"(?<!\w){re.escape(k)}(?!\w)", f'<phoneme alphabet="ipa" ph="{ph}">{k}</phoneme>', t)
-        return f"<speak>{t}</speak>"
+        names = [k for k in sorted(self.ipa, key=len, reverse=True)]
+        if not names: return None
+        rx = re.compile("(?<!\\w)(" + "|".join(re.escape(k) for k in names) + ")(?!\\w)")
+        if not rx.search(t): return None
+        def ph(k):
+            p = self.ipa[k].replace('"', "")
+            if english:
+                for a, b in self.ENGLISH: p = p.replace(a, b)
+            return p
+        parts, last = [], 0
+        for m in rx.finditer(t):
+            parts.append(t[last:m.start()].replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
+            parts.append(f'<phoneme alphabet="ipa" ph="{ph(m.group(1))}">{m.group(1)}</phoneme>'); last = m.end()
+        parts.append(t[last:].replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
+        return "<speak>" + "".join(parts) + "</speak>"
 
     def phrase(self, raw, sp):
         rate = float(self.cfg.get("rate", 1.0)) * max(0.8, min(1.1, float(sp) / 0.95))
@@ -82,7 +98,9 @@ class Voice:
         try: a = synth(voice, t, rate, ssml=ss)
         except RuntimeError as e:
             if not ss: raise
-            print(f"  (SSML refused for {raw!r}: {str(e)[:120]}; plain text with chirp_say instead)"); a = synth(voice, t, rate)
+            try: a = synth(voice, t, rate, ssml=self.ssml(raw, english=True)); print(f"  (native phonemes refused for {raw!r}: closest English sounds used)")
+            except RuntimeError as e2:
+                print(f"  (SSML refused for {raw!r}: {str(e2)[:120]}; plain text with chirp_say instead)"); a = synth(voice, t, rate)
         a = C.trim(a); sf.write(path, a, SR); self.made += 1; self.chars += len(ss or t)
         check = None
         if self.lang.startswith("en"):
@@ -97,7 +115,7 @@ def story_voice(slug):
     G = json.load(open(os.path.join(PIPE, "pronounce.json"))).get(lang, {})
     say = {**G.get("say", {}), **st.get("say", {})}
     v = Voice(cfg, os.path.join(sdir, "src", "voice-chirp"), say, st.get("chirp_say", {}), lang,
-              {**G.get("chirp_ipa", {}), **st.get("chirp_ipa", {})})
+              {**st.get("chirp_ipa", {}), **G.get("chirp_ipa", {})})   # the checked global ones win (7 Dec 2026)
     out = os.path.join(sdir, "build"); os.makedirs(out, exist_ok=True)
     lead = float(st.get("lead", 0.2)); audio = [np.zeros(int(lead * SR), np.float32)]; t = lead; tl = []; weak = []; t0 = time.time()   # "lead": music alone on the painting before line 1 (long videos 2.5–3.5 s, 28 Nov 2026)
     for ln in st["lines"]:

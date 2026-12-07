@@ -111,11 +111,12 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   don't apply to it.
 - **BE VERY CAREFUL WITH PRONUNCIATION (Gigi, 5 Dec 2026: "Stasiak" came out "S-T-A-shak", and not for the first
   time).** Every name that isn't plain English (every key in `ipa`, every word with an accent or a foreign letter
-  cluster: cz, sz, rz, ij, ł, ñ, é, ö…) gets a `chirp_ipa` entry in story.json: standard IPA with English sounds only
-  (ʃ not ɕ, tʃ not ʈʂ, x → k) and a stress mark, built from the name's real pronunciation (Wiktionary's IPA, Forvo, a
-  museum's audio guide), e.g. `"chirp_ipa": {"Stasiak": "ˈstɑːʃæk", "Velázquez": "vəˈlæskwɛθ"}`. It goes to Chirp as SSML
-  `<phoneme>`. Reusable ones go to `pipeline/pronounce.json` → `en-us` → `chirp_ipa`. Never a hyphenated respelling
-  in `chirp_say` ("Stah-shak" is read letter by letter). `validate.py` checks.
+  cluster: cz, sz, rz, ij, ł, ñ, é, ö…) gets a `chirp_ipa` entry in story.json: its pronunciation IN ITS OWN LANGUAGE
+  (Wiktionary's IPA for that language, Forvo, a museum's audio guide), never the English-dictionary one (7 Dec 2026:
+  "Jean-François Millet" came out "Jean Millais" from mɪˈleɪ): `"chirp_ipa": {"Millet": "miˈlɛ", "Stasiak": "ˈstaɕak",
+  "Velázquez": "beˈlaθkeθ"}`. It goes to Chirp as SSML `<phoneme>`. `pipeline/pronounce.json` → `en-us` → `chirp_ipa`
+  holds checked ones: use them, never contradict them; add reusable ones there. Never a hyphenated respelling in
+  `chirp_say` ("Stah-shak" is read letter by letter). `validate.py` checks.
 - **Cloned voice** (`config.json` → `voice_clone.enabled: true`, Gigi's own pick): your voice checks here still use the fast
   Kokoro voice (the workflow sets `VOICE=kokoro`), and the final reel is voiced in the cloned voice (Chatterbox,
   `pipeline/tts_clone.py`) at the morning build. Chatterbox reads plain text and ignores `ipa`, so for EVERY name that has

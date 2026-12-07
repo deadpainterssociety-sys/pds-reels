@@ -204,7 +204,7 @@ def risky_music(st):
 def missing_chirp_ipa(st):
     """names the final voice may mangle with no chirp_ipa (Gigi, 5 Dec 2026: "Stasiak" came out "S-T-A-shak"):
     every ipa key and every word with a non-English letter, minus story/global chirp_ipa"""
-    g = (json.load(open(os.path.join(ROOT, "pipeline", "pronounce.json"))).get("en-us") or {}).get("chirp_ipa", {})
+    g = {k: v for k, v in ((json.load(open(os.path.join(ROOT, "pipeline", "pronounce.json"))).get("en-us") or {}).get("chirp_ipa", {})).items() if not k.startswith("_")}
     have = {**g, **(st.get("chirp_ipa") or {})}
     names = set(st.get("ipa") or {})
     for l in st.get("lines", []):
@@ -213,6 +213,12 @@ def missing_chirp_ipa(st):
                 w = re.sub(r"['’]s$", "", w)
                 if any(ord(c) > 127 and c.isalpha() for c in w): names.add(w)
     return sorted(n for n in names if n not in have and re.sub(r"['’]s$", "", n) not in have)
+
+
+def anglicised_ipa(st):
+    """story chirp_ipa entries that contradict the checked global ones (7 Dec 2026: Millet as mɪˈleɪ = "Millais")"""
+    g = (json.load(open(os.path.join(ROOT, "pipeline", "pronounce.json"))).get("en-us") or {}).get("chirp_ipa", {})
+    return [k for k, v in (st.get("chirp_ipa") or {}).items() if k in g and not k.startswith("_") and v != g[k]]
 
 
 def hyphen_respellings(st):

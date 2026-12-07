@@ -2,7 +2,7 @@
 usage: python automation/validate_long.py <slug>      prints the problems; exit 1 if there are any
 """
 import datetime, json, math, os, re, sys
-from common import ROOT, unsourced_facts, source_domains, weak_source, risky_music, missing_chirp_ipa, hyphen_respellings
+from common import ROOT, unsourced_facts, source_domains, weak_source, risky_music, missing_chirp_ipa, hyphen_respellings, anglicised_ipa
 
 
 def words(t): return len(re.sub(r"[*_]", "", t).split())
@@ -44,6 +44,8 @@ def check(slug, light=False):
     # Gigi, 5 Dec 2026: pronunciation and music copyright
     miss = missing_chirp_ipa(st)
     if miss: p.append(f"no chirp_ipa for {', '.join(miss[:8])}: give every non-English name its IPA (BE VERY CAREFUL WITH PRONUNCIATION)")
+    ang = anglicised_ipa(st)
+    if ang: p.append(f"chirp_ipa for {', '.join(ang)} differs from the checked pronunciation in pipeline/pronounce.json: remove it from the story")
     hy = hyphen_respellings(st)
     if hy: p.append(f"hyphenated chirp_say respelling for {', '.join(hy)}: Chirp spells those out letter by letter; use chirp_ipa")
     rm = risky_music(st)
