@@ -368,3 +368,16 @@ her face + a claim, like St Agnes?). Shadow Script's hidden 3D street art (43×)
 Our formulas on YouTube (last 14 days): F3 n=10, 1,417 views, VVSA 51.4 %, 19 s; F1 n=7, 1,080, 57.9 %; F2 n=5, 539,
 57.8 %; F4 n=6, 903, 47.5 %. F3 is the only formula that regularly breaks our ~1,000 plateau (5 of 8 ≥ 1,400 at 72 h;
 F1 2 of 35), as the caption Shorts do for others. E3 decides on Monday 7 Dec.
+
+## 2026-12-07 — Monday lab (numbers only)
+
+The dossiers are numbers only again. New art-history storytelling breakouts: **Simon Claridge: Look Closely**, a second
+channel doing the macro "look closely" format: Sargent's *Charles Woodbury* glasses · 4.4M · 84× · 24 s (29 Nov);
+Sargent's ring · 2.0M · 39× · 23 s; Sargent's bracelet · 315k · 6.0× · 25 s. Together with History we know (181×,
+11.6×, 7.7×, 5.6×), that makes 7 breakouts of the craft macro cut, all 14–25 s and all Sargent/Monet/Fragonard. It backs
+F3 "The brushstroke" (approved 2 Dec; none of ours made yet).
+Not for us: Tavern Covers' "How Europe vs. America/Asia painted men" memes (21.8×, 16.9×), Artelic "Paintings vs
+reality" (25×, compilation), Lightning Lane (a living artist), From The Ground Up's "secret door" (woodwork, 14.5M).
+Running counts: the macro "look closely" cut is now the most repeated breakout pattern in this notebook (7, two channels).
+Our F3 after E3 (n=12 with 72-h data since 18 Nov): 1,294 median views at 72 h, VVSA 49.0 %, 18 s, but 0.5 subs/1k
+(last 14 days); the lab proposes a voiced-F3 test (E5) for subscribers.
