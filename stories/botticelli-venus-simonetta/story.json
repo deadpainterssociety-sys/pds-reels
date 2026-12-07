@@ -1,0 +1,425 @@
+{
+ "slug": "botticelli-venus-simonetta",
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E3",
+  "arm": "A"
+ },
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "teaser": "The dead woman everyone sees in Venus",
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "venus": {
+   "file": "src/venus.jpg",
+   "commons": "File:Sandro Botticelli - La nascita di Venere - Google Art ProjectFXD.jpg",
+   "depth": true,
+   "long": 6000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.535,
+     0.145
+    ],
+    "face": [
+     0.535,
+     0.165
+    ],
+    "chin": [
+     0.535,
+     0.18
+    ],
+    "feet": [
+     0.52,
+     0.84
+    ],
+    "shell": [
+     0.45,
+     0.78
+    ],
+    "hora": [
+     0.765,
+     0.21
+    ]
+   }
+  },
+  "sandro": {
+   "file": "src/sandro.jpg",
+   "commons": "File:Sandro Botticelli Self-portrait ca 1475.jpg",
+   "long": 2000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.45,
+     0.4
+    ],
+    "faceup": [
+     0.45,
+     0.5
+    ]
+   }
+  },
+  "grave": {
+   "file": "src/grave.jpg",
+   "commons": "File:Ognissanti, lapide dei filipepi (botticelli).jpg",
+   "long": 3234,
+   "credit": "Botticelli's family tombstone, Ognissanti, Florence: photo by Sailko, CC BY 3.0, via Wikimedia Commons",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "stone": [
+     0.5,
+     0.48
+    ]
+   }
+  },
+  "venuswhole": {
+   "file": "src/venuswhole.jpg",
+   "commons": "File:Sandro Botticelli - La nascita di Venere - Google Art ProjectFXD.jpg",
+   "long": 2400,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_clair.ogg",
+    "commons": "File:Clair de lune (Claude Debussy) Suite bergamasque.ogg",
+    "from": 0,
+    "start": 1.15,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Debussy, Clair de lune · Laurens Goedhart, CC BY 3.0"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Legend says this Venus has the face of a dead woman.",
+     0.6,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "simonetta",
+   "perf": [
+    [
+     "Simonetta Vespucci, praised by Florence's poets, died in 1476, at 23.",
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "nine",
+   "perf": [
+    [
+     "Botticelli painted this Venus about nine years later.",
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "legend",
+   "perf": [
+    [
+     "Legend says he loved her and asked to lie at her feet.",
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "grave",
+   "perf": [
+    [
+     "He lies in her church, but in a different grave.",
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "nodoc",
+   "perf": [
+    [
+     "No document even says she posed.",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "This Venus may be *no one* at all.",
+     0.7,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Uffizi, in Florence.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1476": "fourteen seventy-six",
+  "23": "twenty-three"
+ },
+ "ipa": {
+  "Simonetta": "sˌimənˈɛtə",
+  "Vespucci": "vɛspˈuːʧi",
+  "Botticelli": "bˌɑːtɪʧˈɛli"
+ },
+ "respell": {
+  "Simonetta": "see-moh-NET-tah",
+  "Vespucci": "ves-POO-chee",
+  "Botticelli": "bot-tee-CHEL-lee"
+ },
+ "chirp_ipa": {
+  "Simonetta": "ˌsiːmoʊˈnɛtə",
+  "Vespucci": "vɛˈspuːtʃi",
+  "Botticelli": "ˌbɒtɪˈtʃɛli",
+  "Uffizi": "uːˈfiːtsi"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "venus",
+   "kind": "image",
+   "from": "eyes@6.2",
+   "to": "eyes@5.9"
+  },
+  {
+   "at": "hook.9-0.05",
+   "img": "venus",
+   "from": "face@6.4",
+   "to": "face@6.6",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "simonetta-0.12",
+   "img": "venus",
+   "kind": "image",
+   "from": "eyes@6.6",
+   "to": "eyes@6.9",
+   "gray": 1
+  },
+  {
+   "at": "nine-0.12",
+   "img": "venuswhole",
+   "kind": "image",
+   "from": "center@0.34",
+   "to": "center@0.35",
+   "frame": true
+  },
+  {
+   "at": "legend-0.12",
+   "img": "sandro",
+   "kind": "image",
+   "from": "faceup@1.25",
+   "to": "faceup@1.35"
+  },
+  {
+   "at": "legend.11-0.05",
+   "img": "venus",
+   "kind": "image",
+   "from": "feet@2.6",
+   "to": "feet@2.75",
+   "gray": 0.5
+  },
+  {
+   "at": "grave-0.12",
+   "img": "grave",
+   "kind": "image",
+   "from": "stone@1.0",
+   "to": "stone@1.08",
+   "gray": 0.6
+  },
+  {
+   "at": "nodoc-0.12",
+   "img": "venus",
+   "kind": "image",
+   "from": "hora@3.2",
+   "to": "hora@3.35"
+  },
+  {
+   "at": "payoff-0.12",
+   "img": "venus",
+   "from": "face@6.4",
+   "to": "face@6.7",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "venus",
+   "kind": "image",
+   "from": "face@6.3",
+   "to": "face@6.5",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "nine",
+   "to": "legend-0.12",
+   "text": "UFFIZI · c. 1485"
+  },
+  {
+   "type": "credit",
+   "from": "grave",
+   "to": "nodoc-0.12",
+   "text": "PHOTO: SAILKO · CC BY 3.0"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "UFFIZI · FLORENCE"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "meta": {
+  "painter": "Sandro Botticelli",
+  "born": 1445,
+  "died": 1510,
+  "painting": "The Birth of Venus",
+  "year": "c. 1485",
+  "museum": "Uffizi",
+  "city": "Florence",
+  "image": "venus",
+  "image_credit": "Uffizi Galleries, Florence, via Google Arts & Culture and Wikimedia Commons (public domain)",
+  "nude": true
+ },
+ "rights": {
+  "creator_died": 1510,
+  "note": "Botticelli d. 1510: public domain. Birth of Venus and the c. 1475 self-portrait (Adoration of the Magi detail) tagged public domain; Ognissanti tombstone photo by Sailko, CC BY 3.0 (credited). Music: Debussy (d. 1918), Clair de lune, recording released by the pianist Laurens Goedhart under CC BY 3.0 (credited)."
+ },
+ "cover": {
+  "question": "Was she a <i>dead</i> woman?",
+  "name": "SANDRO BOTTICELLI",
+  "work": "The Birth of Venus, c. 1485",
+  "focus": [
+   0.535,
+   0.16
+  ],
+  "span": 0.25,
+  "answered_by": "Legend says Venus has the face of Simonetta Vespucci, who died in 1476, nine years before; but no document says she posed or that Botticelli loved her, and he lies in a different grave in her church: Venus may be no one at all"
+ },
+ "facts": [
+  {
+   "claim": "The Birth of Venus, Sandro Botticelli, c. 1485, Uffizi, Florence; Venus covers her nakedness with her long hair",
+   "source": "https://www.uffizi.it/en/artworks/birth-of-venus"
+  },
+  {
+   "claim": "A long tradition (a legend) identifies Venus's face with Simonetta Vespucci; the model theory is now discredited, though she is still often thought of as an inspiration",
+   "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/vespucci-simonetta-d-1476 ; https://www.finestresullarte.info/en/works-and-artists/simonetta-vespucci-was-she-really-sandro-botticelli-s-muse-and-lover"
+  },
+  {
+   "claim": "Simonetta Cattaneo Vespucci, married to Marco Vespucci, was celebrated by Florence's poets: Poliziano made her the heroine of his Stanze per la giostra and Lorenzo de' Medici wrote sonnets in her memory",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/simonetta-vespucci-was-she-really-sandro-botticelli-s-muse-and-lover"
+  },
+  {
+   "claim": "She died in 1476 (26 April), aged 23",
+   "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/vespucci-simonetta-d-1476 ; https://www.finestresullarte.info/en/works-and-artists/simonetta-vespucci-was-she-really-sandro-botticelli-s-muse-and-lover"
+  },
+  {
+   "claim": "The legend that Botticelli loved her and wished to be buried at her feet is without foundation",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/simonetta-vespucci-was-she-really-sandro-botticelli-s-muse-and-lover"
+  },
+  {
+   "claim": "Both are buried in the church of Ognissanti, because both families' tombs were there: the Vespucci had a chapel, while Botticelli was buried in the Ognissanti cemetery (the Filipepi family tomb, 1510)",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/simonetta-vespucci-was-she-really-sandro-botticelli-s-muse-and-lover ; https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/vespucci-simonetta-d-1476"
+  },
+  {
+   "claim": "No documents exist (or have reached us) that testify to a relationship between Botticelli and Simonetta; the identification of Botticelli's women with her reflects a later Florentine cult of the 1570s–80s",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/simonetta-vespucci-was-she-really-sandro-botticelli-s-muse-and-lover"
+  },
+  {
+   "claim": "Venus in the painting celebrates love and beauty; the subject may have been suggested by Poliziano",
+   "source": "https://www.uffizi.it/en/artworks/birth-of-venus"
+  }
+ ],
+ "caption": "Legend says this Venus has the face of a dead woman.\n\nSimonetta Vespucci was the woman Florence's poets sang about: Poliziano made her the heroine of his poem on the Medici joust, and Lorenzo de' Medici wrote sonnets in her memory. She died in April 1476, at 23.\n\nBotticelli painted The Birth of Venus about nine years later, around 1485. Ever since, people have seen Simonetta in that face. Legend says he loved her and asked to be buried at her feet.\n\nHe does lie in her church, Ognissanti, but in a different grave: the Vespucci had their own chapel, Botticelli lies with the Filipepi family. And no document even says she posed, or that they were lovers. The story took hold in Florence about a century after her death.\n\nThis Venus may be no one at all: an ideal of love and beauty.\n\nIt hangs in the Uffizi, in Florence.\n\n👁️ Do you still see a real woman in her face?",
+ "caption_short": "Legend says this Venus has the face of a dead woman. No document says so. 👁️",
+ "youtube_title": "Was She a Dead Woman? Botticelli's Birth of Venus and Simonetta",
+ "hashtags_instagram": [
+  "#botticelli",
+  "#birthofvenus",
+  "#arthistory",
+  "#uffizi",
+  "#renaissance"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#botticelli",
+  "#birthofvenus",
+  "#mystery"
+ ],
+ "hashtags": [
+  "#botticelli",
+  "#birthofvenus",
+  "#simonettavespucci",
+  "#uffizi",
+  "#florence",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#renaissance",
+  "#legend"
+ ]
+}

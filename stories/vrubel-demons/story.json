@@ -1,0 +1,670 @@
+{
+ "slug": "vrubel-demons",
+ "formula": "F4",
+ "format": "series",
+ "hook_type": "dark-legend",
+ "experiment": {
+  "id": "E3",
+  "arm": "B"
+ },
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "teaser": "The demon he couldn't stop repainting",
+ "images": {
+  "downcast": {
+   "file": "src/downcast.jpg",
+   "commons": "File:Vrubel Fallen Demon.jpg",
+   "long": 3122,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.435,
+     0.47
+    ],
+    "faceup": [
+     0.435,
+     0.56
+    ],
+    "crown": [
+     0.43,
+     0.4
+    ],
+    "body": [
+     0.56,
+     0.52
+    ],
+    "wings": [
+     0.22,
+     0.3
+    ]
+   }
+  },
+  "seated": {
+   "file": "src/seated.jpg",
+   "commons": "File:Mikhail Vrubel - Демон (сидящий) - Google Art Project.jpg",
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.42,
+     0.13
+    ],
+    "faceup": [
+     0.42,
+     0.24
+    ],
+    "body": [
+     0.46,
+     0.45
+    ],
+    "hands": [
+     0.47,
+     0.72
+    ]
+   },
+   "depth": true
+  },
+  "flying": {
+   "file": "src/flying.jpg",
+   "commons": "File:Mikhail Vrubel - Flying Demon - Google Art Project.jpg",
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.69,
+     0.52
+    ],
+    "faceup": [
+     0.69,
+     0.6
+    ],
+    "wing": [
+     0.32,
+     0.36
+    ]
+   }
+  },
+  "seraph": {
+   "file": "src/seraph.jpg",
+   "commons": "File:Six-winged Seraph (Azrael) by Vrubel 03.jpg",
+   "long": 2082,
+   "credit": "Six-winged Seraph (Azrael): photo by Shakko, CC BY-SA 4.0, via Wikimedia Commons",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.52,
+     0.33
+    ],
+    "faceup": [
+     0.52,
+     0.42
+    ],
+    "cup": [
+     0.86,
+     0.33
+    ]
+   }
+  },
+  "self": {
+   "file": "src/self.jpg",
+   "commons": "File:Mikhail Vrubel - self portrait (1905, GRM).jpg",
+   "long": 2258,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.55,
+     0.33
+    ],
+    "faceup": [
+     0.55,
+     0.43
+    ],
+    "eyes": [
+     0.55,
+     0.29
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "These demons fall",
+     0.1,
+     0.96
+    ],
+    [
+     "as their painter's mind falls *apart.*",
+     0.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "y1890",
+   "perf": [
+    [
+     "1890.",
+     0.1,
+     0.98
+    ],
+    [
+     "A demon sits alone,",
+     0.05,
+     0.97
+    ],
+    [
+     "still *strong.*",
+     0.25,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "y1899",
+   "perf": [
+    [
+     "1899.",
+     0.1,
+     0.98
+    ],
+    [
+     "The demon takes *flight.*",
+     0.25,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "y1902",
+   "perf": [
+    [
+     "1902.",
+     0.1,
+     0.98
+    ],
+    [
+     "The demon lies *broken.*",
+     0.15,
+     0.91
+    ],
+    [
+     "Even on show,",
+     0.05,
+     0.97
+    ],
+    [
+     "he repaints its face every day.",
+     0.3,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "clinic",
+   "perf": [
+    [
+     "That April: a psychiatric clinic.",
+     0.15,
+     0.97
+    ],
+    [
+     "In six months, he later writes,",
+     0.05,
+     0.98
+    ],
+    [
+     "he drew about a thousand sheets,",
+     0.1,
+     0.98
+    ],
+    [
+     "and destroyed them *all.*",
+     0.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "y1904",
+   "perf": [
+    [
+     "1904.",
+     0.1,
+     0.98
+    ],
+    [
+     "He paints the angel of *death.*",
+     0.3,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "y1905",
+   "perf": [
+    [
+     "1905.",
+     0.1,
+     0.98
+    ],
+    [
+     "His own face.",
+     0.15,
+     0.97
+    ],
+    [
+     "A year later, he is *blind.*",
+     0.2,
+     0.89
+    ],
+    [
+     "He dies in 1910.",
+     0.3,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "And the demon?",
+     0.15,
+     0.96
+    ],
+    [
+     "He repainted it until the first one",
+     0.05,
+     0.98
+    ],
+    [
+     "vanished under the *paint.*",
+     0.35,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Tretyakov Gallery, in Moscow.",
+     0.3,
+     0.97
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1890": "eighteen ninety",
+  "1899": "eighteen ninety-nine",
+  "1902": "nineteen oh two",
+  "1904": "nineteen oh four",
+  "1905": "nineteen oh five",
+  "1910": "nineteen ten"
+ },
+ "ipa": {
+  "Tretyakov": "tɹˈɛtjəkˌɔf",
+  "Vrubel": "vɹˈubəl"
+ },
+ "respell": {
+  "Tretyakov": "tret-yah-KOFF",
+  "Vrubel": "VROO-bel"
+ },
+ "chirp_ipa": {
+  "Tretyakov": "trɛtjəˈkɔf",
+  "Vrubel": "ˈvruːbəl"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "seated",
+   "kind": "image",
+   "from": "face@1.7",
+   "to": "face@1.6"
+  },
+  {
+   "at": "hook.2-0.05",
+   "img": "seated",
+   "from": "body@1.0",
+   "to": "body@1.05",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "y1890-0.1",
+   "img": "seated",
+   "kind": "image",
+   "from": "faceup@1.4",
+   "to": "faceup@1.5"
+  },
+  {
+   "at": "y1890.5-0.05",
+   "img": "seated",
+   "kind": "image",
+   "from": "hands@1.15",
+   "to": "hands@1.25"
+  },
+  {
+   "at": "y1899-0.1",
+   "img": "flying",
+   "kind": "image",
+   "from": "faceup@1.25",
+   "to": "faceup@1.35",
+   "dim": -0.2
+  },
+  {
+   "at": "y1902-0.1",
+   "img": "downcast",
+   "kind": "image",
+   "from": "center@0.2",
+   "to": "center@0.21",
+   "frame": true
+  },
+  {
+   "at": "y1902.5-0.05",
+   "img": "downcast",
+   "kind": "image",
+   "from": "crown@1.0",
+   "to": "crown@1.08",
+   "dim": -0.1
+  },
+  {
+   "at": "clinic-0.1",
+   "img": "downcast",
+   "kind": "image",
+   "from": "crown@1.0",
+   "to": "crown@1.06",
+   "gray": 1,
+   "dim": -0.1
+  },
+  {
+   "at": "clinic.5-0.05",
+   "img": "downcast",
+   "kind": "image",
+   "from": "wings@1.0",
+   "to": "wings@1.08",
+   "gray": 1,
+   "dim": -0.1
+  },
+  {
+   "at": "clinic.17-0.05",
+   "img": "downcast",
+   "kind": "image",
+   "from": "body@1.0",
+   "to": "body@1.08",
+   "gray": 1,
+   "dim": -0.1
+  },
+  {
+   "at": "y1904-0.1",
+   "img": "seraph",
+   "kind": "image",
+   "from": "faceup@1.2",
+   "to": "faceup@1.3"
+  },
+  {
+   "at": "y1905-0.1",
+   "img": "self",
+   "kind": "image",
+   "from": "faceup@1.3",
+   "to": "faceup@1.4"
+  },
+  {
+   "at": "y1905.4-0.05",
+   "img": "self",
+   "kind": "image",
+   "from": "faceup@1.6",
+   "to": "faceup@1.72",
+   "gray": 0.7
+  },
+  {
+   "at": "payoff-0.1",
+   "img": "downcast",
+   "kind": "image",
+   "from": "body@1.0",
+   "to": "body@1.06",
+   "dim": -0.1
+  },
+  {
+   "at": "payoff.10-0.05",
+   "img": "downcast",
+   "kind": "image",
+   "from": "crown@1.1",
+   "to": "crown@1.18",
+   "sway": 0.006,
+   "hit": "big",
+   "dim": -0.1
+  },
+  {
+   "at": "ending-0.1",
+   "img": "seated",
+   "kind": "image",
+   "from": "faceup@1.4",
+   "to": "faceup@1.5",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "y1890",
+   "to": "y1899-0.1",
+   "text": "1890 · TRETYAKOV GALLERY"
+  },
+  {
+   "type": "label",
+   "from": "y1899",
+   "to": "y1902-0.1",
+   "text": "1899 · RUSSIAN MUSEUM"
+  },
+  {
+   "type": "label",
+   "from": "y1902",
+   "to": "clinic-0.1",
+   "text": "1902 · TRETYAKOV GALLERY"
+  },
+  {
+   "type": "label",
+   "from": "y1904",
+   "to": "y1905-0.1",
+   "text": "1904 · RUSSIAN MUSEUM"
+  },
+  {
+   "type": "credit",
+   "from": "y1904",
+   "to": "y1905-0.1",
+   "text": "PHOTO: SHAKKO · CC BY-SA 4.0"
+  },
+  {
+   "type": "label",
+   "from": "y1905",
+   "to": "payoff-0.1",
+   "text": "1905 · RUSSIAN MUSEUM"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "TRETYAKOV GALLERY · MOSCOW"
+  }
+ ],
+ "sfx": [
+  {
+   "at": "y1890",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1899",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1902",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1904",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1905",
+   "fx": "tick",
+   "gain": 0.35
+  }
+ ],
+ "music": {
+  "transpose": -2,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "clinic-0.2",
+    "payoff.9"
+   ],
+   "choir": [
+    "payoff.10-0.1",
+    "ending$+0.8"
+   ]
+  },
+  "heartbeat": [
+   0.3,
+   "hook.2-0.15"
+  ]
+ },
+ "meta": {
+  "painter": "Mikhail Vrubel",
+  "born": 1856,
+  "died": 1910,
+  "painting": "The Demon Seated",
+  "year": "1890",
+  "museum": "Tretyakov Gallery",
+  "city": "Moscow",
+  "image": "seated",
+  "image_credit": "State Tretyakov Gallery, Moscow, via Google Arts & Culture and Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1910,
+  "note": "Vrubel d. 1910: public domain worldwide (all works before 1931). Demon Seated (main) and Demon Flying from Google Art Project, public domain; Demon Downcast file CC0; Self-Portrait 1905 (Russian Museum) public domain; Six-winged Seraph photo by Shakko, CC BY-SA 4.0 (credited)."
+ },
+ "cover": {
+  "question": "Why did he <i>repaint</i> the demon?",
+  "name": "MIKHAIL VRUBEL",
+  "work": "The Demon Seated, 1890",
+  "focus": [
+   0.42,
+   0.12
+  ],
+  "span": 0.55,
+  "answered_by": "Vrubel kept repainting the Demon Downcast's face every day even while it was on show in 1902, as his mind broke; that April he entered a psychiatric clinic, and the first demon vanished under the layers of paint"
+ },
+ "facts": [
+  {
+   "claim": "Demon Seated, 1890, oil on canvas, Tretyakov Gallery, Moscow; Vrubel worked on Lermontov's Demon from 1885 to 1902 and was commissioned in 1890 to illustrate Lermontov's jubilee edition",
+   "source": "https://books.openedition.org/obp/4645 ; https://www.rbc.ru/life/news/651bd02b9a7947d99a80866c ; https://rusmuseumvrm.ru/data/collections/raznoe/vrubel/plakat_o_vistavke_mihail_vrubel_angl./index.php?lang=en"
+  },
+  {
+   "claim": "Demon Flying, 1899, unfinished painting, Russian Museum, St Petersburg",
+   "source": "https://www.tretyakovgallerymagazine.com/node/8021 ; https://www.rbc.ru/life/news/651bd02b9a7947d99a80866c"
+  },
+  {
+   "claim": "Demon Downcast, 1902, Tretyakov Gallery; shown at the World of Art exhibition in 1902, where Vrubel kept repainting it daily, right at the exhibition; his changes concerned above all the demon's head and face (painted with different paints, over a thick later layer)",
+   "source": "https://books.openedition.org/obp/4645 ; https://www.fontanka.ru/2022/06/06/71390240/ ; https://www.rbc.ru/life/news/651bd02b9a7947d99a80866c ; https://www.tretyakovgallerymagazine.com/node/8021"
+  },
+  {
+   "claim": "At the end of April 1902 Vrubel was placed in a Moscow psychiatric clinic (Savey-Mogilevich); he later wrote to his wife that in the past six months he had drawn about 1,000 sheets and destroyed them all",
+   "source": "https://my.tretyakov.ru/app/masterpiece/demon-poverzhennyy/ ; https://www.rbc.ru/life/news/651bd02b9a7947d99a80866c"
+  },
+  {
+   "claim": "The Six-winged Seraph, also known as Azrael or the Angel of Death, 1904, Russian Museum",
+   "source": "https://books.openedition.org/obp/4645 ; https://www.tretyakovgallerymagazine.com/node/8021"
+  },
+  {
+   "claim": "Self-portrait, 1905, Russian Museum (GRM); he kept working through the psychiatric hospitals of 1902–1904 and after",
+   "source": "https://www.tretyakovgallerymagazine.com/node/8021 ; https://www.fontanka.ru/2022/06/06/71390240/"
+  },
+  {
+   "claim": "Vrubel went blind in 1906 and died on 14 April 1910",
+   "source": "https://www.rbc.ru/life/news/651bd02b9a7947d99a80866c ; https://books.openedition.org/obp/4645"
+  },
+  {
+   "claim": "Vrubel made so many changes to Demon Downcast that the original literally disappeared under layers of paint; UV light shows the changes to the position of the demon's head",
+   "source": "https://www.tretyakovgallerymagazine.com/node/8021"
+  }
+ ],
+ "caption": "These demons fall as their painter's mind falls apart.\n\n1890: Mikhail Vrubel's Demon Seated, after Lermontov's poem The Demon, brooding but strong.\n1899: Demon Flying. He never finished it.\n1902: The Demon Downcast. Even while it hung at the World of Art exhibition, Vrubel came back and repainted it, day after day.\n\nAt the end of April 1902 he was placed in a Moscow psychiatric clinic. He later wrote to his wife that in six months he had drawn about a thousand sheets and destroyed them all.\n\n1904: the Six-winged Seraph, also called Azrael, the Angel of Death.\n1905: his own face. By 1906 he was blind. He died on 14 April 1910.\n\nAnd the Downcast demon? He changed it so many times that the first version vanished under the layers of paint; UV light still shows where the head used to be.\n\nThe Demon Seated hangs in the Tretyakov Gallery, in Moscow.\n\n👁️ Which demon would you stand in front of?",
+ "caption_short": "These demons fall as their painter's mind falls apart. Vrubel repainted the last one every day, on show. 👁️",
+ "youtube_title": "Why Did He Repaint the Demon? Vrubel's Demons and His Madness",
+ "hashtags_instagram": [
+  "#vrubel",
+  "#demonseated",
+  "#arthistory",
+  "#tretyakovgallery",
+  "#darkart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#vrubel",
+  "#demonseated",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#vrubel",
+  "#mikhailvrubel",
+  "#demonseated",
+  "#demondowncast",
+  "#tretyakovgallery",
+  "#moscow",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#darkhistory"
+ ]
+}
