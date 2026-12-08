@@ -1,0 +1,973 @@
+{
+ "slug": "bosch-miser-hand",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.88,
+ "tail": 2.2,
+ "images": {
+  "miser": {
+   "file": "src/miser.jpg",
+   "commons": "File:Hieronymus Bosch - Death and the Miser - Google Art Project.jpg",
+   "depth": true,
+   "long": 8000,
+   "points": {
+    "face": [
+     0.71,
+     0.37
+    ],
+    "hands": [
+     0.655,
+     0.418
+    ],
+    "bag": [
+     0.575,
+     0.44
+    ],
+    "demonface": [
+     0.555,
+     0.448
+    ],
+    "angel": [
+     0.82,
+     0.33
+    ],
+    "angelhold": [
+     0.77,
+     0.36
+    ],
+    "angelhand": [
+     0.69,
+     0.335
+    ],
+    "topdemon": [
+     0.75,
+     0.215
+    ],
+    "lantern": [
+     0.83,
+     0.17
+    ],
+    "crucifix": [
+     0.146,
+     0.19
+    ],
+    "ray": [
+     0.2,
+     0.205
+    ],
+    "death": [
+     0.115,
+     0.33
+    ],
+    "arrow": [
+     0.3,
+     0.38
+    ],
+    "door": [
+     0.2,
+     0.37
+    ],
+    "bed": [
+     0.6,
+     0.4
+    ],
+    "curtain": [
+     0.48,
+     0.4
+    ],
+    "green": [
+     0.6,
+     0.56
+    ],
+    "greenface": [
+     0.63,
+     0.505
+    ],
+    "coin": [
+     0.45,
+     0.575
+    ],
+    "chest": [
+     0.35,
+     0.62
+    ],
+    "rosary": [
+     0.7,
+     0.585
+    ],
+    "helmet": [
+     0.82,
+     0.87
+    ],
+    "sword": [
+     0.92,
+     0.79
+    ],
+    "armour": [
+     0.78,
+     0.88
+    ],
+    "lance": [
+     0.55,
+     0.96
+    ],
+    "bottom": [
+     0.6,
+     0.85
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This dying man has one last choice.",
+     0.35,
+     0.93
+    ],
+    [
+     "Bosch *erased* his answer.",
+     1.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "intro",
+   "perf": [
+    [
+     "This is Death and the Miser,",
+     0.2,
+     0.93
+    ],
+    [
+     "by Hieronymus Bosch, painted around 1490.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "door",
+   "perf": [
+    [
+     "Look at the door.",
+     0.3,
+     0.93
+    ],
+    [
+     "Death slips in, holding an arrow.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "angel",
+   "perf": [
+    [
+     "Now look behind the bed.",
+     0.3,
+     0.93
+    ],
+    [
+     "An angel holds the dying man,",
+     0.2,
+     0.93
+    ],
+    [
+     "and points him to the window:",
+     0.3,
+     0.93
+    ],
+    [
+     "a crucifix, and one thin ray of light.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "demon",
+   "perf": [
+    [
+     "Now look at the curtain.",
+     0.3,
+     0.93
+    ],
+    [
+     "A little demon peeks out,",
+     0.2,
+     0.93
+    ],
+    [
+     "and holds up a bag of *gold.*",
+     0.9,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "lantern",
+   "perf": [
+    [
+     "On top of the bed, another demon waits,",
+     0.2,
+     0.93
+    ],
+    [
+     "with a lantern full of Hell's fire.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "perf": [
+    [
+     "Bosch is borrowing from a bestseller:",
+     0.2,
+     0.93
+    ],
+    [
+     "the Art of Dying,",
+     0.3,
+     0.93
+    ],
+    [
+     "a guide to a good death.",
+     0.35,
+     0.93
+    ],
+    [
+     "In its pictures, devils and angels crowd the dying man's bed,",
+     0.2,
+     0.93
+    ],
+    [
+     "and one of the temptations is *greed.*",
+     0.9,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "green",
+   "perf": [
+    [
+     "Look lower, at the old man in the green coat.",
+     0.3,
+     0.93
+    ],
+    [
+     "He may be the miser, earlier in life.",
+     0.35,
+     0.93
+    ],
+    [
+     "One hand drops a coin into his chest.",
+     0.2,
+     0.93
+    ],
+    [
+     "The other holds a rosary.",
+     0.35,
+     0.93
+    ],
+    [
+     "Prayer and money, at the same time.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "armour",
+   "perf": [
+    [
+     "At the very bottom, armor, a sword, a lance,",
+     0.2,
+     0.93
+    ],
+    [
+     "thrown on the floor.",
+     0.3,
+     0.93
+    ],
+    [
+     "Nobody is sure what they mean.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "hands",
+   "perf": [
+    [
+     "So what does he choose?",
+     0.4,
+     0.9
+    ],
+    [
+     "Look at his hands.",
+     0.3,
+     0.93
+    ],
+    [
+     "The painting won't say.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "infrared",
+   "perf": [
+    [
+     "But infrared cameras can see under the paint.",
+     0.35,
+     0.93
+    ],
+    [
+     "And in the first drawing,",
+     0.2,
+     0.93
+    ],
+    [
+     "the miser *grabs* the bag of gold.",
+     0.4,
+     0.86
+    ],
+    [
+     "In his other hand, a fancy metal cup.",
+     0.35,
+     0.93
+    ],
+    [
+     "His mouth is open,",
+     0.2,
+     0.93
+    ],
+    [
+     "and Death's arrow is closer.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "erased",
+   "perf": [
+    [
+     "In the paint, all of it is gone.",
+     0.35,
+     0.93
+    ],
+    [
+     "Bosch took the answer away,",
+     0.2,
+     0.93
+    ],
+    [
+     "and left the question *open.*",
+     1.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "coda",
+   "perf": [
+    [
+     "The panel was once the wing of an altarpiece.",
+     0.2,
+     0.93
+    ],
+    [
+     "Two more pieces survive, in Paris and New Haven.",
+     0.3,
+     0.93
+    ],
+    [
+     "The center is lost.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "reflect",
+   "perf": [
+    [
+     "Death is at the door.",
+     0.3,
+     0.93
+    ],
+    [
+     "The gold is still in reach.",
+     0.35,
+     0.93
+    ],
+    [
+     "Five hundred years on, he still hasn't *chosen.*",
+     1.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the National Gallery of Art, in Washington.",
+     0.35,
+     0.93
+    ]
+   ]
+  }
+ ],
+ "meta": {
+  "painter": "Hieronymus Bosch",
+  "born": 1450,
+  "died": 1516,
+  "painting": "Death and the Miser",
+  "year": "c. 1485/1490",
+  "museum": "National Gallery of Art",
+  "city": "Washington",
+  "image": "miser",
+  "image_credit": "National Gallery of Art, Washington, Samuel H. Kress Collection, via Google Arts & Culture and Wikimedia Commons (public domain / CC0)"
+ },
+ "say": {
+  "1490": "fourteen ninety"
+ },
+ "ipa": {
+  "Bosch": "bˈɑːʃ",
+  "Bosch's": "bˈɑːʃɪz",
+  "Hieronymus": "hˌaɪəɹˈɑːnɪməs"
+ },
+ "respell": {
+  "Bosch": "BOSH",
+  "Hieronymus": "hy-uh-RON-ih-mus"
+ },
+ "chirp_ipa": {
+  "Bosch": "bɔs",
+  "Hieronymus": "ɦijeːˈroːnimʏs"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "miser",
+   "from": "face@4.0",
+   "to": "face@3.8",
+   "kind": "image"
+  },
+  {
+   "at": "hook.8-0.05",
+   "img": "miser",
+   "from": "bed@1.0",
+   "to": "bed@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "intro-0.1",
+   "img": "miser",
+   "from": "whole@1.0",
+   "to": "whole@1.02",
+   "frame": true,
+   "kind": "image"
+  },
+  {
+   "at": "door-0.1",
+   "img": "miser",
+   "from": "door@1.8",
+   "to": "door@1.95",
+   "kind": "image"
+  },
+  {
+   "at": "door.4-0.05",
+   "img": "miser",
+   "from": "death@3.2",
+   "to": "death@3.4",
+   "kind": "image"
+  },
+  {
+   "at": "angel-0.1",
+   "img": "miser",
+   "from": "angel@2.2",
+   "to": "angel@2.35",
+   "kind": "image"
+  },
+  {
+   "at": "angel.5-0.05",
+   "img": "miser",
+   "from": "angelhold@3.0",
+   "to": "angelhold@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "angel.11-0.05",
+   "img": "miser",
+   "from": "angelhand@3.0",
+   "to": "angelhand@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "angel.17-0.05",
+   "img": "miser",
+   "from": "crucifix@4.5",
+   "to": "crucifix@4.7",
+   "kind": "image"
+  },
+  {
+   "at": "angel.19-0.05",
+   "img": "miser",
+   "from": "ray@3.5",
+   "to": "ray@3.65",
+   "kind": "image"
+  },
+  {
+   "at": "demon-0.1",
+   "img": "miser",
+   "from": "curtain@1.8",
+   "to": "curtain@1.95",
+   "kind": "image"
+  },
+  {
+   "at": "demon.5-0.05",
+   "img": "miser",
+   "from": "demonface@4.5",
+   "to": "demonface@4.7",
+   "kind": "image"
+  },
+  {
+   "at": "demon.13-0.05",
+   "img": "miser",
+   "from": "bag@4.5",
+   "to": "bag@4.8",
+   "hit": "small",
+   "kind": "image"
+  },
+  {
+   "at": "lantern-0.1",
+   "img": "miser",
+   "from": "topdemon@3.0",
+   "to": "topdemon@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "lantern.8-0.05",
+   "img": "miser",
+   "from": "lantern@4.5",
+   "to": "lantern@4.7",
+   "kind": "image"
+  },
+  {
+   "at": "book-0.1",
+   "img": "miser",
+   "from": "whole@1.0",
+   "to": "whole@1.02",
+   "frame": true,
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "book.16-0.05",
+   "img": "miser",
+   "from": "bed@1.6",
+   "to": "bed@1.7",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "book.27-0.05",
+   "img": "miser",
+   "from": "bag@3.5",
+   "to": "bag@3.65",
+   "kind": "image"
+  },
+  {
+   "at": "green-0.1",
+   "img": "miser",
+   "from": "green@1.6",
+   "to": "green@1.75",
+   "kind": "image"
+  },
+  {
+   "at": "green.10-0.05",
+   "img": "miser",
+   "from": "greenface@4.0",
+   "to": "greenface@4.2",
+   "kind": "image"
+  },
+  {
+   "at": "green.18-0.05",
+   "img": "miser",
+   "from": "coin@4.0",
+   "to": "coin@4.2",
+   "kind": "image"
+  },
+  {
+   "at": "green.26-0.05",
+   "img": "miser",
+   "from": "rosary@4.0",
+   "to": "rosary@4.2",
+   "kind": "image"
+  },
+  {
+   "at": "green.31-0.05",
+   "img": "miser",
+   "from": "green@2.0",
+   "to": "green@2.1",
+   "kind": "image"
+  },
+  {
+   "at": "armour-0.1",
+   "img": "miser",
+   "from": "bottom@1.4",
+   "to": "bottom@1.5",
+   "kind": "image"
+  },
+  {
+   "at": "armour.4-0.05",
+   "img": "miser",
+   "from": "helmet@3.0",
+   "to": "helmet@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "armour.6-0.05",
+   "img": "miser",
+   "from": "sword@3.0",
+   "to": "sword@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "armour.8-0.05",
+   "img": "miser",
+   "from": "lance@2.4",
+   "to": "lance@2.55",
+   "kind": "image"
+  },
+  {
+   "at": "armour.13-0.05",
+   "img": "miser",
+   "from": "armour@2.0",
+   "to": "armour@2.1",
+   "kind": "image"
+  },
+  {
+   "at": "hands-0.1",
+   "img": "miser",
+   "from": "face@3.0",
+   "to": "face@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "hands.5-0.05",
+   "img": "miser",
+   "from": "hands@4.0",
+   "to": "hands@4.2",
+   "kind": "image"
+  },
+  {
+   "at": "infrared-0.1",
+   "img": "miser",
+   "from": "hands@3.5",
+   "to": "hands@3.65",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "infrared.13-0.05",
+   "img": "miser",
+   "from": "bag@4.5",
+   "to": "bag@4.7",
+   "gray": 1,
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "infrared.20-0.05",
+   "img": "miser",
+   "from": "hands@4.5",
+   "to": "hands@4.65",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "infrared.28-0.05",
+   "img": "miser",
+   "from": "face@5.0",
+   "to": "face@5.15",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "infrared.32-0.05",
+   "img": "miser",
+   "from": "arrow@3.5",
+   "to": "arrow@3.65",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "erased-0.1",
+   "img": "miser",
+   "from": "hands@4.0",
+   "to": "hands@4.15",
+   "kind": "image"
+  },
+  {
+   "at": "erased.8-0.05",
+   "img": "miser",
+   "from": "face@3.0",
+   "to": "face@3.2",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "coda-0.1",
+   "img": "miser",
+   "from": "whole@1.0",
+   "to": "whole@1.02",
+   "frame": true,
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "coda.18-0.05",
+   "img": "miser",
+   "from": "center@1.2",
+   "to": "center@1.3",
+   "gray": 1,
+   "kind": "image"
+  },
+  {
+   "at": "reflect-0.1",
+   "img": "miser",
+   "from": "death@3.0",
+   "to": "death@3.15",
+   "kind": "image"
+  },
+  {
+   "at": "reflect.5-0.05",
+   "img": "miser",
+   "from": "bag@3.5",
+   "to": "bag@3.65",
+   "kind": "image"
+  },
+  {
+   "at": "reflect.11-0.05",
+   "img": "miser",
+   "from": "face@3.5",
+   "to": "face@3.7",
+   "kind": "image"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "miser",
+   "from": "bed@1.05",
+   "to": "bed@1.1",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "intro",
+   "to": "door-0.1",
+   "text": "WASHINGTON · c. 1490"
+  },
+  {
+   "type": "ring",
+   "at": "demon.14",
+   "to": "demon$+0.3",
+   "img": "miser",
+   "point": "bag",
+   "rx": 160,
+   "ry": 180,
+   "rot": 0
+  },
+  {
+   "type": "ring",
+   "at": "lantern.10",
+   "to": "lantern$+0.3",
+   "img": "miser",
+   "point": "lantern",
+   "rx": 150,
+   "ry": 150,
+   "rot": 0
+  },
+  {
+   "type": "ring",
+   "at": "hands.6",
+   "to": "hands$+0.3",
+   "img": "miser",
+   "point": "hands",
+   "rx": 220,
+   "ry": 170,
+   "rot": -10
+  },
+  {
+   "type": "label",
+   "from": "infrared",
+   "to": "erased-0.1",
+   "text": "INFRARED · UNDERDRAWING"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "NATIONAL GALLERY OF ART · WASHINGTON"
+  }
+ ],
+ "nocap": [],
+ "sfx": [
+  {
+   "at": "infrared.15",
+   "fx": "impact",
+   "gain": 0.3
+  }
+ ],
+ "music": {
+  "transpose": 3,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "book-0.2",
+    "book$+0.5"
+   ],
+   "heartbeat": [
+    "hands-0.1",
+    "infrared.13-0.15"
+   ],
+   "choir": [
+    "infrared.13-0.1",
+    "erased$+0.8"
+   ],
+   "drop": [
+    "armour.13-0.2",
+    "armour$+0.4"
+   ]
+  }
+ },
+ "formula": "F2",
+ "format": "two-minute",
+ "hook_type": "dark",
+ "teaser": "A deathbed choice Bosch erased",
+ "rights": {
+  "creator_died": 1516,
+  "note": "Bosch d. 1516: public domain. NGA open-access image (CC0), Commons file from Google Arts & Culture tagged public domain."
+ },
+ "cover": {
+  "question": "Will he take the <i>gold</i>?",
+  "name": "HIERONYMUS BOSCH",
+  "work": "Death and the Miser, c. 1490",
+  "focus": [
+   0.66,
+   0.4
+  ],
+  "span": 0.3,
+  "answered_by": "The painting won't say: Bosch's first drawing (seen by infrared) had the miser grab the bag of gold and hold a metal cup, but in paint both are gone, leaving the choice open"
+ },
+ "facts": [
+  {
+   "claim": "Death and the Miser, Hieronymus Bosch, c. 1485/1490, oil on panel, 93 × 31 cm, National Gallery of Art, Washington (Samuel H. Kress Collection)",
+   "source": "https://www.nga.gov/artworks/41645-death-and-miser ; https://artsandculture.google.com/asset/death-and-the-miser/xQFMnR3xQTylpA"
+  },
+  {
+   "claim": "Death, holding an arrow, enters at the left; an angel kneeling at the right encourages the miser to acknowledge the crucifix in the window; the cross gives a ray of divine light",
+   "source": "https://artsandculture.google.com/asset/death-and-the-miser/xQFMnR3xQTylpA ; https://www.nga.gov/artworks/41645-death-and-miser"
+  },
+  {
+   "claim": "A little monster peeping out from under the bed curtains tempts the miser with a bag of gold; a demon's lantern of Hell's fire balances the cross's ray of light",
+   "source": "https://artsandculture.google.com/asset/death-and-the-miser/xQFMnR3xQTylpA ; https://www.nga.gov/artworks/41645-death-and-miser"
+  },
+  {
+   "claim": "The scene draws on the Ars moriendi ('Art of Dying'), a popular fifteenth-century printed book: a guide to a good death whose pictures show the dying man surrounded by the opposing forces of good and evil; its five temptations include avarice",
+   "source": "https://artsandculture.google.com/asset/death-and-the-miser/xQFMnR3xQTylpA ; https://rylandscollections.com/2025/04/18/incunabula-cataloguing-project-ix-blockbooks-part-3-the-art-of-dying/"
+  },
+  {
+   "claim": "The figure in the middle ground, perhaps the miser earlier in life, deposits coins into a strongbox while fingering a rosary",
+   "source": "https://artsandculture.google.com/asset/death-and-the-miser/xQFMnR3xQTylpA ; https://nga.gov/conservation/analytical-imaging/bosch-death-and-the-miser.html (archived: https://web.archive.org/web/2023/https://nga.gov/conservation/analytical-imaging/bosch-death-and-the-miser.html)"
+  },
+  {
+   "claim": "The discarded armour and weapons in the foreground are not explained; their meaning is debated",
+   "source": "https://www.nga.gov/artworks/41645-death-and-miser ; https://en.wikipedia.org/wiki/Death_and_the_Miser"
+  },
+  {
+   "claim": "Infrared reflectography shows the underdrawing with the miser grabbing the sack held by the demon while holding an ornate metal vessel in his other hand, his mouth open and Death's arrow closer; neither action appears in the final painting",
+   "source": "https://nga.gov/conservation/analytical-imaging/bosch-death-and-the-miser.html (archived: https://web.archive.org/web/2023/https://nga.gov/conservation/analytical-imaging/bosch-death-and-the-miser.html)"
+  },
+  {
+   "claim": "By eliminating the miser's acceptance of the bag of money and the goblet, Bosch increased the ambiguity: will the miser achieve salvation or be damned for avarice? (The underdrawing may be by a workshop member, with Bosch 'correcting' the composition in paint)",
+   "source": "https://nga.gov/conservation/analytical-imaging/bosch-death-and-the-miser.html (archived: https://web.archive.org/web/2023/https://nga.gov/conservation/analytical-imaging/bosch-death-and-the-miser.html)"
+  },
+  {
+   "claim": "Death and the Miser was originally one wing of an altarpiece, associated with The Ship of Fools (Louvre, Paris) and An Allegory of Intemperance (Yale University Art Gallery, New Haven); the center panel is missing",
+   "source": "https://nga.gov/conservation/analytical-imaging/bosch-death-and-the-miser.html (archived: https://web.archive.org/web/2023/https://nga.gov/conservation/analytical-imaging/bosch-death-and-the-miser.html)"
+  }
+ ],
+ "caption": "This dying man has one last choice. Bosch erased his answer.\n\nIn Hieronymus Bosch's Death and the Miser (c. 1485/1490), Death slips in at the door with an arrow. An angel holds the dying man and points him to a crucifix in the window, with one thin ray of light. From the bed curtain a little demon holds up a bag of gold, and on top of the canopy another demon waits with a lantern of Hell's fire.\n\nBosch borrowed from a 15th-century bestseller, the Ars moriendi, the 'Art of Dying': its pictures crowd devils and angels around a deathbed, and one of the temptations is avarice. Lower down, a man in a green coat, perhaps the miser earlier in life, drops a coin into his chest while holding a rosary.\n\nInfrared images at the National Gallery of Art show the first drawing under the paint: the miser grabs the bag of gold, holds a metal cup in his other hand, his mouth open, Death's arrow closer. In the paint, all of it is gone, and the choice stays open.\n\nP.S. The panel was once a wing of an altarpiece; The Ship of Fools (Louvre) and An Allegory of Intemperance (Yale) come from the same one. The center is lost.\n\nIt hangs in the National Gallery of Art, in Washington.\n\n👁️ Gold or the cross: what do you think he chose?",
+ "caption_short": "This dying man has one last choice. Bosch erased his answer. Death and the Miser 👁️",
+ "youtube_title": "Will He Take the Gold? Bosch's Death and the Miser",
+ "hashtags_instagram": [
+  "#bosch",
+  "#deathandthemiser",
+  "#arthistory",
+  "#washingtondc",
+  "#darkart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#bosch",
+  "#deathandthemiser",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#bosch",
+  "#hieronymusbosch",
+  "#deathandthemiser",
+  "#nationalgalleryofart",
+  "#washingtondc",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#darkart",
+  "#infrared"
+ ]
+}
