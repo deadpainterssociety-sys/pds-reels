@@ -1,9 +1,22 @@
 {
- "status": "approved",
- "updated": "2026-12-08T10:17:10+01:00",
+ "status": "posted",
+ "updated": "2026-12-08T17:20:00+01:00",
  "validated_at": "2026-12-06T03:49:38+01:00",
  "duration_s": 31.2,
  "review_message": 904,
  "sent_at": "2026-12-08T09:20:17+01:00",
- "approved_at": "2026-12-08T10:17:10+01:00"
+ "approved_at": "2026-12-08T10:17:10+01:00",
+ "instagram": {
+  "id": "18027679628712834",
+  "url": "https://www.instagram.com/reel/DgsatInivwr/"
+ },
+ "youtube": {
+  "id": "4eJQWsWfO50",
+  "url": "https://youtube.com/shorts/4eJQWsWfO50"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-08T17:20:00+01:00",
+ "related_told": "millet-angelus-long"
 }
