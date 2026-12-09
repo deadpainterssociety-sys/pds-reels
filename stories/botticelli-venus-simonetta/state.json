@@ -1,9 +1,21 @@
 {
- "status": "approved",
- "updated": "2026-12-09T10:10:59+01:00",
+ "status": "posted",
+ "updated": "2026-12-09T21:01:49+01:00",
  "validated_at": "2026-12-07T03:52:44+01:00",
  "duration_s": 31.8,
  "review_message": 925,
  "sent_at": "2026-12-09T09:19:32+01:00",
- "approved_at": "2026-12-09T10:10:59+01:00"
+ "approved_at": "2026-12-09T10:10:59+01:00",
+ "instagram": {
+  "id": "17933707089431391",
+  "url": "https://www.instagram.com/reel/DgvY5RMPeV4/"
+ },
+ "youtube": {
+  "id": "HG10Rh_jy8o",
+  "url": "https://youtube.com/shorts/HG10Rh_jy8o"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-09T21:01:49+01:00"
 }
