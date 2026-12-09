@@ -381,3 +381,86 @@ reality" (25×, compilation), Lightning Lane (a living artist), From The Ground 
 Running counts: the macro "look closely" cut is now the most repeated breakout pattern in this notebook (7, two channels).
 Our F3 after E3 (n=12 with 72-h data since 18 Nov): 1,294 median views at 72 h, VVSA 49.0 %, 18 s, but 0.5 subs/1k
 (last 14 days); the lab proposes a voiced-F3 test (E5) for subscribers.
+
+## 2026-12-09 — fifth safari (scheduled, built-in browser; Gigi's computer went offline mid-run)
+
+Search (Data API, last 60 days, 625 units) found 36 breakouts; almost all already studied or not storytelling (an
+airline's plane-painting ad at 42M, 9 "Rate this painting" clips, 6 Tavern Covers Europe-vs-Asia memes, The Art Behind's
+6-s text loops, Lightning Lane's living artist, a woodwork "secret door"). New art-history candidates: 3; topped up with 2
+older breakouts from "To watch next". Watched 3 muted (timestamped frame sheets, every 2–2.5 s, captions read on the
+frames; no transcripts: none of them has a voice) before the built-in browser lost the connection to Gigi's computer.
+
+| Short | channel (subs, median Short) | views | × median | length | voice | frame 1 |
+|---|---|---|---|---|---|---|
+| "Lady Godiva" (Edmund Blair Leighton, 1892) | Stories Behind Art (median ~4.8k) | 1.47M | 305× | 28 s | none, music; sentence captions, key words in yellow | the whole painting, Godiva standing + "Her husband forced the people to pay *very high taxes*" |
+| "And When Did You Last See Your Father?" (W. F. Yeames, 1878) | Nabasen Vault (median ~36k) | 388k | 10.9× | 30 s | none, a commercial post-rock track; small sentence captions | close-up of the boy on his stool + "A boy is being questioned by soldiers" |
+| "One Simple Drawing Made History, But He Earned Only $45" (Harvey Ball's smiley, 1963) | art decoded (median ~33k) | 470k | 14.4× | 18 s | none, a pop track; sentence captions | Ball at his desk with the smiley + "He created one of the world's most famous symbols for just $45." |
+
+Per Short:
+- **Lady Godiva** — premise: her husband offered to lower the taxes if she rode naked through the town, sure she'd
+  refuse. Never leaves the one painting: cuts every ~2.5–5 s between Godiva (white dress, hand on her heart) and Leofric
+  at the door, slow pushes. Cards in plot order, each raising the stakes: taxes → "She begged him again and again to
+  lower them" → "So he made her a deal he thought she'd *never accept*" → "'I'll lower the taxes if you ride *naked*
+  through the city'" → "He thought she wouldn't accept it, so he believed he would win" → (on her face, tight) "But she
+  *accepted*" → "She told the townspeople to stay inside and *shut their windows*" → "Read what happened next in the
+  *comments*!" over her. Why: a legend everyone half-knows (the name is the hook, in the title), a dare plot with a
+  forbidden word at 13 s, and the turn "But she accepted" on a close-up of her face at ~70 % → AVD; the cliffhanger
+  drives comments (211) and 31k likes. Third Stories Behind Art hit ≥ 296×, same template (Rédemption, St Agnes).
+- **When Did You Last See Your Father?** — premise: a Royalist boy questioned by Parliament's men about his father.
+  One painting, read figure by figure like a film storyboard: the boy → the interrogators ("They believe a child would
+  never tell a lie") → "So they ask him…" → the questioner leaning in: "When did you last see your father?" → the clerk
+  ("One soldier writes down the boy's answer…") → the sister crying ("She will be the next one they interrogate") → the
+  mother ("Their mother is afraid they might reveal the truth") → "Their father's true loyalties could put them all at
+  risk" → the whole painting, small, letterboxed: "It could mean the end of their family…" Present tense throughout;
+  one character per card; the stakes rise with each figure; the ending is the painting's own open moment (we never
+  learn the answer) and the wide shot loops to the boy. Not for us: its music is a commercial record (Sigur Rós),
+  which our 5 Dec rule bans.
+- **Harvey Ball's smiley** — the art decoded template (Einstein, Abramović): 7 photos, one sentence each, cut every
+  ~2 s: the claim with the number ($45) at 0 s → 1963, hired to cheer up a company's staff → drawn "in just ten
+  minutes" → "His payment? Only $45. But he never copyrighted the design." → worldwide phenomenon → "One quick drawing
+  made history, but he never earned millions from it." (loops to the opening). 4,474 comments: the money injustice makes
+  people argue. Design history, not painting, and Ball died in 2001: outside our rights rules; excluded from the counts.
+
+Patterns (n = 24 art-history Shorts, five safaris; the smiley excluded):
+- Length 6–170 s, median 26.5 s; 16 of 24 ≤ 37 s.
+- Frame 1 states the premise or dares the viewer about the image on screen: 22/24 (Godiva opens on the set-up; the
+  legend's name in the title does the rest).
+- NEW — **the scene, figure by figure**: 4/24 read ONE narrative painting as a scene happening now, a character per
+  card, in the present tense, the stakes rising with each figure, the camera cutting between figures of the same canvas
+  (Rédemption 1047×, Lady Godiva 305×, St Agnes 296×, Yeames 10.9×). All four are Victorian/Edwardian story paintings
+  (1878–1905) that were painted as one frozen moment of a plot, all 28–52 s, all caption-only on music. Unlike "look
+  closer" (a hidden detail, a reveal), the reward is the plot: who these people are and what happens next.
+- One painting for the whole Short: 12/24.
+- Escalation to a payoff: 20/24.
+- Ending: a loop back to the first image or the whole painting 8/24; a question to the viewer 5/24; payoff sent to the
+  comments 3/24 (all Stories Behind Art: the plot's end is withheld).
+- Voice: no voice, music + text 14/24; voice 8/24.
+- A money number in card 1 ("for just $45") again breaks out for art decoded: their fourth hit in this notebook built as
+  claim → 5–7 photos in time order → the injustice or twist → loop.
+
+Not for us (noted so we don't drift): withholding the plot's end in the comments (our videos answer their own
+question), commercial music under a Short (the Yeames track), living or post-1956 designers.
+
+Waiting to be watched next time (the computer went offline): Artelic · "Daniel in the Lions' Den (1872) — Briton
+Rivière" (6G9mIttW_P0) · 207k · 10.5× · 23 s; Artelic · "We probably wouldn't have seen eye to eye… since she was only 5
+feet tall" (YglFZGH-UNc) · 126k · 6.4× · 16 s. Then: Stories Behind Art's all-time top Shorts (Mary Hoare's *Antigonus
+Disposing of Perdita*, NmhXQb4WVl8, 172k, 30×, 27 s); Past Cover "Pink and blue" (9q5HI3YWxTY, Then vs now); Nabasen
+Vault "The Homecoming" (Rockwell: rights, pattern only); Spanish-language breakouts.
+
+### Proposals for the lab
+
+**ONE change: F3 gets "The scene" variant (one narrative painting, figure by figure).** For a story painting that shows
+one frozen moment of a plot (Victorian, Pre-Raphaelite or academic history paintings: the painter died before 1956, the
+moment is a real event or a famous legend), an F3 may stay on the main image for the whole reel and read it as a scene
+happening now; record `"variant": "scene"`. Card 1 at 0 s: a close-up of the central figure + the situation as a plain
+present-tense claim (≤ 12 words: "A boy is being questioned by soldiers."). Then 4–6 cards, ONE figure each (a new
+`point` and a cut on every card), present tense, each raising the stakes ("His sister is next."); then the turn or the
+outcome on the central face, tight (`"hit": "big"`); then the plain ending card over the whole painting (the first wide
+shot, so it loops). Legends are hedged as legends ("The legend says she rode…"), the outcome is told in the reel, never
+"read what happened next in the comments"; when the painting's point is that the outcome is unknown, the reel says so in
+one line. F3's limits stay (35–75 words, 15–32 s); music from our cleared list only.
+Evidence: Stories Behind Art · Lady Godiva (E. B. Leighton) · 1.47M · 305× · 28 s; Stories Behind Art · Rédemption
+(J. L. Stewart) · 6.0M · 1047× · 52 s; Stories Behind Art · St Agnes in Prison (F. C. Cowper) · 1.7M · 296× · 28 s;
+Nabasen Vault · And When Did You Last See Your Father? (Yeames) · 388k · 10.9× · 30 s.
+Test: the next 2 F3 stories that fit (a narrative painting with several figures), compared with Parmigianino "look
+closer" and Monet–Camille (F3) on VVSA and AVD %.
