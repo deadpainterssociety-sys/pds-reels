@@ -1,9 +1,20 @@
 {
  "status": "approved",
- "updated": "2026-12-09T10:10:26+01:00",
+ "updated": "2026-12-09T17:00:49+01:00",
  "validated_at": "2026-12-07T03:52:44+01:00",
  "duration_s": 41.2,
  "review_message": 922,
  "sent_at": "2026-12-09T09:18:23+01:00",
- "approved_at": "2026-12-09T10:10:26+01:00"
+ "approved_at": "2026-12-09T10:10:26+01:00",
+ "instagram": {
+  "error": "no public URL for the video",
+  "attempts": 1
+ },
+ "youtube": {
+  "id": "zmZOomHMLls",
+  "url": "https://youtube.com/shorts/zmZOomHMLls"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ }
 }
