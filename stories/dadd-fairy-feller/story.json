@@ -1,0 +1,678 @@
+{
+ "slug": "dadd-fairy-feller",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "formula": "F1",
+ "format": "reel",
+ "hook_type": "dark-legend",
+ "teaser": "The fairies painted in Bedlam by a killer",
+ "images": {
+  "feller": {
+   "file": "src/feller.jpg",
+   "commons": "File:Richard Dadd - The Fairy Feller's Master-Stroke - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "oldman": [
+     0.36,
+     0.535
+    ],
+    "oldmanup": [
+     0.36,
+     0.58
+    ],
+    "eyes": [
+     0.475,
+     0.445
+    ],
+    "feller": [
+     0.58,
+     0.56
+    ],
+    "axe": [
+     0.63,
+     0.49
+    ],
+    "axeup": [
+     0.62,
+     0.54
+    ],
+    "nut": [
+     0.31,
+     0.67
+    ],
+    "queen": [
+     0.47,
+     0.27
+    ],
+    "women": [
+     0.2,
+     0.4
+    ],
+    "crowd": [
+     0.85,
+     0.47
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "journey": {
+   "file": "src/journey.jpg",
+   "commons": "File:Richard Dadd - Caravanserai at Mylasa in Asia Minor - Google Art Project.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "dadd": {
+   "file": "src/dadd.jpg",
+   "commons": "File:Richard-Dadd-1817-1886.jpg",
+   "points": {
+    "face": [
+     0.69,
+     0.28
+    ],
+    "faceup": [
+     0.69,
+     0.36
+    ],
+    "easel": [
+     0.45,
+     0.42
+    ]
+   }
+  },
+  "bethlem": {
+   "file": "src/bethlem.jpg",
+   "commons": "File:The Hospital of Bethlem (Bedlam), St. George's Fields, Lambe Wellcome V0013736.jpg",
+   "credit": "Wellcome Collection, CC BY 4.0",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "broadmoor": {
+   "file": "src/broadmoor.jpg",
+   "commons": "File:Broadmoor Criminal Lunatic Asylum; panoramic view. Wood engr Wellcome V0047625.jpg",
+   "credit": "Wellcome Collection, CC BY 4.0",
+   "points": {
+    "center": [
+     0.5,
+     0.42
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "The man who painted these fairies",
+     0.25,
+     0.94
+    ],
+    [
+     "killed his own *father.*",
+     0.8,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "look",
+   "perf": [
+    [
+     "Look at the woodsman,",
+     0.25,
+     0.92
+    ],
+    [
+     "his axe raised over a nut.",
+     0.8,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "egypt",
+   "perf": [
+    [
+     "In 1842, the painter Richard Dadd",
+     0.25,
+     0.94
+    ],
+    [
+     "went as far as Egypt.",
+     0.35,
+     0.93
+    ],
+    [
+     "There, he began to *break.*",
+     0.8,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "osiris",
+   "perf": [
+    [
+     "He heard messages",
+     0.2,
+     0.93
+    ],
+    [
+     "from the god Osiris.",
+     0.8,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "murder",
+   "perf": [
+    [
+     "In 1843, he lured his father into a park,",
+     0.3,
+     0.93
+    ],
+    [
+     "sure he was the devil,",
+     0.3,
+     0.92
+    ],
+    [
+     "and stabbed him.",
+     0.9,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "france",
+   "perf": [
+    [
+     "He fled to France,",
+     0.25,
+     0.94
+    ],
+    [
+     "and tried to cut a stranger's throat.",
+     0.8,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "bedlam",
+   "perf": [
+    [
+     "They locked him in *Bedlam.*",
+     0.8,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "steward",
+   "perf": [
+    [
+     "Years later, the hospital's steward",
+     0.2,
+     0.94
+    ],
+    [
+     "asked him for a fairy painting.",
+     0.8,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "nine",
+   "perf": [
+    [
+     "He worked on it, on and off,",
+     0.2,
+     0.93
+    ],
+    [
+     "for nine years.",
+     0.8,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "axe",
+   "perf": [
+    [
+     "Now look at the axe.",
+     0.35,
+     0.9
+    ],
+    [
+     "It was never painted in.",
+     0.8,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "broadmoor",
+   "perf": [
+    [
+     "In 1864, he was moved to a new asylum.",
+     0.35,
+     0.93
+    ],
+    [
+     "The blow never *falls.*",
+     0.9,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "mercury",
+   "perf": [
+    [
+     "Freddie Mercury later named a Queen song after it.",
+     0.8,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in Tate Britain, in London.",
+     0.3,
+     0.93
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1842": "eighteen forty-two",
+  "1843": "eighteen forty-three",
+  "1864": "eighteen sixty-four"
+ },
+ "ipa": {},
+ "chirp_ipa": {},
+ "shots": [
+  {
+   "at": 0,
+   "img": "feller",
+   "kind": "image",
+   "from": "oldmanup@2.1",
+   "to": "oldmanup@1.9"
+  },
+  {
+   "at": "hook.5-0.05",
+   "img": "feller",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "look-0.1",
+   "img": "feller",
+   "kind": "image",
+   "from": "feller@1.9",
+   "to": "feller@2.05"
+  },
+  {
+   "at": "look.4-0.05",
+   "img": "feller",
+   "kind": "image",
+   "from": "axeup@2.1",
+   "to": "axeup@2.3"
+  },
+  {
+   "at": "egypt-0.1",
+   "img": "journey",
+   "kind": "image",
+   "from": "center@1.05",
+   "to": "center@1.15",
+   "gray": 1
+  },
+  {
+   "at": "egypt.11-0.05",
+   "img": "feller",
+   "kind": "image",
+   "from": "eyes@2.3",
+   "to": "eyes@2.45",
+   "gray": 0.6
+  },
+  {
+   "at": "osiris-0.1",
+   "img": "dadd",
+   "kind": "image",
+   "from": "faceup@1.5",
+   "to": "faceup@1.65",
+   "gray": 1
+  },
+  {
+   "at": "murder-0.1",
+   "img": "feller",
+   "kind": "image",
+   "from": "oldmanup@2.2",
+   "to": "oldmanup@2.35",
+   "gray": 0.7,
+   "dim": -0.2
+  },
+  {
+   "at": "murder.9-0.05",
+   "img": "feller",
+   "kind": "image",
+   "from": "eyes@1.9",
+   "to": "eyes@2.1",
+   "gray": 0.7
+  },
+  {
+   "at": "murder.14-0.05",
+   "img": "feller",
+   "kind": "image",
+   "from": "axeup@2.5",
+   "to": "axeup@2.6",
+   "gray": 0.7,
+   "hit": "small"
+  },
+  {
+   "at": "france-0.1",
+   "img": "feller",
+   "kind": "image",
+   "from": "crowd@2.0",
+   "to": "crowd@2.15",
+   "gray": 0.7
+  },
+  {
+   "at": "bedlam-0.1",
+   "img": "bethlem",
+   "kind": "image",
+   "from": "center@1.0",
+   "to": "center@1.1",
+   "gray": 1
+  },
+  {
+   "at": "steward-0.1",
+   "img": "dadd",
+   "kind": "image",
+   "from": "easel@1.2",
+   "to": "easel@1.3",
+   "gray": 1
+  },
+  {
+   "at": "steward.9-0.05",
+   "img": "feller",
+   "kind": "image",
+   "from": "queen@2.3",
+   "to": "queen@2.45"
+  },
+  {
+   "at": "nine-0.1",
+   "img": "feller",
+   "kind": "image",
+   "from": "women@2.0",
+   "to": "women@2.15"
+  },
+  {
+   "at": "nine.7-0.05",
+   "img": "feller",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006
+  },
+  {
+   "at": "axe-0.1",
+   "img": "feller",
+   "kind": "image",
+   "from": "feller@2.0",
+   "to": "feller@2.15"
+  },
+  {
+   "at": "axe.5-0.05",
+   "img": "feller",
+   "kind": "image",
+   "from": "axeup@2.5",
+   "to": "axeup@2.6"
+  },
+  {
+   "at": "broadmoor-0.1",
+   "img": "broadmoor",
+   "kind": "image",
+   "from": "center@1.2",
+   "to": "center@1.3",
+   "gray": 1
+  },
+  {
+   "at": "broadmoor.9-0.05",
+   "img": "feller",
+   "from": "axeup@2.2",
+   "to": "axeup@2.35",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "mercury-0.1",
+   "img": "feller",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "sway": 0.006
+  },
+  {
+   "at": "ending-0.1",
+   "img": "feller",
+   "kind": "image",
+   "from": "oldmanup@1.8",
+   "to": "oldmanup@1.9"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "egypt",
+   "to": "egypt.11-0.05",
+   "text": "THE JOURNEY EAST · 1842"
+  },
+  {
+   "type": "label",
+   "from": "bedlam",
+   "to": "steward-0.1",
+   "text": "BETHLEM · LONDON"
+  },
+  {
+   "type": "credit",
+   "from": "bedlam",
+   "to": "steward-0.1",
+   "text": "WELLCOME COLLECTION · CC BY 4.0"
+  },
+  {
+   "type": "ring",
+   "at": "axe.6",
+   "to": "axe$+0.3",
+   "img": "feller",
+   "point": "axe",
+   "rx": 150,
+   "ry": 130,
+   "rot": -30
+  },
+  {
+   "type": "label",
+   "from": "broadmoor",
+   "to": "broadmoor.9-0.05",
+   "text": "BROADMOOR · 1864"
+  },
+  {
+   "type": "credit",
+   "from": "broadmoor",
+   "to": "broadmoor.9-0.05",
+   "text": "WELLCOME COLLECTION · CC BY 4.0"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "TATE BRITAIN · LONDON"
+  }
+ ],
+ "music": {
+  "transpose": 2,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "egypt-0.2",
+    "bedlam$+0.2"
+   ],
+   "choir": [
+    "broadmoor.9-0.1",
+    "mercury$+0.5"
+   ]
+  },
+  "heartbeat": [
+   "axe",
+   "broadmoor.9-0.15"
+  ]
+ },
+ "sfx": [
+  {
+   "at": "murder.14",
+   "fx": "impact",
+   "gain": 0.4
+  }
+ ],
+ "meta": {
+  "painter": "Richard Dadd",
+  "born": 1817,
+  "died": 1886,
+  "painting": "The Fairy Feller's Master-Stroke",
+  "year": "1855–1864",
+  "museum": "Tate Britain",
+  "city": "London",
+  "image": "feller",
+  "image_credit": "Tate, London, via Google Arts & Culture and Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1886,
+  "note": "Dadd d. 1886: public domain. Photo of Dadd at Bethlem by Henry Hering (d. 1893), c. 1856: public domain. Bethlem and Broadmoor engravings: Wellcome Collection, CC BY 4.0 (credited)."
+ },
+ "cover": {
+  "question": "Who painted these <i>fairies</i>?",
+  "name": "RICHARD DADD",
+  "work": "The Fairy Feller's Master-Stroke, 1855–64",
+  "focus": [
+   0.5,
+   0.52
+  ],
+  "span": 0.55,
+  "answered_by": "Richard Dadd, who stabbed his father to death in 1843, believing him the devil, and painted it over nine years in Bethlem (Bedlam) for the hospital's steward"
+ },
+ "facts": [
+  {
+   "claim": "The Fairy Feller's Master-Stroke, Richard Dadd, 1855–64, oil on canvas, Tate (T00598); presented by Siegfried Sassoon in 1963",
+   "source": "https://www.tate.org.uk/art/artworks/dadd-the-fairy-fellers-master-stroke-t00598 ; https://artsandculture.google.com/asset/the-fairy-feller-s-master-stroke-richard-dadd/6AGSqNzESPSSYw"
+  },
+  {
+   "claim": "The feller is poised to split a nut (a hazelnut per Tromans, a chestnut per Tate's Google Arts text) to make a new carriage for Queen Mab",
+   "source": "https://www.tate.org.uk/art/artists/richard-dadd-130/richard-dadd-artist-and-asylum ; https://publicdomainreview.org/essay/richard-dadds-master-stroke ; https://artsandculture.google.com/asset/the-fairy-feller-s-master-stroke-richard-dadd/6AGSqNzESPSSYw"
+  },
+  {
+   "claim": "In July 1842 Dadd left England with his patron Sir Thomas Phillips, travelling through Italy, Greece, Turkey, Lebanon, Palestine, Syria and Egypt; the first signs of mental instability appeared in Egypt",
+   "source": "https://www.vam.ac.uk/blog/factory-presents/richard-dadds-middle-eastern-sketchbooks ; https://www.tate.org.uk/art/artists/richard-dadd-130/richard-dadd-artist-and-asylum"
+  },
+  {
+   "claim": "His symptoms included delusions of persecution and messages from the Egyptian god Osiris",
+   "source": "https://publicdomainreview.org/essay/richard-dadds-master-stroke ; https://www.vam.ac.uk/blog/factory-presents/richard-dadds-middle-eastern-sketchbooks"
+  },
+  {
+   "claim": "On 28 August 1843 he lured his father Robert Dadd to Cobham Park and stabbed him to death, believing him to be the devil in disguise",
+   "source": "https://museumofthemind.org.uk/blog/artist-in-focus-i-richard-dadd ; https://www.vam.ac.uk/blog/factory-presents/richard-dadds-middle-eastern-sketchbooks ; https://www.tate.org.uk/art/artists/richard-dadd-130/richard-dadd-artist-and-asylum"
+  },
+  {
+   "claim": "He fled to France and was arrested after trying to cut a stranger's throat on a coach; on 22 August 1844 he was committed to the criminal lunatic department at Bethlem (Bedlam)",
+   "source": "https://museumofthemind.org.uk/blog/artist-in-focus-i-richard-dadd ; https://www.tate.org.uk/art/artists/richard-dadd-130/richard-dadd-artist-and-asylum"
+  },
+  {
+   "claim": "The painting was requested by the hospital's steward, George Henry Haydon; the inscription on the back says it took nine years, qualified with 'quasi' (on and off, 1855–64)",
+   "source": "https://publicdomainreview.org/essay/richard-dadds-master-stroke ; https://apollo-magazine.com/?p=1046926"
+  },
+  {
+   "claim": "The feller holds only an outline of an axe: Dadd never painted that part of the picture",
+   "source": "https://www.tate.org.uk/art/artists/richard-dadd-130/richard-dadd-artist-and-asylum"
+  },
+  {
+   "claim": "In 1864 Dadd was transferred from Bethlem to the new Broadmoor asylum, where he died on 8 January 1886",
+   "source": "https://www.tate.org.uk/art/artists/richard-dadd-130/richard-dadd-artist-and-asylum ; https://museumofthemind.org.uk/blog/artist-in-focus-i-richard-dadd"
+  },
+  {
+   "claim": "Freddie Mercury took his bandmates to see it at the Tate; Queen's song 'The Fairy Feller's Master-Stroke' appeared on Queen II (1974)",
+   "source": "https://www.loudersound.com/music/queen-the-fairy-fellers-master-stroke"
+  }
+ ],
+ "caption": "The man who painted these fairies killed his own father.\n\nIn 1842 the young Richard Dadd travelled through the Middle East with his patron, Sir Thomas Phillips. In Egypt he began to show the first signs of mental illness. Back in England he heard messages from the god Osiris, and on 28 August 1843 he lured his father into Cobham Park and stabbed him, believing him to be the devil in disguise. He fled to France, tried to cut a stranger's throat on a coach, and was locked in Bethlem, the hospital everyone called Bedlam.\n\nThere the hospital's steward, George Henry Haydon, asked him for a fairy painting. Dadd worked on it, 'quasi', on and off, from 1855 to 1864: a tiny woodsman about to split a nut for Queen Mab's carriage, watched by a crowd of strange little figures. Look at the axe: it is only an outline. In 1864 Dadd was moved to the new Broadmoor asylum, and he never painted it in. He died there in 1886.\n\nA century later Freddie Mercury took his bandmates to see it at the Tate, and Queen named a song after it.\n\nIt hangs in Tate Britain, in London.\n\n👁️ Would you have noticed the axe?",
+ "caption_short": "Freddie Mercury loved this fairy painting. The man who painted it had killed his father 👁️",
+ "youtube_title": "Who Painted These Fairies? Richard Dadd, Freddie Mercury's Painting",
+ "hashtags_instagram": [
+  "#richarddadd",
+  "#fairyfeller",
+  "#arthistory",
+  "#tatebritain",
+  "#darkart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#richarddadd",
+  "#fairyfeller",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#richarddadd",
+  "#fairyfeller",
+  "#thefairyfellersmasterstroke",
+  "#tatebritain",
+  "#london",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#freddiemercury",
+  "#queen"
+ ]
+}

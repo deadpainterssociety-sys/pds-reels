@@ -1,0 +1,385 @@
+{
+ "slug": "fragonard-swing-patron",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E5",
+  "arm": "A"
+ },
+ "teaser": "The man who paid to hide in the bushes",
+ "images": {
+  "swing": {
+   "file": "src/swing.jpg",
+   "commons": "File:Fragonard, The Swing.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "lover": [
+     0.14,
+     0.785
+    ],
+    "loverup": [
+     0.16,
+     0.82
+    ],
+    "woman": [
+     0.545,
+     0.525
+    ],
+    "womanup": [
+     0.545,
+     0.58
+    ],
+    "shoe": [
+     0.23,
+     0.52
+    ],
+    "oldman": [
+     0.85,
+     0.735
+    ],
+    "oldmanup": [
+     0.84,
+     0.77
+    ],
+    "scene": [
+     0.33,
+     0.66
+    ],
+    "cupid": [
+     0.07,
+     0.48
+    ],
+    "center": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  "doyen": {
+   "file": "src/doyen.jpg",
+   "commons": "File:Gabriel François Doyen - Le Miracle des Ardents - P419 - Musée Carnavalet.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_barricades.ogg",
+    "commons": "File:François Couperin - Les baricades-mistérieuses.ogg",
+    "from": 0,
+    "start": 2.18,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Couperin, Les Barricades mystérieuses · recording by Pracchia-78, public domain (Wikimedia Commons)"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "The man hiding in the bushes paid for this *painting.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "saints",
+   "perf": [
+    [
+     "He first asked a painter of saints to paint his mistress.",
+     0.5,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "bishop",
+   "perf": [
+    [
+     "On a swing, pushed by a *bishop.*",
+     0.5,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "legs",
+   "perf": [
+    [
+     "And placed so that he could see her *legs.*",
+     0.5,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "swap",
+   "perf": [
+    [
+     "Fragonard took the job, and swapped the bishop for an older man.",
+     0.5,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "shoe",
+   "perf": [
+    [
+     "Her shoe flies off, towards her *lover.*",
+     0.6,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "name",
+   "perf": [
+    [
+     "History kept his wish, but not his *name.*",
+     0.7,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Wallace Collection, in London.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {},
+ "ipa": {},
+ "chirp_ipa": {
+  "Fragonard": "fʁaɡɔˈnaʁ"
+ },
+ "respell": {},
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "swing",
+   "kind": "image",
+   "from": "loverup@2.8",
+   "to": "loverup@2.6"
+  },
+  {
+   "at": "hook.9-0.05",
+   "img": "swing",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "saints-0.12",
+   "img": "doyen",
+   "kind": "image",
+   "from": "center@1.05",
+   "to": "center@1.15",
+   "gray": 1
+  },
+  {
+   "at": "saints.9-0.05",
+   "img": "swing",
+   "kind": "image",
+   "from": "womanup@2.6",
+   "to": "womanup@2.75"
+  },
+  {
+   "at": "bishop-0.12",
+   "img": "swing",
+   "kind": "image",
+   "from": "oldmanup@2.4",
+   "to": "oldmanup@2.55",
+   "gray": 0.7
+  },
+  {
+   "at": "legs-0.12",
+   "img": "swing",
+   "kind": "image",
+   "from": "loverup@2.3",
+   "to": "loverup@2.45"
+  },
+  {
+   "at": "legs.6-0.05",
+   "img": "swing",
+   "kind": "image",
+   "from": "scene@1.7",
+   "to": "scene@1.8"
+  },
+  {
+   "at": "swap-0.12",
+   "img": "swing",
+   "kind": "image",
+   "from": "oldmanup@2.6",
+   "to": "oldmanup@2.75"
+  },
+  {
+   "at": "shoe-0.12",
+   "img": "swing",
+   "kind": "image",
+   "from": "shoe@3.0",
+   "to": "shoe@3.2"
+  },
+  {
+   "at": "name-0.12",
+   "img": "swing",
+   "from": "loverup@2.0",
+   "to": "loverup@2.2",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "swing",
+   "kind": "image",
+   "from": "center@1.05",
+   "to": "center@1.1"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "saints",
+   "to": "saints.9-0.05",
+   "text": "PARIS · 1767"
+  },
+  {
+   "type": "ring",
+   "at": "shoe.1",
+   "to": "shoe$+0.3",
+   "img": "swing",
+   "point": "shoe",
+   "rx": 120,
+   "ry": 110,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "WALLACE COLLECTION · LONDON"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "meta": {
+  "painter": "Jean-Honoré Fragonard",
+  "born": 1732,
+  "died": 1806,
+  "painting": "The Swing",
+  "year": "1767–1768",
+  "museum": "Wallace Collection",
+  "city": "London",
+  "image": "swing",
+  "image_credit": "Wallace Collection, London, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1806,
+  "note": "Fragonard d. 1806, Doyen d. 1806: public domain. Doyen sketch: Paris Musées / Musée Carnavalet, public domain. Music: Couperin (d. 1733), recording by Commons uploader Pracchia-78, released into the public domain."
+ },
+ "cover": {
+  "question": "Who is hiding in the <i>bushes</i>?",
+  "name": "JEAN-HONORÉ FRAGONARD",
+  "work": "The Swing, 1767–1768",
+  "focus": [
+   0.2,
+   0.74
+  ],
+  "span": 0.45,
+  "answered_by": "The man who commissioned the painting: according to Collé's journal (October 1767), the patron asked to be placed so he could see his mistress's legs, with a bishop pushing her swing; Fragonard swapped the bishop for an older man"
+ },
+ "facts": [
+  {
+   "claim": "The Swing, Jean-Honoré Fragonard, 1767–68, Wallace Collection, London (P430)",
+   "source": "https://www.wallacecollection.org/explore/explore-in-depth/fragonards-the-swing/origins-of-the-swing/the-painting/ ; https://www.theartnewspaper.com/2021/10/28/fragonards-the-swing-has-been-restoredand-its-saucier-than-ever"
+  },
+  {
+   "claim": "Charles Collé's journal, October 1767: a gentleman of the Court asked the painter Doyen to paint his mistress on a swing pushed by a bishop, and to place him where he could see her legs",
+   "source": "https://www.wallacecollection.org/explore/explore-in-depth/fragonards-the-swing/origins-of-the-swing/the-commission/ ; https://www.theartnewspaper.com/2021/10/28/fragonards-the-swing-has-been-restoredand-its-saucier-than-ever"
+  },
+  {
+   "claim": "Doyen was a leading religious painter (his Saint Geneviève / Miracle des Ardents at the Salon of 1767); the proposal 'petrified' him and he passed it to Fragonard, who was already working on it in October 1767",
+   "source": "https://www.wallacecollection.org/explore/explore-in-depth/fragonards-the-swing/origins-of-the-swing/the-commission/"
+  },
+  {
+   "claim": "The young man in the bushes on the left is about to catch a glimpse beneath her dress; the man pushing the swing on the right is an older lay figure, not a bishop",
+   "source": "https://www.theartnewspaper.com/2021/10/28/fragonards-the-swing-has-been-restoredand-its-saucier-than-ever"
+  },
+  {
+   "claim": "As the swing rises a shoe flies off, towards her young suitor",
+   "source": "https://www.theartnewspaper.com/2021/10/28/fragonards-the-swing-has-been-restoredand-its-saucier-than-ever"
+  },
+  {
+   "claim": "Collé never names the patron; he has long been assumed to be the tax farmer François-David Bollioud de Saint-Julien, but the name remains elusive",
+   "source": "https://www.wallacecollection.org/explore/explore-in-depth/fragonards-the-swing/origins-of-the-swing/the-commission/"
+  }
+ ],
+ "caption": "The man hiding in the bushes paid for this painting.\n\nIn October 1767 the dramatist Charles Collé wrote down a story the painter Gabriel-François Doyen had told him. A gentleman of the Court, sitting with his mistress in his 'pleasure house', asked Doyen to paint her on a swing pushed by a bishop, and to place him where he could see the legs of this lovely girl. Doyen, a painter of saints, was 'petrified' and passed the job to Jean-Honoré Fragonard.\n\nFragonard took it, but left out the bishop: the man pushing the swing is an older layman in the shadows. The lover lies in the roses below, looking up, and as she swings high one of her shoes flies off towards him.\n\nCollé never wrote down the patron's name. He has long been assumed to be the tax farmer François-David Bollioud de Saint-Julien, but nobody knows for sure. History kept his wish, not his name.\n\nIt hangs in the Wallace Collection, in London.\n\n👁️ Did you spot the flying shoe?",
+ "caption_short": "He paid a painter to put him in the bushes, looking up her dress. Fragonard's The Swing 👁️",
+ "youtube_title": "Who Is Hiding in the Bushes? Fragonard's The Swing",
+ "hashtags_instagram": [
+  "#fragonard",
+  "#theswing",
+  "#arthistory",
+  "#wallacecollection",
+  "#rococo"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#fragonard",
+  "#theswing",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#fragonard",
+  "#theswing",
+  "#wallacecollection",
+  "#london",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#rococo",
+  "#scandal"
+ ]
+}
