@@ -1,0 +1,1916 @@
+{
+ "slug": "bruegel-saul-long",
+ "format": "long",
+ "slot": "2026-12-12",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E4",
+  "arm": "B"
+ },
+ "meta": {
+  "painter": "Pieter Bruegel the Elder",
+  "born": 1525,
+  "died": 1569,
+  "painting": "The Suicide of Saul",
+  "year": "1562",
+  "museum": "Kunsthistorisches Museum",
+  "city": "Vienna",
+  "image": "saul",
+  "image_credit": "Kunsthistorisches Museum, Vienna, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1569,
+  "note": "Bruegel d. 1569; all images are public-domain paintings and prints (artists d. before 1900). Music: Tallis (d. 1585), Dowland (d. 1626), Bach (d. 1750); recordings CC BY / CC BY-SA released by their performers or uploaders (credited), no famous performers or label transfers."
+ },
+ "say": {
+  "1562": "fifteen sixty-two",
+  "1842": "eighteen forty-two",
+  "31": "thirty-one",
+  "1780s": "seventeen eighties"
+ },
+ "ipa": {
+  "Bruegel": "bɹˈɔɪɡəl",
+  "Bruegel's": "bɹˈɔɪɡəlz",
+  "Endor": "ˈɛndɔːɹ",
+  "Rubens": "ɹˈuːbənz",
+  "Dante": "dˈɑːnteɪ"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "A king is killing himself in this painting.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "Most people never find him.",
+     0.52,
+     0.9
+    ],
+    [
+     "They are too busy looking for *dinosaurs.*",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "The painter put him in a corner,",
+     0.26,
+     0.92
+    ],
+    [
+     "no bigger than your thumb.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "So why would anyone paint a king's death",
+     0.2,
+     0.92
+    ],
+    [
+     "so that *nobody* sees it?",
+     4.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Start where everyone starts.",
+     0.52,
+     0.92
+    ],
+    [
+     "In the middle of the hills,",
+     0.26,
+     0.93
+    ],
+    [
+     "an army is marching through a pass.",
+     0.52,
+     0.93
+    ],
+    [
+     "And above the soldiers,",
+     0.26,
+     0.92
+    ],
+    [
+     "a few strange animals.",
+     0.52,
+     0.92
+    ],
+    [
+     "Long necks.",
+     0.39,
+     0.9
+    ],
+    [
+     "Tiny heads.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Online, people call them dinosaurs,",
+     0.26,
+     0.93
+    ],
+    [
+     "and call the painting proof.",
+     0.65,
+     0.92
+    ],
+    [
+     "It was painted in 1562.",
+     0.52,
+     0.92
+    ],
+    [
+     "The word dinosaur was invented in 1842.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "They are most likely camels,",
+     0.39,
+     0.9
+    ],
+    [
+     "painted, it seems,",
+     0.2,
+     0.93
+    ],
+    [
+     "with no real camel to copy.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "But the camels are a trap.",
+     0.65,
+     0.88
+    ],
+    [
+     "While you stare at them,",
+     0.26,
+     0.92
+    ],
+    [
+     "you miss the only thing",
+     0.2,
+     0.92
+    ],
+    [
+     "the title is about.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1i",
+   "perf": [
+    [
+     "Here is the secret of this painting.",
+     0.65,
+     0.92
+    ],
+    [
+     "It shows the death of a king.",
+     0.52,
+     0.9
+    ],
+    [
+     "And the painter pushed it into a corner.",
+     0.65,
+     0.9
+    ],
+    [
+     "Not by accident.",
+     0.52,
+     0.88
+    ],
+    [
+     "That is the point.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "Look at how big this world is.",
+     0.52,
+     0.92
+    ],
+    [
+     "Mountains,",
+     0.26,
+     0.92
+    ],
+    [
+     "a river winding into the distance,",
+     0.26,
+     0.93
+    ],
+    [
+     "a town on fire,",
+     0.26,
+     0.92
+    ],
+    [
+     "a castle on a cliff.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "And yet the whole panel",
+     0.2,
+     0.93
+    ],
+    [
+     "is barely half a metre wide.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "Now look at the army.",
+     0.52,
+     0.9
+    ],
+    [
+     "Thousands of tiny men,",
+     0.26,
+     0.92
+    ],
+    [
+     "a forest of spears,",
+     0.26,
+     0.92
+    ],
+    [
+     "pouring through the pass like water.",
+     0.65,
+     0.92
+    ],
+    [
+     "And not one of them",
+     0.2,
+     0.9
+    ],
+    [
+     "is looking at the king.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "Now look left.",
+     0.78,
+     0.88
+    ],
+    [
+     "On a rocky ledge,",
+     0.26,
+     0.92
+    ],
+    [
+     "away from all of it,",
+     0.52,
+     0.92
+    ],
+    [
+     "two men.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "One of them wears a crown.",
+     0.78,
+     0.88
+    ],
+    [
+     "He lies on his back,",
+     0.26,
+     0.92
+    ],
+    [
+     "a sword right through him.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "This is Saul,",
+     0.26,
+     0.9
+    ],
+    [
+     "the first king of Israel.",
+     0.65,
+     0.92
+    ],
+    [
+     "The Bible says the battle went against him.",
+     0.39,
+     0.93
+    ],
+    [
+     "His sons were already dead.",
+     0.52,
+     0.9
+    ],
+    [
+     "Archers had wounded him.",
+     0.78,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "He begged the man who carried his armour",
+     0.2,
+     0.93
+    ],
+    [
+     "to kill him,",
+     0.39,
+     0.92
+    ],
+    [
+     "before the enemy could take him alive.",
+     0.65,
+     0.92
+    ],
+    [
+     "The man was too afraid.",
+     0.78,
+     0.88
+    ],
+    [
+     "So Saul fell on his own sword.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2h",
+   "perf": [
+    [
+     "Look beside him.",
+     0.52,
+     0.9
+    ],
+    [
+     "A man in red,",
+     0.26,
+     0.92
+    ],
+    [
+     "with a sword through his own body.",
+     0.65,
+     0.9
+    ],
+    [
+     "The armour-bearer saw his king die,",
+     0.26,
+     0.92
+    ],
+    [
+     "and did the same.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2i",
+   "perf": [
+    [
+     "And at the bottom,",
+     0.26,
+     0.92
+    ],
+    [
+     "on a stone,",
+     0.39,
+     0.92
+    ],
+    [
+     "the painter left a note for you:",
+     0.39,
+     0.92
+    ],
+    [
+     "*Saul,* chapter 31.",
+     0.65,
+     0.88
+    ],
+    [
+     "And his own name,",
+     0.26,
+     0.92
+    ],
+    [
+     "Bruegel,",
+     0.39,
+     0.9
+    ],
+    [
+     "1562.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2j",
+   "perf": [
+    [
+     "He tells you exactly where to look.",
+     0.52,
+     0.9
+    ],
+    [
+     "And then he makes it almost impossible to see.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "Here is what the Bible says",
+     0.2,
+     0.93
+    ],
+    [
+     "happened the night before.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "Saul was terrified of the army in front of him.",
+     0.52,
+     0.92
+    ],
+    [
+     "He asked God what to do,",
+     0.26,
+     0.92
+    ],
+    [
+     "and God did not answer.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "So the king put on a disguise,",
+     0.26,
+     0.92
+    ],
+    [
+     "and went in the dark",
+     0.2,
+     0.92
+    ],
+    [
+     "to a woman in a village called Endor.",
+     0.52,
+     0.93
+    ],
+    [
+     "A witch.",
+     0.78,
+     0.86
+    ],
+    [
+     "He asked her to call up the ghost of the prophet Samuel.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "And the ghost came.",
+     0.78,
+     0.86
+    ],
+    [
+     "It told him that tomorrow,",
+     0.26,
+     0.92
+    ],
+    [
+     "he and his sons would be with the dead.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "He knew.",
+     0.78,
+     0.84
+    ],
+    [
+     "And in the morning,",
+     0.26,
+     0.9
+    ],
+    [
+     "he marched into battle anyway.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "Saul's story had long been read",
+     0.2,
+     0.92
+    ],
+    [
+     "as a warning against pride.",
+     0.65,
+     0.9
+    ],
+    [
+     "Dante pictured him carved into the floor of Purgatory,",
+     0.26,
+     0.93
+    ],
+    [
+     "among the proud,",
+     0.39,
+     0.9
+    ],
+    [
+     "dead on his own sword.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3g",
+   "perf": [
+    [
+     "And in the same year as this panel,",
+     0.26,
+     0.93
+    ],
+    [
+     "Bruegel painted angels",
+     0.2,
+     0.92
+    ],
+    [
+     "thrown out of heaven for their pride,",
+     0.39,
+     0.92
+    ],
+    [
+     "turning into monsters as they fall.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3h",
+   "perf": [
+    [
+     "The museum that owns this panel",
+     0.2,
+     0.93
+    ],
+    [
+     "lists what it might mean:",
+     0.52,
+     0.92
+    ],
+    [
+     "punished pride,",
+     0.39,
+     0.9
+    ],
+    [
+     "the foolishness of the world,",
+     0.39,
+     0.9
+    ],
+    [
+     "vanity.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3i",
+   "perf": [
+    [
+     "A proud king, a whole army, a prophecy of death.",
+     0.65,
+     0.9
+    ],
+    [
+     "And Bruegel paints it",
+     0.2,
+     0.92
+    ],
+    [
+     "the way a mountain would see it.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "Bruegel himself died seven years later,",
+     0.26,
+     0.92
+    ],
+    [
+     "at around forty.",
+     0.78,
+     0.9
+    ],
+    [
+     "His first biographer tells a strange story.",
+     0.52,
+     0.92
+    ],
+    [
+     "Before he died,",
+     0.26,
+     0.92
+    ],
+    [
+     "he asked his wife to destroy some of his drawings,",
+     0.39,
+     0.93
+    ],
+    [
+     "afraid she would suffer because of them.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "Nobody knows exactly what they showed.",
+     0.52,
+     0.9
+    ],
+    [
+     "They are gone.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "This little panel survived.",
+     0.52,
+     0.92
+    ],
+    [
+     "It seems to have belonged to Rubens,",
+     0.26,
+     0.92
+    ],
+    [
+     "the great painter of the next century.",
+     0.65,
+     0.92
+    ],
+    [
+     "By the 1780s,",
+     0.26,
+     0.92
+    ],
+    [
+     "it hung in the emperor's gallery in Vienna.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "So why paint a king's death so that nobody sees it?",
+     0.78,
+     0.9
+    ],
+    [
+     "Because that is how a king's death looks",
+     0.2,
+     0.9
+    ],
+    [
+     "from anywhere but the ledge.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "The world does not stop.",
+     0.52,
+     0.9
+    ],
+    [
+     "The army keeps marching.",
+     0.52,
+     0.9
+    ],
+    [
+     "The town keeps burning.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "Look at him one last time.",
+     0.65,
+     0.9
+    ],
+    [
+     "The crown.",
+     0.39,
+     0.88
+    ],
+    [
+     "The sword.",
+     0.78,
+     0.88
+    ],
+    [
+     "Four and a half centuries later,",
+     0.26,
+     0.92
+    ],
+    [
+     "people still look at this painting",
+     0.2,
+     0.92
+    ],
+    [
+     "and hunt for dinosaurs.",
+     1.04,
+     0.88
+    ],
+    [
+     "And the king is still dying in the corner,",
+     0.39,
+     0.86
+    ],
+    [
+     "where nobody looks.",
+     0.39,
+     0.84
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "saul": {
+   "file": "src/saul.jpg",
+   "commons": "File:The Suicide of Saul, 1562.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "king": [
+     0.112,
+     0.645
+    ],
+    "bearer": [
+     0.068,
+     0.62
+    ],
+    "pair": [
+     0.095,
+     0.645
+    ],
+    "ledge": [
+     0.12,
+     0.62
+    ],
+    "camel": [
+     0.542,
+     0.354
+    ],
+    "castle": [
+     0.47,
+     0.18
+    ],
+    "fire": [
+     0.22,
+     0.24
+    ],
+    "town": [
+     0.3,
+     0.29
+    ],
+    "river": [
+     0.5,
+     0.37
+    ],
+    "pass": [
+     0.6,
+     0.58
+    ],
+    "army": [
+     0.72,
+     0.7
+    ],
+    "spears": [
+     0.8,
+     0.55
+    ],
+    "archer": [
+     0.545,
+     0.45
+    ],
+    "stone": [
+     0.31,
+     0.94
+    ],
+    "center": [
+     0.5,
+     0.5
+    ],
+    "left": [
+     0.3,
+     0.55
+    ]
+   }
+  },
+  "ledge": {
+   "file": "src/ledge.jpg",
+   "commons": "File:The Suicide of Saul, 1562.jpg",
+   "points": {
+    "king": [
+     0.6,
+     0.45
+    ],
+    "body": [
+     0.62,
+     0.48
+    ],
+    "bearer": [
+     0.36,
+     0.38
+    ],
+    "pair": [
+     0.47,
+     0.42
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "camels": {
+   "file": "src/camels.jpg",
+   "commons": "File:The Suicide of Saul, 1562.jpg",
+   "points": {
+    "camel": [
+     0.42,
+     0.62
+    ],
+    "column": [
+     0.5,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "stone": {
+   "file": "src/stone.jpg",
+   "commons": "File:The Suicide of Saul, 1562.jpg",
+   "points": {
+    "text": [
+     0.52,
+     0.72
+    ],
+    "center": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  "archers": {
+   "file": "src/archers.jpg",
+   "commons": "File:The Suicide of Saul, 1562.jpg",
+   "points": {
+    "archer": [
+     0.57,
+     0.58
+    ],
+    "rock": [
+     0.52,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "fire": {
+   "file": "src/fire.jpg",
+   "commons": "File:The Suicide of Saul, 1562.jpg",
+   "points": {
+    "flames": [
+     0.38,
+     0.35
+    ],
+    "town": [
+     0.55,
+     0.6
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "bruegel": {
+   "file": "src/bruegel.jpg",
+   "commons": "File:Portret van de schilder Pieter Brueghel (I), Johannes Wierix (attributed to), 1572 RP-P-1907-593.jpg",
+   "points": {
+    "face": [
+     0.42,
+     0.24
+    ],
+    "body": [
+     0.45,
+     0.3
+    ]
+   }
+  },
+  "dorewitch": {
+   "file": "src/dorewitch.jpg",
+   "commons": "File:075.Saul and the Witch of Endor.jpg",
+   "points": {
+    "ghost": [
+     0.2,
+     0.3
+    ],
+    "saul": [
+     0.72,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "doredeath": {
+   "file": "src/doredeath.jpg",
+   "commons": "File:076.The Death of Saul.jpg",
+   "points": {
+    "saul": [
+     0.42,
+     0.6
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "purgatorio": {
+   "file": "src/purgatorio.jpg",
+   "commons": "File:Purgatorio Canto 12 (148974491).jpg",
+   "points": {
+    "poets": [
+     0.5,
+     0.45
+    ],
+    "floor": [
+     0.5,
+     0.7
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "angels": {
+   "file": "src/angels.jpg",
+   "commons": "File:Pieter Bruegel I-Fall of rebel Angels (merge).jpg",
+   "points": {
+    "michael": [
+     0.5,
+     0.45
+    ],
+    "monsters": [
+     0.45,
+     0.78
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "buyer": {
+   "file": "src/buyer.jpg",
+   "commons": "File:Pieter Bruegel the Elder - The Painter and the Buyer, ca. 1566 - Google Art Project.jpg",
+   "points": {
+    "face": [
+     0.3,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  "mander": {
+   "file": "src/mander.jpg",
+   "commons": "File:Portret van Karel van Mander, RP-P-1907-454.jpg",
+   "points": {
+    "face": [
+     0.47,
+     0.38
+    ],
+    "body": [
+     0.47,
+     0.42
+    ]
+   }
+  },
+  "rubens": {
+   "file": "src/rubens.jpg",
+   "commons": "File:Peter Paul Rubens - Self-Portrait (Kunsthistorisches Museum).jpg",
+   "points": {
+    "face": [
+     0.47,
+     0.23
+    ],
+    "body": [
+     0.45,
+     0.3
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "saul",
+   "from": "pair@2.8",
+   "to": "pair@2.7"
+  },
+  {
+   "at": "cold1.3-0.10",
+   "img": "saul",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold2.5-0.10",
+   "img": "camels",
+   "from": "column@1.1",
+   "to": "camel@1.2",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "ledge",
+   "from": "center@1.0",
+   "to": "pair@1.1",
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "saul",
+   "from": "left@1.4",
+   "to": "left@1.5",
+   "fade": 0.8
+  },
+  {
+   "at": "cold4$+0.10",
+   "img": "saul",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "dim": 0.3,
+   "fade": 1.2
+  },
+  {
+   "at": "c1a",
+   "img": "saul",
+   "from": "pass@1.5",
+   "to": "pass@1.6",
+   "fade": 1.2
+  },
+  {
+   "at": "c1a.17-0.10",
+   "img": "camels",
+   "from": "column@1.0",
+   "to": "camel@1.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b",
+   "img": "camels",
+   "from": "camel@1.15",
+   "to": "camel@1.25",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.10-0.10",
+   "img": "saul",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "camels",
+   "from": "camel@1.35",
+   "to": "camel@1.45",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "saul",
+   "from": "center@1.45",
+   "to": "ledge@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i",
+   "img": "saul",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i.14-0.10",
+   "img": "saul",
+   "from": "ledge@1.9",
+   "to": "ledge@2.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "saul",
+   "from": "town@1.6",
+   "to": "town@1.7",
+   "fade": 1.2
+  },
+  {
+   "at": "c2a.14-0.10",
+   "img": "fire",
+   "from": "center@1.0",
+   "to": "flames@1.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c2b",
+   "img": "saul",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "saul",
+   "from": "army@1.6",
+   "to": "army@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c.19-0.10",
+   "img": "saul",
+   "from": "spears@1.9",
+   "to": "spears@2.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "saul",
+   "from": "left@1.6",
+   "to": "ledge@1.8",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "ledge",
+   "from": "pair@1.15",
+   "to": "king@1.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.8-0.10",
+   "img": "doredeath",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.16-0.10",
+   "img": "archers",
+   "from": "rock@1.1",
+   "to": "archer@1.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "ledge",
+   "from": "pair@1.3",
+   "to": "bearer@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g.23-0.10",
+   "img": "ledge",
+   "from": "king@1.5",
+   "to": "king@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c2h",
+   "img": "ledge",
+   "from": "bearer@1.5",
+   "to": "bearer@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c2h.14-0.10",
+   "img": "ledge",
+   "from": "pair@1.2",
+   "to": "pair@1.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c2i",
+   "img": "stone",
+   "from": "center@1.0",
+   "to": "text@1.1",
+   "dim": -0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2i.17-0.10",
+   "img": "stone",
+   "from": "text@1.15",
+   "to": "text@1.25",
+   "dim": -0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2j",
+   "img": "saul",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "dorewitch",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.2
+  },
+  {
+   "at": "c3b",
+   "img": "dorewitch",
+   "from": "saul@1.3",
+   "to": "saul@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "dorewitch",
+   "from": "center@1.15",
+   "to": "ghost@1.25",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.22-0.10",
+   "img": "dorewitch",
+   "from": "ghost@1.35",
+   "to": "ghost@1.45",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "dorewitch",
+   "from": "ghost@1.6",
+   "to": "ghost@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "ledge",
+   "from": "king@1.5",
+   "to": "king@1.6",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "purgatorio",
+   "from": "center@1.0",
+   "to": "floor@1.1",
+   "fade": 1.2
+  },
+  {
+   "at": "c3g",
+   "img": "angels",
+   "from": "center@1.0",
+   "to": "michael@1.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g.18-0.10",
+   "img": "angels",
+   "from": "monsters@1.4",
+   "to": "monsters@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c3h",
+   "img": "saul",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c3h.11-0.10",
+   "img": "ledge",
+   "from": "pair@1.15",
+   "to": "pair@1.25",
+   "fade": 1.0
+  },
+  {
+   "at": "c3i",
+   "img": "saul",
+   "from": "center@1.25",
+   "to": "center@1.15",
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "bruegel",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.2
+  },
+  {
+   "at": "c4a.9-0.10",
+   "img": "mander",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4a.19-0.10",
+   "img": "buyer",
+   "from": "center@0.7",
+   "to": "center@0.72",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b",
+   "img": "buyer",
+   "from": "face@1.3",
+   "to": "face@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.4-0.10",
+   "img": "rubens",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.18-0.10",
+   "img": "saul",
+   "from": "center@1.2",
+   "to": "center@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "saul",
+   "from": "ledge@1.8",
+   "to": "ledge@1.95",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.11-0.10",
+   "img": "saul",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c4e",
+   "img": "saul",
+   "from": "army@1.4",
+   "to": "army@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "ledge",
+   "from": "king@1.45",
+   "to": "king@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.10-0.10",
+   "img": "camels",
+   "from": "column@1.1",
+   "to": "camel@1.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.22-0.10",
+   "img": "saul",
+   "from": "pair@2.6",
+   "to": "pair@2.75",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f$+0.30",
+   "img": "saul",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold4$+0.20",
+   "to": "cold4$+2.40",
+   "kicker": "PIETER BRUEGEL · 1562",
+   "text": "The Suicide of Saul"
+  },
+  {
+   "type": "chapter",
+   "from": "cold4$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Not Dinosaurs"
+  },
+  {
+   "type": "chapter",
+   "from": "c1i$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "Look Left"
+  },
+  {
+   "type": "chapter",
+   "from": "c2j$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Witch"
+  },
+  {
+   "type": "chapter",
+   "from": "c3i$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "Where Nobody Looks"
+  },
+  {
+   "type": "label",
+   "from": "c2f.8+0.30",
+   "to": "c2f.16-0.30",
+   "text": "DORÉ · THE DEATH OF SAUL"
+  },
+  {
+   "type": "label",
+   "from": "c3b+0.20",
+   "to": "c3b$+0.20",
+   "text": "DORÉ · THE WITCH OF ENDOR"
+  },
+  {
+   "type": "quote",
+   "from": "c3f.11+0.20",
+   "to": "c3f$+0.60",
+   "text": "O Saul! how fallen upon thy proper sword / Didst thou appear there lifeless in Gilboa",
+   "kicker": "DANTE · PURGATORIO XII"
+  },
+  {
+   "type": "label",
+   "from": "c3g+0.30",
+   "to": "c3g$+0.30",
+   "text": "FALL OF THE REBEL ANGELS"
+  },
+  {
+   "type": "lower",
+   "from": "c4a+2.00",
+   "to": "c4a.9-0.30",
+   "text": "Pieter Bruegel",
+   "sub": "ENGRAVED PORTRAIT · 1572"
+  },
+  {
+   "type": "lower",
+   "from": "c4a.9+0.30",
+   "to": "c4a.19-0.30",
+   "text": "Karel van Mander",
+   "sub": "HIS FIRST BIOGRAPHER · 1604"
+  },
+  {
+   "type": "label",
+   "from": "c4a.19+0.30",
+   "to": "c4b$+0.30",
+   "text": "A BRUEGEL DRAWING"
+  },
+  {
+   "type": "lower",
+   "from": "c4c.4+0.30",
+   "to": "c4c.18-0.30",
+   "text": "Peter Paul Rubens",
+   "sub": "SELF-PORTRAIT · KUNSTHISTORISCHES MUSEUM"
+  },
+  {
+   "type": "end",
+   "from": "c4f$+5.60",
+   "to": "c4f$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold4$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2j$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (9 Dec 2026): Tallis's Lamentations (a lament sung for a fallen city, written in Bruegel's lifetime) opens on the dead king and carries the cold open and chapter I; Dowland's Lachrimae for viols (Flemish-era consort music) walks the eye through the landscape down to the ledge; Bach's C-minor Passacaglia on the organ is the night at Endor and the pride; Tallis returns for the last chapter and plays out under the end screen.",
+  "tracks": [
+   {
+    "file": "src/music/m_tallis.ogg",
+    "commons": "File:The Tudor Consort - 07 - Thomas Tallis - Lamentations I.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0.69,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Tallis, Lamentations I · The Tudor Consort, CC BY 3.0"
+   },
+   {
+    "file": "src/music/m_dowland.ogg",
+    "commons": "File:John Dowland (1563-1626) - M. George Whitehead His Almand, Lachrimae, No.21 for Treble, Tenor & Bass Viols with Great Bass Violone in G 1604.ogg",
+    "from": "c1i$-0.50",
+    "to": "c2h+1.50",
+    "start": 0.0,
+    "gain_db": -6,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Dowland, Lachrimae: M. George Whitehead His Almand · Phillipwserna, CC BY-SA 4.0"
+   },
+   {
+    "file": "src/music/m_dowland2.ogg",
+    "commons": "File:John Dowland (1563-1626) - Mistress Nichols Almand à5, Lachrimae, No.20 for Treble, Tenor & Bass Viols with Great Bass Violone in G.ogg",
+    "from": "c2g$-0.50",
+    "to": "c3a+1.50",
+    "start": 0.0,
+    "gain_db": -6,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Dowland, Lachrimae: Mistress Nichols Almand · Phillipwserna, CC BY-SA 4.0"
+   },
+   {
+    "file": "src/music/m_passacaglia.mp3",
+    "commons": "File:1009-Bach-Passacaglia c-moll 582.mp3",
+    "from": "c2j$-0.50",
+    "to": "c4a+1.50",
+    "start": 1.45,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Bach, Passacaglia in C minor, BWV 582 · Andreas Arand (organ), CC BY-SA 4.0"
+   },
+   {
+    "file": "src/music/m_tallis.ogg",
+    "commons": "File:The Tudor Consort - 07 - Thomas Tallis - Lamentations I.ogg",
+    "from": "c3i$-0.50",
+    "start": 220.0,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Tallis, Lamentations I · The Tudor Consort, CC BY 3.0"
+   }
+  ],
+  "drops": [
+   [
+    "cold4-0.90",
+    "cold4"
+   ],
+   [
+    "c3e-0.90",
+    "c3e"
+   ],
+   [
+    "c4d.11-0.90",
+    "c4d.11"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "The Suicide of Saul, Pieter Bruegel the Elder, 1562, oil on oak panel, 34.7 × 55.6 cm (barely half a metre wide), Kunsthistorisches Museum, Vienna (Gemäldegalerie, inv. 1011).",
+   "source": "https://www.khm.at/en/objectdb/detail/322/"
+  },
+  {
+   "claim": "Viral posts online claim the long-necked animals are dinosaurs and that the 1562 painting is proof that people lived beside them.",
+   "source": "https://www.iflscience.com/some-people-think-this-old-painting-proves-dinosaurs-walked-around-with-humans-72367 ; https://www.focus.it/cultura/curiosita/come-fanno-a-esserci-i-dinosauri-in-questo-dipinto-del-1500"
+  },
+  {
+   "claim": "The word dinosaur (Dinosauria) was coined by Richard Owen in a report published in 1842.",
+   "source": "https://www.nhm.ac.uk/discover/how-dinosaurs-got-their-name.html ; https://www.lindahall.org/experience/digital-exhibitions/paper-dinosaurs/03-early-restorations/04-the-word-dinosaur-is-coined-1842/"
+  },
+  {
+   "claim": "The animals are most likely camels, crudely drawn for lack of a real model (hedged: 'most likely', 'it seems').",
+   "source": "https://www.iflscience.com/some-people-think-this-old-painting-proves-dinosaurs-walked-around-with-humans-72367 ; https://www.focus.it/cultura/curiosita/come-fanno-a-esserci-i-dinosauri-in-questo-dipinto-del-1500"
+  },
+  {
+   "claim": "The subject is the battle between Israelites and Philistines on Mount Gilboa, ending in the defeat and suicide of King Saul, who is 'to the left in the picture'.",
+   "source": "https://www.khm.at/en/objectdb/detail/322/"
+  },
+  {
+   "claim": "What the panel shows (observed on the museum's high-resolution scan): mountains, a river winding into the distance, a town with flames rising from it, a castle on a cliff, an army with a forest of spears pouring through a pass, a few long-necked animals among horsemen on a hillside, archers on an outcrop; on a rocky ledge at the left a crowned man in armour lying on his back with a sword through him, and beside him a man in red with a sword through his body.",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Suicide_of_Saul,_1562.jpg ; https://www.khm.at/en/objectdb/detail/322/"
+  },
+  {
+   "claim": "Saul was the first king of Israel.",
+   "source": "https://www.britannica.com/biography/Saul ; https://www.biblegateway.com/passage/?search=1+Samuel+10&version=KJV"
+  },
+  {
+   "claim": "1 Samuel 31: the battle went against Saul; the Philistines killed his sons Jonathan, Abinadab and Malchishua; the archers hit him and he was sore wounded.",
+   "source": "https://www.biblegateway.com/passage/?search=1+Samuel+31&version=KJV"
+  },
+  {
+   "claim": "1 Samuel 31:4–5: Saul asked his armourbearer to thrust him through, lest the uncircumcised come and abuse him; the armourbearer would not, 'for he was sore afraid'; Saul took a sword and fell upon it; when the armourbearer saw Saul was dead, he fell likewise upon his sword.",
+   "source": "https://www.biblegateway.com/passage/?search=1+Samuel+31&version=KJV"
+  },
+  {
+   "claim": "Inscriptions at the lower left edge between two pieces of rock: 'SAVL. XXXI CAPIT.' and 'BRVEGEL. M.CCCCC.LXII.' (Saul, chapter 31; Bruegel, 1562).",
+   "source": "https://www.khm.at/en/objectdb/detail/322/"
+  },
+  {
+   "claim": "1 Samuel 28: Saul was afraid when he saw the Philistine army; he asked the Lord, who did not answer him; he disguised himself and went by night to a woman with a familiar spirit at Endor and asked her to bring up Samuel; Samuel told him that tomorrow he and his sons would be with him (dead).",
+   "source": "https://www.biblegateway.com/passage/?search=1+Samuel+28&version=KJV"
+  },
+  {
+   "claim": "The next morning (1 Samuel 29–31 continues the story to the battle on Gilboa) Saul fought and died: he went into battle after the prophecy.",
+   "source": "https://www.biblegateway.com/passage/?search=1+Samuel+28&version=KJV ; https://www.biblegateway.com/passage/?search=1+Samuel+31&version=KJV"
+  },
+  {
+   "claim": "Saul's death was read as punished pride: the museum lists 'punished pride' first among the interpretations of the panel.",
+   "source": "https://www.khm.at/en/objectdb/detail/322/"
+  },
+  {
+   "claim": "In Dante's Purgatorio, canto XII, Saul is one of the examples of pride figured on the pavement of the terrace of the proud: 'O Saul! how fallen upon thy proper sword / Didst thou appear there lifeless in Gilboa' (Longfellow's translation).",
+   "source": "https://ccel.org/ccel/dante/divinecomedy.xii_1.html ; https://www.gutenberg.org/ebooks/1004"
+  },
+  {
+   "claim": "Bruegel's Fall of the Rebel Angels is dated 1562 (Royal Museums of Fine Arts of Belgium, Brussels): the rebel angels chased from heaven by Archangel Michael, a picture of pride; 'when they fall, the rebel angels are transformed into demons'.",
+   "source": "https://artsandculture.google.com/story/9gXx-oPTgMeLKg ; https://artsandculture.google.com/asset/the-fall-of-the-rebel-angels/ewEs_8lOXkz7tQ"
+  },
+  {
+   "claim": "The museum's interpretations of the panel: 'punished pride, the foolishness and perversity of the world, human delusion, vanity; the main subject is the landscape, while the story is of secondary importance'.",
+   "source": "https://www.khm.at/en/objectdb/detail/322/"
+  },
+  {
+   "claim": "Bruegel was born around 1525/30 and died in Brussels in 1569, seven years after the panel (aged around forty).",
+   "source": "https://www.khm.at/en/objectdb/detail/322/ ; https://www.khm.at/en/digital/artists/pieter-bruegel-the-elder"
+  },
+  {
+   "claim": "According to Karel van Mander, his first biographer (Schilder-boeck, 1604), Bruegel asked his wife to destroy some of his drawings before he died, 'in the fear that she would suffer as a consequence'; these drawings no longer exist and Van Mander does not say what they showed (narrated as his biographer's story).",
+   "source": "https://artsandculture.google.com/story/6AWhCF4SxJ9-LQ ; https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+  },
+  {
+   "claim": "Provenance: the panel was probably in the estate of Peter Paul Rubens (estate inventory 1640, no. 212 with a question mark) and is documented in the imperial gallery in Vienna in 1783 (narrated: 'seems to have belonged to Rubens', 'by the 1780s').",
+   "source": "https://www.khm.at/en/objectdb/detail/322/"
+  },
+  {
+   "claim": "Rubens (1577–1640) was the leading Flemish painter of the seventeenth century, two generations after Bruegel.",
+   "source": "https://www.britannica.com/biography/Peter-Paul-Rubens ; https://www.khm.at/en/objectdb/detail/322/"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "This 'Dinosaur' Painting Hides a King's SUICIDE",
+   "Where Is the Dead King in This Painting?"
+  ],
+  "description_lead": "Online, people swear Pieter Bruegel the Elder's The Suicide of Saul (1562, oil on oak, 34.7 × 55.6 cm, Kunsthistorisches Museum, Vienna) shows dinosaurs. The word dinosaur was coined in 1842; the long-necked animals among the horsemen are most likely camels, painted without a real one to copy. The panel's real subject is pushed into a corner: on a rocky ledge at the left, King Saul lies with a sword through him, and his armour-bearer, a sword through his own body, follows him (1 Samuel 31), while the Philistine army pours through the pass and nobody looks. The night before, the Bible says, Saul went in disguise to the witch of Endor, and the ghost of Samuel told him he and his sons would die the next day. Bruegel wrote his source on a stone at the bottom: SAVL. XXXI CAPIT. — BRVEGEL. M.CCCCC.LXII. The museum lists punished pride, the foolishness of the world and vanity among its meanings; Dante had pictured Saul among the proud in Purgatorio XII, and in the same year Bruegel painted The Fall of the Rebel Angels. Bruegel died in 1569; his first biographer, Karel van Mander, says he had his wife destroy some drawings before his death. The panel probably belonged to Rubens and was in the imperial gallery in Vienna by 1783.",
+  "hashtags": [
+   "#arthistory",
+   "#bruegel",
+   "#vienna"
+  ],
+  "credits": [
+   "Pieter Bruegel the Elder, The Suicide of Saul, 1562 (Kunsthistorisches Museum, Vienna), with details from the same scan; The Fall of the Rebel Angels, 1562 (Royal Museums of Fine Arts of Belgium, Brussels); The Painter and the Buyer, c. 1565 (Albertina, Vienna): public domain, via Wikimedia Commons.",
+   "Attributed to Johannes Wierix, portrait of Pieter Bruegel, 1572; Nicolaes Lastman, portrait of Karel van Mander (Rijksmuseum, Amsterdam): public domain / CC0, via Wikimedia Commons.",
+   "Peter Paul Rubens, Self-Portrait (Kunsthistorisches Museum, Vienna); Gustave Doré, Saul and the Witch of Endor, The Death of Saul (Doré's Bible) and Purgatorio, canto XII: public domain, via Wikimedia Commons.",
+   "Quote: Dante, Purgatorio XII, tr. Henry Wadsworth Longfellow (public domain).",
+   "Music: Tallis, Lamentations I (The Tudor Consort, CC BY 3.0); Dowland, Lachrimae: M. George Whitehead His Almand and Mistress Nichols Almand (Phillipwserna, CC BY-SA 4.0); J. S. Bach, Passacaglia in C minor, BWV 582 (Andreas Arand, organ, CC BY-SA 4.0): via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "ledge",
+   "focus": [
+    0.52,
+    0.42
+   ],
+   "span": 0.6
+  },
+  "intro_chapter": "A King in the Corner",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://www.khm.at/en/objectdb/detail/322/",
+   "https://www.khm.at/en/digital/artists/pieter-bruegel-the-elder",
+   "https://www.biblegateway.com/passage/?search=1+Samuel+28&version=KJV",
+   "https://www.biblegateway.com/passage/?search=1+Samuel+31&version=KJV",
+   "https://ccel.org/ccel/dante/divinecomedy.xii_1.html",
+   "https://artsandculture.google.com/story/9gXx-oPTgMeLKg",
+   "https://artsandculture.google.com/story/6AWhCF4SxJ9-LQ",
+   "https://www.nhm.ac.uk/discover/how-dinosaurs-got-their-name.html",
+   "https://www.lindahall.org/experience/digital-exhibitions/paper-dinosaurs/03-early-restorations/04-the-word-dinosaur-is-coined-1842/",
+   "https://www.iflscience.com/some-people-think-this-old-painting-proves-dinosaurs-walked-around-with-humans-72367",
+   "https://www.britannica.com/biography/Saul",
+   "https://www.britannica.com/biography/Peter-Paul-Rubens",
+   "https://en.wikipedia.org/wiki/The_Suicide_of_Saul"
+  ],
+  "pinned_comment": "Look at the bottom of the panel: Bruegel wrote \"SAVL. XXXI CAPIT.\" on a stone, the chapter of the Bible where the king falls on his sword. Did you find the king before we showed you? 👁️"
+ },
+ "chirp_ipa": {
+  "Endor": "ˈɛndɔːr",
+  "Bruegel": "ˈbrøːɣəl",
+  "Bruegel's": "ˈbrøːɣəls",
+  "Rubens": "ˈrybəns",
+  "Dante": "ˈdante"
+ }
+}
