@@ -464,3 +464,15 @@ Evidence: Stories Behind Art · Lady Godiva (E. B. Leighton) · 1.47M · 305× �
 Nabasen Vault · And When Did You Last See Your Father? (Yeames) · 388k · 10.9× · 30 s.
 Test: the next 2 F3 stories that fit (a narrative painting with several figures), compared with Parmigianino "look
 closer" and Monet–Camille (F3) on VVSA and AVD %.
+
+## 2026-12-10 — Thursday lab (numbers only)
+
+38 breakouts in the window, 12 new; the dossiers are numbers only again. New, not for us: Tavern Covers "Europe vs
+Asia/America painted fish/men/horses/women" (4 more, 5.4–8.2×), Samita "Rate this painting" (5 more), Artelic's Pisa
+tourist photos (8.8×), The Art Behind's 6-s "face hidden in a column" (5.1×, a Jain temple, not painting). Still to watch:
+Artelic · *Daniel in the Lions' Den* (Briton Rivière, d. 1920) · 209k · 9.8× · 23 s (a narrative painting: a candidate
+for "the scene"); Artelic · Queen Victoria's real height vs her portraits · 126k · 5.9× · 16 s (a "paintings vs
+reality" angle). Counts unchanged (n = 24 art-history Shorts studied). The lab proposed "The scene" for F3 (brief
+2026-12-10 P1).
+Ours, last 14 days: F3 n=12, 1,088 views, VVSA 48.2 %, 18 s / 61 %, 0.5 subs/1k; F4 1,045, 52.2 %; F2 730, 53.7 %
+(Bruegel Icarus 72.9 %, our best ever); F1 616, 49.5 %. E5 (voiced F3) is blocked by validate.py's silent check.
