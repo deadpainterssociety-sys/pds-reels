@@ -1,0 +1,15 @@
+Story: Artemisia Gentileschi's Judith Slaying Holofernes (Uffizi) as a film about who gets believed. Rome, 1611–12: raped at 17 by her perspective teacher Agostino Tassi; at the trial she was put to the thumbscrews to test her word ("This is the ring that you give me, and these are your promises"). Tassi was convicted, sentenced to exile, and came back. She painted Judith first in the version now in Naples, then traced it for Grand Duke Cosimo II. The twist: the Uffizi says its violence kept it out of the Grand Duke's gallery and she was paid late with Galileo's help; the Ministry's catalogue record says it was probably listed with no painter's name in the Pitti inventories and entered the Uffizi in 1774 as a Caravaggio, though signed "EGO ARTEMISIA LOMI FEC[I]". Payoff: she never said Judith was killing Tassi; her letters say "I will show Your Illustrious Lordship what a woman can do". Demand: proven topic: Great Art Explained made a film on this painting (embedded by Open Culture, Oct 2023); I couldn't see its view count from here. Our angle and sources are our own. The Ghent Altarpiece row above it was skipped again (a heist, not a taboo).
+Unsure / please check: the date (the Uffizi says c. 1620, Christiansen at the Met argues c. 1613, the Ministry record c. 1614–20), so the film never dates it except "four hundred years ago". The 1637/1663 inventory entries are only "probably" this painting (narrated "seems to"). The bracelet's Artemis (Garrard) and Galileo's parabolas (Topper & Gillis, 1996) are told as theories. The signature isn't legible in our scan, so the camera shows the dark lower-right corner while the line names it. Kokoro check: 7:33 of voice, 980 words (Chirp ≈ 5 % faster). Please listen to Gentileschi, Orazio, Tassi, Lomi and Uffizi in Chirp (Italian chirp_ipa set; the reusable ones are added to pronounce.json). Music: Vivaldi via Musopen, Allegri (Ensamble Escénico Vocal, CC BY), and two Monteverdi recordings uploaded to Commons in 2007 by user "Trisdee" (CC BY 2.5). Holofernes's bare torso and legs are visible in the full-painting shots (no genitals; the same goes for any print of the work).
+Trailer: no Short of ours on this painting (the pilot of 26 Oct was posted by hand), so I pinned a trailer for 15 Dec: "gentileschi-galileo", did Galileo teach her how blood flies (a theory, hedged), and he did help her get paid.
+
+Title ideas (A and B are in story.json):
+1. Tortured to Prove Her Rape… Then She Painted THIS  (A)
+2. Who Is This Woman REALLY Killing?  (B)
+3. She Was Tortured. He Walked Free. Then She Painted This
+4. The Beheading Too VIOLENT for the Medici
+5. A Woman Painted This BEHEADING
+6. She Signed It. They Called It a Caravaggio.
+7. The Rape Trial Behind This Beheading
+8. Thumbscrews, a Broken Promise… and This Sword
+9. Florence Wouldn't Hang This Woman's Painting
+10. Why Is This Woman Cutting Off a Man's Head?

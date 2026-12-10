@@ -1,0 +1,2655 @@
+{
+ "slug": "gentileschi-judith-long",
+ "format": "long",
+ "slot": "2026-12-14",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "dark",
+ "experiment": {
+  "id": "E4",
+  "arm": "A"
+ },
+ "meta": {
+  "painter": "Artemisia Gentileschi",
+  "born": 1593,
+  "died": 1653,
+  "painting": "Judith Slaying Holofernes",
+  "year": "c. 1620",
+  "museum": "Uffizi Gallery",
+  "city": "Florence",
+  "image": "judith",
+  "image_credit": "Gallerie degli Uffizi, Florence, via Google Arts & Culture and Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1653,
+  "note": "Artemisia Gentileschi d. c. 1653, Caravaggio d. 1610, Van Dyck d. 1641, Tassi d. 1644, Sustermans d. 1681, Allori d. 1621, Reschi d. 1699, Falda d. 1678: public domain (Rijksmuseum prints CC0). Bracelet detail photo by Sailko, CC BY 3.0 (credited on screen and in the description). Music: Vivaldi, Allegri, Monteverdi (d. before 1745); recordings released by their performers (Musopen public domain; CC BY), no famous performers or label transfers."
+ },
+ "say": {
+  "1611": "sixteen eleven",
+  "1612": "sixteen twelve",
+  "1616": "sixteen sixteen",
+  "1621": "sixteen twenty-one",
+  "1774": "seventeen seventy-four"
+ },
+ "ipa": {
+  "Artemisia's": "ˌɑːɹtəmˈiːziəz",
+  "Orazio": "oʊɹˈɑːtsioʊ",
+  "Holofernes": "hˌɑːləfˈɜːɹniːz",
+  "Lomi": "lˈoʊmi",
+  "Caravaggio's": "kˌæɹəvˈɑːdʒioʊz",
+  "Cosimo": "kˈɔːzimoʊ"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "This woman is cutting off a man's head.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "She isn't looking away.",
+     0.39,
+     0.92
+    ],
+    [
+     "She isn't afraid.",
+     0.52,
+     0.92
+    ],
+    [
+     "She is pressing down with both arms,",
+     0.26,
+     0.92
+    ],
+    [
+     "like someone doing a job.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "A woman painted this,",
+     0.26,
+     0.92
+    ],
+    [
+     "four hundred years ago.",
+     1.04,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "Before she painted it,",
+     0.26,
+     0.93
+    ],
+    [
+     "a court in Rome tortured her,",
+     0.39,
+     0.9
+    ],
+    [
+     "to test whether she was lying about her rape.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold5",
+   "perf": [
+    [
+     "So who is she really killing?",
+     4.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Stand in front of it.",
+     0.39,
+     0.92
+    ],
+    [
+     "It's nearly five feet tall,",
+     0.26,
+     0.92
+    ],
+    [
+     "and the bed is pushed right up against you.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "The story comes from the Bible.",
+     0.39,
+     0.92
+    ],
+    [
+     "An army is besieging a Jewish town.",
+     0.39,
+     0.93
+    ],
+    [
+     "A young widow named Judith walks into the enemy camp,",
+     0.26,
+     0.93
+    ],
+    [
+     "dressed in her finest clothes.",
+     0.65,
+     0.92
+    ],
+    [
+     "The general,",
+     0.2,
+     0.92
+    ],
+    [
+     "Holofernes,",
+     0.26,
+     0.9
+    ],
+    [
+     "invites her to dinner.",
+     0.52,
+     0.92
+    ],
+    [
+     "He drinks.",
+     0.39,
+     0.9
+    ],
+    [
+     "He falls asleep.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "Now look at the maid.",
+     0.52,
+     0.92
+    ],
+    [
+     "She isn't keeping watch at the door.",
+     0.39,
+     0.92
+    ],
+    [
+     "She is on the bed,",
+     0.26,
+     0.92
+    ],
+    [
+     "holding him down with her whole weight.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "Now look at Judith's arms.",
+     0.52,
+     0.92
+    ],
+    [
+     "Straight and locked.",
+     0.78,
+     0.88
+    ],
+    [
+     "One hand grips his hair.",
+     0.39,
+     0.92
+    ],
+    [
+     "The other drives the sword through his neck.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Now the blood.",
+     0.52,
+     0.9
+    ],
+    [
+     "It shoots up in thin arcs,",
+     0.26,
+     0.92
+    ],
+    [
+     "and falls in drops like pearls,",
+     0.26,
+     0.9
+    ],
+    [
+     "onto her dress,",
+     0.26,
+     0.92
+    ],
+    [
+     "onto her chest.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "And look at her face.",
+     0.52,
+     0.92
+    ],
+    [
+     "No horror.",
+     0.39,
+     0.9
+    ],
+    [
+     "No pleasure.",
+     0.52,
+     0.9
+    ],
+    [
+     "Just concentration.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "Here is the secret of this painting.",
+     0.65,
+     0.92
+    ],
+    [
+     "It is about who gets believed.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1h",
+   "perf": [
+    [
+     "The woman who painted it",
+     0.2,
+     0.92
+    ],
+    [
+     "had to suffer to be believed about her rape.",
+     0.78,
+     0.9
+    ],
+    [
+     "And for more than a century,",
+     0.26,
+     0.92
+    ],
+    [
+     "the palace that owned this painting",
+     0.2,
+     0.92
+    ],
+    [
+     "seems to have forgotten who made it.",
+     0.78,
+     0.9
+    ],
+    [
+     "Her name was on it the whole time.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "A seventeen-year-old girl is taking a lesson",
+     0.2,
+     0.93
+    ],
+    [
+     "in her father's house in Rome.",
+     0.78,
+     0.92
+    ],
+    [
+     "Her name is Artemisia Gentileschi.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "Her father,",
+     0.2,
+     0.92
+    ],
+    [
+     "Orazio,",
+     0.26,
+     0.9
+    ],
+    [
+     "is a painter,",
+     0.26,
+     0.92
+    ],
+    [
+     "and a fervent admirer of Caravaggio.",
+     0.52,
+     0.92
+    ],
+    [
+     "Two of Caravaggio's paintings",
+     0.2,
+     0.92
+    ],
+    [
+     "hang in her own parish church.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "Orazio asks a friend,",
+     0.26,
+     0.92
+    ],
+    [
+     "the painter Agostino Tassi,",
+     0.26,
+     0.9
+    ],
+    [
+     "to teach his daughter perspective.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "In 1611,",
+     0.26,
+     0.92
+    ],
+    [
+     "Tassi gets her chaperone to leave them alone.",
+     0.65,
+     0.92
+    ],
+    [
+     "And he rapes her.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "She grabs a knife from a drawer.",
+     0.39,
+     0.9
+    ],
+    [
+     "She tells him she wants to kill him with it,",
+     0.26,
+     0.92
+    ],
+    [
+     "because he has dishonoured her.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "Then he promises to marry her.",
+     0.65,
+     0.9
+    ],
+    [
+     "He never does.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "In 1612,",
+     0.26,
+     0.92
+    ],
+    [
+     "her father takes him to court.",
+     0.65,
+     0.92
+    ],
+    [
+     "Artemisia tells the judges",
+     0.2,
+     0.92
+    ],
+    [
+     "she can't write,",
+     0.26,
+     0.9
+    ],
+    [
+     "and can only read a little.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2h",
+   "perf": [
+    [
+     "And to test whether she is telling the truth,",
+     0.26,
+     0.92
+    ],
+    [
+     "the court puts thumbscrews",
+     0.2,
+     0.9
+    ],
+    [
+     "on a painter's hands.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2i",
+   "perf": [
+    [
+     "In the middle of it,",
+     0.26,
+     0.9
+    ],
+    [
+     "she turns to Tassi.",
+     0.52,
+     0.9
+    ],
+    [
+     "*This is the ring that you give me,*",
+     0.39,
+     0.86
+    ],
+    [
+     "*and these are your promises.*",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c2j",
+   "perf": [
+    [
+     "She holds to her story.",
+     0.39,
+     0.9
+    ],
+    [
+     "*I have told the truth,*",
+     0.26,
+     0.86
+    ],
+    [
+     "*and I always will.*",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c2k",
+   "perf": [
+    [
+     "The court convicts him.",
+     0.52,
+     0.9
+    ],
+    [
+     "He is sentenced to exile from Rome.",
+     0.52,
+     0.92
+    ],
+    [
+     "He uses his connections,",
+     0.26,
+     0.92
+    ],
+    [
+     "and comes back.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2l",
+   "perf": [
+    [
+     "Two days after the verdict,",
+     0.26,
+     0.92
+    ],
+    [
+     "she marries a painter from Florence,",
+     0.39,
+     0.92
+    ],
+    [
+     "and leaves Rome behind.",
+     3.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "Around this time,",
+     0.26,
+     0.92
+    ],
+    [
+     "she paints this scene for the first time.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "The same bed.",
+     0.39,
+     0.9
+    ],
+    [
+     "The same maid.",
+     0.39,
+     0.9
+    ],
+    [
+     "The same arms.",
+     0.39,
+     0.9
+    ],
+    [
+     "When she painted it again,",
+     0.2,
+     0.92
+    ],
+    [
+     "a curator found that she started from a tracing of this one.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "Many people see her own story here.",
+     0.52,
+     0.92
+    ],
+    [
+     "The knife from the drawer",
+     0.2,
+     0.9
+    ],
+    [
+     "has become a sword.",
+     0.78,
+     0.88
+    ],
+    [
+     "Some writers say Judith is Artemisia herself,",
+     0.26,
+     0.92
+    ],
+    [
+     "and the man on the bed is Tassi.",
+     0.78,
+     0.9
+    ],
+    [
+     "She never said so.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "Her father's hero had painted this scene too.",
+     0.52,
+     0.92
+    ],
+    [
+     "Look at Caravaggio's Judith.",
+     0.52,
+     0.92
+    ],
+    [
+     "She stands back,",
+     0.26,
+     0.92
+    ],
+    [
+     "at arm's length,",
+     0.26,
+     0.92
+    ],
+    [
+     "frowning,",
+     0.39,
+     0.9
+    ],
+    [
+     "as if she'd rather not touch him.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "Artemisia's Judith leans in.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "In Florence,",
+     0.26,
+     0.92
+    ],
+    [
+     "she signs with another name:",
+     0.26,
+     0.92
+    ],
+    [
+     "Lomi,",
+     0.26,
+     0.9
+    ],
+    [
+     "from her father's family.",
+     0.65,
+     0.92
+    ],
+    [
+     "She makes friends with poets,",
+     0.26,
+     0.92
+    ],
+    [
+     "painters,",
+     0.26,
+     0.92
+    ],
+    [
+     "and the astronomer Galileo.",
+     0.78,
+     0.9
+    ],
+    [
+     "And in 1616,",
+     0.26,
+     0.92
+    ],
+    [
+     "she becomes the first woman",
+     0.2,
+     0.92
+    ],
+    [
+     "admitted to the city's academy of artists.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3g",
+   "perf": [
+    [
+     "The Medici Grand Duke of Tuscany,",
+     0.26,
+     0.92
+    ],
+    [
+     "Cosimo,",
+     0.26,
+     0.9
+    ],
+    [
+     "agrees to pay her for a Judith of his own.",
+     3.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "This is the one she painted for him.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "Look down,",
+     0.39,
+     0.9
+    ],
+    [
+     "to the bottom right corner.",
+     0.65,
+     0.92
+    ],
+    [
+     "She signed it,",
+     0.26,
+     0.9
+    ],
+    [
+     "in Latin.",
+     0.52,
+     0.9
+    ],
+    [
+     "*I, Artemisia Lomi, made this.*",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "Now look at Judith's sword arm.",
+     0.52,
+     0.92
+    ],
+    [
+     "She is wearing a bracelet.",
+     0.52,
+     0.92
+    ],
+    [
+     "An American scholar sees in its tiny cameos",
+     0.2,
+     0.92
+    ],
+    [
+     "Artemis,",
+     0.26,
+     0.9
+    ],
+    [
+     "the huntress,",
+     0.26,
+     0.9
+    ],
+    [
+     "the goddess Artemisia was named after.",
+     0.65,
+     0.92
+    ],
+    [
+     "A curator in New York isn't so sure.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "And the blood again.",
+     0.52,
+     0.9
+    ],
+    [
+     "Two historians have argued",
+     0.2,
+     0.92
+    ],
+    [
+     "that these arcs follow a curve her friend Galileo was studying:",
+     0.26,
+     0.93
+    ],
+    [
+     "the path of a thrown object.",
+     0.78,
+     0.9
+    ],
+    [
+     "It's a theory.",
+     0.39,
+     0.9
+    ],
+    [
+     "Nobody can prove it.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "When the painting reached the Medici court,",
+     0.26,
+     0.92
+    ],
+    [
+     "its violence shocked people.",
+     0.65,
+     0.9
+    ],
+    [
+     "It was not given a place",
+     0.2,
+     0.92
+    ],
+    [
+     "in the Grand Duke's gallery.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "Cosimo died in 1621.",
+     0.52,
+     0.92
+    ],
+    [
+     "She had to wait a long time for her money.",
+     0.52,
+     0.9
+    ],
+    [
+     "In the end,",
+     0.26,
+     0.92
+    ],
+    [
+     "it was Galileo who helped her get paid.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "Here is what nobody expects.",
+     0.65,
+     0.9
+    ],
+    [
+     "The palace kept the painting.",
+     0.52,
+     0.92
+    ],
+    [
+     "But in its inventories,",
+     0.26,
+     0.92
+    ],
+    [
+     "it seems to appear with no painter's name.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4h",
+   "perf": [
+    [
+     "In 1774,",
+     0.26,
+     0.92
+    ],
+    [
+     "it was moved to the Uffizi gallery.",
+     0.78,
+     0.9
+    ],
+    [
+     "As a Caravaggio.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4i",
+   "perf": [
+    [
+     "Her signature was right there,",
+     0.26,
+     0.9
+    ],
+    [
+     "in the corner.",
+     0.78,
+     0.9
+    ],
+    [
+     "It took years before anyone gave it back to her.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "She never stopped painting Judith.",
+     0.52,
+     0.92
+    ],
+    [
+     "With the head in a basket.",
+     0.39,
+     0.92
+    ],
+    [
+     "By candlelight.",
+     0.39,
+     0.9
+    ],
+    [
+     "Listening in the dark.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "She ended her life in Naples,",
+     0.26,
+     0.92
+    ],
+    [
+     "running a busy workshop of her own,",
+     0.26,
+     0.92
+    ],
+    [
+     "writing to dukes and princes.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "The girl who told a court she could barely write",
+     0.2,
+     0.92
+    ],
+    [
+     "now argued about prices with a collector in Sicily.",
+     0.78,
+     0.92
+    ],
+    [
+     "*A woman's name raises doubts,*",
+     0.26,
+     0.86
+    ],
+    [
+     "she warned him,",
+     0.26,
+     0.9
+    ],
+    [
+     "*until her work is seen.*",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "She promised he would find",
+     0.2,
+     0.92
+    ],
+    [
+     "*the spirit of Caesar in the soul of a woman.*",
+     0.78,
+     0.86
+    ],
+    [
+     "And a few months later:",
+     0.26,
+     0.92
+    ],
+    [
+     "*I will show Your Illustrious Lordship*",
+     0.2,
+     0.86
+    ],
+    [
+     "*what a woman can do.*",
+     1.56,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "c5e",
+   "perf": [
+    [
+     "So who is Judith really killing?",
+     0.65,
+     0.88
+    ],
+    [
+     "Artemisia never said it was Tassi.",
+     0.52,
+     0.9
+    ],
+    [
+     "We will never know.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5f",
+   "perf": [
+    [
+     "But we know what this painting is about.",
+     0.52,
+     0.9
+    ],
+    [
+     "A court made her suffer to be believed.",
+     0.52,
+     0.9
+    ],
+    [
+     "Her name was taken off her own work.",
+     0.78,
+     0.88
+    ],
+    [
+     "And here,",
+     0.26,
+     0.9
+    ],
+    [
+     "she paints a woman who doesn't need anyone to believe her.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5g",
+   "perf": [
+    [
+     "Look at her arms one more time.",
+     0.65,
+     0.9
+    ],
+    [
+     "Straight and locked.",
+     0.91,
+     0.88
+    ],
+    [
+     "She isn't asking for permission.",
+     0.78,
+     0.88
+    ],
+    [
+     "And this time,",
+     0.39,
+     0.88
+    ],
+    [
+     "nobody has to take her word for it.",
+     0.39,
+     0.84
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "judith": {
+   "file": "src/judith.jpg",
+   "commons": "File:Artemisia Gentileschi - Giuditta decapita Oloferne - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "jface": [
+     0.845,
+     0.34
+    ],
+    "jchest": [
+     0.83,
+     0.41
+    ],
+    "maid": [
+     0.52,
+     0.25
+    ],
+    "maidarms": [
+     0.49,
+     0.4
+    ],
+    "holo": [
+     0.53,
+     0.665
+    ],
+    "hairhand": [
+     0.58,
+     0.63
+    ],
+    "hilt": [
+     0.46,
+     0.54
+    ],
+    "grip": [
+     0.52,
+     0.59
+    ],
+    "blood": [
+     0.56,
+     0.57
+    ],
+    "arms": [
+     0.63,
+     0.5
+    ],
+    "bracelet": [
+     0.71,
+     0.595
+    ],
+    "trio": [
+     0.64,
+     0.47
+    ],
+    "sheet": [
+     0.4,
+     0.75
+    ],
+    "corner": [
+     0.74,
+     0.86
+    ],
+    "legs": [
+     0.2,
+     0.4
+    ],
+    "upper": [
+     0.62,
+     0.4
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "bracelet": {
+   "file": "src/bracelet.jpg",
+   "commons": "File:Artemisia gentileschi, giuditta decapita oloferne, 1620-21 ca., 03 bracciale.jpg",
+   "credit": "Photo: Sailko, CC BY 3.0",
+   "points": {
+    "cameo": [
+     0.52,
+     0.52
+    ],
+    "arm": [
+     0.42,
+     0.6
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "naples": {
+   "file": "src/naples.jpg",
+   "commons": "File:Gentileschi Artemisia Judith Beheading Holofernes Naples.jpg",
+   "points": {
+    "jface": [
+     0.73,
+     0.27
+    ],
+    "maid": [
+     0.33,
+     0.13
+    ],
+    "arms": [
+     0.55,
+     0.4
+    ],
+    "head": [
+     0.35,
+     0.58
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "carav": {
+   "file": "src/carav.jpg",
+   "commons": "File:Caravaggio - Giuditta e Oloferne (ca. 1599).jpg",
+   "points": {
+    "jface": [
+     0.73,
+     0.19
+    ],
+    "holo": [
+     0.47,
+     0.3
+    ],
+    "arms": [
+     0.62,
+     0.33
+    ],
+    "maid": [
+     0.87,
+     0.3
+    ],
+    "center": [
+     0.55,
+     0.45
+    ]
+   }
+  },
+  "pittura": {
+   "file": "src/pittura.jpg",
+   "commons": "File:Self-portrait as the Allegory of Painting (La Pittura) - Artemisia Gentileschi.jpg",
+   "points": {
+    "face": [
+     0.7,
+     0.28
+    ],
+    "hand": [
+     0.4,
+     0.88
+    ],
+    "brush": [
+     0.55,
+     0.12
+    ],
+    "brushhand": [
+     0.24,
+     0.13
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "lute": {
+   "file": "src/lute.jpg",
+   "commons": "File:Artemisia Gentileschi - Self-Portrait as a Lute Player.JPG",
+   "points": {
+    "face": [
+     0.56,
+     0.25
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "catherine": {
+   "file": "src/catherine.jpg",
+   "commons": "File:Self-Portrait as Saint Catherine of Alexandria (Gentileschi).jpg",
+   "points": {
+    "face": [
+     0.55,
+     0.28
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "orazio": {
+   "file": "src/orazio.jpg",
+   "commons": "File:Anthony van Dyck - Portrait of Orazio Gentileschi, c1627-1635 - British Museum -Gg,2.238.jpg",
+   "points": {
+    "face": [
+     0.47,
+     0.25
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "tassi": {
+   "file": "src/tassi.jpg",
+   "commons": "File:Agostino Tassi, Shipyard.jpg",
+   "points": {
+    "arch": [
+     0.45,
+     0.4
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "galileo": {
+   "file": "src/galileo.jpg",
+   "commons": "File:Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+   "points": {
+    "face": [
+     0.47,
+     0.25
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "cosimo": {
+   "file": "src/cosimo.jpg",
+   "commons": "File:Allori, Cristofano - Portrait of Cosimo II de' Medici.jpg",
+   "points": {
+    "face": [
+     0.43,
+     0.24
+    ],
+    "body": [
+     0.45,
+     0.42
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "pitti": {
+   "file": "src/pitti.jpg",
+   "commons": "File:Gentileschi judith1.jpg",
+   "points": {
+    "face": [
+     0.58,
+     0.16
+    ],
+    "basket": [
+     0.16,
+     0.72
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "detroit": {
+   "file": "src/detroit.jpg",
+   "commons": "File:Artemisia Gentileschi Judith Maidservant DIA.jpg",
+   "points": {
+    "face": [
+     0.28,
+     0.21
+    ],
+    "candle": [
+     0.2,
+     0.32
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "popolo": {
+   "file": "src/popolo.jpg",
+   "commons": "File:Veduta di dentro di S. Maria del' Popolo restaurata et adornata da N.S. Papa Alessandro VII, GP00310.jpg",
+   "points": {
+    "nave": [
+     0.5,
+     0.45
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "piazza": {
+   "file": "src/piazza.jpg",
+   "commons": "File:Piazza del Popolo te Rome Piazza del' Popolo abbellita da N. S. papa Alesandro VII (titel op object) Moderne gebouwen te Rome (serietitel) Il nuovo teatro di Roma Moderna (serietitel) Magesyn der Italiaense gebouwen , RP-P-1957-653-54-1.jpg",
+   "points": {
+    "church": [
+     0.62,
+     0.45
+    ],
+    "square": [
+     0.5,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "peter": {
+   "file": "src/peter.jpg",
+   "commons": "File:Crucifixion of Saint Peter-Caravaggio (c.1600).jpg",
+   "long": 3840,
+   "points": {
+    "face": [
+     0.8,
+     0.48
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "pittiview": {
+   "file": "src/pittiview.jpg",
+   "commons": "File:Pandolfo Reschi - View of the Palazzo Pitti - WGA19316.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": "cold1",
+   "img": "judith",
+   "from": "holo@2.2",
+   "to": "holo@2.32"
+  },
+  {
+   "at": "cold2",
+   "img": "judith",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold2.7-0.10",
+   "img": "judith",
+   "from": "arms@1.5",
+   "to": "arms@1.6",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "pittura",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "piazza",
+   "from": "square@1.0",
+   "to": "square@1.05",
+   "gray": 1,
+   "dim": 0.25,
+   "fade": 0.8
+  },
+  {
+   "at": "cold5",
+   "img": "judith",
+   "from": "trio@1.15",
+   "to": "trio@1.22",
+   "fade": 0.8
+  },
+  {
+   "at": "c1a",
+   "img": "judith",
+   "from": "whole@0.96",
+   "to": "whole@1.0",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c1b",
+   "img": "judith",
+   "from": "legs@1.3",
+   "to": "legs@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.13-0.10",
+   "img": "judith",
+   "from": "jface@1.6",
+   "to": "jface@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.29-0.40",
+   "img": "judith",
+   "from": "holo@1.6",
+   "to": "holo@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "judith",
+   "from": "maid@1.8",
+   "to": "maid@1.95",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.12-0.10",
+   "img": "judith",
+   "from": "maidarms@1.7",
+   "to": "maidarms@1.82",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "judith",
+   "from": "arms@1.6",
+   "to": "arms@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.8-0.10",
+   "img": "judith",
+   "from": "grip@1.9",
+   "to": "grip@2.02",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "judith",
+   "from": "blood@2.3",
+   "to": "blood@2.45",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.15-0.10",
+   "img": "judith",
+   "from": "jchest@2.2",
+   "to": "jchest@2.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "judith",
+   "from": "jface@2.4",
+   "to": "jface@2.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "judith",
+   "from": "trio@1.1",
+   "to": "trio@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h",
+   "img": "pittura",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c1h.14-0.10",
+   "img": "pittiview",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c1h.33-0.10",
+   "img": "judith",
+   "from": "jface@1.5",
+   "to": "jface@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "piazza",
+   "from": "church@1.1",
+   "to": "church@1.17",
+   "gray": 1,
+   "dim": 0.25,
+   "fade": 1.2
+  },
+  {
+   "at": "c2a.13-0.10",
+   "img": "lute",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b",
+   "img": "orazio",
+   "from": "face@1.3",
+   "to": "face@1.38",
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.12-0.10",
+   "img": "peter",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "tassi",
+   "from": "arch@1.05",
+   "to": "arch@1.12",
+   "gray": 0.6,
+   "dim": -0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "popolo",
+   "from": "nave@1.0",
+   "to": "nave@1.06",
+   "gray": 1,
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.10-0.10",
+   "img": "judith",
+   "from": "sheet@1.6",
+   "to": "sheet@1.7",
+   "gray": 0.7,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "judith",
+   "from": "hilt@2.2",
+   "to": "hilt@2.35",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "catherine",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "piazza",
+   "from": "square@1.15",
+   "to": "square@1.22",
+   "gray": 1,
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c2g.8-0.10",
+   "img": "pittura",
+   "from": "face@1.2",
+   "to": "face@1.3",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c2h",
+   "img": "pittura",
+   "from": "brushhand@1.4",
+   "to": "brushhand@1.5",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c2i",
+   "img": "bracelet",
+   "from": "cameo@1.0",
+   "to": "cameo@1.08",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c2j",
+   "img": "catherine",
+   "from": "face@1.2",
+   "to": "face@1.3",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2k",
+   "img": "tassi",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "gray": 1,
+   "dim": -0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c2l",
+   "img": "pittiview",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "naples",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.2
+  },
+  {
+   "at": "c3b",
+   "img": "naples",
+   "from": "arms@1.3",
+   "to": "arms@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.9-0.10",
+   "img": "judith",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "naples",
+   "from": "jface@1.5",
+   "to": "jface@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.16-0.10",
+   "img": "lute",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.31-0.10",
+   "img": "judith",
+   "from": "holo@1.7",
+   "to": "holo@1.82",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "carav",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.12-0.10",
+   "img": "carav",
+   "from": "arms@1.35",
+   "to": "arms@1.45",
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "judith",
+   "from": "upper@1.4",
+   "to": "upper@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "pittiview",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.12-0.10",
+   "img": "galileo",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.22-0.10",
+   "img": "pittura",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g",
+   "img": "cosimo",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "judith",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c4b",
+   "img": "judith",
+   "from": "corner@1.4",
+   "to": "corner@1.5",
+   "dim": -0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "judith",
+   "from": "bracelet@2.2",
+   "to": "bracelet@2.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.11-0.10",
+   "img": "bracelet",
+   "from": "cameo@1.05",
+   "to": "cameo@1.13",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.28-0.10",
+   "img": "bracelet",
+   "from": "arm@1.0",
+   "to": "arm@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "judith",
+   "from": "blood@2.1",
+   "to": "blood@2.25",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.14-0.10",
+   "img": "galileo",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.25-0.10",
+   "img": "judith",
+   "from": "blood@2.35",
+   "to": "blood@2.48",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "cosimo",
+   "from": "face@1.2",
+   "to": "face@1.3",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c4e.11-0.10",
+   "img": "judith",
+   "from": "trio@1.1",
+   "to": "trio@1.18",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "cosimo",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.14-0.10",
+   "img": "galileo",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g",
+   "img": "judith",
+   "from": "jface@1.5",
+   "to": "jface@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.10-0.10",
+   "img": "pittiview",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c4h",
+   "img": "judith",
+   "from": "upper@1.1",
+   "to": "upper@1.17",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c4h.9-0.10",
+   "img": "carav",
+   "from": "jface@1.4",
+   "to": "jface@1.5",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c4i",
+   "img": "judith",
+   "from": "corner@1.5",
+   "to": "corner@1.6",
+   "dim": -0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4i.8-0.10",
+   "img": "judith",
+   "from": "jface@1.6",
+   "to": "jface@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c5a",
+   "img": "pitti",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.2
+  },
+  {
+   "at": "c5a.11-0.10",
+   "img": "detroit",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c5b",
+   "img": "catherine",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c5c",
+   "img": "pittura",
+   "from": "brush@1.1",
+   "to": "brush@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c5c.19-0.10",
+   "img": "pittura",
+   "from": "face@1.2",
+   "to": "face@1.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d",
+   "img": "lute",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.15-0.10",
+   "img": "catherine",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e",
+   "img": "judith",
+   "from": "holo@1.5",
+   "to": "holo@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f",
+   "img": "judith",
+   "from": "trio@1.0",
+   "to": "trio@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.16-0.10",
+   "img": "lute",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.24-0.10",
+   "img": "judith",
+   "from": "jface@1.6",
+   "to": "jface@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g",
+   "img": "judith",
+   "from": "arms@1.4",
+   "to": "arms@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g.15-0.10",
+   "img": "judith",
+   "from": "upper@1.2",
+   "to": "upper@1.28",
+   "fade": 1.2
+  },
+  {
+   "at": "c5g$+0.30",
+   "img": "judith",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold5$+0.20",
+   "to": "cold5$+2.40",
+   "kicker": "ARTEMISIA GENTILESCHI · c. 1620",
+   "text": "Judith Slaying Holofernes"
+  },
+  {
+   "type": "chapter",
+   "from": "cold5$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Look at Her Arms"
+  },
+  {
+   "type": "chapter",
+   "from": "c1h$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "The Ring"
+  },
+  {
+   "type": "chapter",
+   "from": "c2l$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Sword"
+  },
+  {
+   "type": "chapter",
+   "from": "c3g$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "Too Violent"
+  },
+  {
+   "type": "chapter",
+   "from": "c4i$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "I Will Show You"
+  },
+  {
+   "type": "label",
+   "from": "c1h.14+0.30",
+   "to": "c1h.33-0.30",
+   "text": "PALAZZO PITTI · FLORENCE"
+  },
+  {
+   "type": "label",
+   "from": "c2a+0.40",
+   "to": "c2a.13-0.30",
+   "text": "ROME · PIAZZA DEL POPOLO"
+  },
+  {
+   "type": "lower",
+   "from": "c2a.13+0.60",
+   "to": "c2a$+0.60",
+   "text": "Artemisia Gentileschi",
+   "sub": "1593–c. 1653 · SELF-PORTRAIT AS A LUTE PLAYER"
+  },
+  {
+   "type": "lower",
+   "from": "c2b+0.60",
+   "to": "c2b.12-0.30",
+   "text": "Orazio Gentileschi",
+   "sub": "1563–1639 · DRAWN BY VAN DYCK"
+  },
+  {
+   "type": "label",
+   "from": "c2b.12+0.30",
+   "to": "c2b$+0.60",
+   "text": "CARAVAGGIO · ST PETER"
+  },
+  {
+   "type": "label",
+   "from": "c2c+0.40",
+   "to": "c2c$+0.60",
+   "text": "A PAINTING BY TASSI"
+  },
+  {
+   "type": "quote",
+   "from": "c2i.9-0.20",
+   "to": "c2i$+1.00",
+   "text": "This is the ring that you give me and these are your promises.",
+   "sub": "ARTEMISIA TO TASSI · TRIAL, 1612"
+  },
+  {
+   "type": "label",
+   "from": "c3a+0.40",
+   "to": "c3a$+0.60",
+   "text": "HER FIRST JUDITH · NAPLES"
+  },
+  {
+   "type": "label",
+   "from": "c3d+0.40",
+   "to": "c3d.12-0.30",
+   "text": "CARAVAGGIO · ROME, c. 1599"
+  },
+  {
+   "type": "lower",
+   "from": "c3f.12+0.40",
+   "to": "c3f.22-0.30",
+   "text": "Galileo Galilei",
+   "sub": "1564–1642 · BY JUSTUS SUSTERMANS"
+  },
+  {
+   "type": "lower",
+   "from": "c3g+0.40",
+   "to": "c3g$+1.00",
+   "text": "Cosimo II de' Medici",
+   "sub": "GRAND DUKE OF TUSCANY · 1609–1621"
+  },
+  {
+   "type": "credit",
+   "from": "c4c.11+0.20",
+   "to": "c4c$+0.60",
+   "text": "Photo: Sailko, CC BY 3.0"
+  },
+  {
+   "type": "label",
+   "from": "c5a+0.40",
+   "to": "c5a.11-0.30",
+   "text": "JUDITH · PALAZZO PITTI"
+  },
+  {
+   "type": "label",
+   "from": "c5a.11+0.30",
+   "to": "c5a$+0.60",
+   "text": "JUDITH · DETROIT"
+  },
+  {
+   "type": "quote",
+   "from": "c5d.20-0.20",
+   "to": "c5d$+1.00",
+   "text": "I will show Your Illustrious Lordship what a woman can do.",
+   "sub": "ARTEMISIA GENTILESCHI · LETTER, 1649"
+  },
+  {
+   "type": "end",
+   "from": "c5g$+5.60",
+   "to": "c5g$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold5$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2l$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (10 Dec 2026), Italian Baroque: Vivaldi's Summer adagio (uneasy, with its storm bursts; the first burst lands near the idea, c1g) for the cold open and the looking; Allegri's Miserere, the Roman chant, for the rape and the trial; Monteverdi's Lamento della Ninfa (a woman's lament, 1638) for the first Judith and Florence; the battle music of his Combattimento (1624: a knight kills a woman warrior) for the court, the money and the lost name; Vivaldi's Winter finale for the letters and the ending, its last loud pages set under the closing frame and the end screen. Loudness in 10-s windows: Summer −17…−46 (+6), Miserere −11…−41 (−4), Ninfa −20…−52 (+4, from 95 s), Combattimento −17…−35, Winter −16…−45 (from 73 s, fades over its last 8 s).",
+  "tracks": [
+   {
+    "file": "src/music/m_summer.ogg",
+    "commons": "File:The Modena Chamber Orchestra - Vivaldi's Summer, RV 315 - II. Adagio.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0.43,
+    "gain_db": 6,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Vivaldi, Summer RV 315, II. Adagio · The Modena Chamber Orchestra (Musopen), public domain"
+   },
+   {
+    "file": "src/music/m_miserere.ogg",
+    "commons": "File:Allegri - Miserere Mei, Deus - Ensamble Escénico Vocal (audio).ogg",
+    "from": "c1h$-0.50",
+    "to": "c3a+1.50",
+    "start": 0.2,
+    "gain_db": -4,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Allegri, Miserere mei, Deus · Ensamble Escénico Vocal, CC BY 3.0"
+   },
+   {
+    "file": "src/music/m_ninfa.ogg",
+    "commons": "File:Monteverdi - Lamento della Ninfa.ogg",
+    "from": "c2l$-0.50",
+    "to": "c4a+1.50",
+    "start": 95.0,
+    "gain_db": 4,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Monteverdi, Lamento della Ninfa · recording by Commons user Trisdee, CC BY 2.5"
+   },
+   {
+    "file": "src/music/m_combatt.ogg",
+    "commons": "File:Monteverdi - Combattimento - Battle music.ogg",
+    "from": "c3g$-0.50",
+    "to": "c5a+1.50",
+    "start": 0.0,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Monteverdi, Il combattimento di Tancredi e Clorinda (battle music) · recording by Commons user Trisdee, CC BY 2.5"
+   },
+   {
+    "file": "src/music/m_winter.ogg",
+    "commons": "File:The Modena Chamber Orchestra - Vivaldi's Winter, RV 297 - III. Allegro.ogg",
+    "from": "c4i$-0.50",
+    "start": 73.0,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Vivaldi, Winter RV 297, III. Allegro · The Modena Chamber Orchestra (Musopen), public domain"
+   }
+  ],
+  "drops": [
+   [
+    "c1g-0.90",
+    "c1g"
+   ],
+   [
+    "c4h.9-0.90",
+    "c4h.9"
+   ],
+   [
+    "c5f-0.90",
+    "c5f"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Judith Beheading Holofernes by Artemisia Gentileschi (Rome 1593 – Naples 1652/53), c. 1620, oil on canvas, 146.5 x 108 cm (nearly five feet tall), Uffizi, inv. 1890 n. 1567",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes ; https://sigecweb.beniculturali.it/sigec/item/print/ICCD16215655"
+  },
+  {
+   "claim": "The biblical story: Judith goes to the camp of Holofernes, the general besieging her people, in her finest clothes; he invites her to a banquet, drinks heavily and falls asleep; she is a widow ('la bella vedovetta feroce')",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes ; https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "Holofernes's blood spurts so heavily that it stains Judith's breast; it spurts out in pearl-like droplets and stains her dress",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes ; https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "Artemisia was raped at 17 by the painter Agostino Tassi",
+   "source": "https://www.nationalgallery.org.uk/exhibitions/past/artemisia/judith-beheading-holofernes ; https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy"
+  },
+  {
+   "claim": "Her father Orazio Gentileschi was a highly regarded painter and a fervent admirer of Caravaggio",
+   "source": "https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy ; https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "Santa Maria del Popolo, which holds Caravaggio's Conversion of Saint Paul and Crucifixion of Saint Peter in the Cerasi Chapel, was Artemisia's parish church",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "Tassi had befriended Orazio; Orazio asked him to instruct Artemisia in perspective; in 1611 Tassi persuaded her chaperone to leave them alone during the lesson",
+   "source": "https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy"
+  },
+  {
+   "claim": "In her account of the rape she snatched a knife from a drawer and threatened Tassi: 'Ti voglio ammazzare con questo cortello che tu m'hai vittuperata' (I want to kill you with this knife, because you have dishonoured me)",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "Tassi promised to marry her; his broken promise of marriage was the centrepiece of the case",
+   "source": "https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy"
+  },
+  {
+   "claim": "In early 1612 Orazio petitioned against Tassi and the case went to trial in 1612",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf ; https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy"
+  },
+  {
+   "claim": "At the trial she declared 'I don't know how to write and can only read a bit' (Io non so scrivere e poco leggere)",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "She was made to endure thumbscrews during the trial, to verify her testimony",
+   "source": "https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy ; https://nationalgallery.org.uk/exhibitions/artemisia/artemisia-in-her-own-words"
+  },
+  {
+   "claim": "Turning to Tassi she said 'This is the ring that you give me and these are your promises'; recorded under torture she said 'I have told the truth and I always will'",
+   "source": "https://nationalgallery.org.uk/exhibitions/artemisia/artemisia-in-her-own-words ; https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy"
+  },
+  {
+   "claim": "Tassi was convicted and sentenced to exile, though he used his connections to return to Rome",
+   "source": "https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy"
+  },
+  {
+   "claim": "On 29 November 1612, two days after Tassi's condemnation, Artemisia married the Florentine painter Pierantonio Stiattesi; they moved to Florence",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf ; https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy"
+  },
+  {
+   "claim": "Her first Judith Slaying Holofernes (Museo di Capodimonte, Naples) dates to about 1612–13",
+   "source": "https://www.nationalgallery.org.uk/exhibitions/past/artemisia/judith-beheading-holofernes ; https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Naples)"
+  },
+  {
+   "claim": "The Uffizi Judith was based on a tracing of the Capodimonte version (Keith Christiansen, curator at the Metropolitan Museum)",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "Writers and films have linked the painting to her biography, seeing in it her desire for revenge after the rape and the torture; some see Artemisia as Judith and Tassi as Holofernes (an interpretation, never stated by her)",
+   "source": "https://www.britannica.com/EBchecked/topic/1426041/Judith-Beheading-Holofernes ; https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "Caravaggio painted Judith Beheading Holofernes in Rome around 1599 for the banker Ottavio Costa (Palazzo Barberini, Rome)",
+   "source": "https://catalogo.fondazionezeri.unibo.it/scheda/opera/47515/Merisi%20Michelangelo%2C%20Giuditta%20e%20Oloferne ; https://barberinicorsini.org/en/?p=695"
+  },
+  {
+   "claim": "In Florence she used the Lomi family name (her father's Tuscan family) and formed friendships with the painter Cristofano Allori, the poet Michelangelo Buonarroti the Younger and Galileo",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "In 1616 she became the first woman admitted to the Florentine Academy of the Arts of Drawing",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes ; https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy"
+  },
+  {
+   "claim": "She agreed a payment for the painting with Grand Duke Cosimo II de' Medici; he died in 1621; she collected the payment only with great difficulty and significant delay, with the help of her friend Galileo Galilei",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes ; https://artsandculture.google.com/asset/judith-and-holofernes/oQF3gDEYNkutBA"
+  },
+  {
+   "claim": "The painting is signed at lower right: EGO ARTEMISIA LOMI FEC[I] ('I, Artemisia Lomi, made [this]')",
+   "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD16215655 ; https://artsandculture.google.com/asset/judith-and-holofernes/oQF3gDEYNkutBA"
+  },
+  {
+   "claim": "Judith wears a bracelet on her sword arm with small cameos; Mary Garrard proposed that one figure is Diana/Artemis, a kind of signature; Keith Christiansen (Metropolitan Museum) doubts the identification",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "David Topper and Cynthia Gillis (Woman's Art Journal, 1996) argued that the blood arcs follow Galileo's parabolic path of projectiles; the link is a theory, not documented",
+   "source": "https://www.pressreader.com/usa/the-guardian-usa/20240307/282145001306916 ; https://news.artnet.com/art-world/art-bites-gentileschi-galileo-2458092 ; https://data.isiscb.org/isis/authority/CBA000124886/"
+  },
+  {
+   "claim": "Its naturalistic violence caused strong reactions when it arrived in Florence, and it was denied the honour of exhibition in the Gallery",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes"
+  },
+  {
+   "claim": "The Pitti inventories of 1637 and 1663 probably refer to this painting, listed as anonymous; on 18 January 1774 it passed from the Pitti wardrobe to the Uffizi attributed to Caravaggio, and was recognised as Gentileschi's only at the end of the 18th century, although it was signed",
+   "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD16215655 ; https://artsandculture.google.com/asset/judith-and-holofernes/oQF3gDEYNkutBA"
+  },
+  {
+   "claim": "She painted Judith repeatedly: Judith and her Maidservant with Holofernes's head in a basket (Palazzo Pitti) and the candlelit Judith and her Maidservant (Detroit Institute of Arts)",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf ; https://www.1fmediaproject.net/new/wp-content/uploads/2011/09/04-Testo-Solinas.pdf"
+  },
+  {
+   "claim": "In Naples she headed a busy workshop and wrote to dukes and princes (in 1635 to the Duke of Modena, Grand Duke Ferdinando II and Galileo)",
+   "source": "https://www.1fmediaproject.net/new/wp-content/uploads/2011/09/04-Testo-Solinas.pdf ; https://nationalgallery.org.uk/exhibitions/artemisia/artemisia-in-her-own-words"
+  },
+  {
+   "claim": "In 1649 she wrote to the Sicilian collector Antonio Ruffo, defending her price: 'a woman's name raises doubts until her work is seen', 'you will find the spirit of Caesar in the soul of a woman', and months later 'I will show Your Illustrious Lordship what a woman can do'",
+   "source": "https://nationalgallery.org.uk/exhibitions/artemisia/artemisia-in-her-own-words"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "Tortured to Prove Her Rape… Then She Painted THIS",
+   "Who Is This Woman REALLY Killing?"
+  ],
+  "description_lead": "Artemisia Gentileschi's Judith Slaying Holofernes (c. 1620, Uffizi Gallery, Florence) shows a woman and her maid holding a general down on his bed while she cuts through his neck. At seventeen, in Rome, Artemisia was raped by her teacher, the painter Agostino Tassi; at the 1612 trial she was put to the thumbscrews to test her word and told him, 'This is the ring that you give me, and these are your promises.' Tassi was convicted and sentenced to exile, but came back to Rome. She married, moved to Florence, signed as Artemisia Lomi, became in 1616 the first woman admitted to the city's academy of artists, and painted this Judith for Grand Duke Cosimo II de' Medici. Its violence caused strong reactions: it was not exhibited in the Grand Duke's gallery, and she was paid late, with help from her friend Galileo. Signed in the lower right corner, it was probably listed without a painter's name in the palace inventories and entered the Uffizi in 1774 as a Caravaggio. Decades later, writing to a Sicilian collector, she promised: 'I will show Your Illustrious Lordship what a woman can do.'",
+  "hashtags": [
+   "#arthistory",
+   "#artemisiagentileschi",
+   "#uffizi"
+  ],
+  "credits": [
+   "Artemisia Gentileschi, Judith Slaying Holofernes (Uffizi, Florence; Museo di Capodimonte, Naples), Judith and Her Maidservant (Palazzo Pitti, Florence; Detroit Institute of Arts), Self-Portrait as a Lute Player (Wadsworth Atheneum), Self-Portrait as Saint Catherine of Alexandria (National Gallery, London), Self-Portrait as the Allegory of Painting (Royal Collection): public domain, via Wikimedia Commons.",
+   "Caravaggio, Judith Beheading Holofernes (Palazzo Barberini, Rome) and Crucifixion of Saint Peter (Santa Maria del Popolo, Rome); Anthony van Dyck, Orazio Gentileschi (British Museum); Agostino Tassi, Shipyard; Justus Sustermans, Galileo Galilei; Cristofano Allori, Cosimo II de' Medici; Pandolfo Reschi, View of Palazzo Pitti; Giovanni Battista Falda, Piazza del Popolo and Santa Maria del Popolo (Rijksmuseum, CC0): public domain, via Wikimedia Commons.",
+   "Detail of Judith's bracelet (Uffizi): photo Sailko, CC BY 3.0, via Wikimedia Commons.",
+   "Music: Vivaldi, Summer RV 315 (II. Adagio) and Winter RV 297 (III. Allegro) · The Modena Chamber Orchestra (Musopen), public domain; Allegri, Miserere mei, Deus · Ensamble Escénico Vocal, CC BY 3.0; Monteverdi, Lamento della Ninfa and the battle music of Il combattimento di Tancredi e Clorinda · recordings by Wikimedia Commons user Trisdee, CC BY 2.5: via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "judith",
+   "focus": [
+    0.62,
+    0.465
+   ],
+   "span": 0.49
+  },
+  "intro_chapter": "The Woman with the Sword",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://www.uffizi.it/en/artworks/judith-beheading-holofernes",
+   "https://sigecweb.beniculturali.it/sigec/item/print/ICCD16215655",
+   "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf",
+   "https://nationalgallery.org.uk/exhibitions/artemisia/artemisia-in-her-own-words",
+   "https://www.nationalgallery.org.uk/exhibitions/past/artemisia/judith-beheading-holofernes",
+   "https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy",
+   "https://artsandculture.google.com/asset/judith-and-holofernes/oQF3gDEYNkutBA",
+   "https://www.britannica.com/EBchecked/topic/1426041/Judith-Beheading-Holofernes",
+   "https://www.1fmediaproject.net/new/wp-content/uploads/2011/09/04-Testo-Solinas.pdf",
+   "https://catalogo.fondazionezeri.unibo.it/scheda/opera/47515/Merisi%20Michelangelo%2C%20Giuditta%20e%20Oloferne",
+   "https://news.artnet.com/art-world/art-bites-gentileschi-galileo-2458092",
+   "https://www.pressreader.com/usa/the-guardian-usa/20240307/282145001306916",
+   "https://data.isiscb.org/isis/authority/CBA000124886/",
+   "https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Naples)"
+  ],
+  "pinned_comment": "At her rape trial in 1612, Artemisia told the judges she could not write and could only read a little. Forty years later she was writing to collectors: \"a woman's name raises doubts until her work is seen.\"\n\nWho do YOU think Judith is killing? 👁️"
+ },
+ "chirp_ipa": {
+  "Gentileschi": "dʒentiˈleski",
+  "Artemisia": "arteˈmizja",
+  "Artemisia's": "arteˈmizjaz",
+  "Orazio": "oˈrattsjo",
+  "Tassi": "ˈtassi",
+  "Agostino": "aɡosˈtino",
+  "Lomi": "ˈlɔmi",
+  "Cosimo": "ˈkɔːzimo",
+  "Medici": "ˈmɛːditʃi",
+  "Uffizi": "ufˈfittsi",
+  "Caravaggio": "karaˈvaddʒo",
+  "Caravaggio's": "karaˈvaddʒoz",
+  "Holofernes": "hɒləˈfɜːrniːz"
+ }
+}
