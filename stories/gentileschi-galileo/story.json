@@ -1,0 +1,730 @@
+{
+ "slug": "gentileschi-galileo",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.6,
+ "formula": "F1",
+ "format": "reel",
+ "hook_type": "craft",
+ "related_long": "gentileschi-judith-long",
+ "teaser": "The beheading that may follow Galileo's physics",
+ "images": {
+  "judith": {
+   "file": "src/judith.jpg",
+   "commons": "File:Artemisia Gentileschi - Giuditta decapita Oloferne - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "jface": [
+     0.845,
+     0.34
+    ],
+    "jchest": [
+     0.83,
+     0.41
+    ],
+    "maid": [
+     0.52,
+     0.25
+    ],
+    "maidarms": [
+     0.49,
+     0.4
+    ],
+    "holo": [
+     0.53,
+     0.665
+    ],
+    "hairhand": [
+     0.58,
+     0.63
+    ],
+    "hilt": [
+     0.46,
+     0.54
+    ],
+    "grip": [
+     0.52,
+     0.59
+    ],
+    "blood": [
+     0.56,
+     0.57
+    ],
+    "arms": [
+     0.63,
+     0.5
+    ],
+    "bracelet": [
+     0.71,
+     0.595
+    ],
+    "trio": [
+     0.64,
+     0.47
+    ],
+    "sheet": [
+     0.4,
+     0.75
+    ],
+    "corner": [
+     0.74,
+     0.86
+    ],
+    "legs": [
+     0.2,
+     0.4
+    ],
+    "upper": [
+     0.62,
+     0.4
+    ],
+    "center": [
+     0.5,
+     0.5
+    ],
+    "jets": [
+     0.58,
+     0.555
+    ],
+    "jetsup": [
+     0.58,
+     0.6
+    ]
+   }
+  },
+  "florence": {
+   "file": "src/florence.jpg",
+   "commons": "File:Stefano buonsignori, pianta di firenze, 1594, 01.jpg",
+   "credit": "Photo: Sailko, CC BY-SA 4.0",
+   "points": {
+    "duomo": [
+     0.44,
+     0.37
+    ],
+    "center": [
+     0.45,
+     0.45
+    ]
+   }
+  },
+  "galileo": {
+   "file": "src/galileo.jpg",
+   "commons": "File:Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.24
+    ],
+    "faceup": [
+     0.5,
+     0.31
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "discorsi": {
+   "file": "src/discorsi.jpg",
+   "commons": "File:Title page of Discorsi e dimostrazioni matematiche, intorno a due nuove scienze; with device showing man picking fruit from tree marked \"non Solus\" LCCN92518460.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.48
+    ],
+    "name": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "cosimo": {
+   "file": "src/cosimo.jpg",
+   "commons": "File:Allori, Cristofano - Portrait of Cosimo II de' Medici.jpg",
+   "points": {
+    "face": [
+     0.54,
+     0.2
+    ],
+    "faceup": [
+     0.54,
+     0.27
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "The blood in this beheading",
+     0.25,
+     0.96
+    ],
+    [
+     "may follow *Galileo's* physics.",
+     0.6,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "look",
+   "perf": [
+    [
+     "It doesn't drip.",
+     0.3,
+     0.94
+    ],
+    [
+     "It flies, in clean, curved *jets,*",
+     0.2,
+     0.88
+    ],
+    [
+     "onto her dress.",
+     0.6,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "artemisia",
+   "perf": [
+    [
+     "Artemisia Gentileschi painted this",
+     0.2,
+     0.95
+    ],
+    [
+     "around 1620.",
+     0.6,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "friend",
+   "perf": [
+    [
+     "In Florence, one of her friends",
+     0.2,
+     0.95
+    ],
+    [
+     "was *Galileo.*",
+     0.6,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "curve",
+   "perf": [
+    [
+     "He was studying how a cannonball flies.",
+     0.3,
+     0.95
+    ],
+    [
+     "It falls along one curve,",
+     0.25,
+     0.94
+    ],
+    [
+     "called a *parabola.*",
+     0.6,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "publish",
+   "perf": [
+    [
+     "He wouldn't publish that until 1638.",
+     0.6,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "historians",
+   "perf": [
+    [
+     "In 1996, two historians traced her jets of blood.",
+     0.35,
+     0.95
+    ],
+    [
+     "They argued it's the very same *curve.*",
+     0.6,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "proof",
+   "perf": [
+    [
+     "Nobody can prove he taught her.",
+     0.35,
+     0.92
+    ],
+    [
+     "But we know he *helped* her.",
+     0.6,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "pay",
+   "perf": [
+    [
+     "The Grand Duke who was to pay for this",
+     0.2,
+     0.95
+    ],
+    [
+     "died in 1621.",
+     0.35,
+     0.94
+    ],
+    [
+     "Her money stalled.",
+     0.35,
+     0.94
+    ],
+    [
+     "Galileo helped her get *paid.*",
+     0.6,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "again",
+   "perf": [
+    [
+     "Look again.",
+     0.3,
+     0.94
+    ],
+    [
+     "A woman's sword,",
+     0.3,
+     0.94
+    ],
+    [
+     "and maybe a scientist's *curve.*",
+     0.85,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "film",
+   "perf": [
+    [
+     "The whole story is a film on our channel.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Uffizi Gallery, in Florence.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1620": "sixteen twenty",
+  "1638": "sixteen thirty-eight",
+  "1996": "nineteen ninety-six",
+  "1621": "sixteen twenty-one"
+ },
+ "ipa": {},
+ "chirp_ipa": {
+  "Gentileschi": "dʒentiˈleski",
+  "Artemisia": "arteˈmizja",
+  "Uffizi": "ufˈfittsi"
+ },
+ "respell": {},
+ "shots": [
+  {
+   "at": 0,
+   "img": "judith",
+   "from": "jets@2.4",
+   "to": "jets@2.2",
+   "kind": "image"
+  },
+  {
+   "at": "hook.8-0.05",
+   "img": "judith",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "look-0.1",
+   "img": "judith",
+   "from": "blood@2.6",
+   "to": "blood@2.8",
+   "kind": "image"
+  },
+  {
+   "at": "look.3-0.05",
+   "img": "judith",
+   "from": "arms@1.8",
+   "to": "arms@1.95"
+  },
+  {
+   "at": "look.9-0.05",
+   "img": "judith",
+   "from": "jchest@2.0",
+   "to": "jchest@2.15",
+   "kind": "image"
+  },
+  {
+   "at": "artemisia-0.1",
+   "img": "judith",
+   "from": "jface@2.0",
+   "to": "jface@2.15"
+  },
+  {
+   "at": "friend-0.1",
+   "img": "florence",
+   "from": "duomo@1.2",
+   "to": "duomo@1.3",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "friend.6-0.05",
+   "img": "galileo",
+   "from": "faceup@1.6",
+   "to": "faceup@1.75",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "curve-0.1",
+   "img": "galileo",
+   "from": "face@2.1",
+   "to": "face@2.25",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "curve.7-0.05",
+   "img": "judith",
+   "from": "jets@2.3",
+   "to": "jets@2.45",
+   "kind": "image"
+  },
+  {
+   "at": "publish-0.1",
+   "img": "discorsi",
+   "from": "center@0.8",
+   "to": "center@0.85",
+   "kind": "image",
+   "gray": 1,
+   "frame": true
+  },
+  {
+   "at": "historians-0.1",
+   "img": "judith",
+   "from": "arms@2.0",
+   "to": "arms@2.15",
+   "kind": "image"
+  },
+  {
+   "at": "historians.9-0.05",
+   "img": "judith",
+   "from": "jets@2.7",
+   "to": "jets@2.85",
+   "kind": "image",
+   "hit": "small"
+  },
+  {
+   "at": "proof-0.1",
+   "img": "galileo",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "proof.6-0.05",
+   "img": "judith",
+   "from": "jface@1.8",
+   "to": "jface@1.95"
+  },
+  {
+   "at": "pay-0.1",
+   "img": "cosimo",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "pay.9-0.05",
+   "img": "cosimo",
+   "from": "face@2.0",
+   "to": "face@2.15",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "pay.12-0.05",
+   "img": "judith",
+   "from": "maid@1.9",
+   "to": "maid@2.05",
+   "kind": "image",
+   "gray": 0.6
+  },
+  {
+   "at": "pay.15-0.05",
+   "img": "galileo",
+   "from": "faceup@1.7",
+   "to": "faceup@1.8",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "again-0.1",
+   "img": "judith",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "again.2-0.05",
+   "img": "judith",
+   "from": "hilt@2.0",
+   "to": "hilt@2.15",
+   "kind": "image"
+  },
+  {
+   "at": "again.5-0.05",
+   "img": "judith",
+   "from": "jets@2.2",
+   "to": "jets@2.35",
+   "kind": "image"
+  },
+  {
+   "at": "film-0.1",
+   "img": "judith",
+   "from": "center@1.05",
+   "to": "center@1.1",
+   "sway": 0.006
+  },
+  {
+   "at": "ending-0.1",
+   "img": "judith",
+   "from": "jface@1.8",
+   "to": "jface@1.9"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "friend",
+   "to": "friend.6-0.05",
+   "text": "FLORENCE · MAP OF 1594"
+  },
+  {
+   "type": "credit",
+   "from": "friend",
+   "to": "friend.6-0.05",
+   "text": "PHOTO: SAILKO · CC BY-SA 4.0"
+  },
+  {
+   "type": "ring",
+   "at": "curve.12",
+   "to": "curve$+0.3",
+   "img": "judith",
+   "point": "jets",
+   "rx": 170,
+   "ry": 120,
+   "rot": -20
+  },
+  {
+   "type": "label",
+   "from": "publish",
+   "to": "historians-0.1",
+   "text": "LEIDEN · 1638"
+  },
+  {
+   "type": "label",
+   "from": "pay",
+   "to": "pay.12-0.05",
+   "text": "GRAND DUKE COSIMO II"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "UFFIZI GALLERY · FLORENCE"
+  }
+ ],
+ "music": {
+  "transpose": -2,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "friend-0.2",
+    "publish$+0.2"
+   ],
+   "choir": [
+    "again-0.1",
+    "again$+0.5"
+   ]
+  },
+  "heartbeat": [
+   "proof",
+   "again-0.15"
+  ]
+ },
+ "sfx": [
+  {
+   "at": "publish.5",
+   "fx": "tick",
+   "gain": 0.3
+  }
+ ],
+ "meta": {
+  "painter": "Artemisia Gentileschi",
+  "born": 1593,
+  "died": 1653,
+  "painting": "Judith Beheading Holofernes",
+  "year": "c. 1620",
+  "museum": "Uffizi Gallery",
+  "city": "Florence",
+  "image": "judith",
+  "image_credit": "Gallerie degli Uffizi, Florence, via Google Arts & Culture and Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1653,
+  "note": "Artemisia Gentileschi d. c. 1653, Sustermans d. 1681, Cristofano Allori d. 1621; Discorsi title page (Leiden, 1638, Library of Congress scan): public domain. Buonsignori's 1594 map of Florence: photo by Sailko, CC BY-SA 4.0 (credited on screen and in the caption)."
+ },
+ "cover": {
+  "question": "Did <i>Galileo</i> teach her <i>this</i>?",
+  "name": "ARTEMISIA GENTILESCHI",
+  "work": "Judith Beheading Holofernes, c. 1620",
+  "focus": [
+   0.57,
+   0.6
+  ],
+  "span": 0.45,
+  "answered_by": "Maybe: two historians (Topper & Gillis, 1996) argued the blood jets follow the parabola Galileo was studying, but nobody can prove he taught her; what is documented is that her friend Galileo helped her get paid after Cosimo II died in 1621"
+ },
+ "facts": [
+  {
+   "claim": "Judith Beheading Holofernes by Artemisia Gentileschi, c. 1620, oil on canvas, in the Uffizi Gallery, Florence",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes ; https://sigecweb.beniculturali.it/sigec/item/print/ICCD16215655"
+  },
+  {
+   "claim": "Holofernes's blood spurts so profusely that it stains Judith's breast (her dress)",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes ; https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf"
+  },
+  {
+   "claim": "In Florence Artemisia formed a friendship with Galileo Galilei; the Uffizi calls him 'her friend'",
+   "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Becoming_Artemisia_The_Metropolitan_Museum_Journal_v_39_2004.pdf ; https://www.uffizi.it/en/artworks/judith-beheading-holofernes"
+  },
+  {
+   "claim": "Galileo studied the motion of projectiles and showed that a body thrown with a horizontal motion describes a parabola",
+   "source": "https://www.scientificamerican.com/article/galileos-discovery-of-the-parabolic/ ; https://plato.stanford.edu/entries/galileo/"
+  },
+  {
+   "claim": "He published the parabolic trajectory of projectiles in the Two New Sciences (Discorsi), printed in Leiden by the Elzeviers in 1638; his earlier work on motion was unpublished",
+   "source": "https://plato.stanford.edu/entries/galileo/ ; https://galileoandeinstein.phys.virginia.edu/tns244.htm ; https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9D6444B26F343C00F32FA782AD279CE5/S0269889701000448a.pdf/discovery_of_the_parabolic_shape_of_the_projectile_trajectory.pdf"
+  },
+  {
+   "claim": "David Topper and Cynthia Gillis (Woman's Art Journal 17:1, 1996, 'Trajectories of Blood') traced the blood jets and argued they follow Galileo's then-unpublished parabolic path of projectiles",
+   "source": "https://data.isiscb.org/isis/authority/CBA000124886/ ; https://www.pressreader.com/usa/the-guardian-usa/20240307/282145001306916 ; https://news.artnet.com/art-world/art-bites-gentileschi-galileo-2458092"
+  },
+  {
+   "claim": "The link is a theory, not documented: no source shows Galileo taught her (Guardian: easy to picture, not proven)",
+   "source": "https://www.pressreader.com/usa/the-guardian-usa/20240307/282145001306916 ; https://news.artnet.com/art-world/art-bites-gentileschi-galileo-2458092"
+  },
+  {
+   "claim": "The payment had been agreed with Grand Duke Cosimo II de' Medici, who died in 1621; she obtained it only with great difficulty, a significant delay and the help of her friend Galileo Galilei",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes ; https://artsandculture.google.com/asset/judith-and-holofernes/oQF3gDEYNkutBA"
+  },
+  {
+   "claim": "It hangs in the Uffizi Gallery, Florence",
+   "source": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes"
+  }
+ ],
+ "caption": "The blood in this beheading may follow Galileo's physics.\n\nArtemisia Gentileschi painted Judith Beheading Holofernes in Florence around 1620. Look at the blood: it doesn't drip, it flies in clean, curved jets, spurting so hard it stains Judith's dress.\n\nIn Florence one of her friends was Galileo Galilei. He was working on how thrown objects move, and showed that a projectile falls along one curve, a parabola. He would only publish it in 1638, in his Two New Sciences.\n\nIn 1996 two historians, David Topper and Cynthia Gillis, traced her jets of blood and argued that they follow that same curve. Nobody can prove that Galileo taught her. But we know he helped her: the painting's payment had been agreed with Grand Duke Cosimo II de' Medici, who died in 1621, and she got her money only late, with great difficulty and her friend Galileo's help.\n\nIt hangs in the Uffizi Gallery, in Florence.\n\n🎬 The whole story is a film on our YouTube channel: “Tortured to Prove Her Rape… Then She Painted THIS”\n\n👁️ Would you have noticed the curve?",
+ "caption_short": "Did Galileo teach Artemisia how blood flies? 👁️ Judith Beheading Holofernes, Uffizi",
+ "youtube_title": "Did Galileo Teach Her This? Artemisia Gentileschi's Judith",
+ "hashtags_instagram": [
+  "#artemisiagentileschi",
+  "#judithbeheadingholofernes",
+  "#arthistory",
+  "#uffizi",
+  "#galileo"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#artemisiagentileschi",
+  "#judithandholofernes",
+  "#science"
+ ],
+ "hashtags": [
+  "#artemisiagentileschi",
+  "#judithbeheadingholofernes",
+  "#uffizi",
+  "#florence",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#galileo",
+  "#womeninart"
+ ]
+}
