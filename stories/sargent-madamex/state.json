@@ -1,6 +1,6 @@
 {
  "status": "posted",
- "updated": "2026-11-05T14:04:45+01:00",
+ "updated": "2026-12-10T19:50:59+01:00",
  "review_message": 58,
  "sent_at": "2026-11-05T09:11:25+01:00",
  "approved_at": "2026-11-05T10:33:05+01:00",
@@ -17,5 +17,6 @@
   "manual": true
  },
  "posted_at": "2026-11-05T14:03:36+01:00",
- "manual_sent": true
+ "manual_sent": true,
+ "related_told": "sargent-madamex-long"
 }
