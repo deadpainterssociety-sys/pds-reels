@@ -1,0 +1,378 @@
+{
+ "slug": "ghirlandaio-grandfather-deathbed",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E5",
+  "arm": "A"
+ },
+ "teaser": "The grandfather drawn on his deathbed",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_aria.ogg",
+    "commons": "File:Goldberg Variations 01 Aria.ogg",
+    "from": 0,
+    "start": 1.77,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Bach, Goldberg Variations: Aria · Kimiko Ishizaka (Open Goldberg Variations), public domain"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This portrait was probably painted after the old man *died.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "nose",
+   "perf": [
+    [
+     "His swollen nose is a real skin *disease.*",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "boy",
+   "perf": [
+    [
+     "The boy doesn't flinch, he looks straight up at *him.*",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "drawing",
+   "perf": [
+    [
+     "In Stockholm, there is a drawing of the same face.",
+     0.5,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "eyes",
+   "perf": [
+    [
+     "Here, his eyes are *closed.*",
+     0.6,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "deathbed",
+   "perf": [
+    [
+     "Its museum believes Ghirlandaio drew him on his *deathbed.*",
+     0.6,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "memory",
+   "perf": [
+    [
+     "So the boy may be hugging a *memory.*",
+     0.7,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Louvre, in Paris.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {},
+ "ipa": {
+  "Ghirlandaio": "ɡɪɹlɑndˈaɪoʊ"
+ },
+ "chirp_ipa": {
+  "Ghirlandaio": "ɡirlanˈdaːjo"
+ },
+ "respell": {
+  "Ghirlandaio": "geer-lahn-DYE-oh"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "portrait": {
+   "file": "src/portrait.jpg",
+   "commons": "File:Ghirlandaio, Domenico - An Old Man and His Grandson - Louvre - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "oldeyes": [
+     0.46,
+     0.46
+    ],
+    "oldfaceup": [
+     0.47,
+     0.56
+    ],
+    "nose": [
+     0.52,
+     0.53
+    ],
+    "boyup": [
+     0.7,
+     0.84
+    ],
+    "boyeyes": [
+     0.72,
+     0.77
+    ],
+    "hand": [
+     0.22,
+     0.83
+    ],
+    "pair": [
+     0.55,
+     0.62
+    ],
+    "noseup": [
+     0.52,
+     0.6
+    ]
+   }
+  },
+  "drawing": {
+   "file": "src/drawing.jpg",
+   "commons": "File:Domenico Ghirlandaio - Head of an Old Man - Google Art Project.jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.57,
+     0.47
+    ],
+    "eyes": [
+     0.6,
+     0.38
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "portrait",
+   "kind": "image",
+   "from": "noseup@3.0",
+   "to": "noseup@2.8"
+  },
+  {
+   "at": "hook.9-0.05",
+   "img": "portrait",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "nose-0.12",
+   "img": "portrait",
+   "kind": "image",
+   "from": "noseup@3.4",
+   "to": "noseup@3.6"
+  },
+  {
+   "at": "boy-0.12",
+   "img": "portrait",
+   "kind": "image",
+   "from": "boyup@2.2",
+   "to": "boyup@2.35"
+  },
+  {
+   "at": "drawing-0.12",
+   "img": "drawing",
+   "kind": "image",
+   "from": "face@1.7",
+   "to": "face@1.8",
+   "gray": 0.6
+  },
+  {
+   "at": "eyes-0.12",
+   "img": "drawing",
+   "kind": "image",
+   "from": "eyes@2.3",
+   "to": "eyes@2.45"
+  },
+  {
+   "at": "deathbed-0.12",
+   "img": "drawing",
+   "kind": "image",
+   "from": "eyes@2.6",
+   "to": "eyes@2.75",
+   "gray": 1
+  },
+  {
+   "at": "memory-0.12",
+   "img": "portrait",
+   "from": "oldfaceup@1.9",
+   "to": "oldfaceup@2.05",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "memory.4-0.05",
+   "img": "portrait",
+   "kind": "image",
+   "from": "hand@2.6",
+   "to": "hand@2.75"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "portrait",
+   "kind": "image",
+   "from": "center@1.05",
+   "to": "center@1.1"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "drawing",
+   "to": "memory-0.12",
+   "text": "NATIONALMUSEUM · STOCKHOLM"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "LOUVRE · PARIS"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "meta": {
+  "painter": "Domenico Ghirlandaio",
+  "born": 1449,
+  "died": 1494,
+  "painting": "An Old Man and His Grandson",
+  "year": "c. 1490",
+  "museum": "Louvre",
+  "city": "Paris",
+  "image": "portrait",
+  "image_credit": "Musée du Louvre, Paris, via Google Arts & Culture and Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1494,
+  "note": "Ghirlandaio d. 1494: public domain. Both Commons files (Google Art Project: Louvre painting; Nationalmuseum Stockholm drawing) are tagged public domain. Music: Bach (d. 1750), Open Goldberg Variations by Kimiko Ishizaka, released by the performer into the public domain (CC0)."
+ },
+ "cover": {
+  "question": "Was he already <i>dead</i>?",
+  "name": "DOMENICO GHIRLANDAIO",
+  "work": "An Old Man and His Grandson, c. 1490",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "span": 0.6,
+  "answered_by": "Probably: a drawing of the same man with closed eyes, in Stockholm's Nationalmuseum, is believed by the museum to show him on his deathbed, made to prepare a posthumous portrait"
+ },
+ "facts": [
+  {
+   "claim": "Domenico Ghirlandaio, An Old Man and His Grandson (portrait of an old man and a boy), tempera on poplar panel, c. 1490, Louvre, Paris",
+   "source": "https://hekint.org/?p=33036 ; https://artsandculture.google.com/asset/head-of-an-old-man/8gEnaoOJDOP0HA"
+  },
+  {
+   "claim": "A silverpoint drawing of the same old man (Head of an Old Man, c. 1490) is in the Nationalmuseum, Stockholm, identified by Sirén as a study for the Louvre painting",
+   "source": "https://artsandculture.google.com/asset/head-of-an-old-man/8gEnaoOJDOP0HA"
+  },
+  {
+   "claim": "In the drawing his eyes are closed; the Nationalmuseum says it represents the old man on his deathbed, as preparation for a posthumous portrait (hedged: 'probably', 'its museum believes')",
+   "source": "https://artsandculture.google.com/asset/head-of-an-old-man/8gEnaoOJDOP0HA"
+  },
+  {
+   "claim": "The swollen, lumpy nose is a textbook image of rhinophyma, a skin disease; it is used to teach medical students",
+   "source": "https://hekint.org/?p=33036 ; https://artsandculture.google.com/asset/head-of-an-old-man/8gEnaoOJDOP0HA"
+  },
+  {
+   "claim": "The boy looks up at the old man, his hand on the man's chest; their identities are unknown, perhaps grandfather and grandchild",
+   "source": "https://hekint.org/?p=33036"
+  },
+  {
+   "claim": "The drawing shows the nose with clinical exactitude; the painting renders it more discreetly",
+   "source": "https://artsandculture.google.com/asset/head-of-an-old-man/8gEnaoOJDOP0HA"
+  }
+ ],
+ "caption": "This portrait was probably painted after the old man died.\n\nLook at his nose: swollen, lumpy, real. Doctors know it as rhinophyma, a skin disease, and Ghirlandaio painted it around 1490 without hiding it. The boy in red doesn't flinch. He rests his hand on the old man's chest and looks straight up at him.\n\nIn Stockholm's Nationalmuseum there is a silverpoint drawing of the same face, a study for this painting. In it, his eyes are closed. The museum believes Ghirlandaio drew him on his deathbed, to prepare a portrait made after his death.\n\nNobody knows their names. So the boy may be hugging a memory.\n\nP.S. The nose is painted so exactly that it is still used to show medical students what rhinophyma looks like.\n\nIt hangs in the Louvre, in Paris.\n\n👁️ Would you have noticed his eyes?",
+ "caption_short": "This portrait was probably painted after the old man died. Ghirlandaio, c. 1490, Louvre 👁️",
+ "youtube_title": "Was He Already Dead? Ghirlandaio's Old Man and His Grandson",
+ "hashtags_instagram": [
+  "#ghirlandaio",
+  "#oldmanandhisgrandson",
+  "#arthistory",
+  "#louvre",
+  "#renaissanceart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#ghirlandaio",
+  "#louvre",
+  "#mystery"
+ ],
+ "hashtags": [
+  "#ghirlandaio",
+  "#domenicoghirlandaio",
+  "#oldmanandhisgrandson",
+  "#louvre",
+  "#paris",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#renaissance",
+  "#rhinophyma"
+ ]
+}

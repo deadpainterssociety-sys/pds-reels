@@ -1,0 +1,652 @@
+{
+ "slug": "modersohn-becker-pregnant",
+ "formula": "F4",
+ "format": "series",
+ "hook_type": "dark-legend",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "images": {
+  "anniv": {
+   "file": "src/anniv.jpg",
+   "commons": "File:Paula Moderson-Becker - Selbstbildnis am 6 Hochzeitstag - 1906.jpeg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.54,
+     0.14
+    ],
+    "face": [
+     0.53,
+     0.18
+    ],
+    "faceup": [
+     0.53,
+     0.24
+    ],
+    "belly": [
+     0.6,
+     0.62
+    ],
+    "head": [
+     0.53,
+     0.17
+    ]
+   }
+  },
+  "y1897": {
+   "file": "src/y1897.jpg",
+   "commons": "File:Modersohn-Becker - Selbstbildnis, frontal - 1897.jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.5,
+     0.48
+    ],
+    "faceup": [
+     0.5,
+     0.6
+    ]
+   }
+  },
+  "y1903": {
+   "file": "src/y1903.jpg",
+   "commons": "File:Modersohn-Becker - Selbstbildnis mit Kette - ca1903.jpeg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.45,
+     0.4
+    ],
+    "face": [
+     0.45,
+     0.45
+    ],
+    "faceup": [
+     0.45,
+     0.52
+    ]
+   }
+  },
+  "camellia": {
+   "file": "src/camellia.jpg",
+   "commons": "File:Paula Modersohn-Becker - Selbstbildnis mit Kamelienzweig (ca. 1907).jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.52,
+     0.23
+    ],
+    "faceup": [
+     0.52,
+     0.32
+    ],
+    "branch": [
+     0.5,
+     0.65
+    ]
+   }
+  },
+  "annivwhole": {
+   "file": "src/annivwhole.jpg",
+   "commons": "File:Paula Moderson-Becker - Selbstbildnis am 6 Hochzeitstag - 1906.jpeg",
+   "long": 2400,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "She painted herself pregnant.",
+     0.3,
+     0.95
+    ],
+    [
+     "She *wasn't.*",
+     0.5,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "y1897",
+   "perf": [
+    [
+     "1897.",
+     0.1,
+     0.98
+    ],
+    [
+     "A girl from Bremen.",
+     0.2,
+     0.97
+    ],
+    [
+     "Her father wants her to be a *governess.*",
+     0.35,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "y1903",
+   "perf": [
+    [
+     "1903.",
+     0.1,
+     0.98
+    ],
+    [
+     "Married to a *painter.*",
+     0.35,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "paris",
+   "perf": [
+    [
+     "February 1906.",
+     0.1,
+     0.97
+    ],
+    [
+     "She leaves him for *Paris.*",
+     0.4,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "naked",
+   "perf": [
+    [
+     "May.",
+     0.1,
+     0.97
+    ],
+    [
+     "She paints herself naked,",
+     0.2,
+     0.95
+    ],
+    [
+     "probably the first woman *ever* to do it.",
+     0.4,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "belly",
+   "perf": [
+    [
+     "Her hands hold a child",
+     0.1,
+     0.95
+    ],
+    [
+     "she only *wishes* for.",
+     0.45,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "y1907",
+   "perf": [
+    [
+     "1907.",
+     0.1,
+     0.98
+    ],
+    [
+     "She goes back to him.",
+     0.2,
+     0.97
+    ],
+    [
+     "Now she is *pregnant.*",
+     0.4,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "November.",
+     0.1,
+     0.97
+    ],
+    [
+     "A daughter.",
+     0.3,
+     0.95
+    ],
+    [
+     "Weeks later, Paula gets out of bed,",
+     0.15,
+     0.95
+    ],
+    [
+     "and *collapses.*",
+     0.35,
+     0.85
+    ],
+    [
+     "Her last word, it is said:",
+     0.15,
+     0.95
+    ],
+    [
+     "\"A *pity.*\"",
+     0.5,
+     0.8
+    ],
+    [
+     "She was 31.",
+     0.5,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Paula Modersohn-Becker Museum, in Bremen.",
+     0.3,
+     0.97
+    ]
+   ]
+  }
+ ],
+ "meta": {
+  "painter": "Paula Modersohn-Becker",
+  "born": 1876,
+  "died": 1907,
+  "painting": "Self-Portrait on Her Sixth Wedding Anniversary",
+  "year": "1906",
+  "museum": "Paula Modersohn-Becker Museum",
+  "city": "Bremen",
+  "image": "anniv",
+  "image_credit": "Paula Modersohn-Becker Museum, Bremen, via Wikimedia Commons (public domain)",
+  "nude": true
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "anniv",
+   "kind": "image",
+   "from": "eyes@2.6",
+   "to": "eyes@2.45"
+  },
+  {
+   "at": "hook.4-0.05",
+   "img": "anniv",
+   "kind": "image",
+   "from": "belly@4.4",
+   "to": "belly@4.25",
+   "hit": "big"
+  },
+  {
+   "at": "y1897-0.1",
+   "img": "y1897",
+   "kind": "image",
+   "from": "faceup@1.2",
+   "to": "faceup@1.3"
+  },
+  {
+   "at": "y1897.4-0.05",
+   "img": "y1897",
+   "kind": "image",
+   "from": "eyes@2.0",
+   "to": "eyes@2.15"
+  },
+  {
+   "at": "y1903-0.1",
+   "img": "y1903",
+   "kind": "image",
+   "from": "faceup@1.15",
+   "to": "faceup@1.25"
+  },
+  {
+   "at": "y1903.2-0.05",
+   "img": "y1903",
+   "kind": "image",
+   "from": "eyes@1.8",
+   "to": "eyes@1.95"
+  },
+  {
+   "at": "paris-0.1",
+   "img": "anniv",
+   "kind": "image",
+   "from": "head@2.6",
+   "to": "head@2.75"
+  },
+  {
+   "at": "naked-0.1",
+   "img": "annivwhole",
+   "kind": "image",
+   "from": "center@0.42",
+   "to": "center@0.44",
+   "frame": true
+  },
+  {
+   "at": "naked.4-0.05",
+   "img": "anniv",
+   "kind": "image",
+   "from": "head@2.9",
+   "to": "head@3.05"
+  },
+  {
+   "at": "belly-0.1",
+   "img": "anniv",
+   "kind": "image",
+   "from": "belly@4.0",
+   "to": "belly@4.2"
+  },
+  {
+   "at": "y1907-0.1",
+   "img": "camellia",
+   "kind": "image",
+   "from": "faceup@1.3",
+   "to": "faceup@1.4"
+  },
+  {
+   "at": "y1907.5-0.05",
+   "img": "camellia",
+   "kind": "image",
+   "from": "eyes@2.0",
+   "to": "eyes@2.15"
+  },
+  {
+   "at": "payoff-0.1",
+   "img": "camellia",
+   "kind": "image",
+   "from": "faceup@1.55",
+   "to": "faceup@1.65",
+   "gray": 0.6
+  },
+  {
+   "at": "payoff.3-0.05",
+   "img": "anniv",
+   "kind": "image",
+   "from": "head@2.6",
+   "to": "head@2.72",
+   "gray": 1
+  },
+  {
+   "at": "payoff.12-0.05",
+   "img": "anniv",
+   "kind": "image",
+   "from": "eyes@2.6",
+   "to": "eyes@2.75",
+   "gray": 1
+  },
+  {
+   "at": "payoff.20-0.05",
+   "img": "anniv",
+   "from": "head@2.65",
+   "to": "head@2.8",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "anniv",
+   "kind": "image",
+   "from": "head@2.6",
+   "to": "head@2.7",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "y1897",
+   "to": "y1903-0.1",
+   "text": "1897 · BREMEN"
+  },
+  {
+   "type": "label",
+   "from": "y1903",
+   "to": "paris-0.1",
+   "text": "C. 1903"
+  },
+  {
+   "type": "label",
+   "from": "naked",
+   "to": "y1907-0.1",
+   "text": "MAY 1906 · BREMEN"
+  },
+  {
+   "type": "label",
+   "from": "y1907",
+   "to": "payoff-0.1",
+   "text": "1906–07 · FOLKWANG, ESSEN"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "PAULA MODERSOHN-BECKER MUSEUM · BREMEN"
+  }
+ ],
+ "say": {
+  "1897": "eighteen ninety-seven",
+  "1903": "nineteen oh three",
+  "1906": "nineteen oh six",
+  "1907": "nineteen oh seven",
+  "31": "thirty-one",
+  "Modersohn-Becker": "Modersohn Becker"
+ },
+ "ipa": {
+  "Modersohn": "mˈOdəɹzˌOn",
+  "Becker": "bˈɛkɚ",
+  "Bremen": "bɹˈeɪmən"
+ },
+ "respell": {
+  "Paula": "POW-lah",
+  "Modersohn": "MOH-der-zohn",
+  "Becker": "BECK-er",
+  "Bremen": "BRAY-men"
+ },
+ "chirp_ipa": {
+  "Paula": "ˈpaʊ̯la",
+  "Modersohn": "ˈmoːdɐzoːn",
+  "Becker": "ˈbɛkɐ",
+  "Bremen": "ˈbʁeːmən"
+ },
+ "teaser": "She painted herself pregnant. She wasn't.",
+ "sfx": [
+  {
+   "at": "y1897",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1903",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "naked",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1907",
+   "fx": "tick",
+   "gain": 0.35
+  }
+ ],
+ "music": {
+  "transpose": 3,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "payoff.3-0.2",
+    "payoff.19"
+   ],
+   "choir": [
+    "payoff.20-0.1",
+    "ending$+0.8"
+   ]
+  },
+  "heartbeat": [
+   0.3,
+   "hook.4-0.15"
+  ]
+ },
+ "rights": {
+  "creator_died": 1907,
+  "note": "Paula Modersohn-Becker d. 1907: public domain worldwide. All four Commons files are tagged public domain (photographic reproductions of 2D public-domain works)."
+ },
+ "cover": {
+  "question": "Why paint a <i>fake</i> pregnancy?",
+  "name": "PAULA MODERSOHN-BECKER",
+  "work": "Self-Portrait on Her Sixth Wedding Anniversary, 1906",
+  "focus": [
+   0.53,
+   0.1
+  ],
+  "span": 0.45,
+  "answered_by": "She was not pregnant: at 30, having left her husband for Paris, she painted the child she longed for; back with him in 1907 she became pregnant, and weeks after her daughter's birth she died"
+ },
+ "facts": [
+  {
+   "claim": "Self-Portrait on Her Sixth Wedding Anniversary (1906, painted in Paris) shows her with a rounded belly and her hands around it, but she was not pregnant",
+   "source": "https://artsandculture.google.com/story/paula-modersohn-becker-boettcherstrasse-museums/IwVRLMk5ACZUJQ ; https://www.ots.at/presseaussendung/OTS_20100307_OTS0035/paula-modersohn-becker-selbstportraet-am-6-hochzeitstag-in-der-kunsthalle-krems-eingelangt-bild"
+  },
+  {
+   "claim": "At 30 she longed for a child; in the painting she pushes out her belly, lays her hand on it and imagines it",
+   "source": "https://www.ots.at/presseaussendung/OTS_20100307_OTS0035/paula-modersohn-becker-selbstportraet-am-6-hochzeitstag-in-der-kunsthalle-krems-eingelangt-bild"
+  },
+  {
+   "claim": "Her father urged her to take a post as a governess; she attended a teachers' college to please her parents",
+   "source": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907"
+  },
+  {
+   "claim": "She married the painter Otto Modersohn on 25 May 1901 and lived in the artists' village of Worpswede",
+   "source": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907 ; https://artsandculture.google.com/story/paula-modersohn-becker-boettcherstrasse-museums/IwVRLMk5ACZUJQ"
+  },
+  {
+   "claim": "In February 1906 she left her husband and moved to Paris",
+   "source": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907"
+  },
+  {
+   "claim": "The painting entered art history as the first female nude self-portrait (hedged in the narration: 'probably the first woman ever')",
+   "source": "https://www.museen-boettcherstrasse.de/ausstellungen/sie.-selbst.-nackt.-/ ; https://artsandculture.google.com/story/paula-modersohn-becker-boettcherstrasse-museums/IwVRLMk5ACZUJQ ; https://www.ots.at/presseaussendung/OTS_20100307_OTS0035/paula-modersohn-becker-selbstportraet-am-6-hochzeitstag-in-der-kunsthalle-krems-eingelangt-bild"
+  },
+  {
+   "claim": "By the end of 1906 Paula and Otto had renewed their marriage; they returned to Worpswede in spring 1907, and she became pregnant",
+   "source": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907 ; https://minorliteratures.com/2017/11/15/being-here-is-everything-the-life-of-paula-m-becker-by-marie-darrieussecq-trans-penny-hueston/"
+  },
+  {
+   "claim": "Self-Portrait with Camellia Branch, 1906/07, Museum Folkwang, Essen",
+   "source": "https://artsandculture.google.com/asset/self-portrait-with-camellia-branch/jgEDGgvRFA4KzQ"
+  },
+  {
+   "claim": "Her daughter Mathilde was born on 2 November 1907; weeks later, on the day her doctor let her get out of bed, she collapsed and died (embolism / heart attack; sources give 20 or 21 November)",
+   "source": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907 ; https://minorliteratures.com/2017/11/15/being-here-is-everything-the-life-of-paula-m-becker-by-marie-darrieussecq-trans-penny-hueston/"
+  },
+  {
+   "claim": "Her last word was reportedly 'Schade' ('what a pity'), per Marie Darrieussecq's biography (hedged: 'it is said')",
+   "source": "https://minorliteratures.com/2017/11/15/being-here-is-everything-the-life-of-paula-m-becker-by-marie-darrieussecq-trans-penny-hueston/"
+  },
+  {
+   "claim": "She lived only 31 years",
+   "source": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907 ; https://minorliteratures.com/2017/11/15/being-here-is-everything-the-life-of-paula-m-becker-by-marie-darrieussecq-trans-penny-hueston/"
+  },
+  {
+   "claim": "The painting belongs to the Paula Modersohn-Becker Museum, Bremen (Museen Böttcherstraße)",
+   "source": "https://www.museen-boettcherstrasse.de/ausstellungen/sie.-selbst.-nackt.-/ ; https://artsandculture.google.com/story/paula-modersohn-becker-boettcherstrasse-museums/IwVRLMk5ACZUJQ"
+  },
+  {
+   "claim": "Titled for her sixth anniversary, but she married on 25 May 1901, so in 1906 it was only her fifth (caption P.S.)",
+   "source": "https://artsandculture.google.com/story/paula-modersohn-becker-boettcherstrasse-museums/IwVRLMk5ACZUJQ ; https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907"
+  }
+ ],
+ "caption": "She painted herself pregnant. She wasn't.\n\n1897: Paula Becker is a girl from Bremen who wants to paint. Her father urges her to become a governess.\n1901: she marries the painter Otto Modersohn and lives in the artists' village of Worpswede.\nFebruary 1906: she leaves him for Paris.\nMay 1906: she paints herself naked to the waist, a hand on a rounded belly. The museum that owns it calls it the first female nude self-portrait in art history. She was not pregnant: at 30, she was painting a child she longed for.\n1907: she goes back to Otto. Now she is pregnant.\n\nOn 2 November 1907 her daughter Mathilde is born. Weeks later, the first day her doctor lets her out of bed, she collapses: an embolism. Her last word, according to her biographer Marie Darrieussecq: \"Schade\", \"What a pity.\" She was 31.\n\nP.S. She called it her sixth wedding anniversary. Married in May 1901, it was only her fifth.\n\nIt hangs in the Paula Modersohn-Becker Museum, in Bremen.\n\n👁️ Which of her faces stays with you?",
+ "caption_short": "She painted herself pregnant. She wasn't. Paula Modersohn-Becker, 1897 → 1907. 👁️",
+ "youtube_title": "She Painted Herself Pregnant. She Wasn't. Paula Modersohn-Becker",
+ "hashtags_instagram": [
+  "#paulamodersohnbecker",
+  "#selfportrait",
+  "#arthistory",
+  "#bremen",
+  "#womeninart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#paulamodersohnbecker",
+  "#selfportrait",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#paulamodersohnbecker",
+  "#modersohnbecker",
+  "#selfportrait",
+  "#bremen",
+  "#worpswede",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#womeninart",
+  "#expressionism"
+ ]
+}
