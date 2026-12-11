@@ -1,0 +1,931 @@
+{
+ "slug": "manet-bar-mirror",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "formula": "F2",
+ "format": "two-minute",
+ "images": {
+  "bar": {
+   "file": "src/bar.jpg",
+   "commons": "File:\"Un Bar aux Folies-Bergère\" by Édouard Manet (1882).jpg",
+   "depth": true,
+   "long": 6400,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "faceup": [
+     0.495,
+     0.21
+    ],
+    "eyes": [
+     0.495,
+     0.14
+    ],
+    "bust": [
+     0.5,
+     0.42
+    ],
+    "trapeze": [
+     0.045,
+     0.06
+    ],
+    "crowd": [
+     0.27,
+     0.26
+    ],
+    "lights": [
+     0.3,
+     0.11
+    ],
+    "counter": [
+     0.5,
+     0.8
+    ],
+    "champagne": [
+     0.2,
+     0.72
+    ],
+    "bassR": [
+     0.935,
+     0.84
+    ],
+    "oranges": [
+     0.73,
+     0.71
+    ],
+    "bottleL": [
+     0.06,
+     0.8
+    ],
+    "sig": [
+     0.035,
+     0.875
+    ],
+    "reflback": [
+     0.79,
+     0.35
+    ],
+    "pair": [
+     0.66,
+     0.3
+    ],
+    "man": [
+     0.93,
+     0.2
+    ],
+    "manface": [
+     0.94,
+     0.15
+    ],
+    "bottlesM": [
+     0.3,
+     0.5
+    ],
+    "front": [
+     0.85,
+     0.85
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Everyone says this mirror is *wrong.*",
+     0.35,
+     0.92
+    ],
+    [
+     "Look who's standing in it.",
+     1.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "intro",
+   "perf": [
+    [
+     "This is A Bar at the Folies-Bergère,",
+     0.2,
+     0.93
+    ],
+    [
+     "by Édouard Manet.",
+     0.3,
+     0.93
+    ],
+    [
+     "His last great painting.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "hall",
+   "perf": [
+    [
+     "The Folies-Bergère was one of the most famous music halls in Paris.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "trapeze",
+   "perf": [
+    [
+     "Look at the top left corner.",
+     0.3,
+     0.93
+    ],
+    [
+     "Two legs in green boots.",
+     0.25,
+     0.93
+    ],
+    [
+     "A trapeze artist, performing above the crowd.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "bar",
+   "perf": [
+    [
+     "Now look at the counter.",
+     0.3,
+     0.93
+    ],
+    [
+     "Champagne.",
+     0.25,
+     0.93
+    ],
+    [
+     "English Bass beer, with its red triangle.",
+     0.25,
+     0.93
+    ],
+    [
+     "A bowl of clementines.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "signature",
+   "perf": [
+    [
+     "And on the wine bottle at the left,",
+     0.2,
+     0.93
+    ],
+    [
+     "look at the label.",
+     0.3,
+     0.93
+    ],
+    [
+     "It's Manet's *signature.*",
+     0.9,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "her",
+   "perf": [
+    [
+     "Now look at her.",
+     0.3,
+     0.93
+    ],
+    [
+     "Her name was Suzon,",
+     0.2,
+     0.93
+    ],
+    [
+     "and she really worked at this bar.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "studio",
+   "perf": [
+    [
+     "But she didn't pose here.",
+     0.3,
+     0.93
+    ],
+    [
+     "Manet was already very sick.",
+     0.2,
+     0.93
+    ],
+    [
+     "He often had to paint sitting down.",
+     0.35,
+     0.93
+    ],
+    [
+     "So he set up a bar in his studio,",
+     0.2,
+     0.93
+    ],
+    [
+     "and paid Suzon to stand behind it.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "stare",
+   "perf": [
+    [
+     "She stares straight out at you,",
+     0.2,
+     0.93
+    ],
+    [
+     "cut off from all the noise behind her.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "mirror",
+   "perf": [
+    [
+     "Because all of that is a mirror.",
+     0.3,
+     0.93
+    ],
+    [
+     "The balcony, the crowd, the lights.",
+     0.25,
+     0.93
+    ],
+    [
+     "All reflections.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "wrong",
+   "perf": [
+    [
+     "And here is what's wrong.",
+     0.35,
+     0.93
+    ],
+    [
+     "Her reflection has slid far to the right.",
+     0.3,
+     0.93
+    ],
+    [
+     "Even the bottles don't line up.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "man",
+   "perf": [
+    [
+     "In the mirror, she faces a man in a top hat.",
+     0.35,
+     0.93
+    ],
+    [
+     "But in front of the bar,",
+     0.2,
+     0.93
+    ],
+    [
+     "there is no man.",
+     0.9,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "you",
+   "perf": [
+    [
+     "So where is he?",
+     0.4,
+     0.9
+    ],
+    [
+     "If she's facing him,",
+     0.2,
+     0.93
+    ],
+    [
+     "he's standing right where *you* are.",
+     0.6,
+     0.86
+    ],
+    [
+     "The Courtauld asks it plainly:",
+     0.2,
+     0.93
+    ],
+    [
+     "are we looking through his eyes?",
+     1.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "purpose",
+   "perf": [
+    [
+     "Manet moved her reflection on purpose.",
+     0.3,
+     0.93
+    ],
+    [
+     "In this mirror,",
+     0.2,
+     0.93
+    ],
+    [
+     "the customer could be *you.*",
+     1.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "coda",
+   "perf": [
+    [
+     "It was shown at the Salon of 1882.",
+     0.35,
+     0.93
+    ],
+    [
+     "The next spring,",
+     0.2,
+     0.93
+    ],
+    [
+     "Manet's leg was amputated.",
+     0.3,
+     0.93
+    ],
+    [
+     "He died ten days later, at 51.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "chabrier",
+   "perf": [
+    [
+     "At the sale of his studio,",
+     0.2,
+     0.93
+    ],
+    [
+     "the composer Emmanuel Chabrier bought it.",
+     0.9,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "reflect",
+   "perf": [
+    [
+     "Had you noticed the man in the mirror?",
+     0.4,
+     0.9
+    ],
+    [
+     "She is still looking at *you.*",
+     1.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Courtauld Gallery, in London.",
+     0.35,
+     0.93
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "img": "bar",
+   "kind": "image",
+   "from": "faceup@2.6",
+   "to": "faceup@2.45"
+  },
+  {
+   "at": "hook.5-0.05",
+   "img": "bar",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "intro-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "center@0.41",
+   "to": "center@0.42",
+   "frame": true
+  },
+  {
+   "at": "hall-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "crowd@1.8",
+   "to": "crowd@1.95"
+  },
+  {
+   "at": "trapeze-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "trapeze@2.4",
+   "to": "trapeze@2.6"
+  },
+  {
+   "at": "trapeze.6-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "trapeze@4.0",
+   "to": "trapeze@4.2"
+  },
+  {
+   "at": "bar-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "counter@1.4",
+   "to": "counter@1.5"
+  },
+  {
+   "at": "bar.5-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "champagne@2.6",
+   "to": "champagne@2.75"
+  },
+  {
+   "at": "bar.6-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "bassR@3.4",
+   "to": "bassR@3.6"
+  },
+  {
+   "at": "bar.13-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "oranges@2.8",
+   "to": "oranges@2.95"
+  },
+  {
+   "at": "signature-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "bottleL@2.6",
+   "to": "bottleL@2.75"
+  },
+  {
+   "at": "signature.10-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "sig@4.6",
+   "to": "sig@4.8"
+  },
+  {
+   "at": "her-0.12",
+   "img": "bar",
+   "from": "faceup@1.9",
+   "to": "faceup@2.05"
+  },
+  {
+   "at": "studio-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "bust@1.3",
+   "to": "bust@1.4",
+   "gray": 1
+  },
+  {
+   "at": "studio.15-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "counter@1.6",
+   "to": "counter@1.7",
+   "gray": 1
+  },
+  {
+   "at": "stare-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "eyes@3.0",
+   "to": "eyes@3.15"
+  },
+  {
+   "at": "mirror-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "crowd@1.5",
+   "to": "crowd@1.6"
+  },
+  {
+   "at": "mirror.11-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "lights@2.2",
+   "to": "lights@2.35"
+  },
+  {
+   "at": "wrong-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "reflback@1.6",
+   "to": "reflback@1.7"
+  },
+  {
+   "at": "wrong.5-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "pair@1.05",
+   "to": "pair@1.12"
+  },
+  {
+   "at": "wrong.13-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "bottlesM@2.2",
+   "to": "bottlesM@2.35"
+  },
+  {
+   "at": "man-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "man@2.4",
+   "to": "man@2.55"
+  },
+  {
+   "at": "man.10-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "front@1.8",
+   "to": "front@1.9"
+  },
+  {
+   "at": "you-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "manface@3.0",
+   "to": "manface@3.15"
+  },
+  {
+   "at": "you.10-0.05",
+   "img": "bar",
+   "from": "faceup@2.2",
+   "to": "faceup@2.35",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "you.14-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "eyes@2.8",
+   "to": "eyes@2.95"
+  },
+  {
+   "at": "purpose-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "pair@1.1",
+   "to": "pair@1.18"
+  },
+  {
+   "at": "purpose.8-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "manface@3.2",
+   "to": "manface@3.4"
+  },
+  {
+   "at": "coda-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "center@0.41",
+   "to": "center@0.42",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "coda.10-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "faceup@1.8",
+   "to": "faceup@1.9",
+   "gray": 1
+  },
+  {
+   "at": "chabrier-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "crowd@1.6",
+   "to": "crowd@1.7",
+   "gray": 0.6
+  },
+  {
+   "at": "reflect-0.12",
+   "img": "bar",
+   "from": "bust@1.15",
+   "to": "bust@1.22"
+  },
+  {
+   "at": "reflect.7-0.05",
+   "img": "bar",
+   "kind": "image",
+   "from": "eyes@3.2",
+   "to": "eyes@3.35",
+   "hit": "small"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "bar",
+   "kind": "image",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "ring",
+   "at": "trapeze.6",
+   "to": "trapeze$+0.3",
+   "img": "bar",
+   "point": "trapeze",
+   "rx": 200,
+   "ry": 160,
+   "rot": 0
+  },
+  {
+   "type": "ring",
+   "at": "signature.11",
+   "to": "signature$+0.3",
+   "img": "bar",
+   "point": "sig",
+   "rx": 260,
+   "ry": 180,
+   "rot": -8
+  },
+  {
+   "type": "ring",
+   "at": "man.5",
+   "to": "man$+0.2",
+   "img": "bar",
+   "point": "manface",
+   "rx": 170,
+   "ry": 220,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "COURTAULD GALLERY · LONDON"
+  }
+ ],
+ "hook_type": "hidden",
+ "teaser": "The customer in Manet's mirror",
+ "say": {
+  "1882": "eighteen eighty-two",
+  "51": "fifty-one"
+ },
+ "ipa": {
+  "Folies-Bergère": "fˈɔli bɛɹʒˈɛɹ",
+  "Suzon": "suzˈɔn",
+  "Édouard": "ˈɛdwɑɹ",
+  "Chabrier": "ʃɑbɹiˈeɪ",
+  "Emmanuel": "ɛmɑnwˈɛl",
+  "Manet": "mænˈeɪ",
+  "Manet's": "mænˈeɪz",
+  "Courtauld": "kˈɔɹtoʊld",
+  "Bass": "bˈæs"
+ },
+ "chirp_ipa": {
+  "Folies-Bergère": "fɔˈli bɛʁˈʒɛʁ",
+  "Suzon": "syˈzɔ̃",
+  "Édouard": "eˈdwaʁ",
+  "Chabrier": "ʃabʁiˈje",
+  "Emmanuel": "emaˈnɥɛl",
+  "Manet": "maˈnɛ",
+  "Manet's": "maˈnɛz",
+  "Bass": "ˈbæs",
+  "Courtauld": "ˈkɔːtəʊld"
+ },
+ "respell": {
+  "Folies-Bergère": "foh-LEE bair-ZHAIR",
+  "Suzon": "soo-ZON",
+  "Édouard": "ay-DWAR",
+  "Chabrier": "shah-bree-AY",
+  "Emmanuel": "eh-mah-NWEL",
+  "Manet": "mah-NAY",
+  "Manet's": "mah-NAYZ",
+  "Courtauld": "KOR-tohld",
+  "Bass": "BASS"
+ },
+ "nocap": [],
+ "sfx": [
+  {
+   "at": "you.12",
+   "fx": "impact",
+   "gain": 0.3
+  }
+ ],
+ "music": {
+  "transpose": -2,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "studio-0.2",
+    "studio$+0.5"
+   ],
+   "heartbeat": [
+    "you-0.1",
+    "you.10-0.15"
+   ],
+   "choir": [
+    "you.10-0.1",
+    "purpose$+0.8"
+   ],
+   "drop": [
+    "man.6-0.2",
+    "man$+0.4"
+   ]
+  }
+ },
+ "meta": {
+  "painter": "Édouard Manet",
+  "born": 1832,
+  "died": 1883,
+  "painting": "A Bar at the Folies-Bergère",
+  "year": "1882",
+  "museum": "Courtauld Gallery",
+  "city": "London",
+  "image": "bar",
+  "image_credit": "The Courtauld, London (Samuel Courtauld Trust), via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1883,
+  "note": "Manet d. 1883: public domain. Commons file tagged public domain. Music: our own procedural score."
+ },
+ "cover": {
+  "question": "Who is the man in the <i>mirror</i>?",
+  "name": "ÉDOUARD MANET",
+  "work": "A Bar at the Folies-Bergère, 1882",
+  "focus": [
+   0.5,
+   0.17
+  ],
+  "span": 0.45,
+  "answered_by": "The customer in the top hat whom her displaced reflection faces has no body in front of the bar: if she faces him, he stands where the viewer stands; the Courtauld asks whether we see the scene through his eyes"
+ },
+ "facts": [
+  {
+   "claim": "Édouard Manet, A Bar at the Folies-Bergère, 1882, oil on canvas, The Courtauld, London: his last major work",
+   "source": "https://gallerycollections.courtauld.ac.uk/object-p-1934-sc-234 ; https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf"
+  },
+  {
+   "claim": "The Folies-Bergère (opened 1869) was one of the most prominent music halls and cabarets of Paris",
+   "source": "https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf"
+  },
+  {
+   "claim": "Top left: the legs and green boots of a trapeze artist, hinting at the acts performing for the audience",
+   "source": "https://gallerycollections.courtauld.ac.uk/object-p-1934-sc-234 ; https://courtauld.ac.uk/?p=1445"
+  },
+  {
+   "claim": "On the bar: champagne, imported British Bass beer with its red triangle logo, flowers and a bowl of clementines",
+   "source": "https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf ; https://courtauld.ac.uk/?p=1445"
+  },
+  {
+   "claim": "Manet's signature is on the label of the wine bottle on the left",
+   "source": "https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf"
+  },
+  {
+   "claim": "The model was Suzon, a barmaid at the Folies-Bergère; Manet sketched on site but painted it in his studio, where he set up a bar and employed her to pose behind it",
+   "source": "https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf ; https://gallerycollections.courtauld.ac.uk/object-p-1934-sc-234 ; https://www.nybooks.com/articles/2020/12/03/suffering-unfaltering-manet/"
+  },
+  {
+   "claim": "Manet was ill (most likely tabes dorsalis) and was often obliged to paint sitting down in his last years",
+   "source": "https://www.nybooks.com/articles/2020/12/03/suffering-unfaltering-manet/ ; https://hekint.org/2020/04/16/the-last-illness-of-edouard-manet/"
+  },
+  {
+   "claim": "She stares out at the viewer, detached from the scene; the crowd, balcony and lights behind her are a reflection in a large mirror",
+   "source": "https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf ; https://gallerycollections.courtauld.ac.uk/object-p-1934-sc-234"
+  },
+  {
+   "claim": "Her reflection is displaced to the right and shows her facing a gentleman customer; the bottles on the left are misaligned in the mirror too; Manet shifted the reflection, ignoring normal perspective",
+   "source": "https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf ; https://gallerycollections.courtauld.ac.uk/object-p-1934-sc-234"
+  },
+  {
+   "claim": "The man is visible only in the mirror, not in front of the bar (the Getty asks why); the Courtauld asks whether we are looking at the scene through his eyes (hedged: 'if she's facing him', 'could be you')",
+   "source": "https://www.getty.edu/art/exhibitions/manet_bar/index.html ; https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf"
+  },
+  {
+   "claim": "Shown at the Salon of 1882; Manet's leg was amputated on 20 April 1883 and he died on 30 April 1883, aged 51",
+   "source": "https://courtauld.ac.uk/?p=1445 ; https://www.nybooks.com/articles/2020/12/03/suffering-unfaltering-manet/"
+  },
+  {
+   "claim": "At the Manet studio sale (Drouot, 4-5 Feb 1884) it was bought by Chabrier (the composer Emmanuel Chabrier); Samuel Courtauld acquired it in 1926",
+   "source": "https://gallerycollections.courtauld.ac.uk/object-p-1934-sc-234 ; https://www.britannica.com/biography/Emmanuel-Chabrier"
+  }
+ ],
+ "caption": "Everyone says this mirror is wrong. Look who's standing in it.\n\nA Bar at the Folies-Bergère (1882) was Édouard Manet's last major painting. Look at the top left corner: the green boots of a trapeze artist. On the counter: champagne, English Bass beer with its red triangle, a bowl of clementines, and on the wine bottle's label, Manet's own signature.\n\nThe barmaid, Suzon, really worked at the Folies-Bergère. But Manet was already very ill and often had to paint sitting down, so he set up a bar in his studio and had her pose behind it.\n\nEverything behind her is a mirror. And her reflection has slid far to the right, where she faces a man in a top hat. In front of the bar, there is no man. If she is facing him, he stands where you stand. The Courtauld asks it plainly: are we looking through his eyes?\n\nIt was shown at the Salon of 1882. The next April, Manet's leg was amputated; he died ten days later, at 51.\n\nP.S. At the sale of his studio in 1884, the composer Emmanuel Chabrier bought it.\n\nIt hangs in the Courtauld Gallery, in London.\n\n👁️ Had you noticed the man in the mirror?",
+ "caption_short": "Everyone says this mirror is wrong. Look who's standing in it. Manet, A Bar at the Folies-Bergère 👁️",
+ "youtube_title": "Who Is the Man in the Mirror? Manet, A Bar at the Folies-Bergère",
+ "hashtags_instagram": [
+  "#manet",
+  "#abaratthefoliesbergere",
+  "#arthistory",
+  "#courtauld",
+  "#impressionism"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#manet",
+  "#foliesbergere",
+  "#mystery"
+ ],
+ "hashtags": [
+  "#manet",
+  "#edouardmanet",
+  "#abaratthefoliesbergere",
+  "#courtauld",
+  "#london",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#impressionism",
+  "#foliesbergere"
+ ]
+}

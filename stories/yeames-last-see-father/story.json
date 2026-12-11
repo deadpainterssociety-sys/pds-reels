@@ -1,0 +1,350 @@
+{
+ "slug": "yeames-last-see-father",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "formula": "F3",
+ "format": "caption",
+ "variant": "scene",
+ "silent": true,
+ "hook_type": "dark",
+ "experiment": {
+  "id": "E5",
+  "arm": "A"
+ },
+ "teaser": "A boy asked where his father is hiding",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_frightening.ogg",
+    "commons": "File:Robert Schumann - scenes from childhood, op. 15 - xi. frightening.ogg",
+    "from": 0,
+    "start": 0.38,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Schumann, Scenes from Childhood: Frightening · Musopen, public domain"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Soldiers are asking this boy where his *father* is.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "officer",
+   "perf": [
+    [
+     "The officer smiles, his chin resting on his hands.",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "clerk",
+   "perf": [
+    [
+     "A clerk waits with his pen, ready to write it down.",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "sister",
+   "perf": [
+    [
+     "His sister is crying behind him, waiting her *turn.*",
+     0.5,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "mother",
+   "perf": [
+    [
+     "At the far door, his mother can only watch.",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "truth",
+   "perf": [
+    [
+     "If he tells the truth, his father could *die.*",
+     0.7,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "answer",
+   "perf": [
+    [
+     "The painting never shows his *answer.*",
+     0.7,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Walker Art Gallery, in Liverpool.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {},
+ "ipa": {
+  "Yeames": "jˈimz"
+ },
+ "chirp_ipa": {
+  "Yeames": "ˈjiːmz"
+ },
+ "respell": {
+  "Yeames": "YEEMZ"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:William Frederick Yeames - And when did you last see your father? - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.53,
+     0.5
+    ],
+    "boyup": [
+     0.535,
+     0.43
+    ],
+    "boyface": [
+     0.535,
+     0.375
+    ],
+    "boyfull": [
+     0.53,
+     0.56
+    ],
+    "officerup": [
+     0.79,
+     0.425
+    ],
+    "clerkup": [
+     0.655,
+     0.42
+    ],
+    "sisterup": [
+     0.19,
+     0.455
+    ],
+    "motherup": [
+     0.13,
+     0.235
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "boyup@2.8",
+   "to": "boyup@2.6"
+  },
+  {
+   "at": "hook.7-0.05",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "officer-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "officerup@2.3",
+   "to": "officerup@2.45"
+  },
+  {
+   "at": "clerk-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "clerkup@2.4",
+   "to": "clerkup@2.55"
+  },
+  {
+   "at": "sister-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "sisterup@2.3",
+   "to": "sisterup@2.45"
+  },
+  {
+   "at": "mother-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "motherup@2.4",
+   "to": "motherup@2.55"
+  },
+  {
+   "at": "truth-0.12",
+   "img": "painting",
+   "from": "boyup@2.9",
+   "to": "boyup@3.05",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "answer-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "boyfull@1.35",
+   "to": "boyfull@1.45"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "center@0.28",
+   "to": "center@0.29",
+   "frame": true
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "WALKER ART GALLERY · LIVERPOOL"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "meta": {
+  "painter": "William Frederick Yeames",
+  "born": 1835,
+  "died": 1918,
+  "painting": "And When Did You Last See Your Father?",
+  "year": "1878",
+  "museum": "Walker Art Gallery",
+  "city": "Liverpool",
+  "image": "painting",
+  "image_credit": "Walker Art Gallery, Liverpool (National Museums Liverpool), via Google Arts & Culture and Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1918,
+  "note": "Yeames d. 1918: public domain. Commons file (Google Art Project) tagged public domain. Music: Schumann (d. 1856), Kinderszenen No. 11 'Fürchtenmachen', Musopen recording, public domain."
+ },
+ "cover": {
+  "question": "Will he <i>betray</i> his father?",
+  "name": "WILLIAM FREDERICK YEAMES",
+  "work": "And When Did You Last See Your Father?, 1878",
+  "focus": [
+   0.56,
+   0.4
+  ],
+  "span": 0.7,
+  "answered_by": "Nobody knows: Yeames froze the moment before the answer. If the boy tells the truth, his Royalist father is in danger; the painting never shows what he says"
+ },
+ "facts": [
+  {
+   "claim": "William Frederick Yeames, And When Did You Last See Your Father?, 1878, oil on canvas, Walker Art Gallery, Liverpool, bought in 1878",
+   "source": "https://artsandculture.google.com/asset/and-when-did-you-last-see-your-father/7QH3jR1ZzNIXpg ; https://victorianweb.org/victorian/painting/yeames/paintings/7.html"
+  },
+  {
+   "claim": "An imagined scene of the English Civil War: Parliamentarian (Roundhead) soldiers occupying a Royalist house question the son about his father, while his mother and sisters watch, afraid he will reveal where the father is",
+   "source": "https://artsandculture.google.com/asset/and-when-did-you-last-see-your-father/7QH3jR1ZzNIXpg ; https://victorianweb.org/victorian/painting/yeames/paintings/7.html"
+  },
+  {
+   "claim": "The questioner across the table leans forward with his chin on his hands, a kindly, smiling interrogator; a scribe at the table holds a quill to write down the answer",
+   "source": "https://drrichardstemp.com/2026/09/03/282-and-when-did-you-last-see-this-painting/"
+  },
+  {
+   "claim": "The crying girl behind the boy (modelled by Yeames's niece Mary) waits her turn to be questioned, a soldier's hand on her back",
+   "source": "https://victorianweb.org/victorian/painting/yeames/paintings/7.html ; https://drrichardstemp.com/2026/09/03/282-and-when-did-you-last-see-this-painting/"
+  },
+  {
+   "claim": "The mother waits anxiously at the back on the left, by the doorway",
+   "source": "https://drrichardstemp.com/2026/09/03/282-and-when-did-you-last-see-this-painting/ ; https://artsandculture.google.com/asset/and-when-did-you-last-see-your-father/7QH3jR1ZzNIXpg"
+  },
+  {
+   "claim": "The dilemma: Yeames was inspired by a nephew of an 'innocent and truthful disposition'; the child's honesty would have dangerous consequences: telling the truth endangers his father (hedged: 'could')",
+   "source": "https://victorianweb.org/victorian/painting/yeames/paintings/7.html ; https://artsandculture.google.com/asset/and-when-did-you-last-see-your-father/7QH3jR1ZzNIXpg"
+  },
+  {
+   "claim": "The painting does not show the boy's answer; the outcome is left to the viewer",
+   "source": "https://drrichardstemp.com/2026/09/03/282-and-when-did-you-last-see-this-painting/ ; https://victorianweb.org/victorian/painting/yeames/paintings/7.html"
+  },
+  {
+   "claim": "P.S. The boy was modelled by Yeames's nephew James Lambe Yeames; his blue costume echoes Gainsborough's The Blue Boy",
+   "source": "https://victorianweb.org/victorian/painting/yeames/paintings/7.html"
+  }
+ ],
+ "caption": "Soldiers are asking this boy where his father is.\n\nWilliam Frederick Yeames painted the scene in 1878: an imagined moment of the English Civil War. Parliament's soldiers have taken over a Royalist family's house. The officer across the table smiles, chin on his hands. A clerk waits with his quill to write the answer down. Behind the boy, his sister cries, a soldier's hand on her back: she is next. At the back, their mother can only watch.\n\nYeames took the idea from a nephew with an \"innocent and truthful disposition\". That is the trap: if the boy tells the truth, his father could die. If he lies, he breaks everything he was taught.\n\nThe painting never shows his answer.\n\nP.S. The boy was modelled by that same nephew, James Lambe Yeames, dressed like Gainsborough's Blue Boy.\n\nIt hangs in the Walker Art Gallery, in Liverpool.\n\n👁️ What would you have answered?",
+ "caption_short": "Soldiers are asking this boy where his father is. If he tells the truth… Yeames, 1878 👁️",
+ "youtube_title": "Will He Betray His Father? And When Did You Last See Your Father?",
+ "hashtags_instagram": [
+  "#yeames",
+  "#andwhendidyoulastseeyourfather",
+  "#arthistory",
+  "#liverpool",
+  "#victorianart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#yeames",
+  "#andwhendidyoulastseeyourfather",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#yeames",
+  "#williamfrederickyeames",
+  "#andwhendidyoulastseeyourfather",
+  "#walkerartgallery",
+  "#liverpool",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#englishcivilwar",
+  "#victorianart"
+ ]
+}
