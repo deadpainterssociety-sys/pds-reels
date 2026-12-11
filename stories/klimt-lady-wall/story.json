@@ -1,0 +1,699 @@
+{
+ "slug": "klimt-lady-wall",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "formula": "F1",
+ "format": "reel",
+ "hook_type": "damage",
+ "teaser": "The Klimt found in its own museum's wall",
+ "images": {
+  "lady": {
+   "file": "src/lady.jpg",
+   "commons": "File:Gustav-Klimt, Portrait of a Lady, 1917, Galleria d'Arte Moderna Ricci Oddi.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "eyes": [
+     0.36,
+     0.26
+    ],
+    "face": [
+     0.37,
+     0.29
+    ],
+    "faceup": [
+     0.38,
+     0.35
+    ],
+    "lips": [
+     0.31,
+     0.33
+    ],
+    "shoulder": [
+     0.55,
+     0.42
+    ],
+    "shawl": [
+     0.62,
+     0.66
+    ],
+    "dark": [
+     0.14,
+     0.72
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "before": {
+   "file": "src/before.jpg",
+   "commons": "File:Gustav Klimt 061 (before).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.35,
+     0.3
+    ]
+   }
+  },
+  "klimt": {
+   "file": "src/klimt.jpg",
+   "commons": "File:Moriz Nähr Gustav Klimt mit Katze 1911.jpg",
+   "points": {
+    "face": [
+     0.53,
+     0.27
+    ],
+    "faceup": [
+     0.53,
+     0.34
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "facade": {
+   "file": "src/facade.jpg",
+   "commons": "File:Galleria d'arte moderna Ricci Oddi (Piacenza) - facciata 2022-08-08.jpg",
+   "credit": "Photo: Parma1983, CC BY-SA 4.0",
+   "points": {
+    "center": [
+     0.5,
+     0.55
+    ],
+    "roof": [
+     0.72,
+     0.3
+    ],
+    "arches": [
+     0.55,
+     0.62
+    ]
+   }
+  },
+  "garden": {
+   "file": "src/garden.jpg",
+   "commons": "File:Ricci Oddi, giardino.JPG",
+   "credit": "Photo: Yuri.zanelli, CC BY-SA 3.0",
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ],
+    "ivy": [
+     0.66,
+     0.42
+    ],
+    "arch": [
+     0.5,
+     0.4
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This stolen portrait turned up",
+     0.25,
+     0.95
+    ],
+    [
+     "inside its own museum's *wall.*",
+     0.8,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "look",
+   "perf": [
+    [
+     "She glances back over her shoulder.",
+     0.8,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "klimt",
+   "perf": [
+    [
+     "Klimt painted her",
+     0.2,
+     0.95
+    ],
+    [
+     "near the end of his life.",
+     0.8,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "under",
+   "perf": [
+    [
+     "In 1996, a student spotted another woman underneath:",
+     0.3,
+     0.95
+    ],
+    [
+     "the same face,",
+     0.2,
+     0.95
+    ],
+    [
+     "in a black *hat.*",
+     0.85,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "gone",
+   "perf": [
+    [
+     "Then, in February 1997,",
+     0.3,
+     0.95
+    ],
+    [
+     "the lady *vanished.*",
+     0.85,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "roof",
+   "perf": [
+    [
+     "Her empty frame turned up on the roof.",
+     0.35,
+     0.95
+    ],
+    [
+     "Nobody could explain how it got there.",
+     0.8,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "years",
+   "perf": [
+    [
+     "For 22 years,",
+     0.3,
+     0.9
+    ],
+    [
+     "*nothing.*",
+     0.8,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "ivy",
+   "perf": [
+    [
+     "Then, in December 2019,",
+     0.3,
+     0.95
+    ],
+    [
+     "gardeners clearing ivy from the gallery's outer wall",
+     0.25,
+     0.95
+    ],
+    [
+     "opened a little metal door.",
+     0.8,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "bag",
+   "perf": [
+    [
+     "Behind it, a black bag.",
+     0.3,
+     0.95
+    ],
+    [
+     "One of them thought it was trash.",
+     0.8,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "lady",
+   "perf": [
+    [
+     "It was *her,*",
+     0.25,
+     0.86
+    ],
+    [
+     "in excellent condition.",
+     0.85,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "confess",
+   "perf": [
+    [
+     "Two local men later claimed",
+     0.2,
+     0.95
+    ],
+    [
+     "they stole her,",
+     0.25,
+     0.95
+    ],
+    [
+     "and put her back as a gift to the city.",
+     0.8,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "police",
+   "perf": [
+    [
+     "Police began checking their *story.*",
+     0.85,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Ricci Oddi Gallery, in Piacenza.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1996": "nineteen ninety-six",
+  "1997": "nineteen ninety-seven",
+  "2019": "twenty nineteen",
+  "22": "twenty-two"
+ },
+ "ipa": {
+  "Klimt": "klˈɪmt",
+  "Ricci": "ɹˈiʧi",
+  "Oddi": "ˈɑddi"
+ },
+ "chirp_ipa": {
+  "Klimt": "klɪmt",
+  "Ricci": "ˈrittʃi",
+  "Oddi": "ˈɔddi",
+  "Piacenza": "pjaˈtʃɛntsa"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "lady",
+   "kind": "image",
+   "from": "eyes@2.0",
+   "to": "eyes@1.85"
+  },
+  {
+   "at": "hook.8-0.05",
+   "img": "lady",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "look-0.1",
+   "img": "lady",
+   "kind": "image",
+   "from": "shoulder@1.8",
+   "to": "shoulder@1.95"
+  },
+  {
+   "at": "look.5-0.05",
+   "img": "lady",
+   "kind": "image",
+   "from": "eyes@2.4",
+   "to": "eyes@2.55"
+  },
+  {
+   "at": "klimt-0.1",
+   "img": "klimt",
+   "kind": "image",
+   "from": "faceup@1.3",
+   "to": "faceup@1.4",
+   "gray": 1
+  },
+  {
+   "at": "klimt.3-0.05",
+   "img": "lady",
+   "kind": "image",
+   "from": "face@1.7",
+   "to": "face@1.85",
+   "gray": 0.5
+  },
+  {
+   "at": "under-0.1",
+   "img": "lady",
+   "kind": "image",
+   "from": "faceup@2.1",
+   "to": "faceup@2.25",
+   "gray": 0.6
+  },
+  {
+   "at": "under.5-0.05",
+   "img": "before",
+   "kind": "image",
+   "from": "center@0.78",
+   "to": "center@0.84",
+   "frame": true
+  },
+  {
+   "at": "gone-0.1",
+   "img": "facade",
+   "kind": "image",
+   "from": "arches@1.2",
+   "to": "arches@1.3",
+   "gray": 1
+  },
+  {
+   "at": "gone.5-0.05",
+   "img": "lady",
+   "kind": "image",
+   "from": "faceup@1.9",
+   "to": "faceup@2.05",
+   "gray": 1,
+   "hit": "small"
+  },
+  {
+   "at": "roof-0.1",
+   "img": "facade",
+   "kind": "image",
+   "from": "roof@1.6",
+   "to": "roof@1.75",
+   "gray": 1
+  },
+  {
+   "at": "roof.8-0.05",
+   "img": "lady",
+   "kind": "image",
+   "from": "eyes@2.6",
+   "to": "eyes@2.75",
+   "gray": 1
+  },
+  {
+   "at": "years-0.1",
+   "img": "lady",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "gray": 1,
+   "sway": 0.004
+  },
+  {
+   "at": "ivy-0.1",
+   "img": "garden",
+   "kind": "image",
+   "from": "arch@1.3",
+   "to": "arch@1.4"
+  },
+  {
+   "at": "ivy.12-0.05",
+   "img": "garden",
+   "kind": "image",
+   "from": "ivy@1.9",
+   "to": "ivy@2.05",
+   "dim": 0.15
+  },
+  {
+   "at": "bag-0.1",
+   "img": "lady",
+   "kind": "image",
+   "from": "dark@2.0",
+   "to": "dark@2.15",
+   "dim": 0.2
+  },
+  {
+   "at": "bag.5-0.05",
+   "img": "lady",
+   "kind": "image",
+   "from": "shawl@1.9",
+   "to": "shawl@2.05"
+  },
+  {
+   "at": "lady-0.1",
+   "img": "lady",
+   "from": "faceup@1.6",
+   "to": "faceup@1.72",
+   "hit": "big"
+  },
+  {
+   "at": "lady.3-0.05",
+   "img": "lady",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "sway": 0.006
+  },
+  {
+   "at": "confess-0.1",
+   "img": "lady",
+   "kind": "image",
+   "from": "eyes@2.2",
+   "to": "eyes@2.35"
+  },
+  {
+   "at": "confess.8-0.05",
+   "img": "lady",
+   "kind": "image",
+   "from": "lips@2.1",
+   "to": "lips@2.25"
+  },
+  {
+   "at": "police-0.1",
+   "img": "lady",
+   "kind": "image",
+   "from": "shoulder@1.7",
+   "to": "shoulder@1.85"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "lady",
+   "kind": "image",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "under",
+   "to": "gone-0.1",
+   "text": "PIACENZA · 1996"
+  },
+  {
+   "type": "label",
+   "from": "gone",
+   "to": "gone.5-0.05",
+   "text": "FEBRUARY 1997"
+  },
+  {
+   "type": "credit",
+   "from": "gone",
+   "to": "gone.5-0.05",
+   "text": "PHOTO: PARMA1983 · CC BY-SA 4.0"
+  },
+  {
+   "type": "credit",
+   "from": "roof",
+   "to": "roof.8-0.05",
+   "text": "PHOTO: PARMA1983 · CC BY-SA 4.0"
+  },
+  {
+   "type": "label",
+   "from": "ivy",
+   "to": "bag-0.1",
+   "text": "DECEMBER 2019"
+  },
+  {
+   "type": "credit",
+   "from": "ivy",
+   "to": "bag-0.1",
+   "text": "PHOTO: YURI.ZANELLI · CC BY-SA 3.0"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "RICCI ODDI GALLERY · PIACENZA"
+  }
+ ],
+ "meta": {
+  "painter": "Gustav Klimt",
+  "born": 1862,
+  "died": 1918,
+  "painting": "Portrait of a Lady",
+  "year": "1916–1917",
+  "museum": "Ricci Oddi Gallery of Modern Art",
+  "city": "Piacenza",
+  "image": "lady",
+  "image_credit": "Galleria d'Arte Moderna Ricci Oddi, Piacenza, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1918,
+  "note": "Klimt d. 1918: public domain. Photo of Klimt by Moriz Nähr (d. 1945), 1911: public domain. Pre-overpaint reproduction of the earlier portrait: public domain. Gallery façade (Parma1983, CC BY-SA 4.0) and garden (Yuri.zanelli, CC BY-SA 3.0): credited."
+ },
+ "music": {
+  "transpose": -3,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "gone-0.2",
+    "years$+0.2"
+   ],
+   "choir": [
+    "lady-0.1",
+    "lady$+0.5"
+   ]
+  },
+  "heartbeat": [
+   "bag",
+   "lady-0.15"
+  ]
+ },
+ "sfx": [
+  {
+   "at": "gone.6",
+   "fx": "impact",
+   "gain": 0.35
+  }
+ ],
+ "cover": {
+  "question": "Who hid her in the <i>wall</i>?",
+  "name": "GUSTAV KLIMT",
+  "work": "Portrait of a Lady, 1916–17",
+  "focus": [
+   0.38,
+   0.31
+  ],
+  "span": 0.7,
+  "answered_by": "Stolen in February 1997, she turned up in December 2019 in a cavity in the gallery's own outer wall; two local men later claimed they stole her and put her back as a gift to the city (police checked the claim)"
+ },
+ "facts": [
+  {
+   "claim": "Gustav Klimt's Portrait of a Lady (1916–17), at the Ricci Oddi Gallery of Modern Art, Piacenza; the sitter glances back over her left shoulder",
+   "source": "https://www.smithsonianmag.com/smart-news/painting-found-inside-walls-italian-gallery-may-be-stolen-klimt-180973757/ ; https://www.theartnewspaper.com/news/missing-klimt-turns-up-in-hidden-wall-cavity-in-good-condition"
+  },
+  {
+   "claim": "Klimt died on 6 February 1918 in Vienna, so the 1916–17 portrait is one of his last works",
+   "source": "https://www.britannica.com/biography/Gustav-Klimt ; https://geschichte.univie.ac.at/en/node/34743"
+  },
+  {
+   "claim": "In 1996 a Piacenza student, Claudia Maga, noticed the resemblance to a lost Klimt; X-rays showed it was painted over an earlier portrait of a young woman with the same face, in a large black hat",
+   "source": "https://finestresullarte.info/en/exhibition-reviews/the-lady-returns-to-piacenza-here-is-the-gustav-klimt-exhibition-at-ricci-oddi ; https://www.smithsonianmag.com/smart-news/painting-found-inside-walls-italian-gallery-may-be-stolen-klimt-180973757/"
+  },
+  {
+   "claim": "The painting disappeared from the Ricci Oddi Gallery on 22 February 1997",
+   "source": "https://www.theartnewspaper.com/news/missing-klimt-turns-up-in-hidden-wall-cavity-in-good-condition ; https://www.smithsonianmag.com/smart-news/painting-found-inside-walls-italian-gallery-may-be-stolen-klimt-180973757/"
+  },
+  {
+   "claim": "Its frame was found on the gallery roof; the skylight theory failed because the frame would not fit through it, and how it reached the roof stayed unclear",
+   "source": "https://www.smithsonianmag.com/smart-news/painting-found-inside-walls-italian-gallery-may-be-stolen-klimt-180973757/ ; https://www.theartnewspaper.com/news/missing-klimt-turns-up-in-hidden-wall-cavity-in-good-condition"
+  },
+  {
+   "claim": "On 10 December 2019, gardeners clearing ivy from the gallery's exterior wall opened a metal panel/door to a cavity holding a black bag with the painting inside; a worker said he first thought it was trash",
+   "source": "https://www.smithsonianmag.com/smart-news/painting-found-inside-walls-italian-gallery-may-be-stolen-klimt-180973757/ ; https://finestresullarte.info/en/exhibition-reviews/the-lady-returns-to-piacenza-here-is-the-gustav-klimt-exhibition-at-ricci-oddi ; https://www.ansa.it/english/news/lifestyle/arts/2020/01/21/klimt-thieves-confess_dd5a0ebb-ce6c-4f96-ad57-fdf5eec2ade7.html"
+  },
+  {
+   "claim": "It was in very good / excellent condition; experts authenticated it in January 2020",
+   "source": "https://www.theartnewspaper.com/news/missing-klimt-turns-up-in-hidden-wall-cavity-in-good-condition ; https://www.smithsonianmag.com/smart-news/painting-found-inside-walls-italian-gallery-may-be-stolen-klimt-180973757/"
+  },
+  {
+   "claim": "In January 2020 two local men (66) wrote to the newspaper Libertà claiming they stole it and had returned it 'as a gift to the city'; investigators set out to assess how reliable the account was",
+   "source": "https://www.theartnewspaper.com/news/stolen-klimt-ricci-oddi ; https://finestresullarte.info/en/news/klimt-theft-in-piacenza-two-66-year-old-local-men-confess-we-stole-it-returned-it-to-make-a-gift-to-the-city ; https://www.ansa.it/english/news/lifestyle/arts/2020/01/21/klimt-thieves-confess_dd5a0ebb-ce6c-4f96-ad57-fdf5eec2ade7.html"
+  },
+  {
+   "claim": "It is back on display at the Ricci Oddi Gallery in Piacenza",
+   "source": "https://finestresullarte.info/en/exhibition-reviews/the-lady-returns-to-piacenza-here-is-the-gustav-klimt-exhibition-at-ricci-oddi"
+  }
+ ],
+ "caption": "This stolen portrait turned up inside its own museum's wall.\n\nGustav Klimt painted Portrait of a Lady in 1916–17, shortly before his death. In 1996 a Piacenza student, Claudia Maga, noticed it looked like a lost Klimt, and X-rays proved her right: underneath was another portrait of a young woman with the same face, in a large black hat.\n\nOn 22 February 1997 the painting vanished from the Ricci Oddi Gallery. Its empty frame turned up on the roof, and nobody could explain how it got there. For 22 years, nothing.\n\nThen, on 10 December 2019, gardeners clearing ivy from the gallery's outer wall opened a small metal door. Behind it was a black bag. One of them thought it was rubbish. Inside was the lady, in excellent condition. Experts confirmed in January 2020 that she was the real Klimt.\n\nWeeks later two local men wrote to the newspaper Libertà: they claimed they had stolen her, and put her back as \"a gift to the city\". Investigators set out to check their story.\n\nIt hangs in the Ricci Oddi Gallery, in Piacenza.\n\n👁️ Would you have looked behind the ivy?",
+ "caption_short": "This stolen Klimt turned up inside its own museum's wall, 22 years later 👁️",
+ "youtube_title": "Who Hid Her in the Wall? Klimt's Stolen Portrait of a Lady",
+ "hashtags_instagram": [
+  "#klimt",
+  "#portraitofalady",
+  "#arthistory",
+  "#piacenza",
+  "#truecrime"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#klimt",
+  "#portraitofalady",
+  "#truecrime"
+ ],
+ "hashtags": [
+  "#klimt",
+  "#gustavklimt",
+  "#portraitofalady",
+  "#riccioddi",
+  "#piacenza",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#arttheft",
+  "#truecrime"
+ ]
+}
