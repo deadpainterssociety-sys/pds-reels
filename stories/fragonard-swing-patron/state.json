@@ -1,14 +1,14 @@
 {
- "status": "approved",
- "updated": "2026-12-11T17:00:56+01:00",
+ "status": "posted",
+ "updated": "2026-12-11T17:03:45+01:00",
  "validated_at": "2026-12-09T03:47:54+01:00",
  "duration_s": 28.1,
  "review_message": 969,
  "sent_at": "2026-12-11T00:37:14+01:00",
  "approved_at": "2026-12-11T09:49:19+01:00",
  "instagram": {
-  "error": "no public URL for the video",
-  "attempts": 1
+  "id": "18141928627630621",
+  "url": "https://www.instagram.com/reel/Dg0HP0uINNw/"
  },
  "youtube": {
   "id": "EI3WLFMPTEo",
@@ -16,5 +16,6 @@
  },
  "tiktok": {
   "skipped": "turned off in config.json"
- }
+ },
+ "posted_at": "2026-12-11T17:03:45+01:00"
 }
