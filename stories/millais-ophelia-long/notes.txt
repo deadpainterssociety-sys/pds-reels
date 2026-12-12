@@ -1,0 +1,15 @@
+Story: Millais's Ophelia (Tate Britain) as a film about a death made beautiful, and the real woman who paid for it three times: Lizzie Siddal floating in a bath that went cold until she was "quite benumbed" (1852; the painting had already been sold, unfinished, for 300 guineas); her own death from laudanum in 1862 ("accidental", said the inquest; probably suicide, say scholars, and "Her death was doubtful", says the priest at Ophelia's grave); then the night of 5 Oct 1869 when Rossetti had her coffin opened to get his poems back, and the legend that she was "still beautiful", her red hair filling the coffin (Carl Plasa, Connotations 2024, calls it a fabrication). The taboo angle (death, a possible suicide, an opened grave, and the "ecstasy" reading of her face, from Tate Etc.) replaces the Short's craft angle. Demand: I couldn't confirm a ≥ 300k video from here (search showed Smarthistory's 5-min film, no view count), so treat it as a taboo topic not yet proven; the Ghent Altarpiece row above was skipped again (a heist, not a taboo).
+Unsure / please check: the "ecstasy" and "pleasure" lines are two writers' readings in Tate Etc. (Bronfen, Hawksley), narrated as theirs. The family grave photo shows Gabriele Rossetti's headstone (Lizzie lies in that plot; her name isn't legible). "Rossetti" has chirp_ipa rəˈzɛti, the English way, since he was born in London; Millais = MIL-ay, Siddal = SID-l (added to pronounce.json); "Dante" uses the checked Italian ˈdante: please listen to those in Chirp. Kokoro check: 7:57 of voice, 994 words (Chirp ≈ 5 % faster). Music: Schumann (Musopen), Debussy (Patrizia Prati, CC BY-SA), Satie (CC BY-SA, uploader recording), Fauré Élégie (Goldstein/Kalman, CC BY-SA), Chopin (Diana Hughes, PD); none by famous performers.
+Trailer: our Short millais-ophelia (posted) covers the bath and the lamps; the bot will remind you to link it to the film. No new trailer pinned.
+
+Title ideas (A and B are in story.json):
+1. She Posed as a Drowning Girl… Then They Dug Her Up  (A)
+2. Is This Girl Dying… or in ECSTASY?  (B)
+3. They Opened Her Coffin… Was She Still Beautiful?
+4. This Dead Girl Is Too BEAUTIFUL
+5. The Most Beautiful DEATH in Art Had a Real Victim
+6. She Froze in a Bathtub to Become This Dead Girl
+7. Why Is This Drowning Girl So BEAUTIFUL?
+8. A Cold Bath, an Overdose, an Open GRAVE
+9. They Dug Up His Wife to Get His Poems Back
+10. The Drowned Girl Whose Coffin Was Opened at Night

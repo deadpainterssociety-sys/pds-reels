@@ -1,0 +1,2746 @@
+{
+ "slug": "millais-ophelia-long",
+ "format": "long",
+ "slot": "2026-12-17",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "dark",
+ "experiment": {
+  "id": "E4",
+  "arm": "A"
+ },
+ "meta": {
+  "painter": "John Everett Millais",
+  "born": 1829,
+  "died": 1896,
+  "painting": "Ophelia",
+  "year": "1851–2",
+  "museum": "Tate Britain",
+  "city": "London",
+  "image": "ophelia",
+  "image_credit": "Tate, London, via Google Arts & Culture and Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1896,
+  "note": "Millais d. 1896, Siddal d. 1862, Rossetti d. 1882, Holman Hunt d. 1910, Delacroix d. 1863, Lewis Carroll d. 1898: public domain (the Met's engraving CC0). CC photos (Hogsmill River, Highgate Cemetery x2, Wellcome bottle) credited on screen and in the description. Music: recordings released by their performers (Musopen public domain; CC), no famous performers or label transfers."
+ },
+ "say": {
+  "1851": "eighteen fifty-one",
+  "1857": "eighteen fifty-seven",
+  "1860": "eighteen sixty",
+  "1861": "eighteen sixty-one",
+  "1862": "eighteen sixty-two",
+  "1869": "eighteen sixty-nine",
+  "11th": "eleventh",
+  "5th": "fifth"
+ },
+ "ipa": {
+  "Millais's": "mˈɪleɪz",
+  "Siddal": "sˈɪdəl",
+  "Hogsmill": "hˈɔɡzmɪl",
+  "Rossetti": "ɹəzˈɛti"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "This girl is drowning.",
+     0.52,
+     0.88
+    ],
+    [
+     "And she is singing.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "Her eyes are open.",
+     0.39,
+     0.92
+    ],
+    [
+     "Her hands are open.",
+     0.39,
+     0.92
+    ],
+    [
+     "She isn't fighting the water.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "The woman who posed for her",
+     0.2,
+     0.92
+    ],
+    [
+     "lay in a bath full of water.",
+     0.52,
+     0.92
+    ],
+    [
+     "One day,",
+     0.26,
+     0.9
+    ],
+    [
+     "the water went cold.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "Ten years later,",
+     0.26,
+     0.92
+    ],
+    [
+     "she was dead.",
+     0.65,
+     0.88
+    ],
+    [
+     "Seven years after that,",
+     0.26,
+     0.92
+    ],
+    [
+     "they opened her grave.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold5",
+   "perf": [
+    [
+     "So why is this death so beautiful?",
+     4.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "She is Ophelia,",
+     0.26,
+     0.92
+    ],
+    [
+     "from Shakespeare's *Hamlet.*",
+     0.52,
+     0.92
+    ],
+    [
+     "The man she loves has killed her father.",
+     0.52,
+     0.92
+    ],
+    [
+     "Grief drives her mad.",
+     0.78,
+     0.88
+    ],
+    [
+     "She climbs a willow to hang flowers on it.",
+     0.39,
+     0.92
+    ],
+    [
+     "A branch breaks.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "In the play,",
+     0.26,
+     0.92
+    ],
+    [
+     "her clothes spread wide,",
+     0.26,
+     0.9
+    ],
+    [
+     "and for a while they held her up,",
+     0.26,
+     0.92
+    ],
+    [
+     "while she sang old songs.",
+     0.52,
+     0.9
+    ],
+    [
+     "Then they filled with water,",
+     0.26,
+     0.92
+    ],
+    [
+     "and pulled her down,",
+     0.26,
+     0.9
+    ],
+    [
+     "to *muddy death.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "This painting is the moment in between.",
+     0.65,
+     0.9
+    ],
+    [
+     "Look at her dress.",
+     0.39,
+     0.92
+    ],
+    [
+     "Spread out on the water,",
+     0.26,
+     0.92
+    ],
+    [
+     "still holding her up.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Now look at her hands.",
+     0.52,
+     0.92
+    ],
+    [
+     "Palms open,",
+     0.26,
+     0.9
+    ],
+    [
+     "turned up to the sky.",
+     0.65,
+     0.9
+    ],
+    [
+     "A scholar reads it as surrender.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "Now her mouth.",
+     0.52,
+     0.9
+    ],
+    [
+     "Her lips are parted.",
+     0.52,
+     0.9
+    ],
+    [
+     "A Victorian critic wrote that she",
+     0.2,
+     0.92
+    ],
+    [
+     "*sings her own death-dirge.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "The same scholar sees something else in them.",
+     0.65,
+     0.9
+    ],
+    [
+     "Perhaps,",
+     0.26,
+     0.9
+    ],
+    [
+     "it's a moment of pleasure.",
+     0.78,
+     0.88
+    ],
+    [
+     "Another writer goes further:",
+     0.26,
+     0.92
+    ],
+    [
+     "her death throes can be read as ecstasy.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1h",
+   "perf": [
+    [
+     "Here is the secret of this painting.",
+     0.65,
+     0.9
+    ],
+    [
+     "It turns a girl's death into something you want to look at.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1i",
+   "perf": [
+    [
+     "She is on display.",
+     0.39,
+     0.9
+    ],
+    [
+     "Perfect.",
+     0.52,
+     0.88
+    ],
+    [
+     "Forever on her back in the water.",
+     0.78,
+     0.88
+    ],
+    [
+     "And the real woman inside this painting",
+     0.2,
+     0.92
+    ],
+    [
+     "paid for that beauty.",
+     0.65,
+     0.88
+    ],
+    [
+     "Three times.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "Before there was a girl,",
+     0.26,
+     0.92
+    ],
+    [
+     "there was a river.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "In the summer of 1851,",
+     0.26,
+     0.92
+    ],
+    [
+     "John Everett Millais is twenty-two,",
+     0.26,
+     0.92
+    ],
+    [
+     "one of the young rebels",
+     0.2,
+     0.92
+    ],
+    [
+     "of the Pre-Raphaelite Brotherhood.",
+     0.65,
+     0.92
+    ],
+    [
+     "painting everything from life.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "So he paints the river first:",
+     0.39,
+     0.92
+    ],
+    [
+     "the Hogsmill,",
+     0.26,
+     0.9
+    ],
+    [
+     "in Surrey.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "He sits under an umbrella,",
+     0.26,
+     0.92
+    ],
+    [
+     "for eleven hours a day.",
+     0.65,
+     0.9
+    ],
+    [
+     "Two swans keep watching him from the exact spot he wants to paint.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "He jokes about it in a letter.",
+     0.52,
+     0.9
+    ],
+    [
+     "The wind might blow him into the water,",
+     0.26,
+     0.92
+    ],
+    [
+     "he writes,",
+     0.26,
+     0.9
+    ],
+    [
+     "and he'd become *intimate with the feelings of Ophelia*",
+     0.2,
+     0.88
+    ],
+    [
+     "*when that lady sank to muddy death.*",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "He paints that bank for five months.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "Look closely.",
+     0.52,
+     0.9
+    ],
+    [
+     "Almost every flower means something.",
+     0.65,
+     0.9
+    ],
+    [
+     "The daisies by her hand:",
+     0.26,
+     0.92
+    ],
+    [
+     "innocence.",
+     0.78,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2h",
+   "perf": [
+    [
+     "And around her neck,",
+     0.26,
+     0.92
+    ],
+    [
+     "a chain of violets.",
+     0.52,
+     0.9
+    ],
+    [
+     "Faithfulness.",
+     0.52,
+     0.88
+    ],
+    [
+     "And death in the young.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2i",
+   "perf": [
+    [
+     "The river was ready.",
+     0.52,
+     0.9
+    ],
+    [
+     "Now he needed a real woman",
+     0.2,
+     0.92
+    ],
+    [
+     "to put in it.",
+     3.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "Her name is Elizabeth Siddal.",
+     0.52,
+     0.9
+    ],
+    [
+     "Lizzie, to her friends.",
+     0.65,
+     0.9
+    ],
+    [
+     "A painter spotted her through an open door,",
+     0.2,
+     0.92
+    ],
+    [
+     "sewing in a hat shop.",
+     0.65,
+     0.9
+    ],
+    [
+     "Tall,",
+     0.26,
+     0.9
+    ],
+    [
+     "with red, coppery hair.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "Back in his London studio,",
+     0.26,
+     0.92
+    ],
+    [
+     "Millais buys an old dress,",
+     0.26,
+     0.92
+    ],
+    [
+     "flowered all over in silver,",
+     0.26,
+     0.9
+    ],
+    [
+     "for four pounds.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "Then he fills a bath.",
+     0.65,
+     0.9
+    ],
+    [
+     "Lizzie gets in,",
+     0.26,
+     0.92
+    ],
+    [
+     "in the dress,",
+     0.26,
+     0.9
+    ],
+    [
+     "and lies back.",
+     0.78,
+     0.88
+    ],
+    [
+     "Oil lamps burn under the tub",
+     0.2,
+     0.92
+    ],
+    [
+     "to keep the water warm.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "One day,",
+     0.39,
+     0.9
+    ],
+    [
+     "the lamps go out.",
+     0.78,
+     0.88
+    ],
+    [
+     "Millais doesn't notice.",
+     0.52,
+     0.88
+    ],
+    [
+     "He is too absorbed in his painting.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "And she doesn't complain.",
+     0.52,
+     0.88
+    ],
+    [
+     "She stays there,",
+     0.26,
+     0.9
+    ],
+    [
+     "in water going cold,",
+     0.39,
+     0.88
+    ],
+    [
+     "until she is *quite benumbed.*",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "She falls ill.",
+     0.52,
+     0.88
+    ],
+    [
+     "Her father threatens to sue Millais",
+     0.2,
+     0.92
+    ],
+    [
+     "for fifty pounds.",
+     0.52,
+     0.9
+    ],
+    [
+     "In the end,",
+     0.26,
+     0.92
+    ],
+    [
+     "Millais pays the doctor's bill.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3g",
+   "perf": [
+    [
+     "Now look at her face again.",
+     0.65,
+     0.9
+    ],
+    [
+     "The pale skin.",
+     0.39,
+     0.9
+    ],
+    [
+     "The parted lips.",
+     0.78,
+     0.88
+    ],
+    [
+     "That's a real woman,",
+     0.26,
+     0.9
+    ],
+    [
+     "lying still,",
+     0.26,
+     0.9
+    ],
+    [
+     "in a cooling bath.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3h",
+   "perf": [
+    [
+     "In December 1851,",
+     0.26,
+     0.92
+    ],
+    [
+     "before Ophelia was even finished,",
+     0.26,
+     0.92
+    ],
+    [
+     "a collector had already bought the painting,",
+     0.26,
+     0.92
+    ],
+    [
+     "for three hundred guineas.",
+     0.78,
+     0.88
+    ],
+    [
+     "The painting's price was paid.",
+     0.52,
+     0.88
+    ],
+    [
+     "Hers was just beginning.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "Lizzie Siddal didn't want to be only a face.",
+     0.52,
+     0.9
+    ],
+    [
+     "She wanted to paint.",
+     1.04,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "England's most famous art critic,",
+     0.2,
+     0.92
+    ],
+    [
+     "John Ruskin,",
+     0.26,
+     0.9
+    ],
+    [
+     "saw her drawings,",
+     0.26,
+     0.92
+    ],
+    [
+     "and offered her a hundred and fifty pounds a year",
+     0.2,
+     0.92
+    ],
+    [
+     "for everything she made.",
+     0.78,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "In 1857,",
+     0.26,
+     0.92
+    ],
+    [
+     "she showed her work beside the men of the Brotherhood:",
+     0.39,
+     0.92
+    ],
+    [
+     "the only woman among them.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "She loved one of them:",
+     0.26,
+     0.92
+    ],
+    [
+     "Dante Gabriel Rossetti.",
+     0.52,
+     0.9
+    ],
+    [
+     "He drew her again and again,",
+     0.26,
+     0.92
+    ],
+    [
+     "but kept putting off the wedding.",
+     0.52,
+     0.9
+    ],
+    [
+     "They married in 1860.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "But she was often ill.",
+     0.52,
+     0.9
+    ],
+    [
+     "For her illness,",
+     0.26,
+     0.9
+    ],
+    [
+     "she took laudanum:",
+     0.39,
+     0.88
+    ],
+    [
+     "opium,",
+     0.26,
+     0.88
+    ],
+    [
+     "dissolved in alcohol.",
+     0.65,
+     0.9
+    ],
+    [
+     "She became addicted.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "In 1861,",
+     0.26,
+     0.92
+    ],
+    [
+     "their daughter was born dead.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "On the 11th of February 1862,",
+     0.26,
+     0.92
+    ],
+    [
+     "Rossetti came home",
+     0.2,
+     0.92
+    ],
+    [
+     "and found her unconscious.",
+     0.65,
+     0.88
+    ],
+    [
+     "She had taken an overdose of laudanum.",
+     0.65,
+     0.88
+    ],
+    [
+     "A few hours later,",
+     0.26,
+     0.9
+    ],
+    [
+     "she was dead.",
+     0.65,
+     0.88
+    ],
+    [
+     "She was thirty-two.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4h",
+   "perf": [
+    [
+     "The inquest said accidental death.",
+     0.52,
+     0.9
+    ],
+    [
+     "Rossetti told it",
+     0.2,
+     0.92
+    ],
+    [
+     "she took the drug to *quiet her nerves.*",
+     0.78,
+     0.88
+    ],
+    [
+     "Many scholars think it was suicide.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4i",
+   "perf": [
+    [
+     "In *Hamlet,*",
+     0.26,
+     0.9
+    ],
+    [
+     "at Ophelia's grave,",
+     0.26,
+     0.9
+    ],
+    [
+     "a priest says it out loud.",
+     0.52,
+     0.9
+    ],
+    [
+     "*Her death was doubtful.*",
+     1.3,
+     0.86
+    ],
+    [
+     "So was Lizzie's.",
+     0.78,
+     0.88
+    ],
+    [
+     "That was the second price.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "At her funeral,",
+     0.26,
+     0.92
+    ],
+    [
+     "Rossetti did something strange.",
+     0.65,
+     0.88
+    ],
+    [
+     "Into her coffin,",
+     0.26,
+     0.9
+    ],
+    [
+     "he slipped the notebook of his unpublished poems.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "He had written them while she was ill,",
+     0.2,
+     0.92
+    ],
+    [
+     "he told a friend.",
+     0.52,
+     0.9
+    ],
+    [
+     "*I might have been attending to her,*",
+     0.39,
+     0.88
+    ],
+    [
+     "*and now they shall go.*",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "Seven years later,",
+     0.26,
+     0.92
+    ],
+    [
+     "he wanted them back.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "On the night of the 5th of October 1869,",
+     0.26,
+     0.92
+    ],
+    [
+     "in Highgate Cemetery,",
+     0.39,
+     0.92
+    ],
+    [
+     "men opened Lizzie Siddal's grave.",
+     0.78,
+     0.88
+    ],
+    [
+     "Rossetti didn't go.",
+     0.39,
+     0.9
+    ],
+    [
+     "His agent did it for him.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5e",
+   "perf": [
+    [
+     "The book was soaked through.",
+     0.52,
+     0.9
+    ],
+    [
+     "A hole ran right through",
+     0.2,
+     0.92
+    ],
+    [
+     "the poem he wanted most.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5f",
+   "perf": [
+    [
+     "Then a story spread.",
+     0.65,
+     0.9
+    ],
+    [
+     "That when they opened the coffin,",
+     0.26,
+     0.92
+    ],
+    [
+     "her body was *still beautiful.*",
+     0.65,
+     0.88
+    ],
+    [
+     "That her red hair had kept growing after death,",
+     0.26,
+     0.9
+    ],
+    [
+     "until it filled the coffin.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5g",
+   "perf": [
+    [
+     "Rossetti himself wrote to his brother:",
+     0.39,
+     0.92
+    ],
+    [
+     "*All in the coffin was found quite perfect.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5h",
+   "perf": [
+    [
+     "It almost certainly wasn't true.",
+     0.52,
+     0.88
+    ],
+    [
+     "A scholar calls these stories fabrications.",
+     0.52,
+     0.9
+    ],
+    [
+     "But people wanted to believe them.",
+     0.65,
+     0.88
+    ],
+    [
+     "That was the third price.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5i",
+   "perf": [
+    [
+     "A painter laid her in cold water",
+     0.2,
+     0.92
+    ],
+    [
+     "to make a beautiful drowned girl.",
+     0.78,
+     0.88
+    ],
+    [
+     "Her husband made her his memorial painting,",
+     0.26,
+     0.92
+    ],
+    [
+     "in a trance,",
+     0.39,
+     0.9
+    ],
+    [
+     "while a red bird drops a poppy into her hands:",
+     0.39,
+     0.9
+    ],
+    [
+     "the flower opium comes from.",
+     1.04,
+     0.88
+    ],
+    [
+     "And even in her grave,",
+     0.26,
+     0.9
+    ],
+    [
+     "the story was that she was still beautiful.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5j",
+   "perf": [
+    [
+     "So why is this death so beautiful?",
+     0.78,
+     0.88
+    ],
+    [
+     "Because it was made to look that way.",
+     0.52,
+     0.88
+    ],
+    [
+     "Again,",
+     0.26,
+     0.88
+    ],
+    [
+     "and again.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5k",
+   "perf": [
+    [
+     "Look at her one more time.",
+     0.65,
+     0.9
+    ],
+    [
+     "The open hands.",
+     0.52,
+     0.88
+    ],
+    [
+     "The parted lips.",
+     0.78,
+     0.88
+    ],
+    [
+     "She is still singing.",
+     1.04,
+     0.88
+    ],
+    [
+     "And somewhere under the paint,",
+     0.39,
+     0.88
+    ],
+    [
+     "the water is going cold.",
+     0.39,
+     0.84
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "ophelia": {
+   "file": "src/ophelia.jpg",
+   "commons": "File:John Everett Millais - Ophelia - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "face": [
+     0.245,
+     0.6
+    ],
+    "mouth": [
+     0.27,
+     0.597
+    ],
+    "rhand": [
+     0.47,
+     0.575
+    ],
+    "lhand": [
+     0.345,
+     0.725
+    ],
+    "hands": [
+     0.4,
+     0.65
+    ],
+    "neck": [
+     0.31,
+     0.635
+    ],
+    "chest": [
+     0.35,
+     0.65
+    ],
+    "dress": [
+     0.7,
+     0.68
+    ],
+    "fig": [
+     0.45,
+     0.65
+    ],
+    "willow": [
+     0.38,
+     0.33
+    ],
+    "roses": [
+     0.64,
+     0.37
+    ],
+    "bank": [
+     0.14,
+     0.65
+    ],
+    "water": [
+     0.22,
+     0.55
+    ],
+    "low": [
+     0.5,
+     0.56
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "engraving": {
+   "file": "src/engraving.jpg",
+   "commons": "File:Ophelia (Shakespeare, Hamlet, Act 4, Scene 7) MET DP319835.jpg",
+   "points": {
+    "fig": [
+     0.44,
+     0.45
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "huntmillais": {
+   "file": "src/huntmillais.jpg",
+   "commons": "File:Portrait of John Everett Millais by William Holman Hunt.jpg",
+   "points": {
+    "face": [
+     0.55,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "siddalself": {
+   "file": "src/siddalself.jpg",
+   "commons": "File:Elizabeth Siddal - Self Portrait (1853-4).jpg",
+   "points": {
+    "face": [
+     0.57,
+     0.42
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "beata": {
+   "file": "src/beata.jpg",
+   "commons": "File:Dante Gabriel Rossetti - Beata Beatrix - Google Art Project.jpg",
+   "long": 3840,
+   "points": {
+    "face": [
+     0.45,
+     0.24
+    ],
+    "bird": [
+     0.66,
+     0.66
+    ],
+    "hands": [
+     0.62,
+     0.8
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "regina": {
+   "file": "src/regina.jpg",
+   "commons": "File:Dante Gabriel Rossetti - Regina Cordium (1860).jpg",
+   "points": {
+    "face": [
+     0.38,
+     0.32
+    ],
+    "hair": [
+     0.45,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "ruskin": {
+   "file": "src/ruskin.jpg",
+   "commons": "File:Millais Ruskin.jpg",
+   "points": {
+    "face": [
+     0.62,
+     0.15
+    ],
+    "fig": [
+     0.6,
+     0.4
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "agnes": {
+   "file": "src/agnes.jpg",
+   "commons": "File:Elizabeth Siddal - St Agnes' Eve.jpg",
+   "points": {
+    "fig": [
+     0.5,
+     0.4
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "delacroix": {
+   "file": "src/delacroix.jpg",
+   "commons": "File:Eugène Delacroix - La mort d'Ophélie, 1853 (Louvre).jpg",
+   "points": {
+    "fig": [
+     0.58,
+     0.58
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "hogsmill": {
+   "file": "src/hogsmill.jpg",
+   "commons": "File:Hogsmill River in Hogsmill LNR.JPG",
+   "credit": "Photo: Dudley Miles, CC BY-SA 3.0",
+   "points": {
+    "water": [
+     0.5,
+     0.62
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "highgate": {
+   "file": "src/highgate.jpg",
+   "commons": "File:The Egyptian Avenue, Highgate West Cemetery - geograph.org.uk - 5870532.jpg",
+   "credit": "Photo: Marathon, CC BY-SA 2.0",
+   "points": {
+    "avenue": [
+     0.55,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "grave": {
+   "file": "src/grave2.jpg",
+   "commons": "File:Rossetti family grave in Highgate Cemetery.jpg",
+   "credit": "Photo: Simon Edwards Esq, CC BY-SA 4.0",
+   "points": {
+    "stone": [
+     0.79,
+     0.36
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "siddalyale": {
+   "file": "src/siddalyale.jpg",
+   "commons": "File:Dante Gabriel Rossetti - Miss Elizabeth Siddal - B1975.4.681 - Yale Center for British Art.jpg",
+   "points": {
+    "face": [
+     0.56,
+     0.12
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "bottle": {
+   "file": "src/bottle.jpg",
+   "commons": "File:Empty bottle for opium tincture, London, England, 1880-1940 Wellcome L0058761.jpg",
+   "credit": "Wellcome Collection, CC BY 4.0",
+   "points": {
+    "label": [
+     0.5,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "rossetti": {
+   "file": "src/rossetti.jpg",
+   "commons": "File:Carrol, Lewis - Dante Gabriel Rossetti (1828-1882) (Zeno Fotografie).jpg",
+   "points": {
+    "face": [
+     0.48,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "siddalwindow": {
+   "file": "src/siddalwindow.jpg",
+   "commons": "File:Dante Gabriel Rossetti - Portrait of Elizabeth Siddal, seated at a window.jpg",
+   "points": {
+    "face": [
+     0.45,
+     0.14
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "millaisself": {
+   "file": "src/millaisself.jpg",
+   "commons": "File:Millais - Self-Portrait.jpg",
+   "points": {
+    "face": [
+     0.43,
+     0.22
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": "cold1",
+   "img": "ophelia",
+   "from": "face@2.2",
+   "to": "face@2.3"
+  },
+  {
+   "at": "cold2",
+   "img": "ophelia",
+   "from": "low@1.12",
+   "to": "low@1.16",
+   "hit": "big"
+  },
+  {
+   "at": "cold2.4-0.10",
+   "img": "ophelia",
+   "from": "hands@1.6",
+   "to": "hands@1.7",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "siddalself",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 0.8
+  },
+  {
+   "at": "cold3.13-0.10",
+   "img": "ophelia",
+   "from": "face@1.5",
+   "to": "face@1.58",
+   "gray": 0.6,
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "highgate",
+   "from": "avenue@1.05",
+   "to": "avenue@1.1",
+   "gray": 1,
+   "dim": 0.2,
+   "fade": 0.8
+  },
+  {
+   "at": "cold5",
+   "img": "ophelia",
+   "from": "fig@1.2",
+   "to": "fig@1.26",
+   "fade": 0.8
+  },
+  {
+   "at": "c1b",
+   "img": "delacroix",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.2
+  },
+  {
+   "at": "c1b.8-0.10",
+   "img": "ophelia",
+   "from": "willow@1.8",
+   "to": "willow@1.88",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "engraving",
+   "from": "fig@1.6",
+   "to": "fig@1.7",
+   "gray": 1,
+   "dim": 0.15,
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.20-0.10",
+   "img": "ophelia",
+   "from": "water@1.3",
+   "to": "water@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "ophelia",
+   "from": "low@1.12",
+   "to": "low@1.16",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.7-0.10",
+   "img": "ophelia",
+   "from": "dress@1.5",
+   "to": "dress@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "ophelia",
+   "from": "hands@1.7",
+   "to": "hands@1.82",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.12-0.10",
+   "img": "ophelia",
+   "from": "rhand@2.4",
+   "to": "rhand@2.52",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "ophelia",
+   "from": "mouth@2.8",
+   "to": "mouth@2.95",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "ophelia",
+   "from": "chest@1.8",
+   "to": "chest@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.14-0.10",
+   "img": "ophelia",
+   "from": "face@2.4",
+   "to": "face@2.52",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h",
+   "img": "ophelia",
+   "from": "low@1.12",
+   "to": "low@1.16",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i",
+   "img": "ophelia",
+   "from": "fig@1.4",
+   "to": "fig@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i.12-0.10",
+   "img": "ophelia",
+   "from": "face@1.7",
+   "to": "face@1.8",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "hogsmill",
+   "from": "water@1.0",
+   "to": "water@1.06",
+   "fade": 1.2
+  },
+  {
+   "at": "c2b",
+   "img": "huntmillais",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.19-0.10",
+   "img": "ophelia",
+   "from": "bank@1.3",
+   "to": "bank@1.36",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "ophelia",
+   "from": "bank@1.4",
+   "to": "bank@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "ophelia",
+   "from": "roses@1.8",
+   "to": "roses@1.88",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "huntmillais",
+   "from": "face@1.2",
+   "to": "face@1.28",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e.17-0.10",
+   "img": "ophelia",
+   "from": "water@1.5",
+   "to": "water@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "ophelia",
+   "from": "low@1.12",
+   "to": "low@1.16",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "ophelia",
+   "from": "lhand@2.5",
+   "to": "lhand@2.62",
+   "fade": 1.0
+  },
+  {
+   "at": "c2h",
+   "img": "ophelia",
+   "from": "neck@2.8",
+   "to": "neck@2.95",
+   "fade": 1.0
+  },
+  {
+   "at": "c2i",
+   "img": "ophelia",
+   "from": "face@1.5",
+   "to": "face@1.58",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "siddalself",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.2
+  },
+  {
+   "at": "c3a.9-0.10",
+   "img": "siddalwindow",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c3a.22-0.10",
+   "img": "regina",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c3b",
+   "img": "ophelia",
+   "from": "chest@2.4",
+   "to": "chest@2.52",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "engraving",
+   "from": "fig@1.75",
+   "to": "fig@1.85",
+   "gray": 1,
+   "dim": 0.15,
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.14-0.10",
+   "img": "siddalyale",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "ophelia",
+   "from": "water@1.6",
+   "to": "water@1.7",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.6-0.10",
+   "img": "huntmillais",
+   "from": "face@1.3",
+   "to": "face@1.38",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "ophelia",
+   "from": "face@1.8",
+   "to": "face@1.92",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "siddalyale",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.12-0.10",
+   "img": "millaisself",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3g",
+   "img": "ophelia",
+   "from": "face@2.4",
+   "to": "face@2.52",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g.12-0.10",
+   "img": "ophelia",
+   "from": "face@2.8",
+   "to": "face@2.95",
+   "fade": 1.0
+  },
+  {
+   "at": "c3h",
+   "img": "ophelia",
+   "from": "low@1.12",
+   "to": "low@1.16",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c3h.19-0.10",
+   "img": "ophelia",
+   "from": "face@1.4",
+   "to": "face@1.48",
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "siddalself",
+   "from": "face@1.05",
+   "to": "face@1.12",
+   "fade": 1.2
+  },
+  {
+   "at": "c4b",
+   "img": "ruskin",
+   "from": "fig@0.62",
+   "to": "fig@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "agnes",
+   "from": "fig@0.62",
+   "to": "fig@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "rossetti",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.8-0.10",
+   "img": "siddalyale",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.20-0.10",
+   "img": "regina",
+   "from": "face@1.2",
+   "to": "face@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "bottle",
+   "from": "label@1.0",
+   "to": "label@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e.8-0.10",
+   "img": "siddalwindow",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "siddalself",
+   "from": "face@1.2",
+   "to": "face@1.28",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4g",
+   "img": "siddalyale",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "gray": 0.8,
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.13-0.10",
+   "img": "bottle",
+   "from": "label@1.15",
+   "to": "label@1.22",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.20-0.10",
+   "img": "ophelia",
+   "from": "face@1.6",
+   "to": "face@1.7",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4h",
+   "img": "rossetti",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c4h.16-0.10",
+   "img": "siddalself",
+   "from": "face@1.35",
+   "to": "face@1.43",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c4i",
+   "img": "delacroix",
+   "from": "fig@1.2",
+   "to": "fig@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c4i.15-0.10",
+   "img": "ophelia",
+   "from": "face@1.7",
+   "to": "face@1.8",
+   "fade": 1.0
+  },
+  {
+   "at": "c5a",
+   "img": "rossetti",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 0.5,
+   "fade": 1.2
+  },
+  {
+   "at": "c5a.7-0.10",
+   "img": "regina",
+   "from": "hair@1.0",
+   "to": "hair@1.06",
+   "gray": 0.7,
+   "dim": 0.1,
+   "fade": 1.0
+  },
+  {
+   "at": "c5b",
+   "img": "rossetti",
+   "from": "face@1.15",
+   "to": "face@1.22",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c5c",
+   "img": "grave",
+   "from": "stone@1.0",
+   "to": "stone@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d",
+   "img": "highgate",
+   "from": "avenue@1.05",
+   "to": "avenue@1.12",
+   "gray": 0.6,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.17-0.10",
+   "img": "rossetti",
+   "from": "face@1.3",
+   "to": "face@1.38",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c5e",
+   "img": "grave",
+   "from": "stone@1.12",
+   "to": "stone@1.2",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c5f",
+   "img": "regina",
+   "from": "hair@1.1",
+   "to": "hair@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.15-0.10",
+   "img": "regina",
+   "from": "face@1.3",
+   "to": "face@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g",
+   "img": "rossetti",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c5h",
+   "img": "siddalself",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h.11-0.10",
+   "img": "siddalyale",
+   "from": "face@1.1",
+   "to": "face@1.16",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i",
+   "img": "ophelia",
+   "from": "fig@1.2",
+   "to": "fig@1.26",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i.14-0.40",
+   "img": "beata",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i.23-0.10",
+   "img": "beata",
+   "from": "bird@1.3",
+   "to": "bird@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i.38-0.10",
+   "img": "grave",
+   "from": "stone@1.0",
+   "to": "stone@1.06",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c5j",
+   "img": "ophelia",
+   "from": "low@1.12",
+   "to": "low@1.16",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5k",
+   "img": "ophelia",
+   "from": "hands@1.8",
+   "to": "hands@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c5k.9-0.10",
+   "img": "ophelia",
+   "from": "mouth@2.6",
+   "to": "mouth@2.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c5k.16-0.10",
+   "img": "ophelia",
+   "from": "face@2.85",
+   "to": "face@2.97",
+   "fade": 1.2
+  },
+  {
+   "at": "c5k$+0.30",
+   "img": "ophelia",
+   "from": "low@1.12",
+   "to": "low@1.15",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold5$+0.20",
+   "to": "cold5$+2.40",
+   "kicker": "JOHN EVERETT MILLAIS · 1851–2",
+   "text": "Ophelia"
+  },
+  {
+   "type": "chapter",
+   "from": "cold5$+3.20",
+   "to": "c1b+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Look at Her Hands"
+  },
+  {
+   "type": "chapter",
+   "from": "c1i$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "The River"
+  },
+  {
+   "type": "chapter",
+   "from": "c2i$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Bath"
+  },
+  {
+   "type": "chapter",
+   "from": "c3h$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "Doubtful"
+  },
+  {
+   "type": "chapter",
+   "from": "c4i$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "Still Beautiful"
+  },
+  {
+   "type": "label",
+   "from": "cold4+0.30",
+   "to": "cold4$+0.60",
+   "text": "HIGHGATE CEMETERY · LONDON"
+  },
+  {
+   "type": "credit",
+   "from": "cold4+0.30",
+   "to": "cold4$+0.60",
+   "text": "Photo: Marathon, CC BY-SA 2.0"
+  },
+  {
+   "type": "label",
+   "from": "c1b+0.40",
+   "to": "c1b.8-0.30",
+   "text": "DELACROIX · OPHELIA, 1853"
+  },
+  {
+   "type": "label",
+   "from": "c1c+0.40",
+   "to": "c1c.20-0.30",
+   "text": "ENGRAVING AFTER MILLAIS"
+  },
+  {
+   "type": "quote",
+   "from": "c1i-0.20",
+   "to": "c1i.12-0.40",
+   "text": "In our memory she will survive as a beautiful dead body.",
+   "sub": "ELISABETH BRONFEN · TATE ETC."
+  },
+  {
+   "type": "label",
+   "from": "c2a+0.40",
+   "to": "c2a$+0.80",
+   "text": "HOGSMILL RIVER · SURREY"
+  },
+  {
+   "type": "credit",
+   "from": "c2a+0.40",
+   "to": "c2a$+0.80",
+   "text": "Photo: Dudley Miles, CC BY-SA 3.0"
+  },
+  {
+   "type": "lower",
+   "from": "c2b.5+0.20",
+   "to": "c2b.19-0.30",
+   "text": "John Everett Millais",
+   "sub": "1829–1896 · DRAWN BY HOLMAN HUNT, 1853"
+  },
+  {
+   "type": "lower",
+   "from": "c3a+0.40",
+   "to": "c3a.9-0.30",
+   "text": "Elizabeth Siddal",
+   "sub": "1829–1862 · SELF-PORTRAIT"
+  },
+  {
+   "type": "lower",
+   "from": "c4b+0.30",
+   "to": "c4b$+0.60",
+   "text": "John Ruskin",
+   "sub": "1819–1900 · PAINTED BY MILLAIS"
+  },
+  {
+   "type": "label",
+   "from": "c4c+0.30",
+   "to": "c4c$+0.60",
+   "text": "SIDDAL · ST AGNES' EVE"
+  },
+  {
+   "type": "lower",
+   "from": "c4d.5+0.20",
+   "to": "c4d.8-0.30",
+   "text": "Dante Gabriel Rossetti",
+   "sub": "1828–1882 · PHOTOGRAPHED BY LEWIS CARROLL"
+  },
+  {
+   "type": "credit",
+   "from": "c4e+0.30",
+   "to": "c4e.8-0.30",
+   "text": "Wellcome Collection, CC BY 4.0"
+  },
+  {
+   "type": "credit",
+   "from": "c5c+0.30",
+   "to": "c5c$+0.60",
+   "text": "Photo: Simon Edwards Esq, CC BY-SA 4.0"
+  },
+  {
+   "type": "credit",
+   "from": "c5d+0.30",
+   "to": "c5d.17-0.30",
+   "text": "Photo: Marathon, CC BY-SA 2.0"
+  },
+  {
+   "type": "credit",
+   "from": "c5e+0.30",
+   "to": "c5e$+0.60",
+   "text": "Photo: Simon Edwards Esq, CC BY-SA 4.0"
+  },
+  {
+   "type": "quote",
+   "from": "c5g+0.30",
+   "to": "c5g$+1.00",
+   "text": "All in the coffin was found quite perfect.",
+   "sub": "ROSSETTI TO HIS BROTHER · 13 OCTOBER 1869"
+  },
+  {
+   "type": "label",
+   "from": "c5i.14+0.10",
+   "to": "c5i.38-0.30",
+   "text": "ROSSETTI · BEATA BEATRIX"
+  },
+  {
+   "type": "credit",
+   "from": "c5i.38+0.30",
+   "to": "c5i$+0.60",
+   "text": "Photo: Simon Edwards Esq, CC BY-SA 4.0"
+  },
+  {
+   "type": "end",
+   "from": "c5k$+5.60",
+   "to": "c5k$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold5$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (12 Dec 2026): Schumann's Träumerei (a dream, for the drowning girl and the looking); Debussy's first Arabesque (flowing water, for the river and the flowers); Satie's first Gnossienne (uneasy, for the bath going cold); Fauré's Élégie (cello lament, for Lizzie's life and death); Chopin's C minor nocturne B. 108 for the coffin, the legend and the ending, playing out under the closing frame and the end screen. RMS in 10-s windows: Träumerei −31…−35 (+6 dB), Arabesque −31…−41 (+8), Gnossienne −18 (−3), Élégie −17…−30, Nocturne −17…−24 (−1). Leading silences measured (silencedetect −50 dB): starts set just before the first note.",
+  "tracks": [
+   {
+    "file": "src/music/m_dream.ogg",
+    "commons": "File:Robert Schumann - scenes from childhood, op. 15 - vii. dreaming.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0.48,
+    "gain_db": 6,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Schumann, Kinderszenen op. 15, VII. Träumerei · Musopen, public domain"
+   },
+   {
+    "file": "src/music/m_arabesque.ogg",
+    "commons": "File:Claude Debussy - Première Arabesque - Patrizia Prati.ogg",
+    "from": "c1i$-0.50",
+    "to": "c3a+1.50",
+    "start": 2.33,
+    "gain_db": 8,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Debussy, Première Arabesque · Patrizia Prati, CC BY-SA 4.0"
+   },
+   {
+    "file": "src/music/m_gnossienne.ogg",
+    "commons": "File:Erik Satie - Gnossienne no 1.ogg",
+    "from": "c2i$-0.50",
+    "to": "c4a+1.50",
+    "start": 0.0,
+    "gain_db": -3,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Satie, Gnossienne no. 1 · recording on Wikimedia Commons, CC BY-SA 3.0"
+   },
+   {
+    "file": "src/music/m_elegie.ogg",
+    "commons": "File:Faure - Elegie.ogg",
+    "from": "c3h$-0.50",
+    "to": "c5a+1.50",
+    "start": 3.1,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Fauré, Élégie op. 24 · Hans Goldstein (cello), Eli Kalman (piano), CC BY-SA 2.0"
+   },
+   {
+    "file": "src/music/m_nocturne.flac",
+    "commons": "File:Chopin - Nocturne No. 21 in C minor, B. 108 (Diana Hughes).flac",
+    "from": "c4i$-0.50",
+    "start": 0.64,
+    "gain_db": -1,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Chopin, Nocturne in C minor, B. 108 · Diana Hughes, public domain"
+   }
+  ],
+  "drops": [
+   [
+    "c1h-0.90",
+    "c1h"
+   ],
+   [
+    "c4i.11-0.90",
+    "c4i.11"
+   ],
+   [
+    "c5j-0.90",
+    "c5j"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Ophelia by Sir John Everett Millais (1829–1896), 1851–2, oil on canvas, 762 x 1118 mm (almost four feet wide), Tate Britain, presented by Sir Henry Tate in 1894; one of the most popular Pre-Raphaelite works in the Tate collection",
+   "source": "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia ; https://www.tate.org.uk/tate-etc/issue-3-spring-2005/microtate-3"
+  },
+  {
+   "claim": "In Hamlet, Ophelia is driven mad when her father Polonius is murdered by her lover Hamlet; her death is not shown on stage but reported by Queen Gertrude: she climbed a willow over a brook to hang her garlands, a sliver broke, she fell; 'Her clothes spread wide, / And mermaid-like awhile they bore her up; / Which time she chanted snatches of old tunes' … 'Till that her garments, heavy with their drink, / Pulled the poor wretch from her melodious lay / To muddy death.'",
+   "source": "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia ; https://www.folger.edu/explore/shakespeares-works/hamlet/read/4/7/"
+  },
+  {
+   "claim": "Elisabeth Bronfen (Tate Etc.): the palms of her hands open upwards suggesting she is abandoning herself to some higher force; with her partially opened lips they 'evoke something else as well. Perhaps she is in the process of receiving something; perhaps she is caught in a moment of solitary enjoyment'; 'Lying forever on her back in a stream … she is perfected'; 'She is on display for an implicit spectator'; 'in our memory she will survive as a beautiful dead body'",
+   "source": "https://www.tate.org.uk/tate-etc/issue-3-spring-2005/microtate-3"
+  },
+  {
+   "claim": "Lucinda Hawksley (Tate Etc.): 'Ophelia's death throes can be read as a moment of ecstasy'",
+   "source": "https://www.tate.org.uk/tate-etc/issue-3-spring-2005/microtate-3"
+  },
+  {
+   "claim": "The critic M. H. Spielmann wrote that 'the distraught Ophelia sings her own death-dirge, just as she sinks beneath the water with eyes wide open'",
+   "source": "https://archive.org/download/lifelettersofsir01milliala/lifelettersofsir01milliala_djvu.txt"
+  },
+  {
+   "claim": "Millais (born 8 June 1829) was a founder member of the Pre-Raphaelite Brotherhood, which painted directly from nature, as truthfully as possible; he painted the landscape first, outdoors by the Hogsmill River at Ewell in Surrey, in 1851",
+   "source": "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia ; https://www.tate.org.uk/art/artists/sir-john-everett-millais-bt-385"
+  },
+  {
+   "claim": "Millais's letter from Kingston, 1851: 'I sit tailor-fashion under an umbrella … for eleven hours'; 'The flies of Surrey are more muscular, and have a still greater propensity for probing human flesh'; 'There are two swans who … persisting in watching me from the exact spot I wish to paint'; he is 'in danger of being blown by the wind into the water, and becoming intimate with the feelings of Ophelia when that lady sank to muddy death'",
+   "source": "https://archive.org/download/lifelettersofsir01milliala/lifelettersofsir01milliala_djvu.txt"
+  },
+  {
+   "claim": "He painted the river scene over a period of five months, so flowers that bloom at different times of the year appear next to each other",
+   "source": "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia"
+  },
+  {
+   "claim": "Flower symbolism per Tate: the weeping willow, forsaken love; daisies near her right hand, innocence; pansies floating on the dress, thought and love in vain; the garland of violets around her neck, faithfulness, and also chastity and death in the young",
+   "source": "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia"
+  },
+  {
+   "claim": "The model was Elizabeth Siddal; Walter Deverell saw her through an open door at a milliner's, working with her needle; 'tall and slender, with red, coppery hair' (Arthur Hughes); Tate: discovered working in a hat shop",
+   "source": "https://archive.org/download/lifelettersofsir01milliala/lifelettersofsir01milliala_djvu.txt ; https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia"
+  },
+  {
+   "claim": "Millais bought 'a really splendid lady's ancient dress- all flowered over in silver embroidery … it cost me, old and dirty as it is, four pounds'",
+   "source": "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia"
+  },
+  {
+   "claim": "In his Gower Street studio Siddal posed in a bath full of water kept warm by oil lamps placed underneath; one day the lamps went out unnoticed by Millais, 'so intensely absorbed in his work'; she was kept floating in the cold water 'till she was quite benumbed'; 'She herself never complained'",
+   "source": "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia ; https://archive.org/download/lifelettersofsir01milliala/lifelettersofsir01milliala_djvu.txt"
+  },
+  {
+   "claim": "She became quite ill (a severe cold); her father threatened Millais with an action for £50 damages; the matter was settled and Millais paid the doctor's bill",
+   "source": "https://archive.org/download/lifelettersofsir01milliala/lifelettersofsir01milliala_djvu.txt ; https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia"
+  },
+  {
+   "claim": "Millais, letter of 12 December 1851: 'Mr. Farrer bought the Ophelia the day before yesterday for three hundred guineas' (the figure was painted after 6 December 1851, back in Gower Street; exhibited at the Royal Academy in 1852)",
+   "source": "https://archive.org/download/lifelettersofsir01milliala/lifelettersofsir01milliala_djvu.txt ; https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia"
+  },
+  {
+   "claim": "Siddal became an artist and poet in her own right; in 1855 John Ruskin, shown her work, offered her £150 per annum in exchange for all that she produced",
+   "source": "https://ashmolean.org/node/2795106 ; https://rossettiarchive.iath.virginia.edu/docs/s472.raw.html"
+  },
+  {
+   "claim": "She exhibited at the 1857 Pre-Raphaelite exhibition at Russell Place, the only female artist to do so with the Pre-Raphaelites",
+   "source": "https://ashmolean.org/node/2795106"
+  },
+  {
+   "claim": "Dante Gabriel Rossetti made an extraordinary series of portrait drawings of her; they engaged in the early 1850s but kept postponing their marriage, which took place in 1860 (23 May 1860)",
+   "source": "https://rossettiarchive.iath.virginia.edu/docs/s472.raw.html ; https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/"
+  },
+  {
+   "claim": "She took laudanum (tincture of opium in alcohol) for frequent ill health and became addicted",
+   "source": "https://ashmolean.org/node/2795106 ; https://hekint.org/2021/09/17/a-very-victorian-drug/"
+  },
+  {
+   "claim": "In 1861 she gave birth to a stillborn daughter",
+   "source": "https://hekint.org/2021/09/17/a-very-victorian-drug/ ; https://ashmolean.org/node/2795106"
+  },
+  {
+   "claim": "Rossetti found her in a coma; she died a few hours later, on 11 February 1862, of a laudanum overdose, aged 32",
+   "source": "https://hekint.org/2021/09/17/a-very-victorian-drug/ ; https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/ ; https://www.sothebys.com/en/articles/the-tragic-death-of-dante-gabriel-rossettis-ethereal-muse-elizabeth-siddal"
+  },
+  {
+   "claim": "The inquest returned a verdict of accidental death; Rossetti said she took the laudanum to 'quiet her nerves'; scholars describe her death as a probable suicide",
+   "source": "https://hekint.org/2021/09/17/a-very-victorian-drug/ ; https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/ ; https://rossettiarchive.iath.virginia.edu/docs/s168.rap.html"
+  },
+  {
+   "claim": "Hamlet, Act 5, Scene 1, the priest at Ophelia's burial: 'Her obsequies have been as far enlarged / As we have warranty. Her death was doubtful'",
+   "source": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/5/1/"
+  },
+  {
+   "claim": "At her funeral Rossetti committed his unpublished manuscript poems to her coffin; according to report he told Ford Madox Brown: 'I have often been writing at those poems when Lizzie was ill and suffering, and I might have been attending to her, and now they shall go'",
+   "source": "https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/ ; https://www.sothebys.com/en/articles/the-tragic-death-of-dante-gabriel-rossettis-ethereal-muse-elizabeth-siddal"
+  },
+  {
+   "claim": "Seven and a half years later, encouraged by his agent Charles Augustus Howell, he had the poems exhumed in Highgate Cemetery on the night of 5 October 1869; Rossetti was not present, Howell supervised",
+   "source": "https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/ ; https://rossettiarchive.iath.virginia.edu/docs/1-1870.exhum.raw.html"
+  },
+  {
+   "claim": "Rossetti to his brother, 13 October 1869: 'All in the coffin was found quite perfect, but the book … is soaked through & through and had to be still further saturated with disinfectants'; later: 'there is a great hole right through all the leaves of Jenny which was the thing I most wanted'",
+   "source": "https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/ ; https://www.sothebys.com/en/articles/the-tragic-death-of-dante-gabriel-rossettis-ethereal-muse-elizabeth-siddal"
+  },
+  {
+   "claim": "The stories that her body was 'still beautiful' and that 'her red hair had grown in death until it filled the coffin' are, in Carl Plasa's words (Connotations, 2024), fabrications, embraced by Rossetti",
+   "source": "https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/"
+  },
+  {
+   "claim": "Rossetti's Beata Beatrix (Tate, c. 1864–70), modelled on Elizabeth Siddal, which he regarded as a memorial to his dead wife: Beatrice in a tranced state, a red bird bearing a poppy, which emblemizes death",
+   "source": "https://rossettiarchive.iath.virginia.edu/docs/s168.rap.html ; https://www.tate.org.uk/art/artworks/rossetti-beata-beatrix-n01279"
+  },
+  {
+   "claim": "Opium, the base of laudanum, is made from the opium poppy",
+   "source": "https://hekint.org/2021/09/17/a-very-victorian-drug/ ; https://www.britannica.com/plant/opium-poppy"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "She Posed as a Drowning Girl… Then They Dug Her Up",
+   "Is This Girl Dying… or in ECSTASY?"
+  ],
+  "description_lead": "John Everett Millais's Ophelia (1851–2, Tate Britain, London) shows Shakespeare's Ophelia floating in a stream, singing as she drowns, her hands and lips open. Millais, 22, painted the river first, by the Hogsmill in Surrey, for five months; then, in his London studio, his model Elizabeth Siddal lay in a bath of water warmed by oil lamps, in an old silver-embroidered dress he bought for four pounds. One day the lamps went out and Millais, absorbed in his work, didn't notice: she stayed in the cold water until she was 'quite benumbed', fell ill, and her father threatened to sue for £50. The painting had already been sold, unfinished, for 300 guineas. Siddal became an artist and poet herself (John Ruskin offered her £150 a year for her work; she was the only woman in the Pre-Raphaelite exhibition of 1857), married Dante Gabriel Rossetti in 1860, lost a stillborn daughter in 1861 and died of a laudanum overdose on 11 February 1862, aged 32: 'accidental death', said the inquest; probably suicide, say scholars. Rossetti buried his unpublished poems in her coffin, and on the night of 5 October 1869 had her grave in Highgate Cemetery opened to get them back. Then came the legend that she was 'still beautiful', her red hair grown to fill the coffin: a fabrication, as a scholar puts it, that people wanted to believe.",
+  "hashtags": [
+   "#arthistory",
+   "#millais",
+   "#ophelia"
+  ],
+  "credits": [
+   "John Everett Millais, Ophelia (Tate Britain), John Ruskin (Ashmolean Museum, Oxford) and the 1866 engraving of Ophelia (Metropolitan Museum of Art, CC0); William Holman Hunt, Portrait of John Everett Millais: public domain, via Wikimedia Commons.",
+   "Elizabeth Siddal, Self-Portrait (1853–4) and St Agnes' Eve; Dante Gabriel Rossetti, Beata Beatrix (Tate Britain), Regina Cordium (1860) and drawings of Elizabeth Siddal (incl. Yale Center for British Art, CC0); Lewis Carroll, photograph of Dante Gabriel Rossetti (1863); Eugène Delacroix, The Death of Ophelia (Louvre): public domain, via Wikimedia Commons.",
+   "The Hogsmill River: photo Dudley Miles, CC BY-SA 3.0, via Wikimedia Commons.",
+   "Highgate West Cemetery, the Egyptian Avenue: photo Marathon (geograph.org.uk), CC BY-SA 2.0, via Wikimedia Commons.",
+   "The Rossetti family grave, Highgate Cemetery: photo Simon Edwards Esq, CC BY-SA 4.0, via Wikimedia Commons.",
+   "Bottle for opium tincture: Wellcome Collection, CC BY 4.0, via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "ophelia",
+   "focus": [
+    0.36,
+    0.63
+   ],
+   "span": 0.3
+  },
+  "intro_chapter": "The Drowning Girl",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia",
+   "https://www.tate.org.uk/tate-etc/issue-3-spring-2005/microtate-3",
+   "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506",
+   "https://www.tate.org.uk/art/artworks/rossetti-beata-beatrix-n01279",
+   "https://archive.org/details/lifelettersofsir01milliala",
+   "https://www.connotations.de/article/lost-and-found-textual-and-intertextual-retrieval-in-dante-gabriel-rossettis-exhumation-letters-and-the-willowwood-sonnets/",
+   "https://rossettiarchive.iath.virginia.edu/docs/s472.raw.html",
+   "https://rossettiarchive.iath.virginia.edu/docs/s168.rap.html",
+   "https://rossettiarchive.iath.virginia.edu/docs/1-1870.exhum.raw.html",
+   "https://ashmolean.org/node/2795106",
+   "https://hekint.org/2021/09/17/a-very-victorian-drug/",
+   "https://www.sothebys.com/en/articles/the-tragic-death-of-dante-gabriel-rossettis-ethereal-muse-elizabeth-siddal",
+   "https://www.folger.edu/explore/shakespeares-works/hamlet/read/4/7/",
+   "https://www.folger.edu/explore/shakespeares-works/hamlet/read/5/1/"
+  ],
+  "pinned_comment": "Before Ophelia, Millais spent five months on that riverbank, and joked in a letter that the wind might blow him in, so he would become \"intimate with the feelings of Ophelia when that lady sank to muddy death.\"\n\nWhen you look at her now, do you see a beautiful painting, or a woman in a cold bath? 👁️"
+ },
+ "chirp_ipa": {
+  "Millais's": "ˈmɪleɪz",
+  "Hogsmill": "ˈhɒɡzmɪl",
+  "Lizzie's": "ˈlɪziz"
+ }
+}
