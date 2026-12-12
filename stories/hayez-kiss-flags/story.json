@@ -1,0 +1,356 @@
+{
+ "slug": "hayez-kiss-flags",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "formula": "F3",
+ "format": "caption",
+ "variant": "scene",
+ "silent": true,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E5",
+  "arm": "A"
+ },
+ "teaser": "The famous kiss that hides two flags",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_nocturne.flac",
+    "commons": "File:Chopin - Nocturne No. 2 in E-flat major, Op. 9 No. 2 (Frank Levy).flac",
+    "from": 0,
+    "start": 1.07,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Chopin, Nocturne in E-flat major, Op. 9 No. 2 · Frank Lévy (Musopen, Set Chopin Free), public domain"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This famous kiss is a young volunteer saying *goodbye.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "foot",
+   "perf": [
+    [
+     "His foot is already on the first *step.*",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "dagger",
+   "perf": [
+    [
+     "Under his cloak, a dagger hangs at his belt.",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "shadow",
+   "perf": [
+    [
+     "Behind them, in the dark, someone is going down the stairs.",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "war",
+   "perf": [
+    [
+     "In 1859, French and Italian troops drove Austria out of Milan.",
+     0.7,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "flags",
+   "perf": [
+    [
+     "Her blue, his red and green: two *flags* in one kiss.",
+     0.8,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Pinacoteca di Brera, in Milan.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1859": "eighteen fifty-nine"
+ },
+ "ipa": {
+  "Pinacoteca": "pˌinəkoʊtˈɛkə",
+  "Brera": "bɹˈɛɹə"
+ },
+ "chirp_ipa": {
+  "Pinacoteca": "pinakoˈtɛːka",
+  "Brera": "ˈbrɛːra",
+  "Hayez": "ˈajets"
+ },
+ "respell": {
+  "Pinacoteca": "pee-nah-koh-TEH-kah",
+  "Brera": "BREH-rah"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:El Beso (Pinacoteca de Brera, Milán, 1859).jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "kiss": [
+     0.56,
+     0.36
+    ],
+    "kissup": [
+     0.56,
+     0.4
+    ],
+    "foot": [
+     0.66,
+     0.84
+    ],
+    "dagger": [
+     0.56,
+     0.585
+    ],
+    "figure": [
+     0.06,
+     0.68
+    ],
+    "couple": [
+     0.56,
+     0.52
+    ],
+    "colors": [
+     0.56,
+     0.5
+    ],
+    "figring": [
+     0.04,
+     0.645
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "kissup@2.6",
+   "to": "kissup@2.45"
+  },
+  {
+   "at": "hook.8-0.05",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "foot-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "foot@2.2",
+   "to": "foot@2.35",
+   "dim": -0.25
+  },
+  {
+   "at": "dagger-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "dagger@3.0",
+   "to": "dagger@3.15"
+  },
+  {
+   "at": "shadow-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "figure@3.2",
+   "to": "figure@3.35",
+   "dim": -0.5
+  },
+  {
+   "at": "war-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "couple@1.3",
+   "to": "couple@1.4",
+   "gray": 1
+  },
+  {
+   "at": "flags-0.12",
+   "img": "painting",
+   "from": "colors@1.6",
+   "to": "colors@1.75",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true
+  }
+ ],
+ "overlays": [
+  {
+   "type": "ring",
+   "at": "shadow.6",
+   "to": "shadow$+0.3",
+   "img": "painting",
+   "point": "figring",
+   "rx": 150,
+   "ry": 230,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "PINACOTECA DI BRERA · MILAN"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "meta": {
+  "painter": "Francesco Hayez",
+  "born": 1791,
+  "died": 1882,
+  "painting": "The Kiss",
+  "year": "1859",
+  "museum": "Pinacoteca di Brera",
+  "city": "Milan",
+  "image": "painting",
+  "image_credit": "Pinacoteca di Brera, Milan, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1882,
+  "note": "Hayez d. 1882: public domain. Commons file tagged public domain. Music: Chopin (d. 1849), Nocturne Op. 9 No. 2, Frank Lévy for Musopen's Set Chopin Free project, public domain on Commons."
+ },
+ "cover": {
+  "question": "Why is this kiss a <i>goodbye</i>?",
+  "name": "FRANCESCO HAYEZ",
+  "work": "The Kiss, 1859",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "span": 0.45,
+  "answered_by": "He is a patriotic volunteer leaving for the Risorgimento wars: his foot is already on the step, a dagger at his belt; painted in 1859, the year French and Italian troops freed Milan, with the colours of both flags"
+ },
+ "facts": [
+  {
+   "claim": "Francesco Hayez, The Kiss (Il bacio), 1859, oil on canvas, 112 × 88 cm, Pinacoteca di Brera, Milan; commissioned by Count Alfonso Maria Visconti (di Saliceto), who left it to Brera (entered 1886)",
+   "source": "https://pinacotecabrera.org/en/collezioni/collezione-on-line/the-kiss/ ; https://www.lombardiabeniculturali.it/opere-arte/schede-complete/RL480-00075/"
+  },
+  {
+   "claim": "For all its medieval setting, the scene conjures up a patriotic volunteer taking leave of his loved one (Brera); in 1872 Federico Dall'Ongaro called it 'the volunteer's kiss'",
+   "source": "https://pinacotecabrera.org/wp-content/uploads/2026/07/ROOM-38-The-Kiss-by-F.-Hayez-DescriVedendo-TEXT.pdf ; https://www.finestresullarte.info/en/works-and-artists/francesco-hayez-s-the-kiss-how-many-and-what-are-the-versions"
+  },
+  {
+   "claim": "His left foot rests on the first of three steps, read as the imminent departure ('the foot on the step: a gesture holding the flight and the farewell')",
+   "source": "https://pinacotecabrera.org/wp-content/uploads/2026/07/ROOM-38-The-Kiss-by-F.-Hayez-DescriVedendo-TEXT.pdf ; https://online.scuola.zanichelli.it/letterautori-files/volume-2/pdf-online/opera_hayez-bacio.pdf"
+  },
+  {
+   "claim": "A dagger is tucked into his belt beneath the open cloak; his face is almost totally concealed by his cap",
+   "source": "https://pinacotecabrera.org/wp-content/uploads/2026/07/ROOM-38-The-Kiss-by-F.-Hayez-DescriVedendo-TEXT.pdf"
+  },
+  {
+   "claim": "Through the pointed arch on the left, a barely perceptible backlit human figure is going down to the floor below",
+   "source": "https://pinacotecabrera.org/wp-content/uploads/2026/07/ROOM-38-The-Kiss-by-F.-Hayez-DescriVedendo-TEXT.pdf"
+  },
+  {
+   "claim": "In 1859 the troops of Victor Emmanuel II, allied with Napoleon III's French army, defeated the Austrians in the Second War of Independence and entered Milan; the painting was shown at the Brera exhibition that year, a few months later (9 September 1859)",
+   "source": "https://pinacotecabrera.org/wp-content/uploads/2026/07/ROOM-38-The-Kiss-by-F.-Hayez-DescriVedendo-TEXT.pdf ; https://www.lombardiabeniculturali.it/opere-arte/schede-complete/RL480-00075/ ; https://www.finestresullarte.info/en/works-and-artists/francesco-hayez-s-the-kiss-how-many-and-what-are-the-versions"
+  },
+  {
+   "claim": "The girl's blue gown and the boy's red hose and green doublet allude to the union of the two tricolour flags of Italy and France",
+   "source": "https://pinacotecabrera.org/wp-content/uploads/2026/07/ROOM-38-The-Kiss-by-F.-Hayez-DescriVedendo-TEXT.pdf ; https://pinacotecabrera.org/en/collezioni/collezione-on-line/the-kiss/"
+  },
+  {
+   "claim": "P.S. Shown in 1859 as 'The Kiss. Episode of Youth. Costumes of the 14th Century'; Hayez painted several later versions; Mazzini called him the nation's 'painter bard'",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/francesco-hayez-s-the-kiss-how-many-and-what-are-the-versions ; https://pinacotecabrera.org/wp-content/uploads/2026/07/ROOM-38-The-Kiss-by-F.-Hayez-DescriVedendo-TEXT.pdf"
+  }
+ ],
+ "caption": "This famous kiss is a goodbye.\n\nFrancesco Hayez painted The Kiss in 1859 for Count Alfonso Maria Visconti. The lovers wear 14th-century costume, but Milan's Pinacoteca di Brera reads the scene as a patriotic volunteer taking leave of the woman he loves. Look at his left foot: it already rests on the first of three steps. Under his open cloak, a dagger is tucked into his belt. His cap hides almost his whole face. And through the dark arch on the left, a barely visible figure is going down the stairs.\n\nThat year, the troops of Victor Emmanuel II and Napoleon III's French army drove the Austrians out of Milan. A few months later, in September 1859, the painting went on show at the Brera exhibition. Her blue gown, his red hose and green doublet: the museum says the colours allude to the two tricolour flags, Italy's and France's, joined in one kiss.\n\nP.S. In 1872 the writer Federico Dall'Ongaro called it \"the volunteer's kiss\". The count left it to Brera, where it arrived in 1886.\n\nIt hangs in the Pinacoteca di Brera, in Milan.\n\n👁️ Had you ever seen the dagger?",
+ "caption_short": "This famous kiss is a goodbye: look at his foot on the step, the dagger, the two flags. Hayez, 1859 👁️",
+ "youtube_title": "Why Is This Kiss a Goodbye? Hayez, The Kiss (1859)",
+ "hashtags_instagram": [
+  "#hayez",
+  "#ilbacio",
+  "#arthistory",
+  "#brera",
+  "#hiddendetails"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#hayez",
+  "#thekiss",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#hayez",
+  "#francescohayez",
+  "#thekiss",
+  "#ilbacio",
+  "#pinacotecadibrera",
+  "#milan",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#risorgimento"
+ ]
+}
