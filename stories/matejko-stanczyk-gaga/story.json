@@ -1,0 +1,379 @@
+{
+ "slug": "matejko-stanczyk-gaga",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "formula": "F3",
+ "format": "caption",
+ "variant": "look-closer",
+ "silent": true,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E5",
+  "arm": "A"
+ },
+ "teaser": "The jester who heard the bad news first",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_mazurka.flac",
+    "commons": "File:Chopin - Mazurka No. 13 in A minor, Op. 17 No. 4 (Edward Neeman).flac",
+    "from": 0,
+    "start": 1.45,
+    "gain_db": 2,
+    "fade_in": 0.1,
+    "fade_out": 2.0,
+    "credit": "Chopin, Mazurka in A minor, Op. 17 No. 4 · Edward Neeman, public domain, via Wikimedia Commons"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Lady Gaga put this sad *fool* on her album.",
+     0.55,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "ball",
+   "perf": [
+    [
+     "Behind him, the royal court dances at a ball.",
+     0.45,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "letter",
+   "perf": [
+    [
+     "On the table, a letter: Smolensk has fallen to *Moscow.*",
+     0.55,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "stick",
+   "perf": [
+    [
+     "His jester's stick lies on the floor.",
+     0.45,
+     0.94
+    ]
+   ]
+  },
+  {
+   "id": "comet",
+   "perf": [
+    [
+     "Outside, a comet falls past the cathedral tower.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "face",
+   "perf": [
+    [
+     "The painter gave the jester his own *face.*",
+     0.55,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "map",
+   "perf": [
+    [
+     "In 1862, Poland was gone from the *map.*",
+     0.7,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the National Museum, in Warsaw.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1862": "eighteen sixty-two"
+ },
+ "ipa": {},
+ "chirp_ipa": {},
+ "respell": {},
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:Jan Matejko, Stańczyk.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.505,
+     0.26
+    ],
+    "faceup": [
+     0.505,
+     0.31
+    ],
+    "jester": [
+     0.48,
+     0.42
+    ],
+    "letter": [
+     0.25,
+     0.45
+    ],
+    "stick": [
+     0.73,
+     0.86
+    ],
+    "ball": [
+     0.88,
+     0.33
+    ],
+    "comet": [
+     0.05,
+     0.1
+    ],
+    "cometring": [
+     0.025,
+     0.095
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "faceup@2.7",
+   "to": "faceup@2.55"
+  },
+  {
+   "at": "hook.5-0.05",
+   "img": "painting",
+   "from": "jester@1.0",
+   "to": "jester@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ball-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "ball@2.0",
+   "to": "ball@2.15",
+   "dim": -0.3
+  },
+  {
+   "at": "letter-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "letter@2.6",
+   "to": "letter@2.75",
+   "dim": -0.2
+  },
+  {
+   "at": "stick-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "stick@2.2",
+   "to": "stick@2.35",
+   "dim": -0.7
+  },
+  {
+   "at": "comet-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "comet@2.6",
+   "to": "comet@2.75",
+   "dim": -0.45
+  },
+  {
+   "at": "face-0.12",
+   "img": "painting",
+   "from": "faceup@2.2",
+   "to": "faceup@2.35",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "map-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "jester@1.25",
+   "to": "jester@1.3",
+   "gray": 1
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "center@0.41",
+   "to": "center@0.42",
+   "frame": true
+  }
+ ],
+ "overlays": [
+  {
+   "type": "ring",
+   "at": "letter.4",
+   "to": "letter$+0.3",
+   "img": "painting",
+   "point": "letter",
+   "rx": 230,
+   "ry": 140,
+   "rot": -8
+  },
+  {
+   "type": "ring",
+   "at": "comet.2",
+   "to": "comet$+0.3",
+   "img": "painting",
+   "point": "cometring",
+   "rx": 120,
+   "ry": 200,
+   "rot": 20
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "NATIONAL MUSEUM · WARSAW"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "meta": {
+  "painter": "Jan Matejko",
+  "born": 1838,
+  "died": 1893,
+  "painting": "Stańczyk",
+  "year": "1862",
+  "museum": "National Museum in Warsaw",
+  "city": "Warsaw",
+  "image": "painting",
+  "image_credit": "National Museum in Warsaw, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1893,
+  "note": "Matejko d. 1893: public domain. Commons file tagged public domain. Lady Gaga's album cover (in copyright) is only narrated, never shown. Music: Chopin, Mazurka Op. 17 No. 4, Edward Neeman's recording, public domain on Commons."
+ },
+ "cover": {
+  "question": "Why is <i>Lady Gaga's</i> jester so sad?",
+  "name": "JAN MATEJKO",
+  "work": "Stańczyk, 1862",
+  "focus": [
+   0.505,
+   0.3
+  ],
+  "span": 0.45,
+  "answered_by": "Behind him the court dances, but the letter on the table says Smolensk has fallen to Moscow; a comet falls outside; Matejko gave him his own face, painting in 1862 when Poland was partitioned off the map"
+ },
+ "facts": [
+  {
+   "claim": "Jan Matejko, Stańczyk, 1862, oil on canvas, 88 × 120 cm, National Museum in Warsaw (MP 433 MNW), acquired in 1924",
+   "source": "https://artsandculture.google.com/asset/sta%C5%84czyk-jan-matejko/4AHFtRqeObzoRw ; https://notesfrompoland.com/2024/09/26/iconic-polish-painting-appears-on-new-lady-gaga-album-cover/"
+  },
+  {
+   "claim": "The vinyl edition of Lady Gaga's 2024 album Harlequin (companion to Joker: Folie à Deux) shows a room where she lies on a bed beneath Matejko's Stańczyk; the National Museum in Warsaw reacted on social media ('there is only one real Joker!')",
+   "source": "https://notesfrompoland.com/2024/09/26/iconic-polish-painting-appears-on-new-lady-gaga-album-cover/ ; https://www.polskieradio.pl/395/7791/Artykul/3429276,is-stanczyk-the-joker-lady-gaga-showcases-polish-artwork-on-her-new-albums-back-cover"
+  },
+  {
+   "claim": "Full title: Stańczyk during a ball at the court of Queen Bona when the news of the loss of Smolensk arrives; through the door on the right, people dance in the ballroom",
+   "source": "https://zpe.gov.pl/watek/LPFA8PJCQ3/96/a/pod-lupa-nowej-wiedzy/DEMSFCQXN ; https://en.wikipedia.org/wiki/Sta%C5%84czyk_(painting)"
+  },
+  {
+   "claim": "On the table lies a letter with the news of the loss of Smolensk, taken by Muscovite troops in July 1514",
+   "source": "https://zpe.gov.pl/watek/LPFA8PJCQ3/96/a/pod-lupa-nowej-wiedzy/DEMSFCQXN ; https://notesfrompoland.com/2024/09/26/iconic-polish-painting-appears-on-new-lady-gaga-album-cover/"
+  },
+  {
+   "claim": "On the floor lies the jester's staff (caduceus/marotte), the symbol of his role as a jester",
+   "source": "https://zpe.gov.pl/watek/LPFA8PJCQ3/96/a/pod-lupa-nowej-wiedzy/DEMSFCQXN"
+  },
+  {
+   "claim": "In the sky beside the tower of Wawel Cathedral Matejko painted a falling comet, a symbol of Stańczyk's mood",
+   "source": "https://zpe.gov.pl/watek/LPFA8PJCQ3/96/a/pod-lupa-nowej-wiedzy/DEMSFCQXN"
+  },
+  {
+   "claim": "Matejko gave Stańczyk the features of his own face",
+   "source": "https://zpe.gov.pl/watek/LPFA8PJCQ3/96/a/pod-lupa-nowej-wiedzy/DEMSFCQXN ; https://en.wikipedia.org/wiki/Sta%C5%84czyk_(painting)"
+  },
+  {
+   "claim": "In 1862 there was no Polish state: after the third partition (1795) Poland was divided among Russia, Prussia and Austria until 1918",
+   "source": "https://www.britannica.com/event/Partitions-of-Poland"
+  },
+  {
+   "claim": "P.S. Before the album came out, the National Museum announced the painting's loan to the Louvre's exhibition 'Figures du fou' (Figures of the Fool), 2024–25",
+   "source": "https://notesfrompoland.com/2024/09/26/iconic-polish-painting-appears-on-new-lady-gaga-album-cover/ ; https://www.polskieradio.pl/395/7791/Artykul/3429276,is-stanczyk-the-joker-lady-gaga-showcases-polish-artwork-on-her-new-albums-back-cover"
+  }
+ ],
+ "caption": "Lady Gaga put this sad fool on her album.\n\nIn 2024 the vinyl edition of Harlequin, her companion album to Joker: Folie à Deux, showed her lying on a bed beneath Jan Matejko's Stańczyk (1862). The National Museum in Warsaw, which has owned it since 1924, answered: \"there is only one real Joker!\"\n\nLook closer. Stańczyk was a royal jester. Behind him, through the door, the court dances at a ball. On the table lies a letter: Smolensk has fallen to Moscow (July 1514). His jester's staff lies on the floor. Outside the window, a comet falls past the tower of Wawel Cathedral. And Matejko gave the jester his own face.\n\nHe painted it in 1862, when there was no Poland on the map: since 1795 it had been divided among Russia, Prussia and Austria. The only one at the party who understands the news is the fool.\n\nP.S. Right after the album came out, the painting travelled to the Louvre for the exhibition \"Figures of the Fool\".\n\n👁️ Would you have noticed the comet?",
+ "caption_short": "Lady Gaga put this sad fool on her album. Look at what he knows that the dancing court doesn't. 👁️",
+ "youtube_title": "Why Is Lady Gaga's Jester So Sad? Matejko's Stańczyk",
+ "hashtags_instagram": [
+  "#matejko",
+  "#stanczyk",
+  "#arthistory",
+  "#warsaw",
+  "#ladygaga"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#matejko",
+  "#stanczyk",
+  "#ladygaga"
+ ],
+ "hashtags": [
+  "#matejko",
+  "#janmatejko",
+  "#stanczyk",
+  "#nationalmuseumwarsaw",
+  "#warsaw",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#ladygaga",
+  "#polishhistory"
+ ]
+}
