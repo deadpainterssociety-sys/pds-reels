@@ -1,0 +1,2430 @@
+{
+ "slug": "goya-saturn-long",
+ "format": "long",
+ "slot": "2026-12-21",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "dark",
+ "experiment": {
+  "id": "E4",
+  "arm": "A"
+ },
+ "meta": {
+  "painter": "Francisco de Goya",
+  "born": 1746,
+  "died": 1828,
+  "painting": "Saturn Devouring His Son",
+  "year": "c. 1820–1823",
+  "museum": "Museo del Prado",
+  "city": "Madrid",
+  "image": "saturn",
+  "image_credit": "Museo del Prado, Madrid, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1828,
+  "note": "Goya d. 1828, Rubens d. 1640, Vicente López d. 1850, Manuel Asenjo d. 1916, Isidore Laurent Deroy d. 1886: public domain (the Met's print CC0). J. Laurent's 1874 photograph of Saturn in situ: Fototeca del IPCE, CC BY-SA 2.5 es (credited on screen and in the description). Music: Brahms, Beethoven, Mussorgsky, Chopin, Granados (d. before 1917); Musopen recordings (public domain / CC0) and the U.S. Marine Band (public domain), no famous performers or label transfers."
+ },
+ "say": {
+  "1819": "eighteen nineteen",
+  "1823": "eighteen twenty-three",
+  "1873": "eighteen seventy-three",
+  "1878": "eighteen seventy-eight",
+  "1828": "eighteen twenty-eight",
+  "J.": "Jay"
+ },
+ "ipa": {
+  "Leocadia": "lˌeɪoʊkˈɑːdiə",
+  "Arrieta": "ˌɑːɹiˈeɪtə",
+  "Quinta": "kˈiːntə",
+  "Sordo": "sˈɔːɹdoʊ",
+  "Erlanger": "ɛɹlɑːnʒˈeɪ",
+  "d'Erlanger": "dɛɹlɑːnʒˈeɪ",
+  "Laurent": "loʊɹˈɑːn",
+  "Laurent's": "loʊɹˈɑːnz",
+  "Émile": "eɪmˈiːl",
+  "Goya's": "ɡˈɔɪəz",
+  "Bordeaux": "bɔːɹdˈoʊ",
+  "Rubens": "ɹˈuːbənz"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "This god is eating his own son.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "He has already bitten off the head.",
+     0.39,
+     0.9
+    ],
+    [
+     "Now he is starting on an arm.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "Goya painted this on the wall of his own house,",
+     0.26,
+     0.92
+    ],
+    [
+     "in the room where, historians think,",
+     0.2,
+     0.92
+    ],
+    [
+     "he ate his meals.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "He never signed it.",
+     0.39,
+     0.9
+    ],
+    [
+     "Never named it.",
+     0.39,
+     0.9
+    ],
+    [
+     "Never showed it to the world.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold5",
+   "perf": [
+    [
+     "So why does the monster look so afraid?",
+     4.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Stand in front of him.",
+     0.39,
+     0.92
+    ],
+    [
+     "The painting isn't big.",
+     0.26,
+     0.92
+    ],
+    [
+     "Not even five feet tall,",
+     0.26,
+     0.92
+    ],
+    [
+     "and almost all of it is shadow.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "The myth is very old.",
+     0.39,
+     0.92
+    ],
+    [
+     "Saturn ruled the gods,",
+     0.26,
+     0.92
+    ],
+    [
+     "until he was told that one of his own children would overthrow him.",
+     0.52,
+     0.93
+    ],
+    [
+     "So he ate them,",
+     0.26,
+     0.9
+    ],
+    [
+     "one by one,",
+     0.26,
+     0.9
+    ],
+    [
+     "as they were born.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "Now look at his eyes.",
+     0.52,
+     0.9
+    ],
+    [
+     "Wide open.",
+     0.39,
+     0.9
+    ],
+    [
+     "White all the way around.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "A guide at the Prado",
+     0.2,
+     0.92
+    ],
+    [
+     "has never seen a visitor whose face didn't change here.",
+     0.65,
+     0.92
+    ],
+    [
+     "The guide sees in those mad eyes",
+     0.2,
+     0.9
+    ],
+    [
+     "*a kind of shock at his own monstrousness.*",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c1h",
+   "perf": [
+    [
+     "Here is the secret of this painting.",
+     0.65,
+     0.9
+    ],
+    [
+     "The monster isn't enjoying it.",
+     0.65,
+     0.88
+    ],
+    [
+     "He is terrified of being replaced,",
+     0.26,
+     0.9
+    ],
+    [
+     "of growing old,",
+     0.26,
+     0.9
+    ],
+    [
+     "of losing everything.",
+     0.65,
+     0.9
+    ],
+    [
+     "And fear makes him eat",
+     0.2,
+     0.9
+    ],
+    [
+     "what he should protect.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "Now look at his hands.",
+     0.52,
+     0.92
+    ],
+    [
+     "The fingers sink into the back,",
+     0.26,
+     0.92
+    ],
+    [
+     "as if the body might get away.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "Now the blood.",
+     0.52,
+     0.9
+    ],
+    [
+     "It's the only bright colour in the whole picture.",
+     0.39,
+     0.92
+    ],
+    [
+     "Everything else is black,",
+     0.26,
+     0.92
+    ],
+    [
+     "grey,",
+     0.26,
+     0.9
+    ],
+    [
+     "and the colour of mud.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Almost two centuries earlier,",
+     0.26,
+     0.92
+    ],
+    [
+     "Rubens painted the same myth for the king of Spain.",
+     0.52,
+     0.93
+    ],
+    [
+     "His Saturn is an old god",
+     0.2,
+     0.92
+    ],
+    [
+     "biting into a baby's chest,",
+     0.39,
+     0.92
+    ],
+    [
+     "almost calmly.",
+     0.78,
+     0.88
+    ],
+    [
+     "Goya's Saturn has no calm left at all.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1i",
+   "perf": [
+    [
+     "Goya never showed it to anyone outside his house.",
+     0.52,
+     0.9
+    ],
+    [
+     "He painted it on his own wall,",
+     0.26,
+     0.9
+    ],
+    [
+     "to look at every day.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "In February 1819,",
+     0.26,
+     0.92
+    ],
+    [
+     "Goya buys a farmhouse",
+     0.2,
+     0.92
+    ],
+    [
+     "on the edge of Madrid.",
+     0.52,
+     0.92
+    ],
+    [
+     "He is already seventy-two.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "He has painted kings and queens.",
+     0.39,
+     0.92
+    ],
+    [
+     "He has painted the horrors of war.",
+     0.52,
+     0.92
+    ],
+    [
+     "And since an illness in his forties,",
+     0.26,
+     0.92
+    ],
+    [
+     "he has been completely deaf.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "The house will go down in history",
+     0.2,
+     0.92
+    ],
+    [
+     "as the Quinta del Sordo:",
+     0.39,
+     0.9
+    ],
+    [
+     "the House of the Deaf Man.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "He isn't alone there.",
+     0.39,
+     0.92
+    ],
+    [
+     "A woman named Leocadia lives with him,",
+     0.26,
+     0.92
+    ],
+    [
+     "forty-two years younger,",
+     0.26,
+     0.92
+    ],
+    [
+     "with her little daughter.",
+     0.52,
+     0.92
+    ],
+    [
+     "Housekeeper or lover?",
+     0.52,
+     0.9
+    ],
+    [
+     "Historians still argue.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "At the end of that year,",
+     0.26,
+     0.92
+    ],
+    [
+     "Goya nearly dies.",
+     1.17,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "When he recovers,",
+     0.26,
+     0.92
+    ],
+    [
+     "he paints himself in bed,",
+     0.26,
+     0.92
+    ],
+    [
+     "grey-faced,",
+     0.26,
+     0.9
+    ],
+    [
+     "clutching the sheet.",
+     0.39,
+     0.9
+    ],
+    [
+     "His doctor,",
+     0.2,
+     0.92
+    ],
+    [
+     "Arrieta,",
+     0.26,
+     0.9
+    ],
+    [
+     "holds him up,",
+     0.26,
+     0.9
+    ],
+    [
+     "and presses a glass to his lips.",
+     0.65,
+     0.9
+    ],
+    [
+     "Behind them,",
+     0.26,
+     0.9
+    ],
+    [
+     "in the dark,",
+     0.26,
+     0.9
+    ],
+    [
+     "faces are watching.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "Along the bottom he writes his thanks to his friend,",
+     0.26,
+     0.92
+    ],
+    [
+     "who saved his life",
+     0.2,
+     0.9
+    ],
+    [
+     "*from an acute and dangerous illness,*",
+     0.39,
+     0.86
+    ],
+    [
+     "at seventy-three.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2h",
+   "perf": [
+    [
+     "Then he goes back to the house,",
+     0.26,
+     0.92
+    ],
+    [
+     "and starts painting the walls.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "X-rays show that there were landscapes on those walls first.",
+     0.52,
+     0.93
+    ],
+    [
+     "Goya painted over them.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "Fourteen pictures,",
+     0.26,
+     0.92
+    ],
+    [
+     "in oil,",
+     0.26,
+     0.92
+    ],
+    [
+     "straight onto the plaster",
+     0.2,
+     0.92
+    ],
+    [
+     "of two big rooms,",
+     0.26,
+     0.92
+    ],
+    [
+     "one downstairs,",
+     0.26,
+     0.92
+    ],
+    [
+     "one upstairs.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "Downstairs,",
+     0.26,
+     0.92
+    ],
+    [
+     "a woman dressed in black",
+     0.2,
+     0.92
+    ],
+    [
+     "leans on what may be a grave.",
+     0.52,
+     0.9
+    ],
+    [
+     "She may be Leocadia.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "Look at the next wall.",
+     0.52,
+     0.92
+    ],
+    [
+     "A huge black goat",
+     0.2,
+     0.92
+    ],
+    [
+     "preaches to a crowd of witches.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "Two toothless old ghosts bend over a bowl of soup.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "Upstairs,",
+     0.26,
+     0.92
+    ],
+    [
+     "two men beat each other with clubs.",
+     0.78,
+     0.9
+    ],
+    [
+     "And a dog.",
+     0.52,
+     0.88
+    ],
+    [
+     "Only its head shows",
+     0.2,
+     0.92
+    ],
+    [
+     "above a slope of earth,",
+     0.39,
+     0.9
+    ],
+    [
+     "looking up into an empty sky.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3g",
+   "perf": [
+    [
+     "Saturn hung downstairs.",
+     0.39,
+     0.92
+    ],
+    [
+     "Tradition puts him on the wall facing the woman in black.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3h",
+   "perf": [
+    [
+     "So imagine the table.",
+     0.52,
+     0.9
+    ],
+    [
+     "An old man who hears nothing,",
+     0.26,
+     0.9
+    ],
+    [
+     "eating his dinner,",
+     0.26,
+     0.9
+    ],
+    [
+     "in silence,",
+     0.39,
+     0.88
+    ],
+    [
+     "under this face.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3i",
+   "perf": [
+    [
+     "He never gave the pictures titles.",
+     0.39,
+     0.92
+    ],
+    [
+     "Every name they have",
+     0.2,
+     0.92
+    ],
+    [
+     "was given by someone else.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "In 1823,",
+     0.26,
+     0.92
+    ],
+    [
+     "French troops give Spain's king back his absolute power.",
+     0.52,
+     0.93
+    ],
+    [
+     "Goya gives the house to his grandson.",
+     0.39,
+     0.92
+    ],
+    [
+     "The next year,",
+     0.26,
+     0.92
+    ],
+    [
+     "he leaves for France.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "The paintings stay on the walls,",
+     0.26,
+     0.92
+    ],
+    [
+     "for half a century,",
+     0.26,
+     0.9
+    ],
+    [
+     "while the house falls apart around them.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "In 1873,",
+     0.26,
+     0.92
+    ],
+    [
+     "a baron buys the house:",
+     0.26,
+     0.92
+    ],
+    [
+     "Émile d'Erlanger.",
+     0.52,
+     0.9
+    ],
+    [
+     "He has the paintings taken off the walls,",
+     0.26,
+     0.92
+    ],
+    [
+     "by a restorer from the Prado.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "The method is the cheapest one.",
+     0.52,
+     0.9
+    ],
+    [
+     "Glue cloth onto the paint,",
+     0.26,
+     0.92
+    ],
+    [
+     "and tear it off the wall.",
+     0.52,
+     0.9
+    ],
+    [
+     "It never takes all the paint with it.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "But before the walls come down,",
+     0.26,
+     0.92
+    ],
+    [
+     "a photographer,",
+     0.2,
+     0.92
+    ],
+    [
+     "J. Laurent,",
+     0.26,
+     0.9
+    ],
+    [
+     "carries his camera into the house.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "This is his Saturn,",
+     0.39,
+     0.9
+    ],
+    [
+     "still on the plaster.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "Here is what nobody expects.",
+     0.65,
+     0.9
+    ],
+    [
+     "Where the paint was lost,",
+     0.26,
+     0.92
+    ],
+    [
+     "the restorer painted it back in.",
+     0.52,
+     0.9
+    ],
+    [
+     "Including the eyes.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4h",
+   "perf": [
+    [
+     "A painter and historian who studied Laurent's glass plates",
+     0.2,
+     0.93
+    ],
+    [
+     "calls the restorer's eyes",
+     0.13,
+     0.9
+    ],
+    [
+     "uncertain and hesitant.",
+     0.65,
+     0.88
+    ],
+    [
+     "In the old photograph,",
+     0.26,
+     0.9
+    ],
+    [
+     "Goya's Saturn looks astonished,",
+     0.26,
+     0.9
+    ],
+    [
+     "straight into the eyes of whoever is looking.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4i",
+   "perf": [
+    [
+     "The baron shows the paintings at the World's Fair in Paris,",
+     0.26,
+     0.93
+    ],
+    [
+     "in 1878.",
+     0.52,
+     0.9
+    ],
+    [
+     "Hardly anyone cares.",
+     0.78,
+     0.88
+    ],
+    [
+     "Three years later,",
+     0.26,
+     0.92
+    ],
+    [
+     "he gives them to Spain.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "In France,",
+     0.26,
+     0.92
+    ],
+    [
+     "close to eighty,",
+     0.26,
+     0.9
+    ],
+    [
+     "he draws an old man with a long white beard,",
+     0.26,
+     0.92
+    ],
+    [
+     "hunched over two walking sticks.",
+     0.78,
+     0.9
+    ],
+    [
+     "Above him,",
+     0.26,
+     0.9
+    ],
+    [
+     "he writes:",
+     0.39,
+     0.9
+    ],
+    [
+     "*I am still learning.*",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "He dies in Bordeaux,",
+     0.26,
+     0.92
+    ],
+    [
+     "in April 1828.",
+     0.52,
+     0.92
+    ],
+    [
+     "His paintings are still on the walls in Madrid,",
+     0.26,
+     0.9
+    ],
+    [
+     "without a single name.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "So why does the monster look afraid?",
+     0.78,
+     0.88
+    ],
+    [
+     "Because the myth isn't about a god.",
+     0.52,
+     0.9
+    ],
+    [
+     "It's about what fear does to us.",
+     0.65,
+     0.88
+    ],
+    [
+     "A father so afraid of being replaced",
+     0.2,
+     0.9
+    ],
+    [
+     "that he eats his own future,",
+     0.52,
+     0.88
+    ],
+    [
+     "and understands it,",
+     0.26,
+     0.88
+    ],
+    [
+     "one mouthful too late.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "Look at his eyes one more time.",
+     0.78,
+     0.88
+    ],
+    [
+     "Goya painted that face for no one.",
+     0.78,
+     0.88
+    ],
+    [
+     "And now,",
+     0.39,
+     0.88
+    ],
+    [
+     "nobody can look away.",
+     0.39,
+     0.84
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "saturn": {
+   "file": "src/saturn.jpg",
+   "commons": "File:Francisco de Goya, Saturno devorando a su hijo (1819-1823).jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "eyes": [
+     0.38,
+     0.175
+    ],
+    "face": [
+     0.39,
+     0.21
+    ],
+    "mouth": [
+     0.42,
+     0.26
+    ],
+    "blood": [
+     0.5,
+     0.31
+    ],
+    "hands": [
+     0.52,
+     0.41
+    ],
+    "upper": [
+     0.45,
+     0.3
+    ],
+    "torso": [
+     0.52,
+     0.36
+    ],
+    "knee": [
+     0.2,
+     0.72
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "laurent": {
+   "file": "src/laurent.jpg",
+   "commons": "File:Pinturas Negras de Goya, Saturno, foto de Laurent en 1874, VN-03194 P.jpg",
+   "credit": "Photo: J. Laurent, 1874 · Fototeca IPCE, CC BY-SA 2.5 es",
+   "points": {
+    "face": [
+     0.43,
+     0.19
+    ],
+    "upper": [
+     0.45,
+     0.3
+    ],
+    "center": [
+     0.48,
+     0.4
+    ]
+   }
+  },
+  "rubens": {
+   "file": "src/rubens.jpg",
+   "commons": "File:Rubens saturn.jpg",
+   "points": {
+    "face": [
+     0.67,
+     0.36
+    ],
+    "baby": [
+     0.7,
+     0.42
+    ],
+    "center": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  "arrieta": {
+   "file": "src/arrieta.jpg",
+   "commons": "File:Francisco Goya Self-Portrait with Dr Arrieta MIA 5214.jpg",
+   "points": {
+    "doctor": [
+     0.5,
+     0.28
+    ],
+    "goya": [
+     0.67,
+     0.33
+    ],
+    "glass": [
+     0.6,
+     0.43
+    ],
+    "pair": [
+     0.58,
+     0.32
+    ],
+    "shadows": [
+     0.12,
+     0.42
+    ],
+    "sheet": [
+     0.6,
+     0.78
+    ],
+    "center": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "self1815": {
+   "file": "src/self1815.jpg",
+   "commons": "File:Autorretrato Goya 1815.jpg",
+   "points": {
+    "face": [
+     0.49,
+     0.27
+    ],
+    "center": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  "carlos": {
+   "file": "src/carlos.jpg",
+   "commons": "File:La familia de Carlos IV, Francisco de Goya.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "thirdmay": {
+   "file": "src/thirdmay.jpg",
+   "commons": "File:El Tres de Mayo, by Francisco de Goya, from Prado (cropped).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "quinta": {
+   "file": "src/quinta.jpg",
+   "commons": "File:Quinta del Sordo 1900.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "leocadia": {
+   "file": "src/leocadia2.jpg",
+   "commons": "File:La Leocadia (Goya).jpg",
+   "points": {
+    "face": [
+     0.3,
+     0.15
+    ],
+    "figure": [
+     0.3,
+     0.3
+    ],
+    "mound": [
+     0.6,
+     0.5
+    ],
+    "center": [
+     0.45,
+     0.4
+    ]
+   }
+  },
+  "sabbath": {
+   "file": "src/sabbath.jpg",
+   "commons": "File:Francisco de Goya y Lucientes - Witches' Sabbath (The Great He-Goat).jpg",
+   "points": {
+    "goat": [
+     0.25,
+     0.25
+    ],
+    "crowd": [
+     0.62,
+     0.35
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "soup": {
+   "file": "src/soup.jpg",
+   "commons": "File:Viejos comiendo sopa.jpg",
+   "points": {
+    "face": [
+     0.35,
+     0.33
+    ],
+    "face2": [
+     0.72,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "cudgels": {
+   "file": "src/cudgels.jpg",
+   "commons": "File:Francisco de Goya y Lucientes - Duelo a garrotazos.jpg",
+   "points": {
+    "men": [
+     0.3,
+     0.42
+    ],
+    "center": [
+     0.45,
+     0.45
+    ]
+   }
+  },
+  "dog": {
+   "file": "src/dog.jpg",
+   "commons": "File:Goya Dog.jpg",
+   "points": {
+    "head": [
+     0.4,
+     0.8
+    ],
+    "sky": [
+     0.5,
+     0.45
+    ],
+    "center": [
+     0.5,
+     0.6
+    ]
+   }
+  },
+  "ferdinand": {
+   "file": "src/ferdinand.jpg",
+   "commons": "File:Francisco Goya - Portrait of Ferdinand VII of Spain in his robes of state (1815) - Prado.jpg",
+   "points": {
+    "face": [
+     0.51,
+     0.17
+    ],
+    "body": [
+     0.5,
+     0.4
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "trocadero": {
+   "file": "src/trocadero.jpg",
+   "commons": "File:Exposition universelle. Paris, 1878. Palais du Trocadéro, 1878 - Gallica.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "aun": {
+   "file": "src/aun.jpg",
+   "commons": "File:Goya - Aun aprendo, D04151.jpg",
+   "points": {
+    "face": [
+     0.43,
+     0.42
+    ],
+    "text": [
+     0.78,
+     0.13
+    ],
+    "center": [
+     0.5,
+     0.48
+    ]
+   }
+  },
+  "pilgrimage": {
+   "file": "src/pilgrimage.jpg",
+   "commons": "File:Peregrinación a la fuente de San Isidro.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "lopez": {
+   "file": "src/lopez.jpg",
+   "commons": "File:Vicente López Y Portaña 001.jpg",
+   "points": {
+    "face": [
+     0.62,
+     0.25
+    ],
+    "center": [
+     0.55,
+     0.35
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": "cold1",
+   "img": "saturn",
+   "from": "face@1.5",
+   "to": "face@1.6"
+  },
+  {
+   "at": "cold2",
+   "img": "saturn",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold2.7-0.10",
+   "img": "saturn",
+   "from": "mouth@1.6",
+   "to": "mouth@1.7",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "quinta",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "saturn",
+   "from": "upper@1.2",
+   "to": "upper@1.28",
+   "fade": 0.8
+  },
+  {
+   "at": "cold5",
+   "img": "saturn",
+   "from": "eyes@1.8",
+   "to": "eyes@1.92",
+   "fade": 0.8
+  },
+  {
+   "at": "c1a",
+   "img": "saturn",
+   "from": "whole@0.96",
+   "to": "whole@1.0",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c1b",
+   "img": "saturn",
+   "from": "torso@1.15",
+   "to": "torso@1.22",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.22-0.10",
+   "img": "saturn",
+   "from": "mouth@1.5",
+   "to": "mouth@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "saturn",
+   "from": "eyes@2.4",
+   "to": "eyes@2.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "saturn",
+   "from": "eyes@2.7",
+   "to": "eyes@2.85",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h",
+   "img": "saturn",
+   "from": "upper@1.1",
+   "to": "upper@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h.24-0.10",
+   "img": "saturn",
+   "from": "mouth@1.5",
+   "to": "mouth@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "saturn",
+   "from": "hands@1.8",
+   "to": "hands@1.92",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "saturn",
+   "from": "blood@2.0",
+   "to": "blood@2.12",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.12-0.10",
+   "img": "saturn",
+   "from": "knee@1.3",
+   "to": "knee@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "rubens",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.14-0.10",
+   "img": "rubens",
+   "from": "face@1.3",
+   "to": "face@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.27-0.10",
+   "img": "saturn",
+   "from": "face@1.5",
+   "to": "face@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i",
+   "img": "saturn",
+   "from": "upper@1.15",
+   "to": "upper@1.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "quinta",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.2
+  },
+  {
+   "at": "c2a.12-0.10",
+   "img": "self1815",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b",
+   "img": "carlos",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.6-0.10",
+   "img": "thirdmay",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.14-0.40",
+   "img": "self1815",
+   "from": "face@1.2",
+   "to": "face@1.28",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "quinta",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "gray": 1,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "leocadia",
+   "from": "figure@1.2",
+   "to": "figure@1.28",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "arrieta",
+   "from": "goya@1.5",
+   "to": "goya@1.6",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "arrieta",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.12-0.10",
+   "img": "arrieta",
+   "from": "pair@1.3",
+   "to": "pair@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.25-0.10",
+   "img": "arrieta",
+   "from": "shadows@1.6",
+   "to": "shadows@1.7",
+   "dim": -0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "arrieta",
+   "from": "sheet@1.3",
+   "to": "sheet@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c2h",
+   "img": "sabbath",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "dog",
+   "from": "sky@1.2",
+   "to": "sky@1.27",
+   "fade": 1.2
+  },
+  {
+   "at": "c3b",
+   "img": "pilgrimage",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "leocadia",
+   "from": "face@1.3",
+   "to": "face@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "sabbath",
+   "from": "goat@1.5",
+   "to": "goat@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.9-0.10",
+   "img": "sabbath",
+   "from": "crowd@1.4",
+   "to": "crowd@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "soup",
+   "from": "face@1.4",
+   "to": "face@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "cudgels",
+   "from": "men@1.3",
+   "to": "men@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.8-0.10",
+   "img": "dog",
+   "from": "head@1.6",
+   "to": "head@1.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g",
+   "img": "saturn",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c3h",
+   "img": "saturn",
+   "from": "upper@1.2",
+   "to": "upper@1.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c3i",
+   "img": "sabbath",
+   "from": "crowd@1.2",
+   "to": "crowd@1.28",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "ferdinand",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "gray": 0.6,
+   "fade": 1.2
+  },
+  {
+   "at": "c4a.18-0.10",
+   "img": "self1815",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b",
+   "img": "saturn",
+   "from": "upper@1.0",
+   "to": "upper@1.05",
+   "gray": 0.8,
+   "dim": -0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "cudgels",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.9-0.10",
+   "img": "dog",
+   "from": "head@1.0",
+   "to": "head@1.05",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "saturn",
+   "from": "knee@1.3",
+   "to": "knee@1.4",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "laurent",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "laurent",
+   "from": "upper@0.82",
+   "to": "upper@0.86",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4g",
+   "img": "saturn",
+   "from": "face@1.6",
+   "to": "face@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.16-0.10",
+   "img": "saturn",
+   "from": "eyes@2.2",
+   "to": "eyes@2.32",
+   "fade": 1.0
+  },
+  {
+   "at": "c4h",
+   "img": "saturn",
+   "from": "eyes@2.4",
+   "to": "eyes@2.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c4h.16-0.10",
+   "img": "laurent",
+   "from": "face@0.95",
+   "to": "face@1.0",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4i",
+   "img": "trocadero",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "gray": 1,
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c4i.16-0.10",
+   "img": "saturn",
+   "from": "whole@0.96",
+   "to": "whole@1.0",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5a",
+   "img": "aun",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.2
+  },
+  {
+   "at": "c5a.20-0.10",
+   "img": "aun",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c5b",
+   "img": "lopez",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c5b.7-0.10",
+   "img": "quinta",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c5c",
+   "img": "saturn",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c5c.22-0.40",
+   "img": "saturn",
+   "from": "mouth@1.4",
+   "to": "mouth@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c5c.34-0.10",
+   "img": "saturn",
+   "from": "face@1.6",
+   "to": "face@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d",
+   "img": "saturn",
+   "from": "eyes@1.9",
+   "to": "eyes@2.02",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.14-0.10",
+   "img": "saturn",
+   "from": "eyes@2.1",
+   "to": "eyes@2.2",
+   "fade": 1.2
+  },
+  {
+   "at": "c5d$+0.30",
+   "img": "saturn",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold5$+0.20",
+   "to": "cold5$+2.40",
+   "kicker": "FRANCISCO DE GOYA · c. 1820–1823",
+   "text": "Saturn Devouring His Son"
+  },
+  {
+   "type": "chapter",
+   "from": "cold5$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Look at His Eyes"
+  },
+  {
+   "type": "chapter",
+   "from": "c1i$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "The Deaf Man's House"
+  },
+  {
+   "type": "chapter",
+   "from": "c2h$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "Fourteen Nightmares"
+  },
+  {
+   "type": "chapter",
+   "from": "c3i$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "Not His Eyes"
+  },
+  {
+   "type": "chapter",
+   "from": "c4i$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "Still Learning"
+  },
+  {
+   "type": "label",
+   "from": "cold3+0.40",
+   "to": "cold3$+0.30",
+   "text": "QUINTA DEL SORDO · c. 1900"
+  },
+  {
+   "type": "label",
+   "from": "c1e+0.40",
+   "to": "c1e.14-0.30",
+   "text": "RUBENS · SATURN, 1636–38"
+  },
+  {
+   "type": "quote",
+   "from": "c1g.22-0.20",
+   "to": "c1g$+1.00",
+   "text": "A kind of shock at his own monstrousness.",
+   "sub": "A GUIDE AT THE PRADO · THE GUARDIAN, 2019"
+  },
+  {
+   "type": "lower",
+   "from": "c2a.12+0.40",
+   "to": "c2a$+0.60",
+   "text": "Francisco de Goya",
+   "sub": "1746–1828 · SELF-PORTRAIT, 1815"
+  },
+  {
+   "type": "label",
+   "from": "c2b+0.40",
+   "to": "c2b.6-0.30",
+   "text": "CHARLES IV AND FAMILY · 1800"
+  },
+  {
+   "type": "label",
+   "from": "c2b.6+0.30",
+   "to": "c2b.4-0.30",
+   "text": "THE THIRD OF MAY 1808"
+  },
+  {
+   "type": "lower",
+   "from": "c2f.12+0.40",
+   "to": "c2f.25-0.30",
+   "text": "Eugenio García Arrieta",
+   "sub": "HIS DOCTOR · SELF-PORTRAIT WITH DR ARRIETA, 1820"
+  },
+  {
+   "type": "label",
+   "from": "c4a+0.40",
+   "to": "c4a.18-0.30",
+   "text": "FERDINAND VII · 1815"
+  },
+  {
+   "type": "credit",
+   "from": "c4e+0.20",
+   "to": "c4f$+0.60",
+   "text": "Photo: J. Laurent, 1874 · Fototeca IPCE, CC BY-SA 2.5 es"
+  },
+  {
+   "type": "credit",
+   "from": "c4h.16+0.20",
+   "to": "c4h$+0.60",
+   "text": "Photo: J. Laurent, 1874 · Fototeca IPCE, CC BY-SA 2.5 es"
+  },
+  {
+   "type": "label",
+   "from": "c4i+0.40",
+   "to": "c4i.13-0.30",
+   "text": "PALAIS DU TROCADÉRO · 1878"
+  },
+  {
+   "type": "label",
+   "from": "c5a+0.40",
+   "to": "c5a.20-0.30",
+   "text": "BORDEAUX · c. 1825"
+  },
+  {
+   "type": "lower",
+   "from": "c5b+0.40",
+   "to": "c5b.7-0.30",
+   "text": "Goya at eighty",
+   "sub": "PORTRAIT BY VICENTE LÓPEZ, 1826"
+  },
+  {
+   "type": "end",
+   "from": "c5d$+5.60",
+   "to": "c5d$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold5$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (13 Dec 2026), nineteenth-century music around Goya: Brahms's Tragic Overture (its two opening chords on the first frame) for the cold open and the looking; Beethoven's Moonlight adagio (a deaf composer under the deaf painter) for the house and the illness; Mussorgsky's Night on Bald Mountain (a witches' sabbath) for the fourteen walls; Chopin's Sonata No. 2 (the funeral-march sonata), first movement, for the exile, the strappo and the repainted eyes; the Intermezzo from Granados's Goyescas (1916, music written after Goya) for the ending, started at 59 s so its last loud pages (−18…−21 dB, from ~112 s) swell under the closing frame and the end screen. Loudness in 5-s windows: Tragic −15…−35, Moonlight −30…−39 (+6), Bald Mountain −17…−41, Chopin −16…−36, Goyescas −13…−45; leading silences measured (Moonlight 4.54 s, Chopin 3.32 s).",
+  "tracks": [
+   {
+    "file": "src/music/m_tragic.flac",
+    "commons": "File:Brahms - Tragic Overture, Op. 81 (Musopen Symphony).flac",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0.0,
+    "gain_db": -2,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Brahms, Tragic Overture, Op. 81 · Musopen Symphony (Musopen), public domain"
+   },
+   {
+    "file": "src/music/m_moon.ogg",
+    "commons": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+    "from": "c1i$-0.50",
+    "to": "c3a+1.50",
+    "start": 4.49,
+    "gain_db": 6,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Beethoven, Piano Sonata No. 14 'Moonlight', I. Adagio sostenuto · Paul Pitman (Musopen), public domain"
+   },
+   {
+    "file": "src/music/m_bald.ogg",
+    "commons": "File:Modest Mussorgsky - night on bald mountain.ogg",
+    "from": "c2h$-0.50",
+    "to": "c4a+1.50",
+    "start": 4.0,
+    "gain_db": 2,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Mussorgsky, Night on Bald Mountain (Musopen), public domain"
+   },
+   {
+    "file": "src/music/m_chopin.ogg",
+    "commons": "File:Frederic Chopin Piano Sonata No.2 in B flat minor Op35 - I Grave Doppio Movimento.ogg",
+    "from": "c3i$-0.50",
+    "to": "c5a+1.50",
+    "start": 3.27,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Chopin, Piano Sonata No. 2, Op. 35, I. Grave (Musopen), CC0"
+   },
+   {
+    "file": "src/music/m_goyescas.ogg",
+    "commons": "File:Intermezzo from Goyescas - U.S. Marine Band.ogg",
+    "from": "c4i$-0.50",
+    "start": 59.0,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Granados, Intermezzo from Goyescas · United States Marine Band, public domain"
+   }
+  ],
+  "drops": [
+   [
+    "c1h-0.90",
+    "c1h"
+   ],
+   [
+    "c4g-0.90",
+    "c4g"
+   ],
+   [
+    "c5c-0.90",
+    "c5c"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Saturn Devouring His Son (c. 1820–1823, oil on plaster transferred to canvas, 143.5 × 81.5 cm, Prado P00763) shows Saturn dismembering and swallowing one of his children; one of the fourteen Black Paintings",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660 ; https://www.museodelprado.es/en/the-collection/art-work/saturn/18110a75-b0e7-430c-bc73-2a4d55893bd6"
+  },
+  {
+   "claim": "The headless body of his own son (the head is already gone)",
+   "source": "https://stephenphelan.co.uk/articles/the-black-paintings/ (Stephen Phelan, The Guardian, Feb 2019: 'the headless carcass of his own son')"
+  },
+  {
+   "claim": "Goya painted the Black Paintings directly on the walls of his house, in oil, 14 works in two rooms: the ground-floor dining room and the upstairs sitting room",
+   "source": "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings ; https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654"
+  },
+  {
+   "claim": "The works were never dated, signed or formally named by the artist himself; their titles were given by others",
+   "source": "https://stephenphelan.co.uk/articles/the-black-paintings/ (The Guardian, 2019)"
+  },
+  {
+   "claim": "First shown to the public at the Exposition Universelle, Paris, 1878 (after Goya's death)",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660 ; https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654"
+  },
+  {
+   "claim": "The myth: Saturn (Cronus) learned that he was destined to be overthrown by his own son, so he swallowed his children as they were born, until Jupiter (Zeus) was hidden from him",
+   "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0130%3Acard%3D453 (Hesiod, Theogony 453–491) ; https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660"
+  },
+  {
+   "claim": "Strong contrast between the red of the blood and the dark grey tones",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660"
+  },
+  {
+   "claim": "Rubens painted Saturn devouring a son (1636–1638) for Philip IV's hunting lodge, the Torre de la Parada; Goya's image echoes Rubens's but stresses the god's cruelty and aggression",
+   "source": "https://www.museodelprado.es/en/the-collection/art-work/saturn-devouring-a-son/d022fed3-6069-4786-b59f-4399a2d74e50 ; https://utpictura18.univ-amu.fr/en/notice/820-saturn-devouring-his-children-cycle-of-the-torre-parada-rubens ; https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660"
+  },
+  {
+   "claim": "A Prado guide (Teresa Vega): 'I don't think I've ever seen a visitor whose expression hasn't changed'; she reads the god's 'mad eyes' as suggesting 'a kind of shock at his own monstrousness'",
+   "source": "https://stephenphelan.co.uk/articles/the-black-paintings/ (Stephen Phelan, The Guardian, Feb 2019)"
+  },
+  {
+   "claim": "Reading of Saturn as old age and melancholy: Nordström sees Saturn, god of melancholy, as reflecting Goya's mood in old age and after his 1819 illness (the film's 'fear of growing old')",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660"
+  },
+  {
+   "claim": "Goya bought the country house on the outskirts of Madrid on 27 February 1819, known as the Quinta del Sordo, 'House of the Deaf Man'; born 30 March 1746, he was 72",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654 ; https://collections.artsmia.org/art/1226/self-portrait-with-dr-arrieta-francisco-jose-de-goya-y-lucientes"
+  },
+  {
+   "claim": "Court painter to Charles III and Charles IV (painted kings and queens)",
+   "source": "https://collections.artsmia.org/art/1226/self-portrait-with-dr-arrieta-francisco-jose-de-goya-y-lucientes"
+  },
+  {
+   "claim": "He painted the horrors of war (the Disasters of War prints, 1810–15, e.g. plate 39 Grande hazaña! Con muertos!)",
+   "source": "https://www.metmuseum.org/en/art/collection/search/381365 ; https://www.nga.gov/collection/art-object-page.7575.html"
+  },
+  {
+   "claim": "A serious illness in the winter of 1792–93 (Goya aged 46) left him permanently deaf",
+   "source": "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings"
+  },
+  {
+   "claim": "Leocadia Zorrilla, 42 years younger than Goya, and her daughter lived with him there from early 1819; her role remains an enigma (housekeeper or lover)",
+   "source": "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings"
+  },
+  {
+   "claim": "At the end of 1819 Goya suffered an acute and dangerous illness; his doctor Eugenio García Arrieta saved his life. In the 1820 Self-Portrait with Dr Arrieta the doctor holds him up with a glass; the inscription thanks 'his friend Arrieta' for saving his life 'from an acute and dangerous illness … at the close of the year 1819 when he was seventy-three years old'",
+   "source": "https://collections.artsmia.org/art/1226/self-portrait-with-dr-arrieta-francisco-jose-de-goya-y-lucientes"
+  },
+  {
+   "claim": "X-rays have revealed landscape paintings beneath the Black Paintings",
+   "source": "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings ; https://www.eeweems.com/goya/lubow5.html (Arthur Lubow, NYT Magazine, 27 Jul 2003: X-rays reveal very different images under some of them)"
+  },
+  {
+   "claim": "Goya decorated two large rooms, on the ground and first floors",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654"
+  },
+  {
+   "claim": "Leocadia: a woman in a black veil leaning on what might be a funeral mound; she may be Leocadia Zorrilla (Weiss)",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654"
+  },
+  {
+   "claim": "Witches' Sabbath (the Great He-Goat), Two Old Men Eating Soup, Fight with Cudgels and The Dog are among the Black Paintings; the Dog's head shows above a slope",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654 ; https://stephenphelan.co.uk/articles/the-black-paintings/ ; https://www.publico.es/culturas/cara-oculta-pinturas-negras.html"
+  },
+  {
+   "claim": "Saturn was traditionally thought to hang opposite Leocadia on the lower floor (Glendinning proposed opposite Two Old Men instead)",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660"
+  },
+  {
+   "claim": "April 1823: French troops restored the absolute power of Ferdinand VII; Goya gave the house to his grandson Mariano in 1823; in 1824 he went into exile in Bordeaux",
+   "source": "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings ; https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654"
+  },
+  {
+   "claim": "The house had various owners and was in a ruinous state when Émile d'Erlanger bought it in 1873 (Baron Frédéric Émile d'Erlanger); he had the paintings detached and transferred to canvas by the Prado restorer Salvador Martínez Cubells",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654 ; https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings"
+  },
+  {
+   "claim": "The technique used, the strappo, was the cheapest and least effective; 'the strappo never manages to pull off the paint layer in its whole thickness' (Mora & Philippot)",
+   "source": "https://www.publico.es/culturas/cara-oculta-pinturas-negras.html (Público, 29 Dec 2010)"
+  },
+  {
+   "claim": "J. Laurent photographed the murals in the Quinta del Sordo shortly before they were taken off the walls; the glass plates are in the IPCE, Madrid",
+   "source": "https://www.publico.es/culturas/cara-oculta-pinturas-negras.html ; https://commons.wikimedia.org/wiki/File:Pinturas_Negras_de_Goya,_Saturno,_foto_de_Laurent_en_1874,_VN-03194_P.jpg"
+  },
+  {
+   "claim": "Areas of paint loss were repainted in an early restoration, including the eyes",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660"
+  },
+  {
+   "claim": "Carlos Foradada (painter, professor of art history, University of Zaragoza) studying Laurent's plates: the restorer's gaze is 'incierta y dubitativa' (uncertain, hesitant); Goya's Saturn 'mira asombrado, pero de manera incisiva a los ojos del espectador' (looks astonished, piercingly into the viewer's eyes)",
+   "source": "https://www.publico.es/culturas/cara-oculta-pinturas-negras.html (Público, 29 Dec 2010)"
+  },
+  {
+   "claim": "Shown at the Paris World's Fair (Trocadéro) in 1878 to little acclaim; d'Erlanger gave them to the Spanish state (Royal Decree of 20 December 1881); they are in the Prado",
+   "source": "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings ; https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654"
+  },
+  {
+   "claim": "Aún aprendo ('I am still learning'), Bordeaux album G.54, c. 1824–1828 (Prado): an old man with two sticks, read as an autobiographical image of the elderly Goya",
+   "source": "https://fundaciongoyaenaragon.es/eng/obra/aun-aprendo-g-54/1753"
+  },
+  {
+   "claim": "Goya died in Bordeaux on 16 April 1828",
+   "source": "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings ; https://collections.artsmia.org/art/1226/self-portrait-with-dr-arrieta-francisco-jose-de-goya-y-lucientes"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "Goya Painted THIS on His Dining Room Wall",
+   "Why Does This Monster Look SO Afraid?"
+  ],
+  "description_lead": "Francisco de Goya's Saturn Devouring His Son (c. 1820–1823, Museo del Prado, Madrid) is one of the fourteen 'Black Paintings' he painted in oil straight onto the walls of the Quinta del Sordo, the farmhouse outside Madrid he bought in February 1819, aged 72, long after an illness in 1792–93 had left him deaf. He never signed, dated or named them. Saturn hung on the ground floor, in the room historians take to be the dining room. After nearly dying at the end of 1819 (his Self-Portrait with Dr Arrieta thanks the doctor who saved him), Goya covered earlier landscapes with a goat preaching to witches, two old men over a bowl of soup, two men fighting with clubs, a half-buried dog, and the god who eats his children so none of them can replace him. In 1823 he gave the house to his grandson and in 1824 left for Bordeaux, where he drew an old man on two sticks, 'I am still learning', and died in 1828. In 1873 Baron Émile d'Erlanger bought the house and had the murals torn off the walls by a Prado restorer; J. Laurent's photographs, taken just before, show what was lost and repainted, including Saturn's eyes. Shown in Paris in 1878 to little acclaim, the paintings were given to Spain in 1881.",
+  "hashtags": [
+   "#arthistory",
+   "#goya",
+   "#prado"
+  ],
+  "credits": [
+   "Paintings and drawings by Francisco de Goya (Museo del Prado, Madrid; Minneapolis Institute of Art; Metropolitan Museum of Art, CC0): public domain, via Wikimedia Commons.",
+   "Peter Paul Rubens, Saturn (Museo del Prado); Vicente López, Portrait of Goya (Museo del Prado); the Quinta del Sordo, photograph by Manuel Asenjo, c. 1900; the Palais du Trocadéro, Exposition universelle, Paris 1878, by Isidore Laurent Deroy (Gallica): public domain, via Wikimedia Commons.",
+   "Saturn on the wall of the Quinta del Sordo: photograph by J. Laurent, 1874, Fototeca del IPCE (Ministerio de Cultura de España), CC BY-SA 2.5 es, via Wikimedia Commons.",
+   "Music: Brahms, Tragic Overture, Op. 81 · Musopen Symphony (Musopen), public domain; Beethoven, Piano Sonata No. 14 'Moonlight', I. Adagio sostenuto · Paul Pitman (Musopen), public domain; Mussorgsky, Night on Bald Mountain (Musopen), public domain; Chopin, Piano Sonata No. 2, Op. 35 (Musopen), CC0; Granados, Intermezzo from Goyescas · United States Marine Band, public domain: via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "saturn",
+   "focus": [
+    0.46,
+    0.26
+   ],
+   "span": 0.3
+  },
+  "intro_chapter": "The Monster's Eyes",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://www.museodelprado.es/en/the-collection/art-work/saturn/18110a75-b0e7-430c-bc73-2a4d55893bd6",
+   "https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660",
+   "https://fundaciongoyaenaragon.es/eng/obra/la-leocadia/654",
+   "https://fundaciongoyaenaragon.es/eng/obra/aun-aprendo-g-54/1753",
+   "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings",
+   "https://stephenphelan.co.uk/articles/the-black-paintings/",
+   "https://www.publico.es/culturas/cara-oculta-pinturas-negras.html",
+   "https://collections.artsmia.org/art/1226/self-portrait-with-dr-arrieta-francisco-jose-de-goya-y-lucientes",
+   "https://www.museodelprado.es/en/the-collection/art-work/saturn-devouring-a-son/d022fed3-6069-4786-b59f-4399a2d74e50",
+   "https://utpictura18.univ-amu.fr/en/notice/820-saturn-devouring-his-children-cycle-of-the-torre-parada-rubens",
+   "https://www.eeweems.com/goya/lubow5.html",
+   "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0130%3Acard%3D453",
+   "https://www.metmuseum.org/en/art/collection/search/381365",
+   "https://en.wikipedia.org/wiki/Black_Paintings"
+  ],
+  "pinned_comment": "The plates J. Laurent took before the murals came off the walls show a Saturn who looks astonished, straight at the viewer; the eyes in the Prado today were partly repainted by the restorer.\n\nWhat do YOU see in his eyes: hunger, madness or fear? 👁️"
+ },
+ "chirp_ipa": {
+  "Goya": "ˈɡoja",
+  "Goya's": "ˈɡojas",
+  "Prado": "ˈpɾaðo",
+  "Rubens": "ˈrybəns",
+  "Leocadia": "leoˈkaðja",
+  "Arrieta": "aˈrjeta",
+  "Quinta": "ˈkinta",
+  "Sordo": "ˈsoɾðo",
+  "Émile": "eˈmil",
+  "d'Erlanger": "dɛʁlɑ̃ˈʒe",
+  "Erlanger": "ɛʁlɑ̃ˈʒe",
+  "Laurent": "loˈʁɑ̃",
+  "Laurent's": "loˈʁɑ̃z",
+  "Bordeaux": "bɔʁˈdo"
+ }
+}

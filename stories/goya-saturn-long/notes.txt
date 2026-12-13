@@ -1,0 +1,15 @@
+Story: Goya's Saturn Devouring His Son (Prado), told as "why does the monster look afraid?". Goya painted it on the wall downstairs in his own house (the room historians take for the dining room), one of 14 murals he never signed or named. Arrieta saves his life in 1819. The house is left to rot for 50 years, then a baron has the murals torn off the walls (1873, the cheap "strappo" method). The twist: J. Laurent's plates, taken just before, show a Saturn who "looks astonished, straight into the viewer's eyes"; the eyes in the Prado were partly repainted by the restorer (Fundación Goya; Carlos Foradada in Público, 2010). The payoff is a Prado guide's reading in The Guardian (2019): "a kind of shock at his own monstrousness". Demand: proven topic. Inspiraggio's "Goya Is Pure Horror" is about 630k–780k on third-party trackers (I couldn't read YouTube's own count), and Great Art Explained has a 51-min Black Paintings film. Our angle (the eyes, the restorer) is our own. The Ghent Altarpiece row above it was skipped again (a heist, not a taboo).
+Unsure / please check: the rumour that Saturn once had an erect penis, painted out at the transfer, rests only on Wikipedia and a listicle, so it is cut. Junquera's 2003 "not by Goya" theory is also left out (contested; the Prado and Glendinning reject it). The Prado's own pages block our fetcher, so the Prado is cited by URL, with the Fundación Goya catalogue, National Geographic (Nov 2026), Mia and Público carrying the claims. Kokoro check: 7:19 of voice, 883 words (Chirp ≈ 5 % faster). Please listen to Goya, Leocadia, Arrieta, Quinta del Sordo, d'Erlanger, Laurent and Bordeaux in Chirp (chirp_ipa set, Spanish and French). The only CC image is Laurent's 1874 photo of Saturn (IPCE, CC BY-SA 2.5 es, credited on screen and in the description). Music: Brahms, Beethoven's "Moonlight" (a deaf composer under the deaf painter), Mussorgsky's Night on Bald Mountain under the witches, Chopin, and the Goyescas Intermezzo by the U.S. Marine Band (Musopen / military band, no label transfers). The son's body is nude seen from behind (as in every print of the work), so the camera stays on the face, hands and blood.
+Trailer: our Short goya-saturn (posted) is on the same painting; link it to the film in Studio when it goes public.
+
+Title ideas (A and B are in story.json):
+1. Goya Painted THIS on His Dining Room Wall  (A)
+2. Why Does This Monster Look SO Afraid?  (B)
+3. A God EATING His Son… Above the Dinner Table
+4. Goya Painted This Monster for NO ONE
+5. He Ate His Children. Then He Realised.
+6. Goya's Nightmare Was Painted Over… Including the EYES
+7. The Monster Who Is Horrified by Himself
+8. A Deaf Old Man Painted THIS in Secret
+9. Fourteen Nightmares on Goya's Walls
+10. Why Is Saturn SCARED of What He's Doing?
