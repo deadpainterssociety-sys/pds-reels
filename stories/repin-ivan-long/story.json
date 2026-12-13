@@ -1,0 +1,1946 @@
+{
+ "slug": "repin-ivan-long",
+ "format": "long",
+ "slot": "2026-12-19",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "damage",
+ "experiment": {
+  "id": "E4",
+  "arm": "B"
+ },
+ "meta": {
+  "painter": "Ilya Repin",
+  "born": 1844,
+  "died": 1930,
+  "painting": "Ivan the Terrible and His Son Ivan",
+  "year": "1885",
+  "museum": "State Tretyakov Gallery",
+  "city": "Moscow",
+  "image": "ivan",
+  "image_credit": "State Tretyakov Gallery, Moscow, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1930,
+  "note": "Repin d. 1930; all images are public-domain paintings, engravings and photographs of 2D works (artists d. before 1956; the Met portrait CC0). Music: Tchaikovsky (d. 1893), Mussorgsky (d. 1881), Rimsky-Korsakov (d. 1908); public-domain Musopen recordings, no famous performers or label transfers."
+ },
+ "say": {
+  "1881": "eighteen eighty-one",
+  "1581": "fifteen eighty-one",
+  "1885": "eighteen eighty-five",
+  "1913": "nineteen thirteen",
+  "2013": "twenty thirteen",
+  "2018": "twenty eighteen"
+ },
+ "ipa": {
+  "Repin": "ɹˈɛpɪn",
+  "Ilya": "ɪljˈɑː",
+  "Garshin": "ɡˈɑːɹʃɪn",
+  "Vsevolod": "fsˈɛvəlɑd"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "This man has just killed his own son.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "He is the tsar of Russia.",
+     0.78,
+     0.9
+    ],
+    [
+     "And this painting of him",
+     0.2,
+     0.92
+    ],
+    [
+     "has been banned,",
+     0.33,
+     0.9
+    ],
+    [
+     "slashed with a knife,",
+     0.33,
+     0.9
+    ],
+    [
+     "and attacked with a metal pole.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "What does it show",
+     0.2,
+     0.9
+    ],
+    [
+     "that people cannot *stand* to see?",
+     4.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Look at his eyes first.",
+     0.65,
+     0.9
+    ],
+    [
+     "Bloodshot.",
+     0.78,
+     0.86
+    ],
+    [
+     "They are not the eyes of a monster.",
+     0.39,
+     0.9
+    ],
+    [
+     "They are the eyes of a man",
+     0.2,
+     0.92
+    ],
+    [
+     "who has just understood.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Now look at his hands.",
+     0.65,
+     0.9
+    ],
+    [
+     "One arm holds his son against him.",
+     0.39,
+     0.92
+    ],
+    [
+     "The other hand presses on the wound,",
+     0.2,
+     0.92
+    ],
+    [
+     "trying to hold the blood in.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "It doesn't work.",
+     0.52,
+     0.88
+    ],
+    [
+     "The blood runs through his fingers,",
+     0.26,
+     0.92
+    ],
+    [
+     "down his son's face.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "Now look down.",
+     0.65,
+     0.88
+    ],
+    [
+     "On the carpet,",
+     0.26,
+     0.92
+    ],
+    [
+     "a dark pool.",
+     0.78,
+     0.88
+    ],
+    [
+     "And there, on the floor,",
+     0.26,
+     0.92
+    ],
+    [
+     "the weapon.",
+     0.52,
+     0.86
+    ],
+    [
+     "A heavy wooden staff.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "In his early sketches,",
+     0.26,
+     0.92
+    ],
+    [
+     "the painter put the staff in the tsar's hand.",
+     0.52,
+     0.92
+    ],
+    [
+     "In the finished painting,",
+     0.26,
+     0.92
+    ],
+    [
+     "he has let it go.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "Now look at the son.",
+     0.65,
+     0.9
+    ],
+    [
+     "His face is pale,",
+     0.26,
+     0.92
+    ],
+    [
+     "almost gentle.",
+     0.52,
+     0.9
+    ],
+    [
+     "One hand still holds him up off the floor.",
+     0.52,
+     0.9
+    ],
+    [
+     "He is not fighting him.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1i",
+   "perf": [
+    [
+     "Here is what this painting says.",
+     0.65,
+     0.9
+    ],
+    [
+     "The most powerful man in the country",
+     0.2,
+     0.92
+    ],
+    [
+     "has just destroyed the one thing",
+     0.2,
+     0.92
+    ],
+    [
+     "his power was meant to protect.",
+     0.78,
+     0.9
+    ],
+    [
+     "His own future.",
+     3.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "The man who painted it was Ilya Repin.",
+     0.39,
+     0.92
+    ],
+    [
+     "And the idea did not come from a history book.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "In March 1881,",
+     0.26,
+     0.92
+    ],
+    [
+     "revolutionaries killed the tsar of Russia",
+     0.2,
+     0.92
+    ],
+    [
+     "with a bomb,",
+     0.26,
+     0.9
+    ],
+    [
+     "in Saint Petersburg.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "That year,",
+     0.26,
+     0.92
+    ],
+    [
+     "Repin heard a new piece of music",
+     0.2,
+     0.92
+    ],
+    [
+     "called *Revenge.*",
+     0.65,
+     0.88
+    ],
+    [
+     "He later wrote that a bloody streak",
+     0.2,
+     0.92
+    ],
+    [
+     "ran through that whole year.",
+     0.78,
+     0.9
+    ],
+    [
+     "He thought of Tsar Ivan.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "The story was three hundred years old.",
+     0.52,
+     0.92
+    ],
+    [
+     "In November 1581,",
+     0.26,
+     0.92
+    ],
+    [
+     "Ivan the Terrible,",
+     0.26,
+     0.9
+    ],
+    [
+     "in a rage,",
+     0.26,
+     0.9
+    ],
+    [
+     "struck his son and heir on the head with his staff.",
+     0.65,
+     0.92
+    ],
+    [
+     "The young man was twenty-seven.",
+     0.52,
+     0.9
+    ],
+    [
+     "He did not survive.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "Why?",
+     0.52,
+     0.88
+    ],
+    [
+     "One account says it began with the son's pregnant wife,",
+     0.2,
+     0.93
+    ],
+    [
+     "seen by the tsar in her undergown.",
+     0.52,
+     0.92
+    ],
+    [
+     "Others speak of politics.",
+     0.52,
+     0.92
+    ],
+    [
+     "Historians still cannot be sure.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "But they know what came after.",
+     0.52,
+     0.92
+    ],
+    [
+     "The younger brother who took the throne",
+     0.2,
+     0.92
+    ],
+    [
+     "was the last tsar of his dynasty.",
+     0.52,
+     0.92
+    ],
+    [
+     "When he died,",
+     0.26,
+     0.92
+    ],
+    [
+     "Russia fell into years of chaos.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "Repin later admitted,",
+     0.39,
+     0.92
+    ],
+    [
+     "at times I became frightened.",
+     0.52,
+     0.88
+    ],
+    [
+     "I turned away from this painting.",
+     0.52,
+     0.88
+    ],
+    [
+     "I hid it.",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c2h",
+   "perf": [
+    [
+     "But something kept pushing him back to it.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2i",
+   "perf": [
+    [
+     "For the tsar,",
+     0.26,
+     0.92
+    ],
+    [
+     "an older painter friend sat for him.",
+     0.52,
+     0.92
+    ],
+    [
+     "For the son,",
+     0.26,
+     0.92
+    ],
+    [
+     "a young writer,",
+     0.26,
+     0.92
+    ],
+    [
+     "Vsevolod Garshin,",
+     0.39,
+     0.88
+    ],
+    [
+     "who suffered from mental illness.",
+     0.78,
+     0.92
+    ],
+    [
+     "Three years after the painting was finished,",
+     0.26,
+     0.92
+    ],
+    [
+     "Garshin took his own life.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "Early in 1885,",
+     0.26,
+     0.92
+    ],
+    [
+     "the painting went on show in Saint Petersburg.",
+     1.3,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "Then it reached the new tsar,",
+     0.26,
+     0.92
+    ],
+    [
+     "Alexander the Third.",
+     0.78,
+     0.88
+    ],
+    [
+     "Remember,",
+     0.26,
+     0.9
+    ],
+    [
+     "his own father was the tsar",
+     0.2,
+     0.92
+    ],
+    [
+     "killed by that bomb,",
+     0.26,
+     0.9
+    ],
+    [
+     "four years earlier.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "On the first of April 1885,",
+     0.26,
+     0.92
+    ],
+    [
+     "the tsar banned it.",
+     0.78,
+     0.86
+    ],
+    [
+     "It was not to be shown,",
+     0.26,
+     0.92
+    ],
+    [
+     "or reproduced.",
+     0.65,
+     0.9
+    ],
+    [
+     "It is said to be the first painting ever banned in Russia.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "A tsar,",
+     0.26,
+     0.9
+    ],
+    [
+     "shown as a man who kills his own heir.",
+     0.78,
+     0.88
+    ],
+    [
+     "Even one dead for three hundred years",
+     0.2,
+     0.92
+    ],
+    [
+     "was too close.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "The ban was lifted three months later.",
+     0.52,
+     0.92
+    ],
+    [
+     "But the painting had already found its enemies.",
+     3.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "Look at their faces again.",
+     0.78,
+     0.9
+    ],
+    [
+     "In January 1913,",
+     0.26,
+     0.92
+    ],
+    [
+     "a young icon painter",
+     0.2,
+     0.92
+    ],
+    [
+     "walked up to this canvas with a knife.",
+     0.65,
+     0.92
+    ],
+    [
+     "Three cuts,",
+     0.39,
+     0.88
+    ],
+    [
+     "straight through the faces.",
+     0.78,
+     0.86
+    ],
+    [
+     "He shouted,",
+     0.26,
+     0.9
+    ],
+    [
+     "enough deaths,",
+     0.39,
+     0.88
+    ],
+    [
+     "enough blood!",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "The gallery's keeper,",
+     0.26,
+     0.92
+    ],
+    [
+     "the story goes,",
+     0.26,
+     0.92
+    ],
+    [
+     "threw himself under a train.",
+     0.78,
+     0.88
+    ],
+    [
+     "And Repin,",
+     0.26,
+     0.92
+    ],
+    [
+     "now sixty-eight,",
+     0.26,
+     0.92
+    ],
+    [
+     "came to Moscow to paint the faces again.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "A hundred years later,",
+     0.26,
+     0.92
+    ],
+    [
+     "it was still too much.",
+     0.65,
+     0.88
+    ],
+    [
+     "In 2013,",
+     0.26,
+     0.92
+    ],
+    [
+     "Orthodox activists asked for it to be taken down.",
+     0.52,
+     0.92
+    ],
+    [
+     "They called it vile,",
+     0.26,
+     0.9
+    ],
+    [
+     "slanderous and false.",
+     0.52,
+     0.88
+    ],
+    [
+     "There was no proof,",
+     0.2,
+     0.92
+    ],
+    [
+     "they said,",
+     0.26,
+     0.92
+    ],
+    [
+     "that Ivan killed his son.",
+     0.65,
+     0.9
+    ],
+    [
+     "The gallery refused.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "In 2018,",
+     0.26,
+     0.92
+    ],
+    [
+     "a man grabbed a metal pole",
+     0.2,
+     0.92
+    ],
+    [
+     "and smashed the glass.",
+     0.39,
+     0.9
+    ],
+    [
+     "The canvas tore in three places.",
+     0.65,
+     0.9
+    ],
+    [
+     "In court,",
+     0.26,
+     0.92
+    ],
+    [
+     "he called Ivan the Terrible a saint.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "So what does this painting show",
+     0.2,
+     0.9
+    ],
+    [
+     "that people cannot stand to see?",
+     1.04,
+     0.88
+    ],
+    [
+     "Not a monster.",
+     0.65,
+     0.86
+    ],
+    [
+     "A father.",
+     0.78,
+     0.84
+    ],
+    [
+     "A ruler who has just killed his own future,",
+     0.26,
+     0.88
+    ],
+    [
+     "and knows it.",
+     1.56,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "Look at his eyes one last time.",
+     0.78,
+     0.88
+    ],
+    [
+     "For a hundred and forty years,",
+     0.26,
+     0.9
+    ],
+    [
+     "people have fought this painting",
+     0.2,
+     0.9
+    ],
+    [
+     "over what he did.",
+     1.04,
+     0.88
+    ],
+    [
+     "The painting never argues.",
+     0.65,
+     0.86
+    ],
+    [
+     "It just shows you his face.",
+     0.39,
+     0.82
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "ivan": {
+   "file": "src/ivan.jpg",
+   "commons": "File:Répine Ivan le Terrible et son fils Ivan principale version 1883 - 1885.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "eyes": [
+     0.505,
+     0.3
+    ],
+    "faces": [
+     0.51,
+     0.35
+    ],
+    "wound": [
+     0.535,
+     0.35
+    ],
+    "son": [
+     0.505,
+     0.41
+    ],
+    "pair": [
+     0.55,
+     0.5
+    ],
+    "floorhand": [
+     0.63,
+     0.7
+    ],
+    "floor": [
+     0.55,
+     0.8
+    ],
+    "staff": [
+     0.65,
+     0.92
+    ],
+    "chair": [
+     0.12,
+     0.47
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "damage": {
+   "file": "src/damage.jpg",
+   "commons": "File:Ivan the Terrible killing his son 2018 vandalism damage.jpg",
+   "long": 3264,
+   "points": {
+    "ieyes": [
+     0.42,
+     0.1
+    ],
+    "iface": [
+     0.4,
+     0.13
+    ],
+    "wound": [
+     0.6,
+     0.25
+    ],
+    "blood": [
+     0.6,
+     0.33
+    ],
+    "son": [
+     0.5,
+     0.33
+    ],
+    "faces": [
+     0.48,
+     0.22
+    ],
+    "tear": [
+     0.6,
+     0.8
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "gallery": {
+   "file": "src/gallery.jpg",
+   "commons": "File:Moscou, galerie Tretiakov Ivan le Terrible et son fils, par Ilya Repine.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "faces": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  "slashed": {
+   "file": "src/slashed.jpg",
+   "commons": "File:Ivan the Terrible & son - destroyed.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "sketch82": {
+   "file": "src/sketch82.jpg",
+   "commons": "File:Ivan the Terrible killing his son (sketch, 1882, GRM).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "sketch": {
+   "file": "src/sketch.jpg",
+   "commons": "File:Répine Ivan le Terrible et son fils Ivan esquisse sur toile 1882-1899.jpg",
+   "points": {
+    "figures": [
+     0.66,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "garshin": {
+   "file": "src/garshin.jpg",
+   "commons": "File:Vsevolod Mikhailovich Garshin (1855–1888) MET DT2556.jpg",
+   "long": 3722,
+   "points": {
+    "face": [
+     0.56,
+     0.2
+    ],
+    "body": [
+     0.58,
+     0.27
+    ]
+   }
+  },
+  "garshin83": {
+   "file": "src/garshin83.jpg",
+   "commons": "File:Garshin by Repin 1883.jpg",
+   "points": {
+    "face": [
+     0.55,
+     0.33
+    ],
+    "body": [
+     0.55,
+     0.36
+    ]
+   }
+  },
+  "myas83": {
+   "file": "src/myas83.jpg",
+   "commons": "File:Myasoyedov by Repin 1883.jpg",
+   "points": {
+    "face": [
+     0.6,
+     0.42
+    ],
+    "body": [
+     0.55,
+     0.42
+    ]
+   }
+  },
+  "boots": {
+   "file": "src/boots.jpg",
+   "commons": "File:Tsarevich's boots by Repin.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "interior": {
+   "file": "src/interior.jpg",
+   "commons": "File:Interior by Repin (1883, GTG).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "alex3": {
+   "file": "src/alex3.jpg",
+   "commons": "File:Kramskoy Alexander III.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.2
+    ],
+    "body": [
+     0.5,
+     0.27
+    ]
+   }
+  },
+  "bomb": {
+   "file": "src/bomb.jpg",
+   "commons": "File:The assassination of Alexander II of Russia on March 1 1881.jpg",
+   "long": 3840,
+   "points": {
+    "blast": [
+     0.45,
+     0.25
+    ],
+    "center": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  "rimsky": {
+   "file": "src/rimsky.jpg",
+   "commons": "File:Walentin Alexandrowitsch Serow 004.jpg",
+   "points": {
+    "face": [
+     0.6,
+     0.33
+    ],
+    "center": [
+     0.55,
+     0.4
+    ]
+   }
+  },
+  "repin": {
+   "file": "src/repin.jpg",
+   "commons": "File:1915 Repin Selbstportrait Nationalgalerie Prag anagoria.jpg",
+   "long": 3840,
+   "points": {
+    "face": [
+     0.4,
+     0.14
+    ],
+    "body": [
+     0.42,
+     0.25
+    ]
+   }
+  },
+  "fyodor": {
+   "file": "src/fyodor.jpg",
+   "commons": "File:Feodor I of Russia (parsuna, 1630s, Moscow History museum).jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.42
+    ],
+    "body": [
+     0.5,
+     0.45
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "ivan",
+   "from": "eyes@2.6",
+   "to": "eyes@2.7"
+  },
+  {
+   "at": "cold1.4-0.10",
+   "img": "ivan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold2",
+   "img": "ivan",
+   "from": "pair@1.5",
+   "to": "pair@1.6",
+   "fade": 0.8
+  },
+  {
+   "at": "cold2.14-0.10",
+   "img": "slashed",
+   "from": "center@0.66",
+   "to": "center@0.68",
+   "frame": true,
+   "gray": 1,
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "damage",
+   "from": "faces@1.15",
+   "to": "faces@1.25",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3$+0.10",
+   "img": "ivan",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "dim": 0.3,
+   "fade": 1.2
+  },
+  {
+   "at": "c1a",
+   "img": "damage",
+   "from": "ieyes@1.55",
+   "to": "ieyes@1.65",
+   "fade": 1.2
+  },
+  {
+   "at": "c1a.14-0.10",
+   "img": "damage",
+   "from": "iface@1.3",
+   "to": "iface@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b",
+   "img": "ivan",
+   "from": "pair@1.5",
+   "to": "pair@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.12-0.10",
+   "img": "damage",
+   "from": "wound@1.45",
+   "to": "wound@1.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "damage",
+   "from": "blood@1.6",
+   "to": "blood@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "ivan",
+   "from": "floor@1.5",
+   "to": "floor@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.9-0.10",
+   "img": "ivan",
+   "from": "staff@1.8",
+   "to": "staff@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "sketch82",
+   "from": "center@0.72",
+   "to": "center@0.74",
+   "frame": true,
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "damage",
+   "from": "son@1.4",
+   "to": "son@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f.11-0.10",
+   "img": "ivan",
+   "from": "floorhand@1.9",
+   "to": "floorhand@2.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i",
+   "img": "ivan",
+   "from": "pair@1.3",
+   "to": "pair@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c1i.25-0.10",
+   "img": "ivan",
+   "from": "faces@1.9",
+   "to": "faces@2.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "repin",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.2
+  },
+  {
+   "at": "c2b",
+   "img": "bomb",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "kind": "image",
+   "gray": 1,
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "rimsky",
+   "from": "center@1.0",
+   "to": "face@1.1",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c.11-0.10",
+   "img": "sketch",
+   "from": "center@1.0",
+   "to": "figures@1.1",
+   "gray": 0.5,
+   "dim": -0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c.23-0.10",
+   "img": "ivan",
+   "from": "eyes@2.0",
+   "to": "eyes@2.1",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "sketch",
+   "from": "figures@1.2",
+   "to": "figures@1.3",
+   "gray": 0.6,
+   "dim": -0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.28-0.50",
+   "img": "damage",
+   "from": "son@1.3",
+   "to": "son@1.4",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "interior",
+   "from": "center@0.78",
+   "to": "center@0.8",
+   "frame": true,
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e.22-0.10",
+   "img": "ivan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "fyodor",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.20-0.10",
+   "img": "ivan",
+   "from": "chair@1.5",
+   "to": "chair@1.6",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "ivan",
+   "from": "eyes@2.2",
+   "to": "eyes@2.32",
+   "fade": 1.0
+  },
+  {
+   "at": "c2h",
+   "img": "boots",
+   "from": "center@0.8",
+   "to": "center@0.82",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2i",
+   "img": "myas83",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2i.13-0.10",
+   "img": "garshin",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2i.30-0.10",
+   "img": "damage",
+   "from": "son@1.5",
+   "to": "son@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "gallery",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "kind": "image",
+   "gray": 0.4,
+   "fade": 1.2
+  },
+  {
+   "at": "c3b",
+   "img": "alex3",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.9-0.10",
+   "img": "bomb",
+   "from": "blast@1.15",
+   "to": "blast@1.25",
+   "kind": "image",
+   "gray": 1,
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "ivan",
+   "from": "pair@1.2",
+   "to": "pair@1.3",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.10-0.10",
+   "img": "ivan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "gray": 0.5,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "damage",
+   "from": "ieyes@1.4",
+   "to": "ieyes@1.52",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "ivan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "damage",
+   "from": "faces@1.2",
+   "to": "faces@1.3",
+   "fade": 1.2
+  },
+  {
+   "at": "c4a.20-0.10",
+   "img": "slashed",
+   "from": "center@0.72",
+   "to": "center@0.74",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "ivan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "gray": 0.6,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.11-0.10",
+   "img": "repin",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "ivan",
+   "from": "pair@1.3",
+   "to": "pair@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.20-0.10",
+   "img": "damage",
+   "from": "son@1.3",
+   "to": "son@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.38-0.10",
+   "img": "gallery",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "damage",
+   "from": "center@1.0",
+   "to": "tear@1.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e.15-0.10",
+   "img": "damage",
+   "from": "tear@1.15",
+   "to": "tear@1.25",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "ivan",
+   "from": "faces@1.6",
+   "to": "faces@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.12-0.10",
+   "img": "ivan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c4f.17-0.10",
+   "img": "ivan",
+   "from": "faces@1.8",
+   "to": "faces@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g",
+   "img": "damage",
+   "from": "ieyes@1.5",
+   "to": "ieyes@1.62",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.22-0.10",
+   "img": "ivan",
+   "from": "eyes@2.4",
+   "to": "eyes@2.52",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g$+0.30",
+   "img": "ivan",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold3$+0.20",
+   "to": "cold3$+2.40",
+   "kicker": "ILYA REPIN · 1885",
+   "text": "Ivan and His Son"
+  },
+  {
+   "type": "chapter",
+   "from": "cold3$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Look at His Eyes"
+  },
+  {
+   "type": "chapter",
+   "from": "c1i$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "A Bloody Year"
+  },
+  {
+   "type": "chapter",
+   "from": "c2i$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "Banned by a Tsar"
+  },
+  {
+   "type": "chapter",
+   "from": "c3f$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "Enough Blood"
+  },
+  {
+   "type": "label",
+   "from": "c1e+0.30",
+   "to": "c1e$+0.20",
+   "text": "FIRST SKETCH · 1882"
+  },
+  {
+   "type": "lower",
+   "from": "c2a+0.60",
+   "to": "c2a$+0.30",
+   "text": "Ilya Repin",
+   "sub": "SELF-PORTRAIT · 1915"
+  },
+  {
+   "type": "label",
+   "from": "c2c+0.30",
+   "to": "c2c.11-0.30",
+   "text": "RIMSKY-KORSAKOV BY SEROV"
+  },
+  {
+   "type": "label",
+   "from": "c2f+0.30",
+   "to": "c2f.20-0.30",
+   "text": "TSAR FYODOR I"
+  },
+  {
+   "type": "lower",
+   "from": "c2i+0.30",
+   "to": "c2i.13-0.30",
+   "text": "Grigory Myasoyedov",
+   "sub": "REPIN'S STUDY FOR THE TSAR · 1883"
+  },
+  {
+   "type": "lower",
+   "from": "c2i.13+0.30",
+   "to": "c2i.30-0.30",
+   "text": "Vsevolod Garshin",
+   "sub": "BY REPIN · 1884 · THE MET"
+  },
+  {
+   "type": "lower",
+   "from": "c3b+0.40",
+   "to": "c3b.9-0.30",
+   "text": "Alexander III",
+   "sub": "BY IVAN KRAMSKOI · 1886"
+  },
+  {
+   "type": "end",
+   "from": "c4g$+5.60",
+   "to": "c4g$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold3$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3f$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (13 Dec 2026): the Pathétique's dark Adagio opening (Tchaikovsky, 1893) under the cold open and the looking; Mussorgsky's Catacombae (Pictures at an Exhibition, 1874) for 1881 and 1581, the bloody year and the old crime; Rimsky-Korsakov's Russian Easter Overture (Orthodox chant themes, 1888) for the ban; the Pathétique's lamenting finale for the attacks and the answer, started at 166 s so its climax (≈255–275 s in the file, -20 dB RMS in 5-s windows) lands on the closing frame. Measured: the recordings sit around -35 dB RMS, Catacombae around -20 dB, hence the gains.",
+  "tracks": [
+   {
+    "file": "src/music/m_path1.ogg",
+    "commons": "File:Tchaikovsky, Symphony No. 6 In B Minor, Op. 74, 'Pathetique' - I. Adagio, Allegro Non Troppo.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0.87,
+    "gain_db": 8,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Tchaikovsky, Symphony No. 6 'Pathétique', I · Musopen (CC0)"
+   },
+   {
+    "file": "src/music/m_catacombae.ogg",
+    "commons": "File:Modest Mussorgsky - pictures at an exhibition - viii. catacombae. sepulcrum romanum - largo.ogg",
+    "from": "c1i$-0.50",
+    "to": "c3a+1.50",
+    "start": 0.0,
+    "gain_db": -6,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Mussorgsky, Pictures at an Exhibition: Catacombae · Musopen"
+   },
+   {
+    "file": "src/music/m_easter.flac",
+    "commons": "File:Rimsky Korsakov - Russian Easter Festival Overture, Op. 36 (Musopen Symphony).flac",
+    "from": "c2i$-0.50",
+    "to": "c4a+1.50",
+    "start": 0.25,
+    "gain_db": 6,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Rimsky-Korsakov, Russian Easter Festival Overture · Musopen Symphony"
+   },
+   {
+    "file": "src/music/m_path4.ogg",
+    "commons": "File:Tchaikovsky, Symphony No. 6 in B minor, Op. 74, 'Pathetique' - IV. Finale Adagio lamentoso.ogg",
+    "from": "c3f$-0.50",
+    "start": 166.0,
+    "gain_db": 4,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Tchaikovsky, Symphony No. 6 'Pathétique', IV · Musopen (CC0)"
+   }
+  ],
+  "drops": [
+   [
+    "cold3-0.90",
+    "cold3"
+   ],
+   [
+    "c1i-0.90",
+    "c1i"
+   ],
+   [
+    "c3d-0.90",
+    "c3d"
+   ],
+   [
+    "c4f.12-0.90",
+    "c4f.12"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Ilya Repin's 'Ivan the Terrible and His Son Ivan, 16 November 1581' (1883–1885, oil on canvas, 199.5 × 254 cm, State Tretyakov Gallery, Moscow) shows Tsar Ivan IV holding the son he has just struck; Repin chose the moment the tsar realises what he has done.",
+   "source": "https://www.vokrugsveta.ru/article/307548/ ; https://www.kommersant.ru/doc/7381400"
+  },
+  {
+   "claim": "The tsar's wide, bloodshot eyes: Repin made them more extreme than in his calmer studies.",
+   "source": "https://www.vokrugsveta.ru/article/307548/"
+  },
+  {
+   "claim": "The painting shows the wound and blood on the son's temple, the tsar's hand pressed to it, and a pool of blood on the floor.",
+   "source": "https://www.vokrugsveta.ru/article/307548/ ; https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting"
+  },
+  {
+   "claim": "The staff the tsar is said to have struck his son with lies on the floor in the foreground; in Repin's earlier versions Ivan held it in his hand.",
+   "source": "https://www.vokrugsveta.ru/article/307548/ ; https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting"
+  },
+  {
+   "claim": "On 1 March 1881 (Old Style) revolutionaries of Narodnaya Volya killed Emperor Alexander II with a bomb in St Petersburg; Repin's idea is linked to that assassination.",
+   "source": "https://www.tretyakovgallerymagazine.com/node/8318 ; https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting"
+  },
+  {
+   "claim": "Repin recalled hearing Rimsky-Korsakov's new piece 'Revenge' in Moscow in 1881: 'These sounds took hold of me' and he wondered whether that mood could be put into painting; he wrote that 'some bloody streak ran through this year'.",
+   "source": "https://www.kommersant.ru/doc/7381400 ; https://ru.wikipedia.org/wiki/Иван_Грозный_и_сын_его_Иван_16_ноября_1581_года"
+  },
+  {
+   "claim": "In November 1581 Ivan IV, in a rage, struck his son and heir Ivan on the head with his staff; the son, 27, could not be saved. Historians lack the evidence to settle the reason.",
+   "source": "https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting ; https://www.smithsonianmag.com/smart-news/man-attacks-ivan-terrible-painting-blames-vodka-180969198/ ; https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/fyodor-ivanovich"
+  },
+  {
+   "claim": "One account says the quarrel began when the son's pregnant wife walked past the tsar in her undergown; another blames a political disagreement (narrated as 'one account', 'others').",
+   "source": "https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting ; https://en.wikipedia.org/wiki/Tsarevich_Ivan_Ivanovich_of_Russia"
+  },
+  {
+   "claim": "Fyodor, the younger brother, became tsar in 1584; he was the last descendant of Rurik on the Russian throne, and his death in 1598 opened the Time of Troubles, which lasted until the Romanovs in 1613.",
+   "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/fyodor-ivanovich"
+  },
+  {
+   "claim": "Repin recalled: 'At times I became frightened. I turned away from this painting, I hid it' ('Мне минутами становилось страшно… Я отворачивался от этой картины, прятал ее'); 'But something pushed me to finish this painting.'",
+   "source": "https://www.vokrugsveta.ru/article/307548/ ; https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting"
+  },
+  {
+   "claim": "The painter Grigory Myasoyedov, Repin's older colleague, posed for Ivan; the writer Vsevolod Garshin, who suffered from a nervous (mental) illness, sat for the son. Repin's 1884 portrait of Garshin at the Met dates from the same sittings.",
+   "source": "https://www.vokrugsveta.ru/article/307548/ ; https://www.tretyakovgallerymagazine.com/node/8318 ; https://www.metmuseum.org/art/collection/search/437442"
+  },
+  {
+   "claim": "Garshin killed himself three years after the painting (he died in 1888).",
+   "source": "https://www.tretyakovgallerymagazine.com/node/8318 ; https://www.vokrugsveta.ru/article/307548/"
+  },
+  {
+   "claim": "The painting was first shown at the 13th Peredvizhniki exhibition in St Petersburg (10 February – 17 March 1885).",
+   "source": "https://www.kommersant.ru/doc/7381400"
+  },
+  {
+   "claim": "On 1 April 1885 Alexander III banned the painting from display and from being spread by other means (the magazine Niva was forbidden to reproduce it); reportedly the first painting banned in Russia. The ban was lifted on 11 July 1885, about three months later.",
+   "source": "https://www.kommersant.ru/doc/7381400 ; https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting"
+  },
+  {
+   "claim": "In January 1913 (16 January, Old Style) Abram Balashov, a 29-year-old icon painter, slashed the canvas three times with a knife across the faces, shouting 'Enough deaths, enough blood!'",
+   "source": "https://www.vokrugsveta.ru/article/307548/ ; https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting ; https://www.kommersant.ru/doc/7381400"
+  },
+  {
+   "claim": "The gallery's keeper, Georgy Khruslov, reportedly threw himself under a train after the attack (narrated as 'the story goes').",
+   "source": "https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting ; https://www.vokrugsveta.ru/article/307548/"
+  },
+  {
+   "claim": "Repin, then 68, came to Moscow and repainted the damaged faces himself.",
+   "source": "https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting ; https://www.kommersant.ru/doc/7381400 ; https://www.smithsonianmag.com/smart-news/man-attacks-ivan-terrible-painting-blames-vodka-180969198/"
+  },
+  {
+   "claim": "In October 2013 Orthodox activists wrote to the culture minister and the gallery asking for the painting's removal, calling it 'vile, slanderous and false' and saying there is no proof Ivan killed his son; the gallery's director refused.",
+   "source": "https://lenta.ru/news/2013/10/03/ivanterrible/ ; https://www.smithsonianmag.com/smart-news/man-attacks-ivan-terrible-painting-blames-vodka-180969198/"
+  },
+  {
+   "claim": "On 25 May 2018, just before closing, Igor Podporin struck the painting with a metal pole from a barrier, smashing the glass and tearing the canvas in three places; the faces were not damaged.",
+   "source": "https://www.theartnewspaper.com/2018/05/28/famous-russian-painting-of-ivan-the-terrible-vandalised-in-moscow ; https://www.smithsonianmag.com/smart-news/man-attacks-ivan-terrible-painting-blames-vodka-180969198/"
+  },
+  {
+   "claim": "In court Podporin said he considers Ivan the Terrible a saint and that the painting insulted Orthodox Christians; he was sentenced to two and a half years.",
+   "source": "https://www.rferl.org/a/russian-sentenced-to-2-1-2-years-for-vandalizing-iconic-painting-of-ivan-the-terrible/29912342.html"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "This Painting Shows a Tsar KILLING His Own Son",
+   "Why Do People Keep Attacking This Painting?"
+  ],
+  "description_lead": "Ilya Repin's Ivan the Terrible and His Son Ivan, 16 November 1581 (1883–1885, oil on canvas, 199.5 × 254 cm, State Tretyakov Gallery, Moscow) shows the tsar a moment after he has struck his son and heir with his staff: the bloodshot eyes, the hand pressed to the wound, the staff dropped on the carpet. Repin linked the idea to 1881, the year revolutionaries killed Alexander II with a bomb, and to a new piece by Rimsky-Korsakov called Revenge; he later admitted he was frightened of the canvas and hid it. The painter Grigory Myasoyedov sat for the tsar and the writer Vsevolod Garshin for the son. On 1 April 1885 Alexander III banned it from being shown or reproduced; the ban was lifted in July. In January 1913 the icon painter Abram Balashov slashed it three times across the faces, shouting 'Enough deaths, enough blood!', and Repin, 68, repainted the faces. In 2013 Orthodox activists asked for its removal as 'vile, slanderous and false'; in May 2018 a man smashed its glass with a metal pole and tore the canvas in three places. Restored, it went back on display in December 2024 in a vandal-proof case.",
+  "hashtags": [
+   "#arthistory",
+   "#repin",
+   "#ivantheterrible"
+  ],
+  "credits": [
+   "Ilya Repin, Ivan the Terrible and His Son Ivan, 1883–1885 (State Tretyakov Gallery, Moscow), with a gallery photograph of the 2018 damage, a 1913 photograph of the slashed canvas, a gallery view by Pierre André Leclercq (2018), the sketches of 1882 and 1883 (State Russian Museum; Tretyakov Gallery) and the studies Interior and The Tsarevich's Boots (1883): public domain, via Wikimedia Commons.",
+   "Ilya Repin, Self-Portrait, 1915 (National Gallery Prague); Vsevolod Garshin, 1884 (Metropolitan Museum of Art, CC0); studies of Garshin and Grigory Myasoyedov, 1883: public domain, via Wikimedia Commons.",
+   "Ivan Kramskoi, Alexander III, 1886; Valentin Serov, Nikolai Rimsky-Korsakov, 1898 (Tretyakov Gallery); Fyodor I, parsuna (State Historical Museum, Moscow); the assassination of Alexander II, engraving, 1881: public domain, via Wikimedia Commons.",
+   "Music: Tchaikovsky, Symphony No. 6 'Pathétique', I and IV (Musopen Symphony); Mussorgsky, Pictures at an Exhibition: Catacombae (Musopen); Rimsky-Korsakov, Russian Easter Festival Overture (Musopen Symphony): public domain, via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "ivan",
+   "focus": [
+    0.53,
+    0.38
+   ],
+   "span": 0.36
+  },
+  "intro_chapter": "A Father, a Tsar",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://www.vokrugsveta.ru/article/307548/",
+   "https://www.kommersant.ru/doc/7381400",
+   "https://www.tretyakovgallerymagazine.com/node/8318",
+   "https://www.rbth.com/arts/330317-ivan-terrible-and-his-son-painting",
+   "https://www.metmuseum.org/art/collection/search/437442",
+   "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/fyodor-ivanovich",
+   "https://lenta.ru/news/2013/10/03/ivanterrible/",
+   "https://www.smithsonianmag.com/smart-news/man-attacks-ivan-terrible-painting-blames-vodka-180969198/",
+   "https://www.theartnewspaper.com/2018/05/28/famous-russian-painting-of-ivan-the-terrible-vandalised-in-moscow",
+   "https://www.rferl.org/a/russian-sentenced-to-2-1-2-years-for-vandalizing-iconic-painting-of-ivan-the-terrible/29912342.html",
+   "https://www.themoscowtimes.com/2024/12/16/repin-painting-returns-to-moscows-tretyakov-gallery-nearly-7-years-after-vandal-attack-a87343",
+   "https://ru.wikipedia.org/wiki/Иван_Грозный_и_сын_его_Иван_16_ноября_1581_года"
+  ],
+  "pinned_comment": "In 2018 the pole tore the son's robe in three places, but the faces and hands survived, the part the gallery called the most important. Would you have kept it on the wall? 👁️"
+ },
+ "chirp_ipa": {
+  "Repin": "ˈrʲepʲɪn",
+  "Ilya": "ɪˈlʲja",
+  "Garshin": "ˈɡarʂɨn",
+  "Vsevolod": "ˈfsʲevəɫət"
+ }
+}
