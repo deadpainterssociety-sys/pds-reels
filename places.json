@@ -407,5 +407,13 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ao9EgaVdbP_tWqrM9tb8OlS\"}}",
   "ig_location_id_checked": "2026-12-12"
+ },
+ "Walker Art Gallery, Liverpool": {
+  "lat": 53.410018,
+  "lon": -2.9796289,
+  "lat_checked": "2026-12-13",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_dLlTDc6bVls4EYgG0O0l2\"}}",
+  "ig_location_id_checked": "2026-12-13"
  }
 }
