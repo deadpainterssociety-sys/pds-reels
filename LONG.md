@@ -180,6 +180,12 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   answers ("RUDEST Letter in History", "Why Are They LAUGHING?"), never a vague label. The title makes a concrete claim
   about what is on screen BEFORE naming the painting (Inspiraggio's pattern: "This Painting Terrified an Entire
   Government"); title and thumbnail words complement each other, never repeat each other.
+- **Simple and big beats clever (Gigi, 14 Dec 2026, after rejecting Claude's lists again: "Think of something like
+  'This is the Most Beautiful Death in Art'").** The best title is ONE confident claim about the painting itself, the
+  feeling it gives, not the plot behind it: "This Is the Most Beautiful Death in Art". An honest superlative is welcome.
+  No ellipses, no CAPS gimmicks, no lists of three facts, no backstory crammed in ("They Dug Her Up… for a Book of
+  Poems" was rejected): the film tells the backstory; the title sells the picture. Write the title a stranger would say
+  out loud standing in front of the painting.
 - **Cook the title (Gigi, 3 Dec 2026: "the titles are just not punchy enough"; "The Church Refused This Painting of the
   Virgin Mary" was far too bland for what the film says; her own line: "This Virgin Was Too Dead for Heaven").** The
   title is the film's taboo said out loud, in the fewest, hardest words: the forbidden thing, the body, the sin, the
