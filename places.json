@@ -423,5 +423,13 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVZzjDwkHEATt8wGWhCqDS0\"}}",
   "ig_location_id_checked": "2026-12-13"
+ },
+ "Ricci Oddi Gallery of Modern Art, Piacenza": {
+  "lat": null,
+  "lon": null,
+  "lat_checked": "2026-12-14",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbQFs4HEgmwMDXiVRDIiQJf\"}}",
+  "ig_location_id_checked": "2026-12-14"
  }
 }
