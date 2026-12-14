@@ -1,0 +1,624 @@
+{
+ "slug": "elizabeth-mask-youth",
+ "formula": "F4",
+ "format": "series",
+ "hook_type": "hidden",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "teaser": "The queen whose portraits never aged",
+ "images": {
+  "rainbow": {
+   "file": "src/rainbow.jpg",
+   "commons": "File:Elizabeth I Rainbow Portrait3.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.5,
+     0.29
+    ],
+    "face": [
+     0.5,
+     0.31
+    ],
+    "faceup": [
+     0.5,
+     0.37
+    ],
+    "bust": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "darnley": {
+   "file": "src/darnley.jpg",
+   "commons": "File:Darnley Portrait, Queen Elizabeth I.jpg",
+   "long": 3000,
+   "credit": "Darnley Portrait photo: APK, CC BY 4.0, via Wikimedia Commons",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.46,
+     0.13
+    ],
+    "face": [
+     0.46,
+     0.16
+    ],
+    "faceup": [
+     0.46,
+     0.23
+    ]
+   }
+  },
+  "armada": {
+   "file": "src/armada.jpg",
+   "commons": "File:Elizabeth I (Armada Portrait).jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.53,
+     0.22
+    ],
+    "face": [
+     0.53,
+     0.25
+    ],
+    "faceup": [
+     0.53,
+     0.31
+    ]
+   }
+  },
+  "ditchley": {
+   "file": "src/ditchley.jpg",
+   "commons": "File:Queen Elizabeth I ('The Ditchley portrait') by Marcus Gheeraerts the Younger.jpg",
+   "long": 3000,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.48,
+     0.19
+    ],
+    "face": [
+     0.48,
+     0.21
+    ],
+    "faceup": [
+     0.48,
+     0.27
+    ]
+   }
+  },
+  "corsham": {
+   "file": "src/corsham.jpg",
+   "commons": "File:Elizabeth-I-Allegorical-Po.jpg",
+   "long": 2048,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.45,
+     0.41
+    ],
+    "faceup": [
+     0.45,
+     0.48
+    ],
+    "time": [
+     0.18,
+     0.45
+    ],
+    "death": [
+     0.75,
+     0.3
+    ],
+    "both": [
+     0.5,
+     0.42
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "These portraits show a queen who refused to grow *old.*",
+     0.5,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "y1575",
+   "perf": [
+    [
+     "1575.",
+     0.15,
+     0.95
+    ],
+    [
+     "Elizabeth is 42.",
+     0.35,
+     0.97
+    ]
+   ]
+  },
+  {
+   "id": "y1588",
+   "perf": [
+    [
+     "1588.",
+     0.15,
+     0.95
+    ],
+    [
+     "She is 55.",
+     0.15,
+     0.97
+    ],
+    [
+     "Painters still copy the same *face.*",
+     0.35,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "y1592",
+   "perf": [
+    [
+     "1592. Almost 60.",
+     0.15,
+     0.95
+    ],
+    [
+     "One painter shows the *wrinkles.*",
+     0.4,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "y1596",
+   "perf": [
+    [
+     "1596.",
+     0.15,
+     0.95
+    ],
+    [
+     "Her council orders unseemly portraits *defaced.*",
+     0.25,
+     0.93
+    ],
+    [
+     "Walter Raleigh wrote they were smashed and *burned.*",
+     0.45,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "y1600",
+   "perf": [
+    [
+     "1600.",
+     0.15,
+     0.95
+    ],
+    [
+     "She is 67,",
+     0.1,
+     0.97
+    ],
+    [
+     "with the face of a *girl.*",
+     0.5,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "Only after her death",
+     0.1,
+     0.95
+    ],
+    [
+     "does a painter show her old.",
+     0.3,
+     0.93
+    ],
+    [
+     "Time asleep beside her.",
+     0.2,
+     0.93
+    ],
+    [
+     "Death at her *shoulder.*",
+     0.5,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in Hatfield House, in Hatfield.",
+     0.3,
+     0.97
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1575": "fifteen seventy-five",
+  "1588": "fifteen eighty-eight",
+  "1592": "fifteen ninety-two",
+  "1596": "fifteen ninety-six",
+  "1600": "sixteen hundred",
+  "42": "forty-two",
+  "55": "fifty-five",
+  "60": "sixty",
+  "67": "sixty-seven"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "rainbow",
+   "kind": "image",
+   "from": "eyes@2.6",
+   "to": "eyes@2.45"
+  },
+  {
+   "at": "hook.8-0.05",
+   "img": "rainbow",
+   "from": "bust@1.0",
+   "to": "bust@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "y1575-0.1",
+   "img": "darnley",
+   "kind": "image",
+   "from": "faceup@1.3",
+   "to": "faceup@1.4"
+  },
+  {
+   "at": "y1575.1-0.05",
+   "img": "darnley",
+   "kind": "image",
+   "from": "eyes@2.2",
+   "to": "eyes@2.35"
+  },
+  {
+   "at": "y1588-0.1",
+   "img": "armada",
+   "kind": "image",
+   "from": "faceup@1.3",
+   "to": "faceup@1.4"
+  },
+  {
+   "at": "y1588.4-0.05",
+   "img": "armada",
+   "kind": "image",
+   "from": "eyes@2.4",
+   "to": "eyes@2.55"
+  },
+  {
+   "at": "y1592-0.1",
+   "img": "ditchley",
+   "kind": "image",
+   "from": "center@1.0",
+   "to": "center@1.04"
+  },
+  {
+   "at": "y1592.3-0.05",
+   "img": "ditchley",
+   "kind": "image",
+   "from": "eyes@3.0",
+   "to": "eyes@3.15"
+  },
+  {
+   "at": "y1596-0.1",
+   "img": "ditchley",
+   "kind": "image",
+   "from": "faceup@1.8",
+   "to": "faceup@1.95",
+   "gray": 1
+  },
+  {
+   "at": "y1596.7-0.05",
+   "img": "armada",
+   "kind": "image",
+   "from": "face@2.0",
+   "to": "face@2.15",
+   "gray": 1
+  },
+  {
+   "at": "y1600-0.1",
+   "img": "rainbow",
+   "kind": "image",
+   "from": "faceup@1.4",
+   "to": "faceup@1.5"
+  },
+  {
+   "at": "y1600.4-0.05",
+   "img": "rainbow",
+   "from": "eyes@2.4",
+   "to": "eyes@2.55",
+   "hit": "small"
+  },
+  {
+   "at": "payoff-0.1",
+   "img": "corsham",
+   "kind": "image",
+   "from": "faceup@1.25",
+   "to": "faceup@1.35"
+  },
+  {
+   "at": "payoff.10-0.05",
+   "img": "corsham",
+   "kind": "image",
+   "from": "time@2.0",
+   "to": "time@2.15",
+   "dim": -0.3
+  },
+  {
+   "at": "payoff.14-0.05",
+   "img": "corsham",
+   "kind": "image",
+   "from": "death@2.0",
+   "to": "death@2.15",
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "rainbow",
+   "from": "faceup@1.5",
+   "to": "faceup@1.6",
+   "sway": 0.006
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "y1575",
+   "to": "y1588-0.1",
+   "text": "C. 1575 · NPG, LONDON"
+  },
+  {
+   "type": "credit",
+   "from": "y1575",
+   "to": "y1588-0.1",
+   "text": "PHOTO: APK · CC BY 4.0"
+  },
+  {
+   "type": "label",
+   "from": "y1588",
+   "to": "y1592-0.1",
+   "text": "1588 · THE ARMADA PORTRAIT"
+  },
+  {
+   "type": "label",
+   "from": "y1592",
+   "to": "y1596-0.1",
+   "text": "C. 1592 · NPG, LONDON"
+  },
+  {
+   "type": "label",
+   "from": "y1600",
+   "to": "payoff-0.1",
+   "text": "C. 1600–02 · HATFIELD HOUSE"
+  },
+  {
+   "type": "label",
+   "from": "payoff",
+   "to": "ending-0.1",
+   "text": "AFTER 1603 · CORSHAM COURT"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "HATFIELD HOUSE · HATFIELD"
+  }
+ ],
+ "sfx": [
+  {
+   "at": "y1575",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1588",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1592",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1596",
+   "fx": "tick",
+   "gain": 0.35
+  },
+  {
+   "at": "y1600",
+   "fx": "tick",
+   "gain": 0.35
+  }
+ ],
+ "music": {
+  "transpose": -2,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "y1596-0.2",
+    "y1596$"
+   ],
+   "choir": [
+    "payoff.14-0.1",
+    "ending$+0.8"
+   ]
+  },
+  "heartbeat": [
+   0.3,
+   "hook.8-0.15"
+  ]
+ },
+ "meta": {
+  "painter": "Attributed to Marcus Gheeraerts the Younger or Isaac Oliver",
+  "born": 1561,
+  "died": 1636,
+  "painting": "The Rainbow Portrait of Elizabeth I",
+  "year": "c. 1600–02",
+  "museum": "Hatfield House",
+  "city": "Hatfield",
+  "image": "rainbow",
+  "image_credit": "Hatfield House, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1636,
+  "note": "All painters died before 1640: public domain. Rainbow, Armada, Ditchley and Corsham files tagged public domain on Commons; the Darnley Portrait photo is CC BY 4.0 (APK), credited on screen and in the caption."
+ },
+ "cover": {
+  "question": "Why did her portraits <i>stop</i> ageing?",
+  "name": "QUEEN ELIZABETH I",
+  "work": "The Rainbow Portrait, c. 1600–02",
+  "focus": [
+   0.5,
+   0.31
+  ],
+  "span": 0.5,
+  "answered_by": "Her image was controlled: one young face was copied for years, 'unseemly' portraits were ordered defaced in 1596 (Raleigh: smashed and burned), so at about 67 she is painted with a girl's face; only after her death did a painter show her old, with Time and Death"
+ },
+ "ipa": {
+  "Raleigh": "ɹˈɔli"
+ },
+ "chirp_ipa": {
+  "Raleigh": "ˈrɔːli"
+ },
+ "respell": {
+  "Raleigh": "RAW-lee"
+ },
+ "facts": [
+  {
+   "claim": "Elizabeth I was born on 7 September 1533 and died in 1603 (ages: about 42 in 1575, 55 by late 1588, almost 60 in 1592, about 67 in 1600)",
+   "source": "https://hrp.org.uk/hampton-court-palace/history-and-stories/elizabeth-i/ ; https://www.shafe.co.uk/wp-content/uploads/5-Images-of-Elizabeth-I.pdf"
+  },
+  {
+   "claim": "The Darnley Portrait, c. 1575 (National Portrait Gallery, London), was almost certainly painted from life, and its face pattern was repeated for the rest of her reign (hedged: 'probably')",
+   "source": "https://www.shafe.co.uk/wp-content/uploads/5-Images-of-Elizabeth-I.pdf"
+  },
+  {
+   "claim": "The Armada Portrait, painted to commemorate the defeat of the Spanish Armada in 1588, still shows the same youthful face pattern",
+   "source": "https://www.shafe.co.uk/wp-content/uploads/5-Images-of-Elizabeth-I.pdf"
+  },
+  {
+   "claim": "The Ditchley Portrait by Marcus Gheeraerts the Younger, c. 1592 (NPG), made for Sir Henry Lee, shows her looking quite aged, with wrinkles",
+   "source": "https://arthistorynews.com/articles/1998_The_wrinkly_Elizabeth_I ; https://www.shafe.co.uk/wp-content/uploads/5-Images-of-Elizabeth-I.pdf"
+  },
+  {
+   "claim": "In 1594 her government decided on an idealised portrait format ('the Mask of Youth'); Hilliard's pattern, made when she was about 60, reduced her features to simple lines, rejuvenating her",
+   "source": "https://nationaltrust.org.uk/discover/history/art-collections/queen-elizabeth-and-the-mask-of-youth ; https://collections.vam.ac.uk/item/O16414/portrait-miniature-of-elizabeth-i-portrait-miniature-hilliard-nicholas/"
+  },
+  {
+   "claim": "In July 1596 the Privy Council ordered public officers to help the Queen's Serjeant Painter seek out 'unseemly' portraits that were to her 'great offence', to be defaced",
+   "source": "https://www.shafe.co.uk/wp-content/uploads/5-Images-of-Elizabeth-I.pdf ; https://thescholarship.ecu.edu/bitstreams/eac4fea4-de89-4cb8-8f10-cf80fb266506/download"
+  },
+  {
+   "claim": "Sir Walter Raleigh, in the preface to his History of the World (1614), wrote that pictures of Queen Elizabeth by 'unskilful and common painters' were 'by her own commandment… knocked in pieces and cast into the fire'",
+   "source": "https://www.gutenberg.org/cache/epub/13182/pg13182.html"
+  },
+  {
+   "claim": "The Rainbow Portrait, c. 1600–02, attributed to Isaac Oliver or Marcus Gheeraerts the Younger, at Hatfield House, shows an ageless, youthful queen though she was in her late sixties",
+   "source": "https://www.cambridge.org/core/journals/renaissance-quarterly/article/political-allegory-absolutist-ideology-and-the-rainbow-portrait-of-queen-elizabeth-i/1BAC7015D3A6ABDCFAA606BF70598694 ; https://www.shafe.co.uk/wp-content/uploads/5-Images-of-Elizabeth-I.pdf ; https://www.shakespearesglobe.com/discover/blogs-and-features/2020/03/24/the-sun-queen-elizabeth-i/"
+  },
+  {
+   "claim": "A posthumous allegorical portrait (Corsham Court, c. 1610 or after 1620) shows her old and weary, Father Time asleep on her right and Death looking over her left shoulder",
+   "source": "https://www.worldhistory.org/image/12299/elizabeth-i--death/ ; https://hfriedberg.web.wesleyan.edu/engl205/wshakespeare/elizabethtimedeath.htm"
+  }
+ ],
+ "caption": "These portraits show a queen who refused to grow old.\n\nc. 1575: the Darnley Portrait. Elizabeth I is about 42, and her face is almost certainly painted from life. That face pattern is copied for years.\n1588: the Armada Portrait. She is 55. Same smooth face.\nc. 1592: the Ditchley Portrait by Marcus Gheeraerts the Younger. She is almost 60, and for once the wrinkles show.\nJuly 1596: the Privy Council orders officers to help the Queen's Serjeant Painter hunt down 'unseemly' portraits that cause her 'great offence', to be defaced. Sir Walter Raleigh later wrote that such pictures were, by her own command, 'knocked in pieces and cast into the fire'.\nc. 1600–02: the Rainbow Portrait. She is in her late sixties, with the face of a young woman, hair loose, cloak covered in eyes and ears. Historians call it the 'Mask of Youth'.\n\nOnly after her death in 1603 did a painter show her old: in the allegorical portrait at Corsham Court, Father Time sleeps beside her and Death looks over her shoulder.\n\nIt hangs in Hatfield House, in Hatfield.\n\n👁️ Which face do you believe?",
+ "caption_short": "These portraits show a queen who refused to grow old. Elizabeth I, 1575 → 1600 👁️",
+ "youtube_title": "Why Did Her Portraits Stop Ageing? Elizabeth I's Mask of Youth",
+ "hashtags_instagram": [
+  "#elizabethi",
+  "#rainbowportrait",
+  "#arthistory",
+  "#hatfieldhouse",
+  "#tudorhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#elizabethi",
+  "#tudors",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#elizabethi",
+  "#queenelizabethi",
+  "#rainbowportrait",
+  "#hatfieldhouse",
+  "#hatfield",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#tudors",
+  "#maskofyouth"
+ ]
+}

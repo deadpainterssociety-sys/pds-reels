@@ -1,0 +1,386 @@
+{
+ "slug": "bouguereau-dante-bite",
+ "formula": "F3",
+ "format": "caption",
+ "variant": "scene",
+ "silent": true,
+ "hook_type": "dark",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.2,
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:William Bouguereau - Dante and Virgile - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "bite": [
+     0.62,
+     0.41
+    ],
+    "biteup": [
+     0.62,
+     0.47
+    ],
+    "dante": [
+     0.28,
+     0.17
+    ],
+    "danteup": [
+     0.28,
+     0.23
+    ],
+    "capo": [
+     0.58,
+     0.46
+    ],
+    "capoup": [
+     0.58,
+     0.52
+    ],
+    "demon": [
+     0.57,
+     0.17
+    ],
+    "demonup": [
+     0.57,
+     0.23
+    ],
+    "schicchi": [
+     0.66,
+     0.37
+    ],
+    "schicchiup": [
+     0.66,
+     0.43
+    ]
+   }
+  },
+  "paintingwhole": {
+   "file": "src/paintingwhole.jpg",
+   "commons": "File:William Bouguereau - Dante and Virgile - Google Art Project.jpg",
+   "long": 2400,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_babbino.ogg",
+    "commons": "File:Giacomo Puccini - Gianni Schicchi - O mio babbino caro - Versione solo orchestrale.ogg",
+    "from": 0,
+    "start": 3.17,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 2.5,
+    "credit": "Puccini, Gianni Schicchi: O mio babbino caro (orchestral version) · recording by Pracchia-78, public domain (Wikimedia Commons)"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "One damned soul is biting into another man's *neck.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "dante",
+   "perf": [
+    [
+     "Dante and Virgil watch, in the pit of the *fakers.*",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "victim",
+   "perf": [
+    [
+     "The victim, Capocchio, faked metals with *alchemy.*",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "demon",
+   "perf": [
+    [
+     "Above them, a demon looks on, arms crossed, *grinning.*",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "biter",
+   "perf": [
+    [
+     "The biter is Gianni Schicchi.",
+     0.4,
+     0.92
+    ],
+    [
+     "He posed as a dead man to forge his *will.*",
+     0.7,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "Puccini gave him an opera. You are hearing its most famous *aria.*",
+     0.8,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Musée d'Orsay, in Paris.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "teaser": "Two damned souls, one bite, one famous aria",
+ "experiment": {
+  "id": "E5",
+  "arm": "A"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "ipa": {
+  "Capocchio": "kəpˈOkiO",
+  "Gianni": "ʤˈɑni",
+  "Schicchi": "skˈiki",
+  "Puccini": "puʧˈini",
+  "Virgil": "vˈɜɹʤəl"
+ },
+ "chirp_ipa": {
+  "Capocchio": "kaˈpɔkkjo",
+  "Gianni": "ˈdʒanni",
+  "Schicchi": "ˈskikki",
+  "Puccini": "putˈtʃiːni",
+  "Musée": "myˈze",
+  "Virgil": "ˈvɜːdʒɪl"
+ },
+ "respell": {
+  "Capocchio": "kah-POK-kyoh",
+  "Gianni": "JAHN-nee",
+  "Schicchi": "SKEEK-kee",
+  "Puccini": "poo-CHEE-nee"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "biteup@2.6",
+   "to": "biteup@2.45"
+  },
+  {
+   "at": "hook.8-0.05",
+   "img": "painting",
+   "from": "biteup@1.6",
+   "to": "biteup@1.65",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "dante-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "danteup@2.4",
+   "to": "danteup@2.55"
+  },
+  {
+   "at": "victim-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "capoup@3.0",
+   "to": "capoup@3.15"
+  },
+  {
+   "at": "demon-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "demonup@3.0",
+   "to": "demonup@3.15",
+   "dim": -0.2
+  },
+  {
+   "at": "biter-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "schicchiup@3.0",
+   "to": "schicchiup@3.15"
+  },
+  {
+   "at": "biter.5-0.05",
+   "img": "painting",
+   "kind": "image",
+   "from": "schicchiup@3.5",
+   "to": "schicchiup@3.6",
+   "gray": 1
+  },
+  {
+   "at": "payoff-0.12",
+   "img": "painting",
+   "from": "biteup@1.8",
+   "to": "biteup@1.9",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "paintingwhole",
+   "kind": "image",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "MUSÉE D'ORSAY · PARIS"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [],
+ "meta": {
+  "painter": "William-Adolphe Bouguereau",
+  "born": 1825,
+  "died": 1905,
+  "painting": "Dante and Virgil",
+  "year": "1850",
+  "museum": "Musée d'Orsay",
+  "city": "Paris",
+  "image": "painting",
+  "image_credit": "Musée d'Orsay, Paris, via Google Art Project / Wikimedia Commons (public domain)",
+  "nude": true
+ },
+ "rights": {
+  "creator_died": 1905,
+  "note": "Bouguereau d. 1905: public domain. Commons file tagged public domain. Music: Puccini (d. 1924), Gianni Schicchi (1918), 'O mio babbino caro' in an orchestral version by Pracchia-78, public domain on Commons (same uploader as the Fragonard Short's Couperin)."
+ },
+ "cover": {
+  "question": "Why is he <i>biting</i> his neck?",
+  "name": "WILLIAM BOUGUEREAU",
+  "work": "Dante and Virgil, 1850",
+  "focus": [
+   0.62,
+   0.4
+  ],
+  "span": 0.4,
+  "answered_by": "They are two damned souls in Dante's Hell, among the falsifiers: Gianni Schicchi, who impersonated a dead man to forge his will, sinks his teeth into the alchemist Capocchio; Puccini later made Schicchi the hero of an opera"
+ },
+ "facts": [
+  {
+   "claim": "Bouguereau painted Dante and Virgil in 1850; it shows a scene from Dante's Inferno, Schicchi attacking and biting Capocchio, with Dante and Virgil looking on",
+   "source": "https://artsandculture.google.com/asset/dante-and-virgile/-AF79SI4-gGMKA ; https://www.musee-orsay.fr/fr/oeuvres/153692"
+  },
+  {
+   "claim": "In Inferno 30 one shade seizes Capocchio by the nape with its teeth and drags him; Griffolino names him Gianni Schicchi",
+   "source": "https://www.gutenberg.org/cache/epub/1001/pg1001.txt"
+  },
+  {
+   "claim": "Dante sees them while watching ('As I beheld two shadows pale and naked'), in the bolgia of the falsifiers",
+   "source": "https://www.gutenberg.org/cache/epub/1001/pg1001.txt ; https://www.dantesociety.org/node/110"
+  },
+  {
+   "claim": "Capocchio says he 'metals falsified by alchemy' (Inferno 29)",
+   "source": "https://www.gutenberg.org/cache/epub/1001/pg1001.txt"
+  },
+  {
+   "claim": "Schicchi counterfeited Buoso Donati in himself, 'making a will and giving it due form', to gain 'the lady of the herd'",
+   "source": "https://www.gutenberg.org/cache/epub/1001/pg1001.txt ; https://operatoday.com/?p=8700"
+  },
+  {
+   "claim": "Puccini's opera Gianni Schicchi (libretto by Forzano, after Inferno 30) is built on this story; in it his daughter Lauretta sings 'O mio babbino caro' to persuade him",
+   "source": "https://operatoday.com/?p=8700"
+  },
+  {
+   "claim": "The opera premiered at the Metropolitan Opera, New York, on 14 December 1918 (caption P.S.)",
+   "source": "https://rohcollections.org.uk/work.aspx?work=584 ; https://operatoday.com/?p=8700"
+  },
+  {
+   "claim": "The painting is in the Musée d'Orsay, Paris (acquired 2010)",
+   "source": "https://www.musee-orsay.fr/fr/oeuvres/153692 ; https://artsandculture.google.com/asset/dante-and-virgile/-AF79SI4-gGMKA"
+  },
+  {
+   "claim": "Gianni Schicchi was a historical Florentine (of the Cavalcanti), born in the 13th century",
+   "source": "https://www.dantesociety.org/node/110 ; https://www.gutenberg.org/cache/epub/1001/pg1001.txt"
+  }
+ ],
+ "caption": "One damned soul is biting into another man's neck.\n\nWilliam Bouguereau painted this scene from Dante's Inferno in 1850, still in his twenties. Dante and his guide Virgil stand at the edge of the pit of the falsifiers and watch.\n\nThe victim is Capocchio, who 'metals falsified by alchemy'. Above them a winged demon looks on, arms crossed, grinning.\n\nThe biter is Gianni Schicchi, a Florentine of Dante's own century. Dante says he pretended to be the dead Buoso Donati and dictated a false will, leaving himself the finest mare in the stable. In Hell, he sinks his teeth into Capocchio's neck and drags him across the ground.\n\nSix centuries later Puccini turned the forger into the hero of a comic opera, Gianni Schicchi. Its most famous aria, 'O mio babbino caro', is the music you hear: a daughter begging her father, Schicchi himself.\n\nP.S. The opera premiered at the Metropolitan Opera in New York on 14 December 1918.\n\nIt hangs in the Musée d'Orsay, in Paris.\n\n👁️ Did you know this aria came from Hell?",
+ "caption_short": "One damned soul is biting another man's neck. And Puccini wrote his most famous aria about him. Bouguereau, 1850 👁️",
+ "youtube_title": "Why Is He Biting His Neck? Bouguereau, Dante and Virgil (Puccini)",
+ "hashtags_instagram": [
+  "#bouguereau",
+  "#danteandvirgil",
+  "#arthistory",
+  "#museedorsay",
+  "#darkart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#bouguereau",
+  "#danteinferno",
+  "#darkhistory"
+ ],
+ "hashtags": [
+  "#bouguereau",
+  "#danteandvirgil",
+  "#museedorsay",
+  "#paris",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#danteinferno",
+  "#puccini",
+  "#omiobabbinocaro"
+ ]
+}
