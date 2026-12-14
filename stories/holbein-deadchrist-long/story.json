@@ -1,0 +1,2560 @@
+{
+ "slug": "holbein-deadchrist-long",
+ "format": "long",
+ "slot": "2026-12-24",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "sacred-strange",
+ "experiment": {
+  "id": "E4",
+  "arm": "A"
+ },
+ "meta": {
+  "painter": "Hans Holbein the Younger",
+  "born": 1497,
+  "died": 1543,
+  "painting": "The Body of the Dead Christ in the Tomb",
+  "year": "1521–1522",
+  "museum": "Kunstmuseum Basel",
+  "city": "Basel",
+  "image": "christ",
+  "image_credit": "Kunstmuseum Basel, via Wikimedia Commons (public domain; file CC0)"
+ },
+ "rights": {
+  "creator_died": 1543,
+  "note": "Holbein d. 1543, Rogier van der Weyden d. 1464, Constantin Guise d. 1858, Trutovsky d. 1893, Perov d. 1882: public domain; the full Dead Christ file is CC0; the 1871 photograph of Anna Dostoevskaya is public domain. The gallery photograph of the painting in the Kunstmuseum Basel is CC BY-SA 4.0 (Moleskine), credited on screen and in the description. Music: Tallis, Palestrina, Allegri, Mussorgsky (all d. before 1900); The Tudor Consort (performer-released, CC BY 3.0, Free Music Archive), Ensamble Escénico Vocal (CC BY 3.0) and Musopen recordings (public domain): no famous performers or label transfers."
+ },
+ "say": {
+  "1521": "fifteen twenty-one",
+  "1522": "fifteen twenty-two",
+  "1526": "fifteen twenty-six",
+  "1529": "fifteen twenty-nine",
+  "1532": "fifteen thirty-two",
+  "1543": "fifteen forty-three",
+  "1661": "sixteen sixty-one",
+  "1849": "eighteen forty-nine",
+  "1867": "eighteen sixty-seven",
+  "2023": "twenty twenty-three"
+ },
+ "ipa": {
+  "Holbein": "hˈoʊlbaɪn",
+  "Holbein's": "hˈoʊlbaɪnz",
+  "Augsburg": "ˈaʊksbʊɹk",
+  "Basel": "bˈɑːzəl",
+  "Erasmus": "ɪɹˈæzməs",
+  "Bonifacius": "bˌɒnɪfˈɑːtsiʊs",
+  "Amerbach": "ˈɑːmɚbɑːx",
+  "Dostoevsky": "dˌɑːstəjˈɛfski",
+  "Dostoevsky's": "dˌɑːstəjˈɛfskiz",
+  "Fyodor": "fjˈɔːdɚ",
+  "Kunstmuseum": "kˈʊnstmuzˌeɪʊm",
+  "theses": "θˈiːsiːz"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "This is God,",
+     0.39,
+     0.93
+    ],
+    [
+     "and he is starting to rot.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "No angels.",
+     0.33,
+     0.95
+    ],
+    [
+     "No mother.",
+     0.33,
+     0.95
+    ],
+    [
+     "No light.",
+     0.52,
+     0.95
+    ],
+    [
+     "Just a dead man in a box of stone.",
+     1.04,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "Centuries later,",
+     0.26,
+     0.95
+    ],
+    [
+     "a great writer stood before it",
+     0.26,
+     0.95
+    ],
+    [
+     "so long that his wife feared a seizure.",
+     1.04,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "Then he wrote that a man's faith",
+     0.2,
+     0.95
+    ],
+    [
+     "might be ruined by looking at it.",
+     1.04,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "cold5",
+   "perf": [
+    [
+     "So what does this picture show you",
+     0.2,
+     0.93
+    ],
+    [
+     "that a church never would?",
+     4.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Look at the shape first.",
+     0.39,
+     0.93
+    ],
+    [
+     "Two metres long,",
+     0.26,
+     0.95
+    ],
+    [
+     "and only a foot high.",
+     0.65,
+     0.93
+    ],
+    [
+     "The size of a man,",
+     0.26,
+     0.93
+    ],
+    [
+     "in a space the size of a coffin.",
+     0.78,
+     0.91
+    ],
+    [
+     "As far as the museum knows,",
+     0.2,
+     0.95
+    ],
+    [
+     "no painter had ever shown a tomb like it.",
+     1.3,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Now look at his face.",
+     0.52,
+     0.91
+    ],
+    [
+     "The eyes are half open,",
+     0.26,
+     0.93
+    ],
+    [
+     "rolled up,",
+     0.26,
+     0.93
+    ],
+    [
+     "looking at nothing.",
+     0.52,
+     0.91
+    ],
+    [
+     "The mouth hangs open.",
+     0.52,
+     0.93
+    ],
+    [
+     "Nobody has closed them.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "Every other dead Christ you know is beautiful,",
+     0.26,
+     0.95
+    ],
+    [
+     "held by his mother and his friends,",
+     0.26,
+     0.95
+    ],
+    [
+     "and the light of Easter is already on him.",
+     1.3,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "Here is the secret of this painting.",
+     0.65,
+     0.91
+    ],
+    [
+     "Holbein doesn't paint Easter.",
+     0.52,
+     0.91
+    ],
+    [
+     "He paints the day before.",
+     0.78,
+     0.89
+    ],
+    [
+     "God is dead,",
+     0.39,
+     0.91
+    ],
+    [
+     "and nothing has happened yet.",
+     0.78,
+     0.89
+    ],
+    [
+     "He leaves you alone with the body,",
+     0.26,
+     0.93
+    ],
+    [
+     "and lets you ask yourself",
+     0.2,
+     0.93
+    ],
+    [
+     "if this man is ever getting up.",
+     1.56,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Look at the skin.",
+     0.39,
+     0.93
+    ],
+    [
+     "Around the face, the hand and the feet,",
+     0.26,
+     0.95
+    ],
+    [
+     "it is turning green and grey.",
+     0.52,
+     0.91
+    ],
+    [
+     "The first colours of decay.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "Follow the arm down to the hand.",
+     0.39,
+     0.93
+    ],
+    [
+     "There is the wound of the nail.",
+     0.39,
+     0.93
+    ],
+    [
+     "And the middle finger is stretched out,",
+     0.26,
+     0.93
+    ],
+    [
+     "over the edge of the slab,",
+     0.26,
+     0.93
+    ],
+    [
+     "towards you.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "Now look at the feet.",
+     0.39,
+     0.93
+    ],
+    [
+     "They are stiff,",
+     0.26,
+     0.91
+    ],
+    [
+     "dark with the wound.",
+     0.78,
+     0.91
+    ],
+    [
+     "And on the wall above them,",
+     0.26,
+     0.95
+    ],
+    [
+     "Holbein painted his initials and a date:",
+     0.26,
+     0.95
+    ],
+    [
+     "1521.",
+     0.78,
+     0.91
+    ],
+    [
+     "Infrared and X-rays show that it first said 1522.",
+     0.52,
+     0.95
+    ],
+    [
+     "Nobody knows why.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1h",
+   "perf": [
+    [
+     "There is a legend that his model",
+     0.2,
+     0.95
+    ],
+    [
+     "was a body pulled out of the Rhine.",
+     0.65,
+     0.93
+    ],
+    [
+     "An anatomical study in 2023 argued",
+     0.2,
+     0.95
+    ],
+    [
+     "that this man was never in the water.",
+     3.2,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "Hans Holbein was a young painter from Augsburg,",
+     0.26,
+     0.95
+    ],
+    [
+     "working in Basel.",
+     0.78,
+     0.95
+    ],
+    [
+     "The famous scholar Erasmus",
+     0.2,
+     0.95
+    ],
+    [
+     "was living there,",
+     0.26,
+     0.95
+    ],
+    [
+     "and Holbein painted him.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "The museum thinks the dead Christ",
+     0.2,
+     0.95
+    ],
+    [
+     "was probably paid for by Holbein's friend,",
+     0.2,
+     0.95
+    ],
+    [
+     "a young scholar called Bonifacius Amerbach.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "On the sixteenth of December, 1521,",
+     0.26,
+     0.95
+    ],
+    [
+     "Amerbach borrowed a book from the monks' library:",
+     0.26,
+     0.95
+    ],
+    [
+     "an account of a pilgrimage to the Holy Land.",
+     0.78,
+     0.93
+    ],
+    [
+     "Perhaps he and Erasmus wanted to know",
+     0.2,
+     0.93
+    ],
+    [
+     "what a real tomb looked like.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "What was it for?",
+     0.52,
+     0.93
+    ],
+    [
+     "Nobody knows.",
+     0.39,
+     0.93
+    ],
+    [
+     "The base of an altarpiece,",
+     0.26,
+     0.95
+    ],
+    [
+     "a picture on its own,",
+     0.26,
+     0.95
+    ],
+    [
+     "a panel for a tomb.",
+     0.78,
+     0.93
+    ],
+    [
+     "The body is the only thing that is certain.",
+     3.2,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "Holbein painted it just as the Reformation was breaking out.",
+     0.39,
+     0.95
+    ],
+    [
+     "Four years earlier,",
+     0.26,
+     0.95
+    ],
+    [
+     "Luther had challenged the Church with his theses.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "In 1526,",
+     0.26,
+     0.95
+    ],
+    [
+     "Holbein left for England,",
+     0.26,
+     0.95
+    ],
+    [
+     "carrying a letter from Erasmus to a friend in London.",
+     0.78,
+     0.93
+    ],
+    [
+     "Two years later he came home to his family.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "This is them.",
+     0.52,
+     0.91
+    ],
+    [
+     "His wife,",
+     0.26,
+     0.93
+    ],
+    [
+     "and their two eldest children.",
+     0.78,
+     0.93
+    ],
+    [
+     "Look at her eyes.",
+     0.52,
+     0.91
+    ],
+    [
+     "Nobody in this picture is smiling.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "Then,",
+     0.26,
+     0.93
+    ],
+    [
+     "in February 1529,",
+     0.26,
+     0.95
+    ],
+    [
+     "Basel exploded.",
+     0.78,
+     0.91
+    ],
+    [
+     "Crowds broke into the churches",
+     0.2,
+     0.93
+    ],
+    [
+     "and smashed the images.",
+     0.78,
+     0.91
+    ],
+    [
+     "Several of Holbein's own paintings were destroyed or damaged.",
+     0.78,
+     0.95
+    ],
+    [
+     "A Last Supper from his workshop was broken to pieces",
+     0.2,
+     0.95
+    ],
+    [
+     "and glued back together.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "The dead Christ survived.",
+     0.78,
+     0.89
+    ],
+    [
+     "Holbein didn't stay.",
+     0.52,
+     0.91
+    ],
+    [
+     "In 1532 he went back to London,",
+     0.26,
+     0.95
+    ],
+    [
+     "where he painted for Henry the Eighth.",
+     0.52,
+     0.93
+    ],
+    [
+     "His wife and children stayed behind in Basel.",
+     0.78,
+     0.91
+    ],
+    [
+     "He died in London in 1543.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "His friend's family kept the painting.",
+     0.39,
+     0.95
+    ],
+    [
+     "In 1661,",
+     0.26,
+     0.95
+    ],
+    [
+     "the city of Basel bought their whole collection.",
+     0.78,
+     0.93
+    ],
+    [
+     "Today the Kunstmuseum Basel describes it as",
+     0.2,
+     0.95
+    ],
+    [
+     "*the realistic depiction of the body of an executed man.*",
+     3.2,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "In December 1849,",
+     0.26,
+     0.95
+    ],
+    [
+     "a young writer stood before a firing squad",
+     0.2,
+     0.95
+    ],
+    [
+     "in St Petersburg.",
+     0.78,
+     0.93
+    ],
+    [
+     "At the last moment,",
+     0.26,
+     0.93
+    ],
+    [
+     "the tsar pardoned him.",
+     0.52,
+     0.93
+    ],
+    [
+     "Instead of death,",
+     0.26,
+     0.93
+    ],
+    [
+     "he got a labour camp in Siberia.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "His name was Fyodor Dostoevsky.",
+     0.78,
+     0.91
+    ],
+    [
+     "From exile, he wrote to a friend",
+     0.2,
+     0.95
+    ],
+    [
+     "that he was *a child of unfaith and scepticism,*",
+     0.39,
+     0.91
+    ],
+    [
+     "and that his longing for faith",
+     0.2,
+     0.93
+    ],
+    [
+     "was all the stronger",
+     0.2,
+     0.93
+    ],
+    [
+     "*for the proofs I have against it.*",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "In the summer of 1867,",
+     0.26,
+     0.95
+    ],
+    [
+     "he and his young wife, Anna,",
+     0.26,
+     0.95
+    ],
+    [
+     "stopped in Basel for a single day.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "Anna remembered that he stood before it",
+     0.2,
+     0.95
+    ],
+    [
+     "*as if stunned.*",
+     0.78,
+     0.87
+    ],
+    [
+     "She couldn't bear it,",
+     0.26,
+     0.93
+    ],
+    [
+     "so she walked through the other rooms.",
+     0.52,
+     0.93
+    ],
+    [
+     "When she came back,",
+     0.26,
+     0.93
+    ],
+    [
+     "fifteen or twenty minutes later,",
+     0.26,
+     0.95
+    ],
+    [
+     "he hadn't moved.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "On his face she saw the dread",
+     0.2,
+     0.93
+    ],
+    [
+     "she knew from the first moments of his epileptic fits.",
+     0.78,
+     0.93
+    ],
+    [
+     "She took his arm",
+     0.26,
+     0.93
+    ],
+    [
+     "and sat him down on a bench.",
+     0.78,
+     0.93
+    ],
+    [
+     "He calmed down.",
+     0.39,
+     0.93
+    ],
+    [
+     "Then he insisted on going back.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "In her diary,",
+     0.26,
+     0.95
+    ],
+    [
+     "she wrote that he climbed on a chair to see it closer,",
+     0.26,
+     0.95
+    ],
+    [
+     "and she was terrified they would have to pay a fine.",
+     0.78,
+     0.93
+    ],
+    [
+     "For her,",
+     0.26,
+     0.93
+    ],
+    [
+     "the painting was not beautiful at all.",
+     0.78,
+     0.91
+    ],
+    [
+     "For him,",
+     0.39,
+     0.91
+    ],
+    [
+     "it was a question.",
+     3.2,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "A year later,",
+     0.26,
+     0.95
+    ],
+    [
+     "Dostoevsky put the painting into a novel:",
+     0.26,
+     0.95
+    ],
+    [
+     "*The Idiot.*",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "In a gloomy house,",
+     0.2,
+     0.95
+    ],
+    [
+     "a copy of the Holbein hangs over a door.",
+     0.78,
+     0.93
+    ],
+    [
+     "Its owner asks the hero if he believes in God.",
+     0.52,
+     0.93
+    ],
+    [
+     "Then he says:",
+     0.26,
+     0.93
+    ],
+    [
+     "*I like looking at that picture.*",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "And the hero cries out:",
+     0.52,
+     0.93
+    ],
+    [
+     "*Why, a man's faith might be ruined*",
+     0.2,
+     0.89
+    ],
+    [
+     "*by looking at that picture!*",
+     1.56,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "Later,",
+     0.26,
+     0.93
+    ],
+    [
+     "a young man who is dying",
+     0.26,
+     0.93
+    ],
+    [
+     "describes the same painting.",
+     0.52,
+     0.93
+    ],
+    [
+     "He asks how the people who loved Jesus",
+     0.2,
+     0.95
+    ],
+    [
+     "could have looked at a body like this,",
+     0.26,
+     0.93
+    ],
+    [
+     "and still believed that he would rise again.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c5e",
+   "perf": [
+    [
+     "Here is the strange part.",
+     0.52,
+     0.91
+    ],
+    [
+     "Dostoevsky was a believer.",
+     0.52,
+     0.91
+    ],
+    [
+     "And he gave the strongest case against his own faith",
+     0.2,
+     0.95
+    ],
+    [
+     "to his characters.",
+     0.52,
+     0.93
+    ],
+    [
+     "The case is this painting.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c5f",
+   "perf": [
+    [
+     "His biographer writes that Dostoevsky sensed in Holbein",
+     0.2,
+     0.95
+    ],
+    [
+     "an impulse,",
+     0.26,
+     0.93
+    ],
+    [
+     "*so similar to his own,*",
+     0.26,
+     0.89
+    ],
+    [
+     "*to confront Christian faith*",
+     0.2,
+     0.89
+    ],
+    [
+     "*with everything that negated it.*",
+     1.56,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5g",
+   "perf": [
+    [
+     "So why could this painting ruin a man's faith?",
+     0.78,
+     0.89
+    ],
+    [
+     "Because it takes away everything that makes believing easy.",
+     0.52,
+     0.93
+    ],
+    [
+     "No beauty.",
+     0.39,
+     0.91
+    ],
+    [
+     "No angels.",
+     0.39,
+     0.91
+    ],
+    [
+     "No sign of Sunday.",
+     0.78,
+     0.89
+    ],
+    [
+     "Only the evidence.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5h",
+   "perf": [
+    [
+     "Dostoevsky had already given his answer,",
+     0.2,
+     0.95
+    ],
+    [
+     "in that letter from exile.",
+     0.52,
+     0.93
+    ],
+    [
+     "If anyone could prove to him that Christ was outside the truth,",
+     0.26,
+     0.95
+    ],
+    [
+     "he would rather stay with Christ",
+     0.26,
+     0.91
+    ],
+    [
+     "than with the truth.",
+     1.56,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5i",
+   "perf": [
+    [
+     "Look at the face one last time.",
+     0.78,
+     0.91
+    ],
+    [
+     "Eyes half open.",
+     0.52,
+     0.89
+    ],
+    [
+     "Holbein never shows you if he gets up.",
+     0.78,
+     0.89
+    ],
+    [
+     "That part,",
+     0.39,
+     0.89
+    ],
+    [
+     "he leaves to you.",
+     0.39,
+     0.87
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "christ": {
+   "file": "src/christ.jpg",
+   "commons": "File:Holbein — Dead Christ.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "face": [
+     0.085,
+     0.45
+    ],
+    "eye": [
+     0.075,
+     0.42
+    ],
+    "mouth": [
+     0.14,
+     0.3
+    ],
+    "torso": [
+     0.32,
+     0.4
+    ],
+    "wound": [
+     0.35,
+     0.36
+    ],
+    "hand": [
+     0.5,
+     0.68
+    ],
+    "finger": [
+     0.53,
+     0.76
+    ],
+    "legs": [
+     0.7,
+     0.5
+    ],
+    "feet": [
+     0.9,
+     0.4
+    ],
+    "inscr": [
+     0.87,
+     0.2
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "head": {
+   "file": "src/head.jpg",
+   "commons": "File:The Body of the Dead Christ in the Tomb (detail, head) by Hans Holbein d. j.jpg",
+   "points": {
+    "face": [
+     0.36,
+     0.45
+    ],
+    "eye": [
+     0.31,
+     0.45
+    ],
+    "mouth": [
+     0.46,
+     0.32
+    ],
+    "chest": [
+     0.78,
+     0.45
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "feet": {
+   "file": "src/feet.jpg",
+   "commons": "File:The Body of the Dead Christ in the Tomb (detail, feet) by Hans Holbein d. J..jpg",
+   "points": {
+    "foot": [
+     0.8,
+     0.42
+    ],
+    "inscr": [
+     0.66,
+     0.22
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "twin": {
+   "file": "src/twin.jpg",
+   "commons": "File:The Body of the Dead Christ in the Tomb, and a detail, by Hans Holbein the Younger.jpg",
+   "points": {
+    "top": [
+     0.5,
+     0.17
+    ],
+    "face2": [
+     0.27,
+     0.7
+    ],
+    "torso2": [
+     0.5,
+     0.66
+    ],
+    "wound2": [
+     0.6,
+     0.66
+    ],
+    "hand2": [
+     0.78,
+     0.72
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "gallery": {
+   "file": "src/gallery.jpg",
+   "commons": "File:The Body of the Dead Christ in the Tomb (Holbein der Jüngere) Basel.jpg",
+   "credit": "Photo: Moleskine, CC BY-SA 4.0",
+   "points": {
+    "panel": [
+     0.5,
+     0.36
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "weyden": {
+   "file": "src/weyden.jpg",
+   "commons": "File:Weyden-descendimiento-prado-Ca-1435.jpg",
+   "points": {
+    "christ": [
+     0.45,
+     0.47
+    ],
+    "center": [
+     0.5,
+     0.56
+    ]
+   }
+  },
+  "selfp": {
+   "file": "src/selfp.jpg",
+   "commons": "File:Hans Holbein the Younger, self-portrait.jpg",
+   "points": {
+    "face": [
+     0.43,
+     0.4
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "basel": {
+   "file": "src/basel.jpg",
+   "commons": "File:Basel 1493.jpg",
+   "points": {
+    "city": [
+     0.45,
+     0.4
+    ],
+    "river": [
+     0.45,
+     0.75
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "erasmus": {
+   "file": "src/erasmus.jpg",
+   "commons": "File:Holbein, Hans - Desiderius Erasmus - Kunstmuseum Basel.jpg",
+   "points": {
+    "face": [
+     0.62,
+     0.32
+    ],
+    "hands": [
+     0.22,
+     0.82
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "amerbach": {
+   "file": "src/amerbach.jpg",
+   "commons": "File:Portrait of Boniface Amerbach, by Hans Holbein the Younger.jpg",
+   "points": {
+    "face": [
+     0.44,
+     0.35
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "family": {
+   "file": "src/family.jpg",
+   "commons": "File:Retrato de la esposa del artista con sus dos hijos, por Hans Holbein el Joven.jpg",
+   "points": {
+    "wife": [
+     0.56,
+     0.26
+    ],
+    "kids": [
+     0.58,
+     0.6
+    ],
+    "center": [
+     0.55,
+     0.45
+    ]
+   }
+  },
+  "riot": {
+   "file": "src/riot.jpg",
+   "commons": "File:Constantin Guise - Der Bildersturm am Basler Münster 1529.jpg",
+   "points": {
+    "crowd": [
+     0.5,
+     0.8
+    ],
+    "center": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  "supper": {
+   "file": "src/supper.jpg",
+   "commons": "File:The Last Supper, by Hans Holbein the Younger.jpg",
+   "points": {
+    "christ": [
+     0.5,
+     0.42
+    ],
+    "table": [
+     0.5,
+     0.58
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "henry": {
+   "file": "src/henry.jpg",
+   "commons": "File:Portrait of King Henry VIII of England (1491–1547), by Hans Holbein the Younger (Thyssen-Bornemisza Museum, Madrid).jpg",
+   "points": {
+    "face": [
+     0.58,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "young": {
+   "file": "src/young.jpg",
+   "commons": "File:Trutovsky 004.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.48
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "dostoevsky": {
+   "file": "src/dostoevsky.jpg",
+   "commons": "File:Vasily Perov - Портрет Ф.М.Достоевского - Google Art Project.jpg",
+   "points": {
+    "face": [
+     0.56,
+     0.3
+    ],
+    "hands": [
+     0.22,
+     0.8
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "anna": {
+   "file": "src/anna.jpg",
+   "commons": "File:Anna Dostoyevskaya in 1871.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.38
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": "cold1",
+   "img": "christ",
+   "from": "face@1.3",
+   "to": "face@1.38"
+  },
+  {
+   "at": "cold2",
+   "img": "christ",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold3",
+   "img": "gallery",
+   "from": "panel@1.0",
+   "to": "panel@1.05",
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "dostoevsky",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "gray": 0.3,
+   "fade": 0.8
+  },
+  {
+   "at": "cold5",
+   "img": "head",
+   "from": "eye@1.2",
+   "to": "eye@1.28",
+   "fade": 0.8
+  },
+  {
+   "at": "c1a",
+   "img": "christ",
+   "from": "whole@0.96",
+   "to": "whole@1.0",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c1a.13-0.10",
+   "img": "christ",
+   "from": "face@1.0",
+   "to": "legs@1.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b",
+   "img": "head",
+   "from": "face@1.1",
+   "to": "face@1.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.15-0.10",
+   "img": "head",
+   "from": "mouth@1.25",
+   "to": "mouth@1.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "weyden",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.15-0.10",
+   "img": "weyden",
+   "from": "christ@1.5",
+   "to": "christ@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "christ",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.16-0.10",
+   "img": "christ",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.25-0.30",
+   "img": "head",
+   "from": "eye@1.35",
+   "to": "eye@1.45",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "twin",
+   "from": "face2@2.0",
+   "to": "face2@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.18-0.10",
+   "img": "feet",
+   "from": "foot@1.15",
+   "to": "foot@1.25",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "christ",
+   "from": "hand@1.4",
+   "to": "hand@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f.14-0.10",
+   "img": "twin",
+   "from": "hand2@2.15",
+   "to": "hand2@2.25",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "feet",
+   "from": "foot@1.0",
+   "to": "foot@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.12-0.10",
+   "img": "feet",
+   "from": "inscr@1.35",
+   "to": "inscr@1.45",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.26-0.10",
+   "img": "feet",
+   "from": "inscr@1.55",
+   "to": "inscr@1.65",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h",
+   "img": "basel",
+   "from": "river@1.2",
+   "to": "river@1.27",
+   "gray": 1,
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c1h.15-0.10",
+   "img": "christ",
+   "from": "torso@1.1",
+   "to": "torso@1.16",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "selfp",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 0.3,
+   "fade": 1.2
+  },
+  {
+   "at": "c2a.11-0.10",
+   "img": "erasmus",
+   "from": "face@1.15",
+   "to": "face@1.25",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b",
+   "img": "amerbach",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "erasmus",
+   "from": "hands@1.3",
+   "to": "hands@1.4",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c.23-0.10",
+   "img": "christ",
+   "from": "face@1.0",
+   "to": "torso@1.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "gallery",
+   "from": "panel@1.1",
+   "to": "panel@1.16",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.21-0.10",
+   "img": "christ",
+   "from": "torso@1.0",
+   "to": "torso@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "basel",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "gray": 1,
+   "dim": 0.25,
+   "fade": 1.2
+  },
+  {
+   "at": "c3b",
+   "img": "erasmus",
+   "from": "face@1.3",
+   "to": "face@1.4",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.16-0.10",
+   "img": "family",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "family",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.10-0.10",
+   "img": "family",
+   "from": "wife@1.45",
+   "to": "wife@1.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "riot",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.6-0.10",
+   "img": "riot",
+   "from": "crowd@0.8",
+   "to": "crowd@0.84",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.15-0.10",
+   "img": "supper",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.24-0.10",
+   "img": "supper",
+   "from": "christ@1.3",
+   "to": "christ@1.4",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "christ",
+   "from": "whole@0.98",
+   "to": "whole@1.02",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c3e.7-0.10",
+   "img": "henry",
+   "from": "face@1.0",
+   "to": "face@1.07",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e.21-0.10",
+   "img": "family",
+   "from": "kids@1.35",
+   "to": "kids@1.45",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e.29-0.10",
+   "img": "selfp",
+   "from": "face@0.7",
+   "to": "face@0.73",
+   "frame": true,
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "gallery",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.16-0.10",
+   "img": "christ",
+   "from": "face@1.1",
+   "to": "face@1.17",
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "young",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.2
+  },
+  {
+   "at": "c4a.14-0.10",
+   "img": "young",
+   "from": "face@0.7",
+   "to": "face@0.73",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c4a.22-0.10",
+   "img": "dostoevsky",
+   "from": "hands@1.2",
+   "to": "hands@1.28",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b",
+   "img": "dostoevsky",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.21-0.10",
+   "img": "dostoevsky",
+   "from": "face@1.15",
+   "to": "face@1.25",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "anna",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "gallery",
+   "from": "panel@1.0",
+   "to": "panel@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.10-0.10",
+   "img": "anna",
+   "from": "face@0.7",
+   "to": "face@0.73",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.21-0.10",
+   "img": "christ",
+   "from": "whole@0.98",
+   "to": "whole@1.02",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "head",
+   "from": "eye@1.2",
+   "to": "eye@1.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e.17-0.10",
+   "img": "dostoevsky",
+   "from": "hands@1.3",
+   "to": "hands@1.4",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4e.28-0.10",
+   "img": "gallery",
+   "from": "panel@1.1",
+   "to": "panel@1.16",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "anna",
+   "from": "face@0.76",
+   "to": "face@0.79",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.26-0.10",
+   "img": "christ",
+   "from": "feet@1.1",
+   "to": "feet@1.17",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.35-0.10",
+   "img": "head",
+   "from": "face@1.15",
+   "to": "face@1.25",
+   "fade": 1.0
+  },
+  {
+   "at": "c5a",
+   "img": "dostoevsky",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "gray": 0.4,
+   "fade": 1.2
+  },
+  {
+   "at": "c5b",
+   "img": "christ",
+   "from": "legs@1.0",
+   "to": "legs@1.06",
+   "gray": 0.7,
+   "fade": 1.0
+  },
+  {
+   "at": "c5b.13-0.10",
+   "img": "christ",
+   "from": "face@1.1",
+   "to": "face@1.17",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c5b.23-0.10",
+   "img": "head",
+   "from": "eye@1.4",
+   "to": "eye@1.5",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c5c",
+   "img": "christ",
+   "from": "torso@1.0",
+   "to": "torso@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d",
+   "img": "twin",
+   "from": "face2@2.0",
+   "to": "face2@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.11-0.10",
+   "img": "twin",
+   "from": "wound2@2.2",
+   "to": "wound2@2.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e",
+   "img": "dostoevsky",
+   "from": "face@1.15",
+   "to": "face@1.25",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c5e.22-0.60",
+   "img": "christ",
+   "from": "whole@0.98",
+   "to": "whole@1.02",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f",
+   "img": "christ",
+   "from": "face@1.0",
+   "to": "face@1.07",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g",
+   "img": "christ",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c5g.18-0.10",
+   "img": "head",
+   "from": "mouth@1.25",
+   "to": "mouth@1.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h",
+   "img": "young",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c5h.23-0.10",
+   "img": "head",
+   "from": "face@1.1",
+   "to": "face@1.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i",
+   "img": "head",
+   "from": "eye@1.3",
+   "to": "eye@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i.10-0.10",
+   "img": "christ",
+   "from": "face@1.2",
+   "to": "face@1.28",
+   "fade": 1.2
+  },
+  {
+   "at": "c5i$+0.30",
+   "img": "christ",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold5$+0.20",
+   "to": "cold5$+2.40",
+   "kicker": "HANS HOLBEIN THE YOUNGER · 1521–22",
+   "text": "The Body of the Dead Christ in the Tomb"
+  },
+  {
+   "type": "chapter",
+   "from": "cold5$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Look Closer"
+  },
+  {
+   "type": "chapter",
+   "from": "c1h$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "A Tomb in Basel"
+  },
+  {
+   "type": "chapter",
+   "from": "c2d$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Fire"
+  },
+  {
+   "type": "chapter",
+   "from": "c3f$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "The Writer"
+  },
+  {
+   "type": "chapter",
+   "from": "c4f$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "The Question"
+  },
+  {
+   "type": "label",
+   "from": "cold3+0.40",
+   "to": "cold3$+0.30",
+   "text": "KUNSTMUSEUM BASEL · TODAY"
+  },
+  {
+   "type": "credit",
+   "from": "cold3+0.20",
+   "to": "cold3$+0.60",
+   "text": "Photo: Moleskine, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "label",
+   "from": "c1c+0.40",
+   "to": "c1c.15-0.30",
+   "text": "VAN DER WEYDEN · c. 1435"
+  },
+  {
+   "type": "label",
+   "from": "c1h+0.40",
+   "to": "c1h.15-0.30",
+   "text": "BASEL ON THE RHINE · 1493"
+  },
+  {
+   "type": "lower",
+   "from": "c2a+0.40",
+   "to": "c2a.11-0.30",
+   "text": "Hans Holbein the Younger",
+   "sub": "1497/98–1543 · SELF-PORTRAIT, c. 1542"
+  },
+  {
+   "type": "lower",
+   "from": "c2b+0.40",
+   "to": "c2b$+0.60",
+   "text": "Bonifacius Amerbach",
+   "sub": "HIS FRIEND · PORTRAIT BY HOLBEIN, 1519"
+  },
+  {
+   "type": "credit",
+   "from": "c2d+0.20",
+   "to": "c2d.21-0.20",
+   "text": "Photo: Moleskine, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "label",
+   "from": "c3c+0.40",
+   "to": "c3c.10-0.30",
+   "text": "THE PAINTER'S FAMILY · 1528"
+  },
+  {
+   "type": "label",
+   "from": "c3d+0.40",
+   "to": "c3d.15-0.30",
+   "text": "BASEL 1529 · A LATER VIEW"
+  },
+  {
+   "type": "label",
+   "from": "c3d.15+0.40",
+   "to": "c3d$+0.30",
+   "text": "THE LAST SUPPER · c. 1525"
+  },
+  {
+   "type": "credit",
+   "from": "c3f+0.20",
+   "to": "c3f.16-0.20",
+   "text": "Photo: Moleskine, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "quote",
+   "from": "c3f.16-0.20",
+   "to": "c3f$+0.10",
+   "text": "The realistic depiction of the body of an executed man.",
+   "sub": "KUNSTMUSEUM BASEL"
+  },
+  {
+   "type": "label",
+   "from": "c4a+0.40",
+   "to": "c4a.22-0.30",
+   "text": "PORTRAIT DRAWING · 1847"
+  },
+  {
+   "type": "lower",
+   "from": "c4b+0.40",
+   "to": "c4b.21-0.30",
+   "text": "Fyodor Dostoevsky",
+   "sub": "1821–1881 · PORTRAIT BY VASILY PEROV, 1872"
+  },
+  {
+   "type": "lower",
+   "from": "c4c+0.40",
+   "to": "c4c$+0.60",
+   "text": "Anna Dostoevskaya",
+   "sub": "HIS WIFE · PHOTOGRAPH, 1871"
+  },
+  {
+   "type": "credit",
+   "from": "c4d+0.20",
+   "to": "c4d.10-0.20",
+   "text": "Photo: Moleskine, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "credit",
+   "from": "c4e.28+0.20",
+   "to": "c4e$+0.60",
+   "text": "Photo: Moleskine, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "quote",
+   "from": "c5f+0.30",
+   "to": "c5f$+1.00",
+   "text": "To confront Christian faith with everything that negated it.",
+   "sub": "JOSEPH FRANK · DOSTOEVSKY: A WRITER IN HIS TIME"
+  },
+  {
+   "type": "end",
+   "from": "c5i$+5.60",
+   "to": "c5i$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold5$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2d$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3f$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4f$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (14 Dec 2026): Tallis's Lamentations of Jeremiah (sung at Tenebrae, the days the dead Christ lies in the tomb) for the cold open and the looking, its first note at 0 s (silence measured: 0.74 s); Palestrina's Agnus Dei (Holbein's century) for Basel and Amerbach, from 24 s (the first 24 s measure −34 dB); Mussorgsky's Catacombae (Sepulcrum romanum, a tomb) for the riot and Holbein's exile (113 s for ~90 s); Mussorgsky's Old Castle (Russian, Dostoevsky's century; −31…−41 dB, +5 dB) under the writer; Allegri's Miserere (Tenebrae again) for the question and the ending, from its first note (silence 0.26 s), so its loud verse (−15/−16 dB at 100–110 s) swells under the closing frame. (The Pathétique was dropped: the claim filter's 'Pathé' pattern matches its title.) Loudness in 5-s windows: Tallis −17…−34, Agnus −17…−25, Catacombae −16…−36, , Old Castle −31…−41, Miserere −14…−30.",
+  "tracks": [
+   {
+    "file": "src/music/m_tallis.ogg",
+    "commons": "File:The Tudor Consort - 07 - Thomas Tallis - Lamentations I.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0.69,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Tallis, Lamentations of Jeremiah I · The Tudor Consort (Free Music Archive), CC BY 3.0"
+   },
+   {
+    "file": "src/music/m_agnus.ogg",
+    "commons": "File:Palestrina Agnus Dei from Missa in Festis Apostolorum.ogg",
+    "from": "c1h$-0.50",
+    "to": "c3a+1.50",
+    "start": 24.0,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Palestrina, Agnus Dei from Missa in Festis Apostolorum, public domain"
+   },
+   {
+    "file": "src/music/m_catacomb.ogg",
+    "commons": "File:Modest Mussorgsky - pictures at an exhibition - viii. catacombae. sepulcrum romanum - largo.ogg",
+    "from": "c2d$-0.50",
+    "to": "c4a+1.50",
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Mussorgsky, Pictures at an Exhibition, Catacombae (Musopen), public domain"
+   },
+   {
+    "file": "src/music/m_castle.ogg",
+    "commons": "File:Modest Mussorgsky - pictures at an exhibition - ii. il vecchio castello - andante.ogg",
+    "from": "c3f$-0.50",
+    "to": "c5a+1.50",
+    "start": 0,
+    "gain_db": 5,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Mussorgsky, Pictures at an Exhibition, The Old Castle (Musopen), public domain"
+   },
+   {
+    "file": "src/music/m_miserere.ogg",
+    "commons": "File:Allegri - Miserere Mei, Deus - Ensamble Escénico Vocal (audio).ogg",
+    "from": "c4f$-0.50",
+    "start": 0.21,
+    "gain_db": 0,
+    "fade_in": 1.5,
+    "fade_out": 8.0,
+    "credit": "Allegri, Miserere mei, Deus · Ensamble Escénico Vocal, CC BY 3.0"
+   }
+  ],
+  "drops": [
+   [
+    "c1d-0.90",
+    "c1d"
+   ],
+   [
+    "c5e-0.90",
+    "c5e"
+   ],
+   [
+    "c5g-0.90",
+    "c5g"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "The Body of the Dead Christ in the Tomb by Hans Holbein the Younger, Kunstmuseum Basel; begun 1521, completed the following year; probably commissioned by Bonifacius Amerbach",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "The panel measures 30.5 × 200 cm (two metres long, about a foot high); its purpose is unknown: a predella for an altarpiece, a free-standing work or a piece for a sepulchral niche; Onfray: 'entering this work is like entering a coffin'",
+   "source": "https://www.tate.org.uk/tate-etc/issue-8-autumn-2006/messages-master (Michel Onfray, Tate Etc. 8, 2006) ; https://en.wikipedia.org/wiki/The_Body_of_the_Dead_Christ_in_the_Tomb"
+  },
+  {
+   "claim": "No living biblical figures are shown; the depiction of Christ's tomb as a wall niche is completely unique (no precedent known to the museum)",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "Eyes and mouth open: 'No one has taken the trouble to close his mouth and his eyes'; he is 'staring at the heavens'; Anna Dostoevskaya: the eyes half open",
+   "source": "https://www.tate.org.uk/tate-etc/issue-8-autumn-2006/messages-master ; https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "Painters as a rule show the dead Saviour with great beauty (Ippolit's observation in The Idiot); Rogier van der Weyden's Descent from the Cross (Prado, c. 1435) is an example of the dead Christ held by his mother and friends",
+   "source": "https://www.gutenberg.org/files/2638/2638-0.txt"
+  },
+  {
+   "claim": "Face, hands and feet show realistic dead flesh in the first stages of putrefaction; the flesh has 'the green hue of putrefaction'",
+   "source": "https://spectator.com/?p=214919 (Michael Prodger, The Spectator) ; https://en.wikipedia.org/wiki/The_Body_of_the_Dead_Christ_in_the_Tomb (Bätschmann & Griener, Hans Holbein, 1997, p. 88)"
+  },
+  {
+   "claim": "Three wounds (hand, side, foot); the middle finger of the hand is outstretched, the others folded, at the point that divides the picture, reaching towards the viewer",
+   "source": "https://www.tate.org.uk/tate-etc/issue-8-autumn-2006/messages-master ; https://en.wikipedia.org/wiki/The_Body_of_the_Dead_Christ_in_the_Tomb (Bätschmann & Griener, p. 88)"
+  },
+  {
+   "claim": "A trompe-l'oeil inscription at Christ's feet reads M D XXI with Holbein's initials H H; infrared reflectography and X-rays show the date first read 1522: Holbein painted over the last 'I' while still at work; the reason for the backdating is unknown",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "Legend: Holbein used a body retrieved from the Rhine as his model (narrated as a legend)",
+   "source": "https://spectator.com/?p=214919 (Michael Prodger, The Spectator: 'the corpse of a drowned Jew fished out of the Rhine', as a supposition) ; https://en.wikipedia.org/wiki/The_Body_of_the_Dead_Christ_in_the_Tomb (Franny Moyle, The King's Painter, 2021, p. 90)"
+  },
+  {
+   "claim": "A 2023 anatomical study (Miščin & Grgurević, Religions 14(7), 951) concluded that, according to anatomical details, the body could not previously have been in water",
+   "source": "https://www.mdpi.com/2077-1444/14/7/951 ; https://doi.org/10.3390/rel14070951"
+  },
+  {
+   "claim": "Hans Holbein the Younger and his brother Ambrosius came to Basel from Augsburg in 1515",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2006/hans-holbein-the-younger"
+  },
+  {
+   "claim": "Holbein painted Erasmus of Rotterdam (portraits of 1523, one sent to Archbishop Warham); Erasmus was involved, with Amerbach, in discussing the tomb's appearance in 1521",
+   "source": "https://www.rct.uk/collection/912268 ; https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "Bonifacius Amerbach was Holbein's friend (Holbein portrayed him in 1519)",
+   "source": "https://kunstmuseumbasel.ch/en/collection/history"
+  },
+  {
+   "claim": "On 16 December 1521 Amerbach borrowed Breydenbach's Peregrinatio in terram sanctam (Mainz, 1486), an account of a pilgrimage to the Holy Land, from the Charterhouse library; the museum thinks Amerbach and Erasmus discussed the tomb's appearance",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "Painted in Basel in 1521, four years after Luther's theses of 1517, at the very start of the Reformation",
+   "source": "https://spectator.com/?p=214919 (Michael Prodger, The Spectator)"
+  },
+  {
+   "claim": "In 1526 Holbein went to England with a letter of introduction from Erasmus to Thomas More; he returned to his family in Basel in 1528",
+   "source": "https://www.rct.uk/collection/912268 ; https://kunstmuseumbasel.ch/en/exhibitions/2006/hans-holbein-the-younger"
+  },
+  {
+   "claim": "Portrait of the Artist's Wife with the Two Elder Children (c. 1528–29, Kunstmuseum Basel): Elsbeth Binzenstock with Philipp and Katharina, painted after his return from England",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2006/hans-holbein-the-younger ; https://en.wikipedia.org/wiki/Portrait_of_the_Artist%27s_Family_(Holbein)"
+  },
+  {
+   "claim": "In February 1529 an iconoclastic riot broke out in Basel during the Reformation; crowds smashed images in the churches; countless religious artworks were destroyed",
+   "source": "https://kunstmuseumbasel.ch/en/78 ; https://christianhistoryinstitute.org/dailystory/permalink/reformation-mob-pointed-a-cannon-at-basel-cathedral"
+  },
+  {
+   "claim": "Several of Holbein's paintings were destroyed or damaged during the iconoclastic riots of 1529",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2006/hans-holbein-the-younger"
+  },
+  {
+   "claim": "A Last Supper panel from Holbein's workshop was damaged in the riot: Basilius Amerbach's inventory calls it 'destroyed and glued together again'",
+   "source": "https://kunstmuseumbasel.ch/en/78"
+  },
+  {
+   "claim": "In 1532 Holbein returned to London; he worked for Henry VIII (from court decorations in 1527 to the king's portraits) and died unexpectedly in London in 1543; his family stayed in Basel",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2006/hans-holbein-the-younger"
+  },
+  {
+   "claim": "The painting was in the Amerbach Cabinet (inventory: 'a dead man by H. Holbein … with the title Iesus Nazarenus rex'); in 1661, with the cabinet at risk of being sold to Amsterdam, the city of Basel and the university bought it; it opened to the public in 1671",
+   "source": "https://kunstmuseumbasel.ch/en/collection/history ; https://en.wikipedia.org/wiki/The_Body_of_the_Dead_Christ_in_the_Tomb (Erika Michael, 1997, pp. 48–49)"
+  },
+  {
+   "claim": "The Kunstmuseum Basel speaks of 'the realistic depiction of the body of an executed man'",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "On 22 December 1849 Dostoevsky was brought before a firing squad in St Petersburg and received a last-minute reprieve from the tsar; he was sent to a Siberian labour camp",
+   "source": "https://www.history.com/this-day-in-history/december-22/dostoevsky-reprieved-at-last-minute ; https://www.christianitytoday.com/history/people/musiciansartistsandwriters/fyodor-dostoyevsky.html"
+  },
+  {
+   "claim": "Letter to N. D. Fonvizina from Siberian exile (1854): 'I am a child of this age, a child of unfaith and scepticism … this longing for faith, which is all the stronger for the proofs I have against it'; 'If anyone could prove to me that Christ is outside the truth … I should prefer to stay with Christ and not with truth' (tr. Ethel Colburn Mayne, 1914)",
+   "source": "https://archive.org/details/cu31924026648547 (Letters of Fyodor Michailovitch Dostoevsky to his Family and Friends, 1914, pp. 70–71) ; https://www.lovereading.co.uk/extract/3410/Dostoevsky-Language-Faith-and-Fiction-by-Rowan-Williams.html"
+  },
+  {
+   "claim": "In August 1867 Dostoevsky and his wife Anna stopped in Basel for a day on their way to Geneva and saw the painting",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts ; https://about.jstor.org/blog/dostoevsky-and-the-challenge-of-hans-holbeins-dead-christ"
+  },
+  {
+   "claim": "Anna's memoir: 'He stood before it as if stunned'; too pained, she went into other rooms and came back 15–20 minutes later to find him still there; she saw on his face the dread she knew from the first moments of his epileptic seizures, took his arm and sat him on a bench; he calmed down and insisted on returning to the painting",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "Anna's diary (24/12 August 1867): Fedya climbed on a chair to see it, and she feared he would have to pay a fine; she could not find the painting 'at all aesthetic'",
+   "source": "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts ; https://about.jstor.org/blog/dostoevsky-and-the-challenge-of-hans-holbeins-dead-christ (Joseph Frank, pp. 549–550)"
+  },
+  {
+   "claim": "The Idiot (1868–69): a copy of the Holbein hangs over a door in Rogozhin's gloomy house in St Petersburg; Rogozhin asks the prince 'do you believe in God?' and says 'I like looking at that picture'; Myshkin: 'Why, a man's faith might be ruined by looking at that picture!'; Rogozhin later commits murder",
+   "source": "https://www.gutenberg.org/files/2638/2638-0.txt (Eva Martin translation) ; https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "Ippolit, a dying young man, describes the painting: how could those who loved him have seen this tortured body 'and yet have believed that He would rise again?'",
+   "source": "https://www.gutenberg.org/files/2638/2638-0.txt ; https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+  },
+  {
+   "claim": "Dostoevsky was a devout believer; Joseph Frank: he sensed in Holbein 'an impulse, so similar to his own, to confront Christian faith with everything that negated it'",
+   "source": "https://about.jstor.org/blog/dostoevsky-and-the-challenge-of-hans-holbeins-dead-christ (Joseph Frank, Dostoevsky: A Writer in His Time, Princeton UP, 2010, p. 550)"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "Holbein Painted God as a ROTTING Corpse",
+   "Could This Painting Make You LOSE Your Faith?"
+  ],
+  "description_lead": "Hans Holbein the Younger's The Body of the Dead Christ in the Tomb (1521–1522, Kunstmuseum Basel) shows Christ alone in a stone niche barely 30 centimetres high and two metres long: eyes and mouth open, the flesh turning green, a middle finger stretched over the edge of the slab, and no angels, mourners or light of Easter. X-rays show that the date Holbein painted at the feet first read 1522. His friend Bonifacius Amerbach probably paid for it; the Reformation's iconoclastic riot of 1529 smashed images all over Basel, and Holbein left for London, where he died in 1543. In August 1867 Fyodor Dostoevsky, who had faced a firing squad in 1849 and called himself 'a child of unfaith and scepticism', stood before the painting in Basel 'as if stunned'; his wife Anna feared an epileptic fit and led him to a bench, and he climbed on a chair to see it closer. In The Idiot (1868–69) a character cries: 'Why, a man's faith might be ruined by looking at that picture!'",
+  "hashtags": [
+   "#arthistory",
+   "#holbein",
+   "#dostoevsky"
+  ],
+  "credits": [
+   "Paintings and drawings by Hans Holbein the Younger (Kunstmuseum Basel; Uffizi, Florence; Museo Nacional Thyssen-Bornemisza, Madrid): public domain, via Wikimedia Commons (the full image of The Dead Christ: file by Gsimonov, CC0).",
+   "Rogier van der Weyden, The Descent from the Cross (Museo del Prado); Basel in the Nuremberg Chronicle, 1493; Constantin Guise, the iconoclasm at Basel Minster in 1529 (19th century); Konstantin Trutovsky, portrait drawing of Dostoevsky, 1847; Vasily Perov, Portrait of Dostoevsky, 1872 (Tretyakov Gallery); photograph of Anna Dostoevskaya, 1871: public domain, via Wikimedia Commons.",
+   "The Dead Christ in the Kunstmuseum Basel: photo Moleskine, CC BY-SA 4.0, via Wikimedia Commons.",
+   "Music: Tallis, Lamentations of Jeremiah I · The Tudor Consort (Free Music Archive), CC BY 3.0; Palestrina, Agnus Dei from Missa in Festis Apostolorum, public domain; Mussorgsky, Pictures at an Exhibition, Catacombae (Musopen), public domain; Mussorgsky, Pictures at an Exhibition, The Old Castle (Musopen), public domain; Allegri, Miserere mei, Deus · Ensamble Escénico Vocal, CC BY 3.0: via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "twin",
+   "focus": [
+    0.3,
+    0.685
+   ],
+   "span": 0.54
+  },
+  "intro_chapter": "God in a Box of Stone",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts",
+   "https://kunstmuseumbasel.ch/en/collection/history",
+   "https://kunstmuseumbasel.ch/en/exhibitions/2006/hans-holbein-the-younger",
+   "https://kunstmuseumbasel.ch/en/78",
+   "https://www.tate.org.uk/tate-etc/issue-8-autumn-2006/messages-master",
+   "https://spectator.com/?p=214919",
+   "https://www.mdpi.com/2077-1444/14/7/951",
+   "https://www.rct.uk/collection/912268",
+   "https://about.jstor.org/blog/dostoevsky-and-the-challenge-of-hans-holbeins-dead-christ",
+   "https://www.gutenberg.org/files/2638/2638-0.txt",
+   "https://archive.org/details/cu31924026648547",
+   "https://www.history.com/this-day-in-history/december-22/dostoevsky-reprieved-at-last-minute",
+   "https://christianhistoryinstitute.org/dailystory/permalink/reformation-mob-pointed-a-cannon-at-basel-cathedral",
+   "https://en.wikipedia.org/wiki/The_Body_of_the_Dead_Christ_in_the_Tomb"
+  ],
+  "pinned_comment": "Anna Dostoevskaya wrote in her diary that she could not find the painting 'at all aesthetic', while her husband climbed on a chair to get closer.\n\nWould YOU have stayed in front of it, or walked on to the next room? 👁️"
+ },
+ "chirp_ipa": {
+  "Holbein": "ˈhɔlbaɪn",
+  "Holbein's": "ˈhɔlbaɪns",
+  "Augsburg": "ˈaʊksbʊʁk",
+  "Basel": "ˈbaːzl̩",
+  "Bonifacius": "boniˈfaːtsiʊs",
+  "Amerbach": "ˈaːmɐbax",
+  "Dostoevsky": "dəstɐˈjɛfskʲɪj",
+  "Dostoevsky's": "dəstɐˈjɛfskʲɪjz",
+  "Fyodor": "ˈfʲɵdər",
+  "Kunstmuseum": "ˈkʊnstmuˌzeːʊm",
+  "Erasmus": "eˈrasmʊs",
+  "theses": "ˈθiːsiːz"
+ }
+}
