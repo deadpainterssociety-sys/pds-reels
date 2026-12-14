@@ -1,5 +1,6 @@
 {
- "status": "draft",
- "updated": "2026-12-13T03:39:07+01:00",
- "validated_at": "2026-12-13T03:39:07+01:00"
+ "status": "parked",
+ "updated": "2026-12-14T21:46:20+01:00",
+ "validated_at": "2026-12-13T03:39:07+01:00",
+ "parked_note": "E6 (14 Dec 2026): one bold Short a day; re-add with plan.py add <slug> after the test"
 }

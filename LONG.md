@@ -58,6 +58,10 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
 - **850–1,100 words** (≈ 6–8 min with Enceladus; Gigi, 28 Nov 2026: shorter until we monetize; E4 arm B 560–800), plain spoken English, short phrases, no clichés, no jokes at the end.
 - **Tell a secret, not a documentary (Gigi, 28 Nov 2026: "our videos sound like a boring documentary"; the Satan
   video she liked "felt like a taboo controversial secret"; study in SAFARI.md, 28 Nov).** Write it like this:
+  0. *One big question, answered only in the last chapter (Gigi, 14 Dec 2026; the Angelus held 47 % at 2:00, the
+     films that gave their secret away in minute 1 held 23–27 %).* The cold open asks it ("Is there a coffin under
+     that basket?"), every chapter brings us closer without answering it, the last chapter answers it. The idea in 3.
+     below deepens the question; it must not answer it.
   1. *Talk to one viewer.* In front of the painting use "you" and the present tense ("He is smiling at you."); the
      past tense is for the backstory only.
   2. *Name the forbidden thing bluntly, then break the expectation.* Line 1 is still one claim ≤ 10 words; the next

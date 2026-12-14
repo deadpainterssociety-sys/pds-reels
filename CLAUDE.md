@@ -36,6 +36,9 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   `hidden`). Never the same type three reels in a row. If you can't say the promise in one of these, the angle is weak:
   pick another. About one story in four may be a lesser-known painting with a dark or uncanny story.
 - Nudity in the painting → `meta.nude: true` and plan safe framing from the start (PLAYBOOK §1 "Nudes").
+- **E6, 15–28 Dec 2026 (Gigi, 14 Dec: "One bolder short / day. Not two. And post at 21:00"): EVERY new Short is F5,
+  the Bold Short (FORMULAS.md), one a day at 21:00; the rotation below is paused, trailer Shorts too.** Pick F5 stories
+  first (a body, face or detail that looks wrong or forbidden in one glance, on a famous painting).
 - **Formula (`FORMULAS.md`, Gigi 15 Nov 2026).** Every new story follows the formula rotation F1 → F3 → F4 → F2: take
   the formula after the one in the BOTTOM row of `STORY_QUEUE.md` **Done** (the last story written; an empty Formula
   cell = F1), write your row there with its formula when you schedule it (step 9), never the same formula for the two reels of one day, and follow that

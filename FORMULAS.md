@@ -40,6 +40,27 @@ images or maps; the past = the same painting with `gray`); 3+ "Look at …" beat
 payoff a short coda (a later echo, then one reflective line); the plain ending. Case study: Brushstroke Secrets'
 Innocent X Short, 385k. In the rotation it replaces E2's A/B test: the lab compares F2 with F1 directly.
 
+## F5 — The Bold Short (E6, 14 Dec 2026: every Short until 28 Dec)
+
+Evidence: after 89 Shorts, the median at 72 h has sat at ~1,000 views for six weeks (YouTube's first test audience) and
+nothing broke out. Every Short that jumped (Parmigianino 3.8k, Anne of Cleves 3.7k, Vigée Le Brun, Repin, Massys) was a
+silent caption Short about a body or a face that looks wrong or forbidden, readable in one glance with the sound off.
+Viewers watch 65 % of our Shorts; Shorts that break out loop past 100 %. Gigi: "One bolder short / day. Not two."
+
+F3's rules apply (`"format": "caption"`, `"silent": true`, channel font, caption cards, claim-safe music), plus:
+- **The topic is visible in one glance**: a famous (or instantly striking) painting where something is wrong, forbidden
+  or hidden IN THE PICTURE: a deformed body, an impossible face, a nude that caused a scandal, a hidden skull, a
+  disturbing detail. If the story needs words before the image means anything, it is not an F5 story.
+- **The first second is visual**: shot 1 at 0 s is that detail, close and already moving, and card 1 (≤ 10 words) names
+  what is wrong with it ("Her neck is far too long."). No title, no fade-in, nothing before the detail.
+- **Short: 4–6 cards, 25–60 words, 13–24 s.** Every card raises the stakes; the last card before the ending is the
+  twist or the cost.
+- **It loops**: the LAST shot returns to the FIRST shot's image and point (same framing; it may drift the other way), the
+  last card is the plain ending line ("It hangs in the Uffizi, in Florence."), `"next": false` (no NEXT card), `tail`
+  0.6–1.0, and the music runs to the very end (no fade-out to silence). The replay should feel like the same moment.
+- **Cover**: the same detail, question ≤ 28 characters (PLAYBOOK §1).
+- `"formula": "F5"`, `"experiment": {"id": "E6", "arm": "B"}`. validate.py checks the length, the loop and the tail.
+
 ## F3 — The Caption Short (first safari, 15 Nov 2026)
 
 Evidence: the five art-history breakouts studied were 10–37 s long and four had no voice-over at all — one line of

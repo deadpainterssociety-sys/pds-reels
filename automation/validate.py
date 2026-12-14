@@ -76,6 +76,15 @@ def problems(slug):
     W = {"two-minute": (230, 360), "caption": (30, 85), "series": (65, 115)}.get(fmt, (110, 165))
     if not W[0] <= words <= W[1]: p.append(f"{words} spoken words (want {W[0]}-{W[1]} for format {fmt})")
     if fmt == "caption" and not st.get("silent"): p.append('format caption needs "silent": true')
+    bold = st.get("formula") == "F5"   # E6 (Gigi, 14 Dec 2026): the bold Short, FORMULAS.md F5
+    if bold:
+        if fmt != "caption": p.append('F5 is a caption Short: "format": "caption", "silent": true')
+        if not 25 <= words <= 60: p.append(f"{words} words (F5: 25-60, 4-6 cards)")
+        sh = st.get("shots") or []
+        if sh and (sh[-1].get("img") != sh[0].get("img") or str(sh[-1].get("from", "")).split("@")[0] != str(sh[0].get("from", "")).split("@")[0]):
+            p.append("F5 loops: the last shot must show the same image and point as the first (same framing), so the replay is seamless")
+        if st.get("next") is not False: p.append('F5 loops: "next": false (no NEXT card at the end)')
+        if float(st.get("tail", 2.2)) > 1.0: p.append("F5 loops: tail 0.6-1.0 s, so the replay starts at once")
     facts = st.get("facts", [])
     if len(facts) < 4: p.append(f"only {len(facts)} facts listed")
     if any("http" not in f.get("source", "") and "Wikipedia" not in f.get("source", "") for f in facts): p.append("a fact without a source URL")
@@ -105,6 +114,7 @@ def problems(slug):
     if os.path.exists(tl):
         t = json.load(open(tl))
         lo, hi = {"two-minute": (95, 170), "caption": (13, 36), "series": (26, 48)}.get(fmt, (48, 80))
+        if bold: lo, hi = 13, 24
         if not lo <= t.get("duration", 0) <= hi: p.append(f"duration {t.get('duration')} s (want {lo}-{hi} for format {fmt})")
         bad = [f"{l['id']} ({l.get('match')})" for l in t["lines"] if l.get("match") is not None and l["match"] < 0.85]
         if bad: p.append("voice check failed on: " + ", ".join(bad))
