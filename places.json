@@ -431,5 +431,13 @@
   "ig_location_id": null,
   "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbQFs4HEgmwMDXiVRDIiQJf\"}}",
   "ig_location_id_checked": "2026-12-14"
+ },
+ "Pinacoteca di Brera, Milan": {
+  "lat": 45.4722421,
+  "lon": 9.1884071,
+  "lat_checked": "2026-12-14",
+  "ig_location_id": null,
+  "ig_note": "Meta refused the place search: Instagram pages/search: HTTP 400 {\"error\":{\"message\":\"Authorization Error\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASdvrxRsThXvG1bFgwjzTuy\"}}",
+  "ig_location_id_checked": "2026-12-14"
  }
 }
