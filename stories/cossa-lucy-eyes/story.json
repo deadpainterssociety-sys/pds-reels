@@ -1,0 +1,261 @@
+{
+ "slug": "cossa-lucy-eyes",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "sacred-strange",
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "teaser": "The saint who carries her own eyes",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_miserere.ogg",
+    "commons": "File:Allegri - Miserere Mei, Deus - Ensamble Escénico Vocal (audio).ogg",
+    "from": 0,
+    "start": 0.2,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Allegri, Miserere mei, Deus · Ensamble Escénico Vocal, CC BY 3.0"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "She is holding her own *eyes* on a stem.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "suitor",
+   "perf": [
+    [
+     "Legend says she tore them out for the man who admired them.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "golden",
+   "perf": [
+    [
+     "But her 13th-century legend never mentions her eyes.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "light",
+   "perf": [
+    [
+     "Scholars think they began as a pun: Lucia means *light.*",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the National Gallery of Art, in Washington.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "13th-century": "thirteenth-century"
+ },
+ "ipa": {},
+ "chirp_ipa": {
+  "Cossa": "ˈkɔssa",
+  "Lucia": "luˈtʃiːa"
+ },
+ "respell": {},
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:Francesco del Cossa, Saint Lucy, c. 1473-1474, NGA 369.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "eyes": [
+     0.86,
+     0.5
+    ],
+    "face": [
+     0.46,
+     0.27
+    ],
+    "both": [
+     0.6,
+     0.42
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "eyes@3.3",
+   "to": "eyes@3.15"
+  },
+  {
+   "at": "suitor-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "face@2.4",
+   "to": "face@2.55"
+  },
+  {
+   "at": "golden-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "gray": 1
+  },
+  {
+   "at": "light-0.12",
+   "img": "painting",
+   "from": "both@1.6",
+   "to": "both@1.75",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "eyes@3.15",
+   "to": "eyes@3.3"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "NATIONAL GALLERY OF ART · WASHINGTON"
+  }
+ ],
+ "nocap": [],
+ "sfx": [],
+ "meta": {
+  "painter": "Francesco del Cossa",
+  "born": 1436,
+  "died": 1478,
+  "painting": "Saint Lucy",
+  "year": "c. 1473–1474",
+  "museum": "National Gallery of Art",
+  "city": "Washington",
+  "image": "painting",
+  "image_credit": "National Gallery of Art, Washington, Samuel H. Kress Collection, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1478,
+  "note": "Cossa d. c. 1477-78: public domain. NGA open-access image, public domain on Commons. Music: Allegri, Miserere, Ensamble Escénico Vocal, CC BY 3.0 -> credited."
+ },
+ "cover": {
+  "question": "Why is she holding her <i>eyes</i>?",
+  "name": "FRANCESCO DEL COSSA",
+  "work": "Saint Lucy, c. 1473",
+  "focus": [
+   0.84,
+   0.47
+  ],
+  "span": 0.4,
+  "answered_by": "They are Saint Lucy's attribute: the legend says she tore out her eyes for a suitor who admired them, but that story is not in her 13th-century Golden Legend; scholars think the eyes began as a pun on her name, Lucia, from lux, light",
+  "at": 0.66
+ },
+ "facts": [
+  {
+   "claim": "Francesco del Cossa, Saint Lucy, c. 1473-1474, tempera on poplar panel, 77.2 × 56 cm, National Gallery of Art, Washington (Samuel H. Kress Collection, 1939.1.228); a panel of the Griffoni polyptych from San Petronio, Bologna; the polyptych was commissioned by Floriano Griffoni for his family chapel",
+   "source": "https://www.nga.gov/artworks/369-saint-lucy ; https://catalogo.fondazionezeri.unibo.it/entry/work/31423/Cossa%20Francesco%20del%2C%20Santa%20Lucia"
+  },
+  {
+   "claim": "She holds a palm in one hand and, in the other, a detached pair of eyes on a stem that branches like a flower (NGA description); carrying the eyes in the hand like flowers is rare, her usual attribute being eyes on a tray or in a cup",
+   "source": "https://www.nga.gov/artworks/369-saint-lucy ; https://webs.ucm.es/centros/cont/descargas/documento21898.pdf"
+  },
+  {
+   "claim": "The legend (hedged in the reel: 'Legend says'): Lucy pulled out her own eyes and sent them to her groom, who had praised their beauty, and the Virgin gave her new eyes",
+   "source": "https://webs.ucm.es/centros/cont/descargas/documento21898.pdf"
+  },
+  {
+   "claim": "Jacobus de Voragine's Golden Legend (13th century) tells her life without any mention of the eyes; the eye legend probably spread later, perhaps in the 14th century, and the eyes as her attribute were not depicted before the 14th century",
+   "source": "https://webs.ucm.es/centros/cont/descargas/documento21898.pdf ; https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume2.asp"
+  },
+  {
+   "claim": "Her name means light (Voragine links Lucy to light); according to Louis Réau, the eyes were probably first just a reminder of the light in her name and later gave rise to the legend (hedged in the reel: 'Scholars think')",
+   "source": "https://webs.ucm.es/centros/cont/descargas/documento21898.pdf"
+  },
+  {
+   "claim": "The Griffoni polyptych was dismantled in 1725 and its surviving panels, scattered among museums, were reunited in Bologna (Palazzo Fava) in 2020-21 (caption only)",
+   "source": "https://www.theartnewspaper.com/2021/02/12/as-italys-museums-reopen-visitors-flock-for-last-chance-to-see-reunited-bologna-masterpiece-broken-up-300-years-ago ; https://www.finestresullarte.info/en/exhibitions/the-griffoni-polyptych-a-masterpiece-by-francesco-del-cossa-and-ercole-de-roberti-reunites-in-bologna-after-300-years"
+  }
+ ],
+ "caption": "She is holding her own eyes, on a stem, like a flower. 👁️\n\nFrancesco del Cossa painted Saint Lucy in about 1473 for the Griffoni family's chapel in San Petronio, Bologna. In one hand, the martyr's palm. In the other, a pair of eyes that sprout from a stem like a blossom, while her own eyes look down at them.\n\nThe legend says Lucy tore out her eyes and sent them to the man who had praised their beauty, and that the Virgin gave her new ones. But the Golden Legend, the 13th-century collection of saints' lives, never mentions her eyes. The eyes don't appear in her pictures before the 14th century. The art historian Louis Réau thought the eyes began as a reminder of her name, Lucia, from the Latin lux, light, and that the gruesome story grew out of the picture.\n\nP.S. The altarpiece was taken apart in 1725 and scattered across museums; its panels were reunited in Bologna only in 2020.\n\nWould you have guessed the eyes came before the story? 👁️",
+ "caption_short": "She is holding her own eyes on a stem. The legend came later. 👁️",
+ "youtube_title": "She Is Holding Her Own Eyes | Francesco del Cossa, Saint Lucy",
+ "hashtags": [
+  "#francescodelcossa",
+  "#saintlucy",
+  "#nationalgalleryofart",
+  "#washingtondc",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#saints",
+  "#renaissanceart"
+ ],
+ "hashtags_instagram": [
+  "#francescodelcossa",
+  "#saintlucy",
+  "#arthistory",
+  "#washingtondc",
+  "#renaissanceart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#francescodelcossa",
+  "#saintlucy",
+  "#creepy"
+ ]
+}

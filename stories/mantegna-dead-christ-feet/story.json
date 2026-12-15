@@ -1,0 +1,269 @@
+{
+ "slug": "mantegna-dead-christ-feet",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "craft",
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "teaser": "The dead Christ with shrunken feet",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_agnus.ogg",
+    "commons": "File:Palestrina Agnus Dei from Missa in Festis Apostolorum.ogg",
+    "from": 0,
+    "start": 24.0,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Palestrina, Agnus Dei from Missa in Festis Apostolorum, public domain"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "These feet should be much *bigger.* The painter shrank them.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "rules",
+   "perf": [
+    [
+     "True perspective would also make his head tiny.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "eye",
+   "perf": [
+    [
+     "He fixed the body by *eye* instead.",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "kept",
+   "perf": [
+    [
+     "He probably kept it for his own prayers until he died.",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Pinacoteca di Brera, in Milan.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {},
+ "ipa": {
+  "Pinacoteca": "pˌinəkoʊtˈɛkə",
+  "Brera": "bɹˈɛɹə",
+  "Mantegna": "mɑːntˈeɪnjə"
+ },
+ "chirp_ipa": {
+  "Pinacoteca": "pinakoˈtɛːka",
+  "Brera": "ˈbrɛːra",
+  "Mantegna": "manˈteɲɲa"
+ },
+ "respell": {
+  "Pinacoteca": "pee-nah-koh-TEH-kah",
+  "Brera": "BREH-rah",
+  "Mantegna": "mahn-TEN-yah"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 600,
+  "captionMode": "card"
+ },
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:The dead Christ and three mourners, by Andrea Mantegna.jpg",
+   "depth": true,
+   "long": 2500,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "feet": [
+     0.545,
+     0.72
+    ],
+    "hand": [
+     0.73,
+     0.5
+    ],
+    "head": [
+     0.53,
+     0.12
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "feet@1.62",
+   "to": "feet@1.5"
+  },
+  {
+   "at": "rules-0.12",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "eye-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "hand@2.4",
+   "to": "hand@2.55"
+  },
+  {
+   "at": "kept-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "center@1.12",
+   "to": "center@1.2",
+   "gray": 1
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "feet@1.5",
+   "to": "feet@1.62"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "PINACOTECA DI BRERA · MILAN"
+  }
+ ],
+ "nocap": [],
+ "sfx": [],
+ "meta": {
+  "painter": "Andrea Mantegna",
+  "born": 1431,
+  "died": 1506,
+  "painting": "Lamentation over the Dead Christ",
+  "year": "c. 1483",
+  "museum": "Pinacoteca di Brera",
+  "city": "Milan",
+  "image": "painting",
+  "image_credit": "Pinacoteca di Brera, Milan, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1506,
+  "note": "Mantegna d. 1506: public domain. Commons file tagged public domain. Music: Palestrina (d. 1594), Agnus Dei, public-domain recording on Commons."
+ },
+ "cover": {
+  "question": "Why did he <i>shrink</i> his feet?",
+  "name": "ANDREA MANTEGNA",
+  "work": "Lamentation over the Dead Christ, c. 1483",
+  "focus": [
+   0.54,
+   0.86
+  ],
+  "span": 0.85,
+  "answered_by": "Mantegna broke the rules of perspective on purpose: strict perspective would have made the feet much larger and the head smaller, so he adjusted the proportions by eye",
+  "at": 0.78
+ },
+ "facts": [
+  {
+   "claim": "Andrea Mantegna, Lamentation over the Dead Christ, c. 1483 (date debated: some scholars say c. 1475-1480; L'Occaso proposes 1483), tempera on canvas, 68 × 81 cm, Pinacoteca di Brera, Milan, inv. 352",
+   "source": "https://pinacotecabrera.org/en/?p=595 ; https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery"
+  },
+  {
+   "claim": "Had Mantegna strictly followed the rules of perspective, the feet would have been much larger, the head smaller and the body more compressed; he adjusted the proportions by empirical means (Peter Humfrey, quoted by Finestre sull'Arte)",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery"
+  },
+  {
+   "claim": "Probably made for the artist's private devotion (Brera: hedged in the reel with 'probably')",
+   "source": "https://pinacotecabrera.org/en/?p=595"
+  },
+  {
+   "claim": "Most convincing hypothesis (Brera): it is the 'foreshortened Christ' found in Mantegna's studio at his death in 1506, which his son Ludovico offered to Francesco II Gonzaga (letter of 2 October 1506) and sold to Cardinal Sigismondo Gonzaga (letter to Isabella d'Este, 12 November 1507); hedged in the reel",
+   "source": "https://pinacotecabrera.org/en/?p=595 ; https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery ; https://lombardiabeniculturali.it/opere-arte/schede-complete/RL480-00068"
+  },
+  {
+   "claim": "The wounds of the nails are shown on the hands and feet, in the foreground; three mourners on the left (the Virgin wiping her eyes, Saint John weeping)",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery ; https://pinacotecabrera.org/en/?p=595"
+  },
+  {
+   "claim": "Bought on the Roman market with Antonio Canova's help after Giuseppe Bossi's 1806 request; entered the Pinacoteca di Brera in 1824 (caption only)",
+   "source": "https://pinacotecabrera.org/en/?p=595 ; https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery"
+  }
+ ],
+ "caption": "These feet should be much bigger. The painter shrank them. 👁️\n\nAndrea Mantegna laid the dead Christ on the stone of unction with his feet pointing straight at you, in an extreme foreshortening. But it is not true perspective. As the art historian Peter Humfrey points out, strict perspective would have made the feet much larger, the head smaller and the body more compressed. Mantegna adjusted the proportions by eye.\n\nThe Brera thinks it was probably made for his own private devotion, and the most convincing hypothesis is that it is the 'foreshortened Christ' still in his studio when he died in 1506, which his son Ludovico then sold to Cardinal Sigismondo Gonzaga.\n\nP.S. It reached the Brera only in 1824, after the sculptor Antonio Canova helped buy it on the Roman market.\n\nDid his feet look small to you? 👁️",
+ "caption_short": "These feet should be much bigger. Mantegna shrank them on purpose. 👁️",
+ "youtube_title": "These Feet Should Be Much Bigger | Mantegna, The Dead Christ",
+ "hashtags": [
+  "#mantegna",
+  "#deadchrist",
+  "#lamentation",
+  "#brera",
+  "#milan",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#perspective",
+  "#renaissanceart"
+ ],
+ "hashtags_instagram": [
+  "#mantegna",
+  "#deadchrist",
+  "#arthistory",
+  "#milan",
+  "#renaissanceart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#mantegna",
+  "#deadchrist",
+  "#perspective"
+ ]
+}

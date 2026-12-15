@@ -1,0 +1,7 @@
+{
+ "status": "rejected",
+ "updated": "2026-12-15T03:47:17+01:00",
+ "problems": [
+  "tail must be ≥ 2.0 s (room for the NEXT card)"
+ ]
+}

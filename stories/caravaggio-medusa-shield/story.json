@@ -1,0 +1,274 @@
+{
+ "slug": "caravaggio-medusa-shield",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "dark",
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "teaser": "A severed head painted on a real shield",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_baldmountain.ogg",
+    "commons": "File:Modest Mussorgsky - night on bald mountain.ogg",
+    "from": 0,
+    "start": 4.0,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Mussorgsky, Night on Bald Mountain · Musopen, public domain"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This head has just been cut off, and she's still *screaming.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "snakes",
+   "perf": [
+    [
+     "Her snakes are still writhing.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "shield",
+   "perf": [
+    [
+     "Caravaggio painted her on a real parade *shield.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "medici",
+   "perf": [
+    [
+     "A cardinal gave it to the Medici.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "dummy",
+   "perf": [
+    [
+     "In their armoury, a dummy on a wooden *horse* carried it.",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Uffizi, in Florence.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {},
+ "ipa": {},
+ "chirp_ipa": {},
+ "respell": {},
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:Caravaggio - Medusa Uffizi - High quality.jpg",
+   "depth": true,
+   "long": 3600,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "scream": [
+     0.56,
+     0.58
+    ],
+    "snakes": [
+     0.74,
+     0.68
+    ],
+    "face": [
+     0.55,
+     0.55
+    ],
+    "neck": [
+     0.42,
+     0.74
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "scream@1.8",
+   "to": "scream@1.7"
+  },
+  {
+   "at": "snakes-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "snakes@2.6",
+   "to": "snakes@2.75"
+  },
+  {
+   "at": "shield-0.12",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "medici-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "face@1.5",
+   "to": "face@1.6",
+   "gray": 1
+  },
+  {
+   "at": "dummy-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "neck@2.0",
+   "to": "neck@2.15",
+   "gray": 1
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "scream@1.7",
+   "to": "scream@1.8"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "UFFIZI · FLORENCE"
+  }
+ ],
+ "nocap": [],
+ "sfx": [],
+ "meta": {
+  "painter": "Caravaggio",
+  "born": 1571,
+  "died": 1610,
+  "painting": "Medusa",
+  "year": "c. 1597–1598",
+  "museum": "Uffizi Gallery",
+  "city": "Florence",
+  "image": "painting",
+  "image_credit": "Uffizi Gallery, Florence, via Wikimedia Commons (CC0)"
+ },
+ "rights": {
+  "creator_died": 1610,
+  "note": "Caravaggio d. 1610: public domain. Commons file CC0. Music: Mussorgsky, Night on Bald Mountain, Musopen recording, public domain on Commons."
+ },
+ "cover": {
+  "question": "Why is she <i>still</i> screaming?",
+  "name": "CARAVAGGIO",
+  "work": "Medusa, c. 1597",
+  "focus": [
+   0.55,
+   0.5
+  ],
+  "span": 0.75,
+  "answered_by": "It is Medusa caught between life and death the instant after her beheading, painted on a real parade shield that a cardinal gave to the Medici, who displayed it in their armoury on a dummy in Persian armour riding a wooden horse",
+  "at": 0.7
+ },
+ "facts": [
+  {
+   "claim": "Caravaggio, Medusa, 1595-1598 (Uffizi dating), oil on canvas applied to a wooden parade shield (scudo da parata), Uffizi Gallery, Florence",
+   "source": "https://artsandculture.google.com/asset/medusa/FAFPqU12CekL8Q?hl=en ; https://uffizi.it/en/video/uffizi-for-everyone-international-signs-video-caravaggio-medusa-1595"
+  },
+  {
+   "claim": "Medusa's face is deformed in horror at having been beheaded, caught 'between life and death', while her mane of serpents writhes in all directions (Uffizi text)",
+   "source": "https://artsandculture.google.com/asset/medusa/FAFPqU12CekL8Q?hl=en"
+  },
+  {
+   "claim": "Blood pours from the severed neck (visible in the painting)",
+   "source": "https://artsandculture.google.com/asset/medusa/FAFPqU12CekL8Q?hl=en"
+  },
+  {
+   "claim": "Cardinal Francesco Maria del Monte commissioned the shield and in 1598 gave it to Grand Duke Ferdinando I de' Medici (another catalogue record says 1608, to Cosimo II, so the reel names no year or duke)",
+   "source": "https://artsandculture.google.com/asset/medusa/FAFPqU12CekL8Q?hl=en ; https://uffizi.it/en/video/uffizi-for-everyone-international-signs-video-caravaggio-medusa-1595 ; https://www.visittuscany.com/en/attractions/medusa-by-caravaggio/"
+  },
+  {
+   "claim": "It was put in the Uffizi armoury without any attribution and displayed as part of a suit of Persian armour worn by a mannequin seated on a wooden horse; registered as a Caravaggio in 1631",
+   "source": "https://artsandculture.google.com/asset/medusa/FAFPqU12CekL8Q?hl=en"
+  }
+ ],
+ "caption": "This head has just been cut off, and she's still screaming. 👁️\n\nCaravaggio painted Medusa in the instant between life and death: her face twisted in horror, blood pouring from the neck, her snakes still writhing. It isn't on a flat canvas on a wall. It is painted on a real wooden parade shield, the kind carried in ceremonies.\n\nCardinal Francesco Maria del Monte ordered it and gave it to the Medici grand duke in Florence. The Medici put it in their armoury with no painter's name on it, as part of a suit of Persian armour worn by a dummy sitting on a wooden horse. Only in 1631 was it registered as a Caravaggio.\n\nIn the myth, anyone who looked at Medusa turned to stone.\n\nWould you have held this shield? 👁️",
+ "caption_short": "This head has just been cut off, and she's still screaming. Caravaggio painted it on a real shield. 👁️",
+ "youtube_title": "This Head Was Just Cut Off | Caravaggio, Medusa",
+ "hashtags": [
+  "#caravaggio",
+  "#medusa",
+  "#uffizi",
+  "#florence",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#mythology",
+  "#baroque"
+ ],
+ "hashtags_instagram": [
+  "#caravaggio",
+  "#medusa",
+  "#arthistory",
+  "#uffizi",
+  "#mythology"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#caravaggio",
+  "#medusa",
+  "#darkhistory"
+ ]
+}
