@@ -18,6 +18,7 @@ schedule it normally (`plan.py add <slug>`). Move the row to **Done** once it is
 
 | When | Painting (museum) | Angle | Type | Notes |
 |---|---|---|---|---|
+| next free slot | Ivan Shishkin, *Morning in a Pine Forest* (State Tretyakov Gallery, Moscow) | Two painters, one signature: Savitsky's bears and the name that disappeared (Tretyakov's role per the museum; hedge if only legend). | hidden | topic wave (brief 2026-12-14 P4): Прошлое наизнанку · 228,381 · ru · 25 Nov 2026 · 457×. Single breakout, ratio ≥ 20. |
 
 ## Done
 
