@@ -1,0 +1,291 @@
+{
+ "slug": "carreno-monstrua",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "dark",
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "teaser": "The six-year-old the court called a monster",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_gnossienne.ogg",
+    "commons": "File:Erik Satie - Gnossienne no 1.ogg",
+    "from": 0,
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Satie, Gnossienne No. 1 · Jmfayard, CC BY-SA 3.0"
+   }
+  ]
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "say": {},
+ "ipa": {
+  "Prado": "pɹˈɑːdoʊ"
+ },
+ "chirp_ipa": {
+  "Prado": "ˈpɾaðo"
+ },
+ "respell": {
+  "Prado": "PRAH-doh"
+ },
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "MUSEO DEL PRADO · MADRID"
+  }
+ ],
+ "nocap": [],
+ "sfx": [],
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This six-year-old girl was brought to court as a *monster.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "weight",
+   "perf": [
+    [
+     "She weighed as much as a grown man.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "dress",
+   "perf": [
+    [
+     "The king had her dressed in red brocade and painted.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "naked",
+   "perf": [
+    [
+     "Then he had her painted again, *naked.*",
+     0.7,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "illness",
+   "perf": [
+    [
+     "Doctors now think she had a genetic disease.",
+     0.7,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Prado Museum, in Madrid.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:Eugenia Martinez Vallejo. Carrena.jpg",
+   "depth": true,
+   "long": 3051,
+   "points": {
+    "face": [
+     0.53,
+     0.28
+    ],
+    "facelow": [
+     0.53,
+     0.32
+    ],
+    "center": [
+     0.5,
+     0.5
+    ],
+    "dress": [
+     0.45,
+     0.66
+    ],
+    "apple": [
+     0.75,
+     0.44
+    ],
+    "center2": [
+     0.5,
+     0.46
+    ]
+   }
+  }
+ },
+ "meta": {
+  "painter": "Juan Carreño de Miranda",
+  "born": 1614,
+  "died": 1685,
+  "painting": "Eugenia Martínez Vallejo, Clothed (La Monstrua vestida)",
+  "year": "c. 1680",
+  "museum": "Prado Museum",
+  "city": "Madrid",
+  "image": "painting",
+  "image_credit": "Museo Nacional del Prado, Madrid, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1685,
+  "note": "Carreño d. 1685: public domain. Commons file tagged public domain. Only the clothed portrait is shown. Music: Satie (d. 1925), Commons recording, not a famous performer."
+ },
+ "cover": {
+  "question": "Why call a child a <i>monster</i>?",
+  "name": "JUAN CARREÑO DE MIRANDA",
+  "work": "Eugenia Martínez Vallejo, c. 1680",
+  "focus": [
+   0.53,
+   0.3
+  ],
+  "span": 0.45,
+  "answered_by": "At six she weighed about as much as a grown man (some 70-77 kg), so in 1680 she was brought to Charles II's court to be shown as a prodigy, a 'monstrua'; doctors now suspect a genetic disorder (Prader-Willi syndrome)"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "facelow@2.35",
+   "to": "facelow@2.2"
+  },
+  {
+   "at": "weight-0.12",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "dress-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "dress@2.0",
+   "to": "dress@2.15"
+  },
+  {
+   "at": "naked-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "center2@1.12",
+   "to": "center2@1.2",
+   "gray": 1
+  },
+  {
+   "at": "illness-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "apple@2.6",
+   "to": "apple@2.75"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "facelow@2.2",
+   "to": "facelow@2.35"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Juan Carreño de Miranda, Eugenia Martínez Vallejo, Clothed ('La Monstrua vestida'), c. 1680, oil on canvas, 165 × 107 cm, Museo Nacional del Prado, from the Royal Collection",
+   "source": "https://www.museodelprado.es/en/the-collection/art-work/eugenia-martinez-vallejo-clothed/f8092cbd-8dd4-4c63-af63-1402940150f0 ; https://www.centroniemeyer.es/wp-content/uploads/2024/03/Dossier-A4_Expo-CARRENO-DE-MIRANDA_El-Prado-Centro-Niemeyer.pdf ; https://dialnet.unirioja.es/descarga/articulo/7099349.pdf"
+  },
+  {
+   "claim": "Eugenia Martínez Vallejo, born 1674; in 1680, aged six, she was taken to Madrid to the court of Charles II to be shown as a monster or supernatural prodigy",
+   "source": "https://dialnet.unirioja.es/descarga/articulo/7099349.pdf ; https://elespanol.com/reportajes/20240227/museo-prado-no-tullidos-enanos-nina-monstrua-revolucion-cartelas/834916952_0.html"
+  },
+  {
+   "claim": "At six she weighed some 'cinco arrobas y veinte' (about 77 kilos) according to the 1680 Valencia pamphlet, as quoted by Fernández Crespo (UPV-EHU); other accounts give a little less: narrated only as 'as much as a grown man'",
+   "source": "https://dialnet.unirioja.es/descarga/articulo/7099349.pdf"
+  },
+  {
+   "claim": "A document of the time says the king had her dressed 'al uso de palacio, con un rico vestido de brocado encarnado y blanco, con botonadura de plata' and ordered Carreño to paint a double portrait: dressed, and naked",
+   "source": "https://www.centroniemeyer.es/wp-content/uploads/2024/03/Dossier-A4_Expo-CARRENO-DE-MIRANDA_El-Prado-Centro-Niemeyer.pdf ; https://dialnet.unirioja.es/descarga/articulo/7099349.pdf"
+  },
+  {
+   "claim": "The naked portrait shows her crowned with vine leaves and grapes as Bacchus (caption only)",
+   "source": "https://dialnet.unirioja.es/descarga/articulo/7099349.pdf"
+  },
+  {
+   "claim": "Her features are today identified with a genetic disorder, Prader-Willi syndrome, though exogenous obesity or Cushing's syndrome are not ruled out: narrated as 'Doctors now think she had a genetic disease'",
+   "source": "https://dialnet.unirioja.es/descarga/articulo/7099349.pdf"
+  },
+  {
+   "claim": "The Prado removed the word 'monstrua' from its labels (caption only)",
+   "source": "https://elespanol.com/reportajes/20240227/museo-prado-no-tullidos-enanos-nina-monstrua-revolucion-cartelas/834916952_0.html"
+  }
+ ],
+ "caption": "This six-year-old girl was brought to court as a monster. 👁️\n\nEugenia Martínez Vallejo was born in 1674. By the age of six she weighed about as much as a grown man, and in 1680 she was taken to Madrid, to the court of King Charles II, to be shown as a \"prodigy of nature\".\n\nA document of the time says the king had her dressed \"in the palace fashion\", in a rich red and white brocade with silver buttons, and ordered his court painter Juan Carreño de Miranda to paint her twice: dressed like this, and naked (as Bacchus, crowned with vines). Both portraits are in the Prado.\n\nToday doctors who have studied the portraits think she probably had a genetic disorder, Prader-Willi syndrome.\n\nP.S. The Prado has dropped the word \"monstrua\" from her label: she is simply Eugenia Martínez Vallejo now.\n\nWhat do you see in her face? 👁️",
+ "caption_short": "This six-year-old was brought to the king's court as a 'monster'. Then he had her painted twice. 👁️",
+ "youtube_title": "She Was Six and They Called Her a Monster | Carreño, La Monstrua",
+ "hashtags": [
+  "#carreno",
+  "#lamonstrua",
+  "#eugeniamartinezvallejo",
+  "#prado",
+  "#madrid",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#darkhistory",
+  "#spanishart"
+ ],
+ "hashtags_instagram": [
+  "#carrenodemiranda",
+  "#lamonstrua",
+  "#arthistory",
+  "#prado",
+  "#darkhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#carrenodemiranda",
+  "#lamonstrua",
+  "#darkhistory"
+ ]
+}

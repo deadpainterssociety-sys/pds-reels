@@ -1,0 +1,291 @@
+{
+ "slug": "ribera-clubfoot-note",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "teaser": "The beggar boy painted like a nobleman",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_prelude4.ogg",
+    "commons": "File:Ivan Ilić-Chopin Prelude Opus 28 n.4.ogg",
+    "from": 0,
+    "start": 0.54,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Chopin, Prelude Op. 28 No. 4 · Ivan Ilić, CC BY 3.0"
+   }
+  ]
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "say": {},
+ "ipa": {
+  "Ribera": "ɹɪbˈɛɹə"
+ },
+ "chirp_ipa": {
+  "Ribera": "riˈβeɾa"
+ },
+ "respell": {
+  "Ribera": "ree-BEH-rah"
+ },
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "LOUVRE · PARIS"
+  }
+ ],
+ "nocap": [],
+ "sfx": [],
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This beggar's foot is twisted, and he is *smiling.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "hand",
+   "perf": [
+    [
+     "His hand is twisted too.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "noble",
+   "perf": [
+    [
+     "Ribera still painted him full-length, like a *nobleman.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "note",
+   "perf": [
+    [
+     "His note begs: give me alms, for the love of God.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "speak",
+   "perf": [
+    [
+     "Some doctors think he needed the note because he couldn't *speak.*",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Louvre, in Paris.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:El patizambo, por José de Ribera.jpg",
+   "depth": true,
+   "long": 4000,
+   "points": {
+    "foot": [
+     0.3,
+     0.86
+    ],
+    "face": [
+     0.42,
+     0.18
+    ],
+    "facelow": [
+     0.42,
+     0.22
+    ],
+    "hand": [
+     0.47,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.5
+    ],
+    "note": [
+     0.86,
+     0.44
+    ],
+    "face2": [
+     0.42,
+     0.22
+    ]
+   }
+  }
+ },
+ "meta": {
+  "painter": "Jusepe de Ribera",
+  "born": 1591,
+  "died": 1652,
+  "painting": "The Clubfoot",
+  "year": "1642",
+  "museum": "Louvre",
+  "city": "Paris",
+  "image": "painting",
+  "image_credit": "Musée du Louvre, Paris, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1652,
+  "note": "Ribera d. 1652: public domain. Commons file tagged public domain. Music: Chopin (d. 1849), Commons recording by Ivan Ilić (already used in our long videos)."
+ },
+ "cover": {
+  "question": "What does his <i>note</i> say?",
+  "name": "JUSEPE DE RIBERA",
+  "work": "The Clubfoot, 1642",
+  "focus": [
+   0.42,
+   0.2
+  ],
+  "span": 0.45,
+  "answered_by": "DA MIHI ELIMOSINAM PROPTER AMOREM DEI: 'give me alms for the love of God'; some doctors think he carried it because he could not speak (others say there is no clear evidence)"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "facelow@2.45",
+   "to": "facelow@2.3"
+  },
+  {
+   "at": "hand-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "hand@2.5",
+   "to": "hand@2.65"
+  },
+  {
+   "at": "noble-0.12",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "note-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "note@2.6",
+   "to": "note@2.75"
+  },
+  {
+   "at": "speak-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "face2@2.75",
+   "to": "face2@2.9",
+   "gray": 1
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "facelow@2.3",
+   "to": "facelow@2.45"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Jusepe de Ribera (Xàtiva 1591 - Naples 1652), Le Pied-bot (The Clubfoot), signed and dated 'Jusepe de Ribera español F. 1642', oil on canvas, 164 × 94 cm, Louvre MI 893, La Caze bequest (1869, entered 1870)",
+   "source": "https://collections.louvre.fr/en/ark:/53355/cl010059547 ; https://pop.culture.gouv.fr/notice/joconde/000PE022906"
+  },
+  {
+   "claim": "An equinovarus (club) deformity of the foot; doctors describe a contorted / flexed right hand and wrist as well (Stahl 2016; Ramachandran & Aronson 2006)",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/26414783/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC1472717/ ; https://pubmed.ncbi.nlm.nih.gov/34516469/"
+  },
+  {
+   "claim": "Ribera painted the model alone and full-length, following the conventions of the formal (state) portrait, giving the subject an unprecedented nobility (Charlotte Chastel-Rousseau, Louvre; Petit Palais 2024 catalogue texts)",
+   "source": "https://petitpalais.paris.fr/sites/default/files/document/2026-08/dp_ribera_octobre_24_0_compressed.pdf"
+  },
+  {
+   "claim": "The paper reads 'DA MIHI ELIMOSINAM PROPTER AMOREM DEI' ('give me alms for the love of God'); 'AM' hidden by his thumb",
+   "source": "https://collections.louvre.fr/en/ark:/53355/cl010059547 ; https://pop.culture.gouv.fr/notice/joconde/000PE022906 ; https://petitpalais.paris.fr/sites/default/files/document/2026-08/dp_ribera_octobre_24_0_compressed.pdf"
+  },
+  {
+   "claim": "Stahl et al.: the begging note suggests 'some difficulty to speak' (hemiplegia from cerebral palsy with speech disturbance); Ramachandran & Aronson: 'no clear evidence for this' (arthrogryposis): narrated hedged as 'Some doctors think'",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/26414783/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC1472717/"
+  },
+  {
+   "claim": "The press kit calls him 'le jeune homme à l'expression joyeuse' (the young man with a cheerful expression)",
+   "source": "https://petitpalais.paris.fr/sites/default/files/document/2026-08/dp_ribera_octobre_24_0_compressed.pdf"
+  }
+ ],
+ "caption": "This beggar's foot is twisted, and he is smiling. 👁️\n\nJusepe de Ribera, a Spaniard working in Naples, painted The Clubfoot in 1642. The boy's foot is deformed, and doctors who have studied the painting note that his right hand and wrist are twisted too. They still argue about the cause: cerebral palsy, or arthrogryposis.\n\nYet Ribera painted him alone and full-length, like a formal portrait of a nobleman, against a bright sky, with his crutch over his shoulder.\n\nIn his hand is a paper: DA MIHI ELIMOSINAM PROPTER AMOREM DEI, \"give me alms, for the love of God\". Some doctors think he needed the note because he couldn't speak; others say there is no clear evidence for that.\n\nP.S. Look closely: his thumb hides two letters of the word \"amorem\".\n\nWould you have read the note? 👁️",
+ "caption_short": "This beggar's foot is twisted, and he is smiling. Then read his note. 👁️",
+ "youtube_title": "This Beggar Is Smiling. Read His Note | Ribera, The Clubfoot",
+ "hashtags": [
+  "#ribera",
+  "#theclubfoot",
+  "#lepiedbot",
+  "#louvre",
+  "#paris",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#baroque",
+  "#hiddendetails"
+ ],
+ "hashtags_instagram": [
+  "#ribera",
+  "#theclubfoot",
+  "#arthistory",
+  "#louvre",
+  "#baroqueart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#ribera",
+  "#theclubfoot",
+  "#hiddendetails"
+ ]
+}

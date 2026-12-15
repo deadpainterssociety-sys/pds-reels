@@ -1,0 +1,304 @@
+{
+ "slug": "shishkin-bears-signature",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "teaser": "The bears someone else painted",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_castello.ogg",
+    "commons": "File:Modest Mussorgsky - pictures at an exhibition - ii. il vecchio castello - andante.ogg",
+    "from": 0,
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Mussorgsky, Pictures at an Exhibition: The Old Castle, public domain"
+   }
+  ]
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "say": {
+  "4,000": "four thousand"
+ },
+ "ipa": {
+  "Shishkin": "ʃˈɪʃkɪn",
+  "Savitsky": "səvˈiʦki",
+  "Konstantin": "kənstɐntˈin",
+  "Tretyakov": "tɹˈɛtjəkɔf"
+ },
+ "chirp_ipa": {
+  "Shishkin": "ˈʂɨʂkʲɪn",
+  "Savitsky": "sɐˈvʲit͡skʲɪj",
+  "Konstantin": "kənstɐnʲˈtʲin",
+  "Tretyakov": "trʲɪtʲjɪˈkof"
+ },
+ "respell": {
+  "Shishkin": "SHISH-kin",
+  "Savitsky": "sah-VEET-skee",
+  "Konstantin": "kon-stahn-TEEN",
+  "Tretyakov": "tret-yah-KOFF"
+ },
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "TRETYAKOV GALLERY · MOSCOW"
+  }
+ ],
+ "nocap": [],
+ "sfx": [],
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Shishkin didn't paint these *bears.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "savitsky",
+   "perf": [
+    [
+     "Another painter, Konstantin Savitsky, did.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "fee",
+   "perf": [
+    [
+     "He got a quarter of the 4,000 rubles.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "catalogue",
+   "perf": [
+    [
+     "But only Shishkin's name was ever in the catalogues.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "signature",
+   "perf": [
+    [
+     "Savitsky's signature is still there, under a stroke of *paint.*",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Tretyakov Gallery, in Moscow.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:Shishkin, Ivan - Morning in a Pine Forest.jpg",
+   "depth": true,
+   "long": 5668,
+   "points": {
+    "bears": [
+     0.41,
+     0.47
+    ],
+    "cubtop": [
+     0.45,
+     0.38
+    ],
+    "cubleft": [
+     0.33,
+     0.52
+    ],
+    "mother": [
+     0.42,
+     0.62
+    ],
+    "standing": [
+     0.67,
+     0.68
+    ],
+    "center": [
+     0.5,
+     0.5
+    ],
+    "sig": [
+     0.08,
+     0.955
+    ]
+   }
+  }
+ },
+ "meta": {
+  "painter": "Ivan Shishkin and Konstantin Savitsky",
+  "born": 1832,
+  "died": 1905,
+  "painting": "Morning in a Pine Forest",
+  "year": "1889",
+  "museum": "State Tretyakov Gallery",
+  "city": "Moscow",
+  "image": "painting",
+  "image_credit": "State Tretyakov Gallery, Moscow, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1905,
+  "note": "Shishkin d. 1898, Savitsky d. 1905: public domain. Commons file tagged public domain. Music: Mussorgsky (d. 1881), Commons recording, not a famous performer."
+ },
+ "cover": {
+  "question": "Who <i>really</i> painted the bears?",
+  "name": "IVAN SHISHKIN",
+  "work": "Morning in a Pine Forest, 1889",
+  "focus": [
+   0.45,
+   0.36
+  ],
+  "span": 0.5,
+  "answered_by": "Konstantin Savitsky painted the bear family (his own March 1889 letter, quoted by the Tretyakov); he got a quarter of the 4,000 roubles, but only Shishkin's name was in the catalogues, and Savitsky's signature is still visible under a brushstroke"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "bears@1.62",
+   "to": "bears@1.5"
+  },
+  {
+   "at": "savitsky-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "cubtop@2.6",
+   "to": "cubtop@2.75"
+  },
+  {
+   "at": "fee-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "standing@2.5",
+   "to": "standing@2.65"
+  },
+  {
+   "at": "catalogue-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "hit": "big"
+  },
+  {
+   "at": "signature-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "mother@2.2",
+   "to": "mother@2.35",
+   "gray": 1,
+   "dim": -0.3
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "bears@1.5",
+   "to": "bears@1.62"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Ivan Shishkin (1832-1898), Morning in a Pine Forest, 1889, oil on canvas, 139 × 213 cm, State Tretyakov Gallery, inv. 841; bought by Pavel Tretyakov from the artist in 1889",
+   "source": "https://my.tretyakov.ru/app/masterpiece/utro-v-sosnovom-lesu/"
+  },
+  {
+   "claim": "In a letter to his family in March 1889, Konstantin Savitsky wrote that he was 'not entirely absent' from the painting shown at the 17th Travelling Exhibition: he painted the family of bears, Shishkin the forest landscape",
+   "source": "https://my.tretyakov.ru/app/masterpiece/utro-v-sosnovom-lesu/ ; https://www.themoscowtimes.com/archive/icon-clumsy-bears-and-chocolate"
+  },
+  {
+   "claim": "Tretyakov paid 4,000 roubles, a large sum for a landscape; Savitsky received a quarter and joked that they had 'killed the bears and split the skin'",
+   "source": "https://my.tretyakov.ru/app/masterpiece/utro-v-sosnovom-lesu/"
+  },
+  {
+   "claim": "In every exhibition catalogue, and for Tretyakov, the painting was always listed as Shishkin's alone",
+   "source": "https://my.tretyakov.ru/app/masterpiece/utro-v-sosnovom-lesu/"
+  },
+  {
+   "claim": "Bottom left the signature 'I. Shishkin 1889'; below it 'K. Savitsky' can still be made out, covered by a brushstroke; the museum thinks Savitsky may have covered it himself (the story that Tretyakov erased it is a legend: told only in the caption, hedged)",
+   "source": "https://my.tretyakov.ru/app/masterpiece/utro-v-sosnovom-lesu/ ; https://www.themoscowtimes.com/archive/icon-clumsy-bears-and-chocolate"
+  },
+  {
+   "claim": "The image was adapted for the wrapper of the Soviet/Russian 'Mishka Kosolapy' sweets (caption only, no date)",
+   "source": "https://www.themoscowtimes.com/archive/icon-clumsy-bears-and-chocolate"
+  }
+ ],
+ "caption": "Shishkin didn't paint these bears. 👁️\n\nIvan Shishkin painted the forest of Morning in a Pine Forest (1889). The bear family was painted by another artist, Konstantin Savitsky: in a letter to his family in March 1889 he wrote that he was \"not entirely absent\" from the picture, because he had painted the bears.\n\nPavel Tretyakov bought it for 4,000 roubles, a big sum for a landscape. Savitsky got a quarter, and joked that they had \"killed the bears and split the skin\". Yet in every exhibition catalogue the painting was listed as Shishkin's alone.\n\nLook at the bottom left corner: under \"I. Shishkin 1889\" the name \"K. Savitsky\" can still be made out, covered by a stroke of paint. Legend says Tretyakov had it removed; the Tretyakov Gallery itself thinks Savitsky may have covered it himself.\n\nP.S. The same bears later went onto the wrapper of the famous Russian sweets \"Mishka Kosolapy\".\n\nDid you know there were two painters? 👁️",
+ "caption_short": "Shishkin didn't paint these bears. Another painter did, and his name is still hidden under the paint. 👁️",
+ "youtube_title": "Shishkin Didn't Paint These Bears | Morning in a Pine Forest",
+ "hashtags": [
+  "#shishkin",
+  "#savitsky",
+  "#morninginapineforest",
+  "#tretyakovgallery",
+  "#moscow",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#russianart",
+  "#bears"
+ ],
+ "hashtags_instagram": [
+  "#shishkin",
+  "#morninginapineforest",
+  "#arthistory",
+  "#tretyakovgallery",
+  "#russianart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#shishkin",
+  "#morninginapineforest",
+  "#hiddendetails"
+ ]
+}
