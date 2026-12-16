@@ -1,0 +1,306 @@
+{
+ "slug": "grunewald-isenheim-sores",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "say": {},
+ "nocap": [],
+ "sfx": [],
+ "hook_type": "sacred-strange",
+ "teaser": "The Christ painted for a hospital",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_agnus.ogg",
+    "commons": "File:Palestrina Agnus Dei from Missa in Festis Apostolorum.ogg",
+    "from": 0,
+    "start": 24.0,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Palestrina, Agnus Dei from Missa in Festis Apostolorum, public domain"
+   }
+  ]
+ },
+ "ipa": {
+  "gangrene": "ɡˈæŋɡɹiːn",
+  "Unterlinden": "ˈʊntəɹlɪndən",
+  "Colmar": "kɔlmˈɑːɹ",
+  "Grünewald": "ɡɹˈuːnəvɑːlt"
+ },
+ "chirp_ipa": {
+  "gangrene": "ˈɡæŋɡɹiːn",
+  "Unterlinden": "ˈʊntɐˌlɪndn̩",
+  "Colmar": "kɔlmaʁ",
+  "Grünewald": "ˈɡʁyːnəvalt"
+ },
+ "respell": {
+  "gangrene": "GANG-green",
+  "Unterlinden": "OON-ter-lin-den",
+  "Colmar": "kol-MAR",
+  "Grünewald": "GROO-neh-vahlt"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "His whole body is covered in *sores.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "hospital",
+   "perf": [
+    [
+     "He was painted for a hospital run by monks.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "fire",
+   "perf": [
+    [
+     "Their patients had Saint Anthony's fire: convulsions and gangrene.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "limbs",
+   "perf": [
+    [
+     "Its surgeons were known for amputating rotting limbs.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "mirror",
+   "perf": [
+    [
+     "Historians think the sick saw their own disease on *him.*",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Unterlinden Museum, in Colmar.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "MUSÉE UNTERLINDEN · COLMAR"
+  }
+ ],
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:Isenheim Altarpiece — FIRST OPENING.jpg",
+   "depth": true,
+   "long": 3936,
+   "crop": [
+    0.275,
+    0.16,
+    0.272,
+    0.275
+   ],
+   "points": {
+    "chest": [
+     0.585,
+     0.29
+    ],
+    "face": [
+     0.552,
+     0.23
+    ],
+    "feet": [
+     0.574,
+     0.74
+    ],
+    "arm": [
+     0.43,
+     0.13
+    ],
+    "magdalene": [
+     0.29,
+     0.6
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "meta": {
+  "painter": "Matthias Grünewald",
+  "born": 1470,
+  "died": 1528,
+  "painting": "The Isenheim Altarpiece (Crucifixion)",
+  "year": "c. 1512–1516",
+  "museum": "Unterlinden Museum",
+  "city": "Colmar",
+  "image": "painting",
+  "image_credit": "Photo by Gsimonov, Wikimedia Commons (CC0)"
+ },
+ "rights": {
+  "creator_died": 1528,
+  "note": "Grünewald d. 1528: public domain. Photo of the first opening tagged CC0 by its author (Gsimonov). Music: Palestrina (d. 1594), Commons recording tagged public domain (cleared in mantegna-dead-christ-feet)."
+ },
+ "cover": {
+  "question": "Who were these <i>sores</i> for?",
+  "name": "MATTHIAS GRÜNEWALD",
+  "work": "Isenheim Altarpiece, c. 1512–16",
+  "focus": [
+   0.56,
+   0.27
+  ],
+  "span": 0.42,
+  "answered_by": "the Antonite hospital's patients, who had St Anthony's fire (ergotism): historians think the sick saw their own disease on Christ's body"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "chest@2.4",
+   "to": "chest@2.25"
+  },
+  {
+   "at": "hospital-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "magdalene@2.2",
+   "to": "magdalene@2.35"
+  },
+  {
+   "at": "fire-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "feet@2.4",
+   "to": "feet@2.55"
+  },
+  {
+   "at": "limbs-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "arm@2.6",
+   "to": "arm@2.75",
+   "gray": 1
+  },
+  {
+   "at": "mirror-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "chest@2.25",
+   "to": "chest@2.4"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Grünewald painted the altarpiece c. 1512–1516 for the high altar of the Antonite monastery at Isenheim; the Antonites ran a hospital (the altarpiece was 'created between 1512 and 1516 for the chapel of a hospital')",
+   "source": "https://www.musee-unterlinden.com/wp-content/uploads/2018/06/160129_UNTER_FICHES_GB_11.pdf ; https://www.smithsonianmag.com/arts-culture/a-masterpiece-born-of-saint-anthonys-fire-57103499/"
+  },
+  {
+   "claim": "Commissioned by Guy Guers, preceptor of the Isenheim house from 1490 to 1516",
+   "source": "https://www.musee-unterlinden.com/?p=868"
+  },
+  {
+   "claim": "Christ's body in the Crucifixion is 'covered with sores and riddled with thorns' (museum collection entry)",
+   "source": "https://www.musee-unterlinden.com/en/oeuvres/isenheim-altarpiece/"
+  },
+  {
+   "claim": "The Antonite hospital brothers cared for victims of 'St Anthony's fire' (ergotism, from rye contaminated with the ergot fungus), 'which led to convulsive and gangrenous symptoms'",
+   "source": "https://www.musee-unterlinden.com/wp-content/uploads/2018/06/160129_UNTER_FICHES_GB_11.pdf ; https://www.musee-unterlinden.com/?p=868"
+  },
+  {
+   "claim": "The complex 'had a reputation for the amputation of gangrenous limbs, which was performed by specialist surgeons'",
+   "source": "https://www.musee-unterlinden.com/wp-content/uploads/2018/06/160129_UNTER_FICHES_GB_11.pdf"
+  },
+  {
+   "claim": "Hedged interpretation: the altarpiece was designed to comfort the patients through its harrowing Crucifixion (museum); scholars think the sores may have been inspired by the patients' appearance ('may have been inspired by the appearance of monastery patients', Genuis 2017, citing Hayum, Princeton UP 1989): narrated as 'Historians think the sick saw their own disease on him.'",
+   "source": "https://www.musee-unterlinden.com/wp-content/uploads/2018/06/160129_UNTER_FICHES_GB_11.pdf ; https://hekint.org/2017/03/13/the-isenheim-altarpiece-and-homeopathic-hospital-art/ ; https://www.smithsonianmag.com/arts-culture/a-masterpiece-born-of-saint-anthonys-fire-57103499/"
+  },
+  {
+   "claim": "Confiscated in the Revolution (1792); shown in the Unterlinden Museum, Colmar, since it opened on 3 April 1853",
+   "source": "https://www.musee-unterlinden.com/?p=868 ; https://www.musee-unterlinden.com/wp-content/uploads/2022/08/062022_CP_Fin-Restauration_retable_EN.pdf"
+  }
+ ],
+ "caption": "His whole body is covered in sores. 👁️\n\nMatthias Grünewald painted this Crucifixion around 1512–1516 for the high altar of the Antonite monastery at Isenheim, in Alsace. The Antonite brothers ran a hospital. Their patients had \"Saint Anthony's fire\": ergotism, a poisoning from rye flour infected with the ergot fungus, which brought convulsions and gangrene. The house was known for its surgeons, who amputated gangrenous limbs.\n\nThe museum describes Christ's body as \"covered with sores and riddled with thorns\". The altarpiece was meant to comfort the sick, and historians think its sores may echo what the patients saw on their own bodies.\n\nP.S. The 2018–2022 restoration revealed a tear on the Virgin Mary's cheek, and turned the black sky back to midnight blue.\n\nWould you have prayed in front of it? 👁️",
+ "caption_short": "His whole body is covered in sores. Because of who was looking at him. 👁️",
+ "youtube_title": "Why Is Christ Covered in Sores? | Grünewald, Isenheim Altarpiece",
+ "hashtags": [
+  "#grunewald",
+  "#isenheimaltarpiece",
+  "#unterlinden",
+  "#colmar",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#medicalhistory",
+  "#darkart"
+ ],
+ "hashtags_instagram": [
+  "#grunewald",
+  "#isenheimaltarpiece",
+  "#arthistory",
+  "#colmar",
+  "#medicalhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#grunewald",
+  "#isenheimaltarpiece",
+  "#darkhistory"
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "slug": "gonsalvus-hairy-boy",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "say": {},
+ "nocap": [],
+ "sfx": [],
+ "hook_type": "dark",
+ "teaser": "The hairy boy kept among wonders",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_castello.ogg",
+    "commons": "File:Modest Mussorgsky - pictures at an exhibition - ii. il vecchio castello - andante.ogg",
+    "from": 0,
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Mussorgsky, Pictures at an Exhibition: The Old Castle, public domain"
+   }
+  ]
+ },
+ "ipa": {
+  "Tenerife": "tˌɛnəɹˈiːf",
+  "Ambras": "ˈɑːmbɹɑːs",
+  "Innsbruck": "ˈɪnzbɹʊk"
+ },
+ "chirp_ipa": {
+  "Tenerife": "teneˈɾife",
+  "Ambras": "ˈambʁas",
+  "Innsbruck": "ˈɪnsbʁʊk"
+ },
+ "respell": {
+  "Tenerife": "ten-eh-REE-feh",
+  "Ambras": "AHM-brahs",
+  "Innsbruck": "INS-brook"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This little boy's face is covered in *hair.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "father",
+   "perf": [
+    [
+     "He got it from his father, born on Tenerife.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "court",
+   "perf": [
+    [
+     "His father was shipped to the French king's court as a boy.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "handed",
+   "perf": [
+    [
+     "His hairy children were handed from one noble to another.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "wonders",
+   "perf": [
+    [
+     "An archduke kept this portrait among his *wonders of nature.*",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in Ambras Castle, in Innsbruck.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "AMBRAS CASTLE · INNSBRUCK"
+  }
+ ],
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:16th-century unknown painters - The Son of the \"Hairy Man from Munich\".jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "face": [
+     0.52,
+     0.305
+    ],
+    "eyes": [
+     0.52,
+     0.27
+    ],
+    "hand": [
+     0.46,
+     0.55
+    ],
+    "rock": [
+     0.72,
+     0.57
+    ],
+    "center": [
+     0.52,
+     0.5
+    ],
+    "ruff": [
+     0.52,
+     0.3
+    ]
+   }
+  }
+ },
+ "meta": {
+  "painter": "Unknown painter (Munich court)",
+  "born": 1540,
+  "died": 1600,
+  "painting": "Enrico Gonzales, Son of the 'Hairy Man' Petrus Gonsalvus",
+  "year": "c. 1580",
+  "museum": "Ambras Castle",
+  "city": "Innsbruck",
+  "image": "painting",
+  "image_credit": "Photo by Wilfredo Rafael Rodriguez Hernandez (Wilfredor), Wikimedia Commons (CC0)"
+ },
+ "rights": {
+  "creator_died": 1600,
+  "note": "Anonymous painter at the Munich court, painted c. 1580 (KHM inv. GG 8332): the painter is long dead; 1600 is a conservative placeholder, not a documented date. Photo of the painting by Wilfredor, CC0. Music: Mussorgsky (d. 1881), Commons recording tagged public domain (cleared in shishkin-bears-signature)."
+ },
+ "cover": {
+  "question": "Who <i>collected</i> this boy?",
+  "name": "UNKNOWN PAINTER · MUNICH",
+  "work": "Enrico Gonzales, c. 1580",
+  "focus": [
+   0.52,
+   0.25
+  ],
+  "span": 0.35,
+  "answered_by": "the hairy Gonsalvus children were handed from one noble to another; Archduke Ferdinand II kept the boy's portrait at Ambras among his 'wonders of nature'"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "face@2.6",
+   "to": "face@2.45"
+  },
+  {
+   "at": "father-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "eyes@3.2",
+   "to": "eyes@3.35"
+  },
+  {
+   "at": "court-0.12",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "handed-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "hand@2.4",
+   "to": "hand@2.55",
+   "gray": 1
+  },
+  {
+   "at": "wonders-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "ruff@1.8",
+   "to": "ruff@1.95"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "face@2.45",
+   "to": "face@2.6"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The portrait shows Enrico Gonzales, son of the 'hairy man' Petrus Gonzalez (Gonsalvus), born 1576, painted c. 1580 by an anonymous artist; documented at Ambras in 1621; KHM Gemäldegalerie inv. 8332, on view at Schloss Ambras Innsbruck",
+   "source": "https://www.khm.at/en/objectdb/detail/5532/"
+  },
+  {
+   "claim": "Unlike his elder brother, Enrico had 'the same strong covering of hair (Hypertrichosis universalis congenita) as his father'",
+   "source": "https://www.khm.at/en/objectdb/detail/5532/ ; https://khm.at/en/object/5529"
+  },
+  {
+   "claim": "His father Petrus Gonsalvus was born on Tenerife and brought up at the French royal court; the Blois portrait's inscription: 'DALL'ISOLE CANNARE FU CONDOTTO AL SERENISSIMO ENRICO RE DI FRANCIA'",
+   "source": "https://khm.at/en/object/5529 ; https://pop.culture.gouv.fr/notice/joconde/M0271000335"
+  },
+  {
+   "claim": "'In 1547, a young boy from Tenerife was shipped to Paris by the Spanish and given to the French court as a present'; Henri II had him educated in Latin (LRB review of Wiesner-Hanks, The Marvelous Hairy Girls, Yale UP 2009)",
+   "source": "https://www.lrb.co.uk/v31/n14/cathy-gere/to-hairiness ; https://journals.openedition.org/apparences/1283"
+  },
+  {
+   "claim": "He married a hairless woman; most of their children were hairy, and 'the hairy ones were handed from one member of the Farnese family to another'",
+   "source": "https://www.lrb.co.uk/v31/n14/cathy-gere/to-hairiness ; https://journals.openedition.org/apparences/1283"
+  },
+  {
+   "claim": "The family portraits were painted at the Munich court of William V of Bavaria (c. 1580) and apparently given to his uncle Archduke Ferdinand II of Tyrol, who kept them at Ambras; Ambras's Chamber of Art and Wonders held 'portraits of people and animals that were viewed as wonders of nature'",
+   "source": "https://journals.openedition.org/apparences/1283 ; https://khm.at/en/object/5529 ; https://www.schlossambras-innsbruck.at/en/exhibitions/chamber-of-art-and-wonders"
+  }
+ ],
+ "caption": "This little boy's face is covered in hair. 👁️\n\nHe is Enrico Gonzales, born in 1576, painted around 1580 by an unknown artist at the Munich court. Like his father, he had hypertrichosis: hair over the whole face and body.\n\nHis father, Petrus Gonsalvus, was born on Tenerife. In 1547 he was shipped to Paris as a boy and given to the French court as a present; King Henri II had him taught Latin. He married a woman without the condition, and most of their children were hairy too. Those children were handed from one noble household to another.\n\nThe family's portraits probably went from the Duke of Bavaria to Archduke Ferdinand II of Tyrol, whose Ambras collection prized 'wonders of nature'. The condition is still sometimes called Ambras syndrome.\n\nLook at his eyes. What do you think he understood? 👁️",
+ "caption_short": "This little boy's face is covered in hair. An archduke collected his portrait as a wonder of nature. 👁️",
+ "youtube_title": "Who Collected This Hairy Boy? | Enrico Gonzales, Ambras Castle",
+ "hashtags": [
+  "#gonsalvus",
+  "#hypertrichosis",
+  "#ambrascastle",
+  "#innsbruck",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#renaissance",
+  "#darkhistory"
+ ],
+ "hashtags_instagram": [
+  "#gonsalvus",
+  "#renaissanceportrait",
+  "#arthistory",
+  "#innsbruck",
+  "#darkhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#gonsalvus",
+  "#hypertrichosis",
+  "#darkhistory"
+ ]
+}
