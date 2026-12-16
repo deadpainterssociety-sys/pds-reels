@@ -1,7 +1,10 @@
 {
- "status": "draft",
- "updated": "2026-12-16T12:13:45+01:00",
+ "status": "sent",
+ "updated": "2026-12-16T12:25:41+01:00",
  "problems": null,
  "validated_at": "2026-12-16T12:13:45+01:00",
- "rescued": "16 Dec 2026: rejected only by the old tail ≥ 2 s check, which F5 doesn't use"
+ "rescued": "16 Dec 2026: rejected only by the old tail ≥ 2 s check, which F5 doesn't use",
+ "duration_s": 22.1,
+ "review_message": 1084,
+ "sent_at": "2026-12-16T12:25:41+01:00"
 }
