@@ -57,7 +57,7 @@ jobs:
       - name: Render
         env: { CONCURRENCY: "4" }
         run: |
-          python3 automation/release.py download-src "$SLUG"
+          python3 automation/release.py download-src "$SLUG" || echo "no saved images (16 Dec 2026: a story rescued after a rejection has none): step 0 fetches them from Wikimedia"
           ./make_reel.sh "$SLUG" 0 8
       - run: |
           python3 automation/release.py upload-src "$SLUG"      # keeps the voiced phrases (src/voice) for revisions
