@@ -51,7 +51,8 @@ def hook_problems(st):
     if len(hook.split()) > HOOK_MAX_WORDS: p.append(f"hook is {len(hook.split())} words (max {HOOK_MAX_WORDS}: one punchy line)")
     if re.search(r"\b1\d{3}\b", hook) or SCENE_SETTING.match(hook):
         p.append("hook opens with a date or a scene-setting: start with a claim about the painting on screen")
-    if float(st.get("tail", 1.0)) < 2.0: p.append("tail must be ≥ 2.0 s (room for the NEXT card)")
+    loops = st.get("formula") == "F5" or st.get("next") is False   # F5 loops with no NEXT card (E6, 14 Dec 2026)
+    if not loops and float(st.get("tail", 1.0)) < 2.0: p.append("tail must be ≥ 2.0 s (room for the NEXT card)")
     for k in ("hashtags_instagram", "hashtags_tiktok"):   # Instagram and TikTok accept 5 hashtags at most (2 Nov 2026)
         tags = st.get(k) or []
         if not tags: p.append(f"{k} missing (the best 5 for that platform)")

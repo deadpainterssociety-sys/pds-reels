@@ -1,7 +1,7 @@
 {
- "status": "rejected",
- "updated": "2026-12-15T03:47:17+01:00",
- "problems": [
-  "tail must be ≥ 2.0 s (room for the NEXT card)"
- ]
+ "status": "draft",
+ "updated": "2026-12-16T12:13:45+01:00",
+ "problems": null,
+ "validated_at": "2026-12-16T12:13:45+01:00",
+ "rescued": "16 Dec 2026: rejected only by the old tail ≥ 2 s check, which F5 doesn't use"
 }
