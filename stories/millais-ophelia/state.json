@@ -1,6 +1,6 @@
 {
  "status": "posted",
- "updated": "2026-11-05T21:44:45+01:00",
+ "updated": "2026-12-17T20:17:29+01:00",
  "review_message": 61,
  "sent_at": "2026-11-05T09:18:15+01:00",
  "approved_at": "2026-11-05T11:03:40+01:00",
@@ -17,5 +17,6 @@
   "manual": true
  },
  "posted_at": "2026-11-05T21:43:33+01:00",
- "manual_sent": true
+ "manual_sent": true,
+ "related_told": "millais-ophelia-long"
 }
