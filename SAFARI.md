@@ -498,4 +498,4 @@ Mona Lisa, Leonardo vs Michelangelo, the mirror, Casagemas. It is the opposite o
 our F2 (≈ 110 s, one painting, our best VVSA and subs since 18 Nov). Watch two of them by eye in the next interactive
 safari before proposing anything.
 Counts unchanged (n = 24 art-history Shorts studied by eye). Ours, Shorts 10–16 Dec (stalls left out, n=7): VVSA 48.3 %,
-AVD 21 s / 72 %, 1.3 subs/1k. E6 has its first F5 (Gonsalvus): 56 views at 14 h.
+AVD 21 s / 72 %, 1.3 subs/1k. E6 has its first F5 (Gonsalvus): 83 views at 18.5 h (our median at that age: 790).
