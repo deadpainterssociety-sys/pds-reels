@@ -476,3 +476,26 @@ reality" angle). Counts unchanged (n = 24 art-history Shorts studied). The lab p
 2026-12-10 P1).
 Ours, last 14 days: F3 n=12, 1,088 views, VVSA 48.2 %, 18 s / 61 %, 0.5 subs/1k; F4 1,045, 52.2 %; F2 730, 53.7 %
 (Bruegel Icarus 72.9 %, our best ever); F1 616, 49.5 %. E5 (voiced F3) is blocked by validate.py's silent check.
+
+## 2026-12-17 — Thursday lab (numbers only)
+
+52 breakouts in the window, 20 not seen before. The dossiers are numbers only again: nothing could be downloaded, so
+nothing was watched. New, and not for us: Tavern Covers' "Europe vs America/Asia/Egypt painted women/men/cats/pigs/cows/snakes"
+(7 more, 5.4–8.5×), Art, explained's "How Europe depicted witches vs Asia" (8.2×), Samita "Rate this painting" (5 more),
+Josie Lewis (an artist vlog), Zoetic (a Titanic museum), Artelic's FIFA whale mural (news) and Ron Francis (a living
+painter), Old_History01's art performance (modern art).
+New art-history stories, from titles only:
+- Old_History01 · "He Wanted to Become an Artist… But History Had Other Plans" (Hitler's paintings) · 277k · 8.7× · 20 s.
+  The "borrowed fame" again (PLAYBOOK §4), but there is no museum painting to show: not for us.
+- Realidad B · "La vida le quitó casi todo, menos un espejo" (Life took almost everything from her, except a mirror;
+  most likely Frida Kahlo) · 207k · 7.1× · 180 s. Realidad B · "El último adiós que marcó el destino de Picasso"
+  (Casagemas) · 155k · 5.3× · 179 s. Picasso (d. 1973) is out under our rights rule. Kahlo (d. 1954) is fine under the
+  EU rule, but the US rule blocks her works after 1930.
+- Artelic · *Daniel in the Lions' Den* (Rivière) · 210k · 6.8× · 23 s: still to watch (a "scene" candidate).
+Pattern worth watching: **Realidad B has now broken out 6 times in this window** (5.3–26.7×), and all 6 run 169–180 s.
+Each is a Spanish, voiced tragic-life story of one painter: Monet's farewell, the forgotten genius in an asylum, the
+Mona Lisa, Leonardo vs Michelangelo, the mirror, Casagemas. It is the opposite of our 13–24-s F5 bet, and it is close to
+our F2 (≈ 110 s, one painting, our best VVSA and subs since 18 Nov). Watch two of them by eye in the next interactive
+safari before proposing anything.
+Counts unchanged (n = 24 art-history Shorts studied by eye). Ours, Shorts 10–16 Dec (stalls left out, n=7): VVSA 48.3 %,
+AVD 21 s / 72 %, 1.3 subs/1k. E6 has its first F5 (Gonsalvus): 56 views at 14 h.
