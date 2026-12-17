@@ -1,6 +1,6 @@
 {
- "status": "approved",
- "updated": "2026-12-17T21:00:47+01:00",
+ "status": "posted",
+ "updated": "2026-12-17T21:03:27+01:00",
  "problems": null,
  "validated_at": "2026-12-16T12:13:45+01:00",
  "rescued": "16 Dec 2026: rejected only by the old tail ≥ 2 s check, which F5 doesn't use",
@@ -9,8 +9,8 @@
  "sent_at": "2026-12-17T09:19:44+01:00",
  "approved_at": "2026-12-17T10:39:41+01:00",
  "instagram": {
-  "error": "no public URL for the video",
-  "attempts": 1
+  "id": "18103375388413607",
+  "url": "https://www.instagram.com/reel/DhD_bYIRQMB/"
  },
  "youtube": {
   "id": "xLQoCT9adlo",
@@ -18,5 +18,6 @@
  },
  "tiktok": {
   "skipped": "turned off in config.json"
- }
+ },
+ "posted_at": "2026-12-17T21:03:27+01:00"
 }
