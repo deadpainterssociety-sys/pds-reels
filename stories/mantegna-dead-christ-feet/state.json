@@ -1,6 +1,6 @@
 {
- "status": "approved",
- "updated": "2026-12-18T20:35:05+01:00",
+ "status": "posted",
+ "updated": "2026-12-18T21:01:39+01:00",
  "problems": null,
  "validated_at": "2026-12-16T12:13:45+01:00",
  "rescued": "16 Dec 2026: rejected only by the old tail ≥ 2 s check, which F5 doesn't use",
@@ -11,5 +11,17 @@
  "feedback": [
   "0 storytelling skills. I don’t understand what the video is trying to say? what is the point? why did he paint it this way? i don’t understand"
  ],
- "approved_at": "2026-12-18T20:35:05+01:00"
+ "approved_at": "2026-12-18T20:35:05+01:00",
+ "instagram": {
+  "id": "17920509822518181",
+  "url": "https://www.instagram.com/reel/DhGkCVdoxxj/"
+ },
+ "youtube": {
+  "id": "uTXfrv-ofTk",
+  "url": "https://youtube.com/shorts/uTXfrv-ofTk"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-18T21:01:39+01:00"
 }
