@@ -1,12 +1,12 @@
 {
- "status": "revising",
- "updated": "2026-12-18T20:02:26+01:00",
+ "status": "sent",
+ "updated": "2026-12-18T20:20:12+01:00",
  "problems": null,
  "validated_at": "2026-12-16T12:13:45+01:00",
  "rescued": "16 Dec 2026: rejected only by the old tail ≥ 2 s check, which F5 doesn't use",
  "duration_s": 17.6,
- "review_message": 1101,
- "sent_at": "2026-12-18T09:15:28+01:00",
+ "review_message": 1108,
+ "sent_at": "2026-12-18T20:20:12+01:00",
  "nudged": true,
  "feedback": [
   "0 storytelling skills. I don’t understand what the video is trying to say? what is the point? why did he paint it this way? i don’t understand"

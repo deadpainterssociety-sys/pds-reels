@@ -38,7 +38,17 @@
    "id": "hook",
    "perf": [
     [
-     "These feet should be much *bigger.* The painter shrank them.",
+     "The painter shrank these feet on *purpose.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "place",
+   "perf": [
+    [
+     "He puts you at Christ's feet, beside the stone.",
      0.6,
      0.93
     ]
@@ -48,9 +58,9 @@
    "id": "rules",
    "perf": [
     [
-     "True perspective would also make his head tiny.",
+     "True perspective makes the feet huge and the head tiny.",
      0.6,
-     0.93
+     0.92
     ]
    ]
   },
@@ -58,17 +68,17 @@
    "id": "eye",
    "perf": [
     [
-     "He fixed the body by *eye* instead.",
+     "Christ would look *grotesque,* so Mantegna fixed it by eye.",
      0.6,
      0.92
     ]
    ]
   },
   {
-   "id": "kept",
+   "id": "death",
    "perf": [
     [
-     "He probably kept it for his own prayers until he died.",
+     "Perspective mattered less than making you face his *death.*",
      0.7,
      0.9
     ]
@@ -104,7 +114,7 @@
  "style": {
   "captionWords": 14,
   "captionChars": 72,
-  "captionTop": 600,
+  "captionTop": 1400,
   "captionMode": "card"
  },
  "images": {
@@ -142,12 +152,20 @@
    "to": "feet@1.5"
   },
   {
+   "at": "place-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "center@0.42",
+   "to": "center@0.45",
+   "frame": true,
+   "hit": "big"
+  },
+  {
    "at": "rules-0.12",
    "img": "painting",
-   "from": "center@1.0",
-   "to": "center@1.04",
-   "sway": 0.006,
-   "hit": "big"
+   "kind": "image",
+   "from": "head@2.2",
+   "to": "head@2.35"
   },
   {
    "at": "eye-0.12",
@@ -157,12 +175,12 @@
    "to": "hand@2.55"
   },
   {
-   "at": "kept-0.12",
+   "at": "death-0.12",
    "img": "painting",
    "kind": "image",
-   "from": "center@1.12",
-   "to": "center@1.2",
-   "gray": 1
+   "from": "head@1.7",
+   "to": "head@1.85",
+   "hit": "small"
   },
   {
    "at": "ending-0.12",
@@ -206,7 +224,7 @@
    0.86
   ],
   "span": 0.85,
-  "answered_by": "Mantegna broke the rules of perspective on purpose: strict perspective would have made the feet much larger and the head smaller, so he adjusted the proportions by eye",
+  "answered_by": "Strict perspective would have made the feet huge and the head tiny, a grotesque Christ; Mantegna adjusted the proportions by eye to keep the figure dignified and make the viewer face his death",
   "at": 0.78
  },
  "facts": [
@@ -217,6 +235,14 @@
   {
    "claim": "Had Mantegna strictly followed the rules of perspective, the feet would have been much larger, the head smaller and the body more compressed; he adjusted the proportions by empirical means (Peter Humfrey, quoted by Finestre sull'Arte)",
    "source": "https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery"
+  },
+  {
+   "claim": "Mantegna adjusted the proportions empirically to keep 'the due dignity to the figure of Christ' and to prevent the body from taking on grotesque contours (Humfrey, after Robert Smith, quoted by Finestre sull'Arte)",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery"
+  },
+  {
+   "claim": "The body is very close to the viewpoint of the observer, who is drawn into the centre of the drama; it lies on the stone of unction (Brera). James Bradburne: more important than perspective was to make Christ's suffering visible and his death absolute",
+   "source": "https://pinacotecabrera.org/en/?p=595 ; https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery"
   },
   {
    "claim": "Probably made for the artist's private devotion (Brera: hedged in the reel with 'probably')",
@@ -235,9 +261,9 @@
    "source": "https://pinacotecabrera.org/en/?p=595 ; https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery"
   }
  ],
- "caption": "These feet should be much bigger. The painter shrank them. 👁️\n\nAndrea Mantegna laid the dead Christ on the stone of unction with his feet pointing straight at you, in an extreme foreshortening. But it is not true perspective. As the art historian Peter Humfrey points out, strict perspective would have made the feet much larger, the head smaller and the body more compressed. Mantegna adjusted the proportions by eye.\n\nThe Brera thinks it was probably made for his own private devotion, and the most convincing hypothesis is that it is the 'foreshortened Christ' still in his studio when he died in 1506, which his son Ludovico then sold to Cardinal Sigismondo Gonzaga.\n\nP.S. It reached the Brera only in 1824, after the sculptor Antonio Canova helped buy it on the Roman market.\n\nDid his feet look small to you? 👁️",
- "caption_short": "These feet should be much bigger. Mantegna shrank them on purpose. 👁️",
- "youtube_title": "These Feet Should Be Much Bigger | Mantegna, The Dead Christ",
+ "caption": "Mantegna shrank these feet on purpose. 👁️\n\nAndrea Mantegna laid the dead Christ on the stone of unction with his feet pointing straight at you: you stand at the foot of the slab, drawn into the drama. But it is not true perspective. As the art historian Peter Humfrey points out, strict perspective would have made the feet much larger, the head smaller and the body more compressed: a grotesque Christ. So Mantegna adjusted the proportions by eye, to keep the figure dignified. For the Brera's former director James Bradburne, making Christ's suffering visible and his death absolute mattered more to him than perspective itself.\n\nP.S. The Brera thinks he probably painted it for his own private devotion; it was likely still in his studio when he died in 1506.\n\nDid his feet look small to you? 👁️",
+ "caption_short": "Mantegna shrank these feet on purpose. True perspective would have made Christ grotesque. 👁️",
+ "youtube_title": "Why Mantegna Shrank These Feet | The Dead Christ",
  "hashtags": [
   "#mantegna",
   "#deadchrist",
