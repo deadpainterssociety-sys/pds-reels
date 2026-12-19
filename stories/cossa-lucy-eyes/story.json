@@ -39,7 +39,7 @@
    "perf": [
     [
      "She is holding her own *eyes* on a stem.",
-     0.6,
+     0.5,
      0.93
     ]
    ]
@@ -48,8 +48,8 @@
    "id": "suitor",
    "perf": [
     [
-     "Legend says she tore them out for the man who admired them.",
-     0.6,
+     "Legend says Saint Lucy tore them out for an admirer.",
+     0.5,
      0.93
     ]
    ]
@@ -58,8 +58,8 @@
    "id": "golden",
    "perf": [
     [
-     "But her 13th-century legend never mentions her eyes.",
-     0.6,
+     "But her medieval biography never mentions her eyes.",
+     0.5,
      0.93
     ]
    ]
@@ -68,9 +68,19 @@
    "id": "light",
    "perf": [
     [
-     "Scholars think they began as a pun: Lucia means *light.*",
-     0.7,
-     0.9
+     "Scholars think painters gave her eyes because Lucia means *light.*",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "twist",
+   "perf": [
+    [
+     "The gory legend probably grew out of pictures like *this.*",
+     0.6,
+     0.92
     ]
    ]
   },
@@ -85,15 +95,17 @@
    ]
   }
  ],
- "say": {
-  "13th-century": "thirteenth-century"
+ "say": {},
+ "ipa": {
+  "Lucia": "luʧˈiə"
  },
- "ipa": {},
  "chirp_ipa": {
   "Cossa": "ˈkɔssa",
   "Lucia": "luˈtʃiːa"
  },
- "respell": {},
+ "respell": {
+  "Lucia": "loo-CHEE-ah"
+ },
  "style": {
   "captionWords": 14,
   "captionChars": 72,
@@ -154,8 +166,15 @@
    "img": "painting",
    "from": "both@1.6",
    "to": "both@1.75",
-   "sway": 0.006,
-   "hit": "big"
+   "sway": 0.006
+  },
+  {
+   "at": "twist-0.12",
+   "img": "painting",
+   "from": "eyes@2.0",
+   "to": "eyes@2.2",
+   "hit": "big",
+   "sway": 0.006
   },
   {
    "at": "ending-0.12",
@@ -199,7 +218,7 @@
    0.47
   ],
   "span": 0.4,
-  "answered_by": "They are Saint Lucy's attribute: the legend says she tore out her eyes for a suitor who admired them, but that story is not in her 13th-century Golden Legend; scholars think the eyes began as a pun on her name, Lucia, from lux, light",
+  "answered_by": "Legend says Saint Lucy tore out her eyes for an admirer, but her medieval biography (the 13th-century Golden Legend) never mentions them; scholars think painters first gave her eyes because Lucia means light, and the gory legend grew out of those pictures",
   "at": 0.66
  },
  "facts": [
@@ -212,15 +231,15 @@
    "source": "https://www.nga.gov/artworks/369-saint-lucy ; https://webs.ucm.es/centros/cont/descargas/documento21898.pdf"
   },
   {
-   "claim": "The legend (hedged in the reel: 'Legend says'): Lucy pulled out her own eyes and sent them to her groom, who had praised their beauty, and the Virgin gave her new eyes",
+   "claim": "The legend (hedged in the reel: 'Legend says'): Lucy pulled out her own eyes and sent them to her groom, who had praised their beauty (the reel: 'an admirer'), and the Virgin gave her new eyes",
    "source": "https://webs.ucm.es/centros/cont/descargas/documento21898.pdf"
   },
   {
-   "claim": "Jacobus de Voragine's Golden Legend (13th century) tells her life without any mention of the eyes; the eye legend probably spread later, perhaps in the 14th century, and the eyes as her attribute were not depicted before the 14th century",
+   "claim": "Jacobus de Voragine's Golden Legend (13th century; the reel: 'her medieval biography') tells her life without any mention of the eyes; the eye legend probably spread later, perhaps in the 14th century, and the eyes as her attribute were not depicted before the 14th century",
    "source": "https://webs.ucm.es/centros/cont/descargas/documento21898.pdf ; https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume2.asp"
   },
   {
-   "claim": "Her name means light (Voragine links Lucy to light); according to Louis Réau, the eyes were probably first just a reminder of the light in her name and later gave rise to the legend (hedged in the reel: 'Scholars think')",
+   "claim": "Her name means light (Voragine links Lucy to light); according to Louis Réau, the eyes were probably first just a reminder of the light in her name and later gave rise to the legend (hedged in the reel: 'Scholars think' painters gave her eyes because Lucia means light; the gory legend 'probably' grew out of such pictures)",
    "source": "https://webs.ucm.es/centros/cont/descargas/documento21898.pdf"
   },
   {
