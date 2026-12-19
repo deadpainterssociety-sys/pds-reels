@@ -1,0 +1,1852 @@
+{
+ "slug": "leonardo-ermine-long",
+ "format": "long",
+ "slot": "2026-12-26",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E4",
+  "arm": "B"
+ },
+ "meta": {
+  "painter": "Leonardo da Vinci",
+  "born": 1452,
+  "died": 1519,
+  "painting": "Lady with an Ermine",
+  "year": "c. 1489–1491",
+  "museum": "Czartoryski Museum (National Museum in Kraków)",
+  "city": "Kraków",
+  "image": "ermine",
+  "image_credit": "National Museum in Kraków, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1519,
+  "note": "Leonardo d. 1519; paintings and drawings by Leonardo, Ambrogio de Predis, Titian, the Master of the Pala Sforzesca, and 18th–19th-century portraits: public domain. Wartime photographs (Wawel 1940, the 1946 return, US Army/MFAA): public domain. Music: Renaissance and Chopin recordings released by their performers (CC0 / CC BY / CC BY-SA, credited); no famous performers or label transfers."
+ },
+ "say": {
+  "1490": "fourteen ninety",
+  "1491": "fourteen ninety-one",
+  "1800": "eighteen hundred",
+  "1939": "nineteen thirty-nine",
+  "1946": "nineteen forty-six",
+  "1488": "fourteen eighty-eight",
+  "2014": "twenty fourteen"
+ },
+ "ipa": {
+  "Gallerani": "ɡˌæləɹˈɑːni",
+  "Ludovico": "lˌuːdəvˈiːkoʊ",
+  "Ludovico's": "lˌuːdəvˈiːkoʊz",
+  "Sforza": "sfˈɔːɹtsə",
+  "Cecilia": "tʃətʃˈiːljə",
+  "d'Este": "dˈɛsteɪ",
+  "Isabella": "ˌɪzəbˈɛlə",
+  "Kraków": "kɹˈækaʊ",
+  "Leonardo": "lˌiːənˈɑːɹdoʊ"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "This is not a pet.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "It's an ermine,",
+     0.26,
+     0.9
+    ],
+    [
+     "a wild weasel with sharp claws.",
+     0.78,
+     0.9
+    ],
+    [
+     "The girl holding it is about sixteen,",
+     0.26,
+     0.92
+    ],
+    [
+     "the young lover of the man who ruled Milan.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "Leonardo da Vinci painted her.",
+     0.52,
+     0.9
+    ],
+    [
+     "Hitler's lawyer hung her on his wall.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "So what is she *really* holding?",
+     4.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Look at her face first.",
+     0.65,
+     0.9
+    ],
+    [
+     "She isn't looking at you.",
+     0.52,
+     0.9
+    ],
+    [
+     "She has turned away,",
+     0.26,
+     0.92
+    ],
+    [
+     "toward someone we cannot see,",
+     0.26,
+     0.92
+    ],
+    [
+     "as if they had just come in.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "A poet at that court wrote",
+     0.2,
+     0.92
+    ],
+    [
+     "that she seems to be listening,",
+     0.26,
+     0.9
+    ],
+    [
+     "not speaking.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "Now look at her hand.",
+     0.65,
+     0.9
+    ],
+    [
+     "Long fingers.",
+     0.39,
+     0.88
+    ],
+    [
+     "Every knuckle,",
+     0.26,
+     0.9
+    ],
+    [
+     "every nail.",
+     0.65,
+     0.88
+    ],
+    [
+     "It lies on the animal's back,",
+     0.26,
+     0.92
+    ],
+    [
+     "half a caress,",
+     0.26,
+     0.9
+    ],
+    [
+     "half a grip.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "Here is what this painting is about.",
+     0.65,
+     0.9
+    ],
+    [
+     "Not beauty.",
+     0.52,
+     0.86
+    ],
+    [
+     "Being kept.",
+     1.04,
+     0.84
+    ],
+    [
+     "A girl kept by the most powerful man in Milan.",
+     0.52,
+     0.9
+    ],
+    [
+     "And after her,",
+     0.26,
+     0.92
+    ],
+    [
+     "five hundred years of powerful men",
+     0.2,
+     0.9
+    ],
+    [
+     "who wanted to keep her picture.",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "Now look at the ermine.",
+     0.65,
+     0.9
+    ],
+    [
+     "It turns the same way she does.",
+     0.39,
+     0.92
+    ],
+    [
+     "The same alert head.",
+     0.52,
+     0.9
+    ],
+    [
+     "And its paw is on her sleeve,",
+     0.26,
+     0.92
+    ],
+    [
+     "claws out.",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "No lady at court kept a weasel as a pet.",
+     0.52,
+     0.92
+    ],
+    [
+     "So it is not here to be cuddled.",
+     0.52,
+     0.9
+    ],
+    [
+     "It is here to say something.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "Around 1490,",
+     0.26,
+     0.92
+    ],
+    [
+     "Leonardo was working in Milan",
+     0.2,
+     0.92
+    ],
+    [
+     "for the man who ruled it,",
+     0.26,
+     0.92
+    ],
+    [
+     "Ludovico Sforza.",
+     0.65,
+     0.88
+    ],
+    [
+     "And Ludovico asked him for a portrait",
+     0.2,
+     0.92
+    ],
+    [
+     "of his young lover.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "Her name was Cecilia Gallerani.",
+     0.65,
+     0.88
+    ],
+    [
+     "She spoke Latin.",
+     0.39,
+     0.9
+    ],
+    [
+     "She wrote poems.",
+     0.52,
+     0.9
+    ],
+    [
+     "Not one of them has survived.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "But Ludovico was promised to a princess.",
+     0.52,
+     0.9
+    ],
+    [
+     "In January 1491,",
+     0.26,
+     0.92
+    ],
+    [
+     "he married her.",
+     0.65,
+     0.88
+    ],
+    [
+     "That same year,",
+     0.26,
+     0.92
+    ],
+    [
+     "Cecilia gave birth to his son.",
+     0.65,
+     0.9
+    ],
+    [
+     "And she and the baby were sent away from court.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "Seven years later,",
+     0.26,
+     0.92
+    ],
+    [
+     "a letter came for her.",
+     0.52,
+     0.9
+    ],
+    [
+     "It was from Isabella d'Este,",
+     0.26,
+     0.9
+    ],
+    [
+     "the sister of Ludovico's wife.",
+     0.78,
+     0.88
+    ],
+    [
+     "She wanted to borrow the portrait,",
+     0.26,
+     0.92
+    ],
+    [
+     "to compare Leonardo with another painter.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "Cecilia sent it.",
+     0.52,
+     0.9
+    ],
+    [
+     "But she warned her,",
+     0.26,
+     0.92
+    ],
+    [
+     "it was painted when I was still",
+     0.13,
+     0.88
+    ],
+    [
+     "at so young and imperfect an age.",
+     0.65,
+     0.86
+    ],
+    [
+     "Since then,",
+     0.26,
+     0.9
+    ],
+    [
+     "I have changed altogether.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "She was about twenty-five.",
+     3.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "Around 1800,",
+     0.26,
+     0.92
+    ],
+    [
+     "a young Polish prince bought her in Italy,",
+     0.26,
+     0.92
+    ],
+    [
+     "and took her home to his mother.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3a2",
+   "perf": [
+    [
+     "Now look behind her.",
+     0.65,
+     0.9
+    ],
+    [
+     "That black is not Leonardo's.",
+     0.52,
+     0.88
+    ],
+    [
+     "His background was lighter.",
+     0.39,
+     0.92
+    ],
+    [
+     "A later hand painted over it.",
+     0.65,
+     0.88
+    ],
+    [
+     "And someone wrote a name on her in gold,",
+     0.26,
+     0.92
+    ],
+    [
+     "up in the corner.",
+     0.52,
+     0.9
+    ],
+    [
+     "The wrong woman's name.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "Then came the war.",
+     0.65,
+     0.88
+    ],
+    [
+     "In 1939,",
+     0.26,
+     0.92
+    ],
+    [
+     "the family hid her.",
+     0.52,
+     0.9
+    ],
+    [
+     "The Germans found her anyway.",
+     0.65,
+     0.88
+    ],
+    [
+     "The Gestapo marked her for Hitler's own museum.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "But another man wanted her more.",
+     0.65,
+     0.88
+    ],
+    [
+     "Hans Frank.",
+     0.52,
+     0.86
+    ],
+    [
+     "Hitler's personal lawyer,",
+     0.26,
+     0.9
+    ],
+    [
+     "now the governor of occupied Poland.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "He had her hung in his office,",
+     0.26,
+     0.92
+    ],
+    [
+     "in the royal castle of Kraków.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "From that castle,",
+     0.26,
+     0.92
+    ],
+    [
+     "he ruled over the murder of hundreds of thousands of Polish civilians,",
+     0.26,
+     0.92
+    ],
+    [
+     "and the deportation and murder of Poland's Jews.",
+     1.04,
+     0.88
+    ],
+    [
+     "The girl on his wall kept looking away.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "When the war was lost,",
+     0.26,
+     0.92
+    ],
+    [
+     "Frank took her with him to Bavaria.",
+     0.65,
+     0.9
+    ],
+    [
+     "In 1946,",
+     0.26,
+     0.92
+    ],
+    [
+     "the Monuments Men brought her home to Kraków.",
+     0.65,
+     0.9
+    ],
+    [
+     "That October,",
+     0.26,
+     0.92
+    ],
+    [
+     "Frank was executed at Nuremberg.",
+     3.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "So what is she holding?",
+     0.78,
+     0.88
+    ],
+    [
+     "Look at the ermine one more time.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "In 1488,",
+     0.26,
+     0.92
+    ],
+    [
+     "the King of Naples made Ludovico a knight of the Order of the Ermine.",
+     0.52,
+     0.92
+    ],
+    [
+     "After that,",
+     0.26,
+     0.92
+    ],
+    [
+     "he was called the white ermine.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "So the animal in her arms is,",
+     0.26,
+     0.9
+    ],
+    [
+     "most likely,",
+     0.39,
+     0.88
+    ],
+    [
+     "him.",
+     1.56,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "There is more.",
+     0.52,
+     0.88
+    ],
+    [
+     "The Greek word for this animal sounds like the start of her name.",
+     0.52,
+     0.92
+    ],
+    [
+     "Gallerani.",
+     0.78,
+     0.86
+    ],
+    [
+     "And the white ermine was a sign of purity.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "A sign of purity,",
+     0.26,
+     0.9
+    ],
+    [
+     "in the arms of the duke's young lover.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "And it was not there at first.",
+     0.65,
+     0.88
+    ],
+    [
+     "In 2014,",
+     0.26,
+     0.92
+    ],
+    [
+     "a French scientist scanned the paint,",
+     0.2,
+     0.92
+    ],
+    [
+     "layer by layer.",
+     0.52,
+     0.9
+    ],
+    [
+     "His scans suggest",
+     0.2,
+     0.92
+    ],
+    [
+     "a first portrait with no animal at all.",
+     0.52,
+     0.9
+    ],
+    [
+     "Then a thinner,",
+     0.2,
+     0.9
+    ],
+    [
+     "grey one.",
+     0.52,
+     0.88
+    ],
+    [
+     "Then this.",
+     0.78,
+     0.86
+    ],
+    [
+     "Big,",
+     0.26,
+     0.88
+    ],
+    [
+     "white,",
+     0.26,
+     0.88
+    ],
+    [
+     "holding on.",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "She is holding the man who kept her.",
+     0.65,
+     0.86
+    ],
+    [
+     "The man who sent her away.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4h",
+   "perf": [
+    [
+     "Look at her eyes one last time.",
+     0.78,
+     0.88
+    ],
+    [
+     "Five hundred years of men",
+     0.2,
+     0.9
+    ],
+    [
+     "who wanted to keep her.",
+     0.78,
+     0.88
+    ],
+    [
+     "She has never looked at one of them.",
+     0.39,
+     0.82
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "ermine": {
+   "file": "src/ermine.jpg",
+   "commons": "File:Leonardo da Vinci (1452-1519) - Lady with an Ermine – Portrait of Cecilia Gallerani (ca. 1473–1536) - MNK XII-209 - National Museum Kraków.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "eyes": [
+     0.59,
+     0.245
+    ],
+    "face": [
+     0.585,
+     0.29
+    ],
+    "bust": [
+     0.56,
+     0.4
+    ],
+    "pair": [
+     0.57,
+     0.43
+    ],
+    "hand": [
+     0.46,
+     0.7
+    ],
+    "ermhead": [
+     0.585,
+     0.615
+    ],
+    "paw": [
+     0.645,
+     0.715
+    ],
+    "ermbody": [
+     0.53,
+     0.74
+    ],
+    "inscr": [
+     0.17,
+     0.06
+    ],
+    "back": [
+     0.25,
+     0.22
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "head": {
+   "file": "src/head.jpg",
+   "commons": "File:Lady with an Ermine head.jpg",
+   "long": 3840,
+   "points": {
+    "eyes": [
+     0.71,
+     0.45
+    ],
+    "face": [
+     0.65,
+     0.52
+    ],
+    "mouth": [
+     0.68,
+     0.62
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "purity": {
+   "file": "src/purity.jpg",
+   "commons": "File:Leonardo da Vinci - The ermine as a symbol of purity, c1494 - Fitzwilliam Museum.jpg",
+   "points": {
+    "center": [
+     0.58,
+     0.5
+    ]
+   }
+  },
+  "pala": {
+   "file": "src/pala.jpg",
+   "commons": "File:Pala sforzesca.jpg",
+   "points": {
+    "lud": [
+     0.22,
+     0.56
+    ],
+    "bea": [
+     0.77,
+     0.58
+    ],
+    "couple": [
+     0.5,
+     0.62
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "ludovico": {
+   "file": "src/ludovico.jpg",
+   "commons": "File:Ludovico Sforza by G.A. de Predis (Donatus Grammatica).jpg",
+   "points": {
+    "face": [
+     0.35,
+     0.25
+    ],
+    "body": [
+     0.45,
+     0.32
+    ]
+   }
+  },
+  "isabella": {
+   "file": "src/isabella.jpg",
+   "commons": "File:Busto d'Isabella d'Este - Leonardo da Vinci.png",
+   "points": {
+    "face": [
+     0.62,
+     0.28
+    ],
+    "body": [
+     0.55,
+     0.3
+    ]
+   }
+  },
+  "leonardo": {
+   "file": "src/leonardo.jpg",
+   "commons": "File:Leonardo da Vinci - presumed self-portrait - WGA12798.jpg",
+   "points": {
+    "face": [
+     0.55,
+     0.38
+    ],
+    "body": [
+     0.52,
+     0.32
+    ]
+   }
+  },
+  "bellincioni": {
+   "file": "src/bellincioni.jpg",
+   "commons": "File:Bellincioni, Bernardo – Rime, 1493 – BEIC IE5674519.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "adam": {
+   "file": "src/adam.jpg",
+   "commons": "File:Unknown - Portrait of Prince Adam Jerzy Czartoryski (1770–1861) - MNK XII-A-613 - National Museum Kraków.jpg",
+   "points": {
+    "face": [
+     0.53,
+     0.3
+    ],
+    "body": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "wawel40": {
+   "file": "src/wawel40.jpg",
+   "commons": "File:Wehrmacht soldiers with Teutonic banners, Wawel Castle 1940.jpg",
+   "points": {
+    "banners": [
+     0.5,
+     0.42
+    ],
+    "center": [
+     0.5,
+     0.6
+    ]
+   }
+  },
+  "frankwawel": {
+   "file": "src/frankwawel.jpg",
+   "commons": "File:Niemieccy generałowie z wizytą u gubernatra Hansa Franka na Wawelu.jpg",
+   "points": {
+    "men": [
+     0.55,
+     0.42
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "return46": {
+   "file": "src/return46.jpg",
+   "commons": "File:Return of Lady with an Ermine.jpg",
+   "points": {
+    "painting": [
+     0.5,
+     0.42
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "ermine",
+   "from": "ermhead@1.9",
+   "to": "ermhead@2.0"
+  },
+  {
+   "at": "cold1.4-0.10",
+   "img": "ermine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold2",
+   "img": "ermine",
+   "from": "paw@1.8",
+   "to": "paw@1.9",
+   "fade": 0.8
+  },
+  {
+   "at": "cold2.9-0.10",
+   "img": "ermine",
+   "from": "face@1.3",
+   "to": "face@1.4",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3.5-0.10",
+   "img": "frankwawel",
+   "from": "men@1.0",
+   "to": "men@1.05",
+   "kind": "image",
+   "gray": 1,
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "ermine",
+   "from": "hand@1.5",
+   "to": "hand@1.54",
+   "fade": 0.8
+  },
+  {
+   "at": "cold4$+0.10",
+   "img": "ermine",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "dim": 0.3,
+   "fade": 1.2
+  },
+  {
+   "at": "c1a",
+   "img": "head",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "fade": 1.2
+  },
+  {
+   "at": "c1a.10-0.10",
+   "img": "head",
+   "from": "eyes@1.12",
+   "to": "eyes@1.22",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b",
+   "img": "bellincioni",
+   "from": "center@0.72",
+   "to": "center@0.74",
+   "frame": true,
+   "gray": 0.4,
+   "dim": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "ermine",
+   "from": "hand@1.5",
+   "to": "hand@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.11-0.10",
+   "img": "ermine",
+   "from": "hand@1.65",
+   "to": "hand@1.75",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "ermine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.11-0.10",
+   "img": "ermine",
+   "from": "pair@1.0",
+   "to": "pair@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "ermine",
+   "from": "ermhead@1.6",
+   "to": "ermhead@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.16-0.10",
+   "img": "ermine",
+   "from": "paw@1.9",
+   "to": "paw@2.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "ermine",
+   "from": "ermbody@1.4",
+   "to": "ermbody@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.18-0.10",
+   "img": "ermine",
+   "from": "ermhead@1.8",
+   "to": "ermhead@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "leonardo",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "gray": 0.3,
+   "fade": 1.2
+  },
+  {
+   "at": "c2a.9-0.30",
+   "img": "ludovico",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2a.15-0.10",
+   "img": "ermine",
+   "from": "bust@1.2",
+   "to": "bust@1.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c2b",
+   "img": "head",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.11-0.10",
+   "img": "head",
+   "from": "face@1.1",
+   "to": "face@1.17",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "pala",
+   "from": "couple@1.0",
+   "to": "couple@1.05",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c.13-0.10",
+   "img": "ermine",
+   "from": "pair@1.0",
+   "to": "pair@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c.22-0.10",
+   "img": "ermine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "gray": 0.5,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "isabella",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.18-0.10",
+   "img": "ermine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "head",
+   "from": "face@1.05",
+   "to": "face@1.12",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "head",
+   "from": "eyes@1.15",
+   "to": "eyes@1.24",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "adam",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.2
+  },
+  {
+   "at": "c3a2",
+   "img": "ermine",
+   "from": "back@1.1",
+   "to": "back@1.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a2.19-0.10",
+   "img": "ermine",
+   "from": "inscr@1.5",
+   "to": "inscr@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3b",
+   "img": "wawel40",
+   "from": "banners@1.0",
+   "to": "banners@1.05",
+   "kind": "image",
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.15-0.10",
+   "img": "ermine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "gray": 0.6,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "frankwawel",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "kind": "image",
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "ermine",
+   "from": "face@1.2",
+   "to": "face@1.28",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "wawel40",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "kind": "image",
+   "gray": 1,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e.23-0.10",
+   "img": "head",
+   "from": "eyes@1.15",
+   "to": "eyes@1.24",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "return46",
+   "from": "center@0.8",
+   "to": "center@0.82",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.22-0.10",
+   "img": "ermine",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "gray": 0.5,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "ermine",
+   "from": "ermhead@1.4",
+   "to": "ermhead@1.5",
+   "fade": 1.2
+  },
+  {
+   "at": "c4b",
+   "img": "ludovico",
+   "from": "body@0.62",
+   "to": "body@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.16-0.10",
+   "img": "ermine",
+   "from": "ermhead@1.6",
+   "to": "ermhead@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "ermine",
+   "from": "pair@1.0",
+   "to": "pair@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "head",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.17-0.10",
+   "img": "purity",
+   "from": "center@1.25",
+   "to": "center@1.3",
+   "kind": "image",
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "ermine",
+   "from": "pair@1.0",
+   "to": "pair@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "ermine",
+   "from": "ermhead@1.5",
+   "to": "ermhead@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.18-0.10",
+   "img": "ermine",
+   "from": "face@1.2",
+   "to": "face@1.28",
+   "gray": 0.8,
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.34-0.10",
+   "img": "ermine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c4g",
+   "img": "ermine",
+   "from": "pair@1.0",
+   "to": "pair@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c4h",
+   "img": "head",
+   "from": "eyes@1.1",
+   "to": "eyes@1.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c4h$+0.30",
+   "img": "ermine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold4$+0.20",
+   "to": "cold4$+2.40",
+   "kicker": "LEONARDO DA VINCI · c. 1490",
+   "text": "Lady with an Ermine"
+  },
+  {
+   "type": "chapter",
+   "from": "cold4$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Look at Her"
+  },
+  {
+   "type": "chapter",
+   "from": "c1e$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "The Duke's Girl"
+  },
+  {
+   "type": "chapter",
+   "from": "c2f$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "Hitler's Lawyer"
+  },
+  {
+   "type": "chapter",
+   "from": "c3f$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "What She Holds"
+  },
+  {
+   "type": "label",
+   "from": "c1b+0.30",
+   "to": "c1b$+0.20",
+   "text": "COURT POET'S RHYMES · 1493"
+  },
+  {
+   "type": "lower",
+   "from": "c2a+0.60",
+   "to": "c2a.9-0.60",
+   "text": "Leonardo da Vinci",
+   "sub": "PRESUMED SELF-PORTRAIT"
+  },
+  {
+   "type": "lower",
+   "from": "c2a.9+0.40",
+   "to": "c2a.15-0.30",
+   "text": "Ludovico Sforza",
+   "sub": "BY G. A. DE PREDIS"
+  },
+  {
+   "type": "lower",
+   "from": "c2b+0.30",
+   "to": "c2b.11-0.30",
+   "text": "Cecilia Gallerani",
+   "sub": "ABOUT SIXTEEN"
+  },
+  {
+   "type": "label",
+   "from": "c2c+0.30",
+   "to": "c2c.13-0.30",
+   "text": "SFORZA ALTARPIECE · 1494"
+  },
+  {
+   "type": "lower",
+   "from": "c2d.11+0.20",
+   "to": "c2d.18-0.30",
+   "text": "Isabella d'Este",
+   "sub": "BY LEONARDO · 1499–1500"
+  },
+  {
+   "type": "quote",
+   "from": "c2e.7-0.20",
+   "to": "c2e$+0.60",
+   "text": "It was painted when I was still at so young and imperfect an age.",
+   "sub": "CECILIA GALLERANI · 29 APRIL 1498"
+  },
+  {
+   "type": "label",
+   "from": "c3a+0.30",
+   "to": "c3a$+0.20",
+   "text": "PRINCE CZARTORYSKI"
+  },
+  {
+   "type": "label",
+   "from": "c3b+0.30",
+   "to": "c3b.15-0.30",
+   "text": "WAWEL CASTLE · 1940"
+  },
+  {
+   "type": "label",
+   "from": "c3f+0.30",
+   "to": "c3f.22-0.30",
+   "text": "KRAKÓW · APRIL 1946"
+  },
+  {
+   "type": "label",
+   "from": "c4d.17+0.30",
+   "to": "c4d$+0.20",
+   "text": "LEONARDO · ERMINE · c. 1494"
+  },
+  {
+   "type": "end",
+   "from": "c4h$+5.60",
+   "to": "c4h$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold4$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1e$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2f$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3f$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (19 Dec 2026): Palestrina's Agnus Dei (Missa in Festis Apostolorum) under the cold open and the looking, started at 22 s where the voices open up (the file's first 25 s sit at -31 dB RMS, then -16); an anonymous Renaissance lute prelude for Milan, Cecilia and the letter; Chopin's Nocturne in C-sharp minor (Polish, posth.) for Poland, the war and Frank; Beethoven's 'Moonlight' adagio for the answer and the closing frame. Measured in 5-s windows: Agnus -16, prelude -28, nocturne -23, Moonlight -33 dB, hence the gains.",
+  "tracks": [
+   {
+    "file": "src/music/m_agnus.ogg",
+    "commons": "File:Palestrina Agnus Dei from Missa in Festis Apostolorum.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 22.0,
+    "gain_db": -8,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Palestrina, Agnus Dei from Missa in Festis Apostolorum (public domain)"
+   },
+   {
+    "file": "src/music/m_prelude.ogg",
+    "commons": "File:Anonymous -- Prelude (Magdalena Tomsinska).ogg",
+    "from": "c1e$-0.50",
+    "to": "c2e+1.50",
+    "start": 4.0,
+    "gain_db": 3,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Anonymous, Prelude · Magdalena Tomsinska, Collegium Vocale Bydgoszcz (CC BY 3.0)"
+   },
+   {
+    "file": "src/music/m_nocturne.ogg",
+    "commons": "File:Chopin, Nocturne in C-sharp minor, Op. Posth.ogg",
+    "from": "c2d$-0.50",
+    "to": "c4a+1.50",
+    "start": 0.0,
+    "gain_db": -2,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Chopin, Nocturne in C-sharp minor, Op. posth. (CC BY 3.0)"
+   },
+   {
+    "file": "src/music/m_moonlight.ogg",
+    "commons": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+    "from": "c3f$-0.50",
+    "start": 0.0,
+    "gain_db": 7,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Beethoven, Piano Sonata No. 14 'Moonlight', I (public domain)"
+   }
+  ],
+  "drops": [
+   [
+    "cold4-0.90",
+    "cold4"
+   ],
+   [
+    "c1g-0.90",
+    "c1g"
+   ],
+   [
+    "c3c-0.90",
+    "c3c"
+   ],
+   [
+    "c4c-0.90",
+    "c4c"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Leonardo da Vinci's Lady with an Ermine (c. 1489–1491, oil on wood panel, MNK XII-209, Czartoryski Museum, National Museum in Kraków) portrays Cecilia Gallerani (c. 1473–1536), aged about sixteen or seventeen, lady-in-waiting and mistress of Ludovico Sforza, il Moro, who ruled Milan.",
+   "source": "https://mnk.pl/en/collections/lady-with-an-ermine/ ; https://www.theartnewspaper.com/2017/02/01/the-history-of-leonardos-lady"
+  },
+  {
+   "claim": "Ermines (weasels) have sharp claws and pungent scent glands and would not have been suitable pets or lap animals for court ladies (Jacqueline Musacchio).",
+   "source": "https://www.nationalgeographic.com/history/article/ermine-weasel-stoat-royal-renaissance-robes"
+  },
+  {
+   "claim": "In 1940 Hans Frank, Governor-General of occupied Poland, had the painting hung in his office in Wawel Castle, Kraków.",
+   "source": "https://daily.jstor.org/lady-with-an-ermine-meets-nazi-art-thief-hans-frank ; https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history"
+  },
+  {
+   "claim": "The figure is in torsion, torso to the right and head to the left, 'evidently distracted by someone who has just entered the room'; the court poet Bernardo Bellincioni's sonnet on the portrait says she seems to listen and not to speak ('ascolti e non favella').",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history ; https://www.gutenberg.org/cache/epub/25622/pg25622.txt"
+  },
+  {
+   "claim": "Leonardo painted the long, tapering, realistic right hand caressing the ermine in detail, down to the fingernails and knuckles.",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history ; https://en.wikipedia.org/wiki/Lady_with_an_Ermine"
+  },
+  {
+   "claim": "The background was repainted later (the National Museum says in the 19th century; others say the mid-18th); originally it was lit, so the figure emerged from semi-darkness.",
+   "source": "https://mnk.pl/en/collections/lady-with-an-ermine/ ; https://en.wikipedia.org/wiki/Lady_with_an_Ermine"
+  },
+  {
+   "claim": "Soon after Leonardo arrived in Milan, Ludovico Sforza employed him to paint the portrait of his young mistress Cecilia Gallerani; the portrait is dated c. 1489–1490.",
+   "source": "https://www.gutenberg.org/cache/epub/25622/pg25622.txt ; https://www.theartnewspaper.com/2017/02/01/the-history-of-leonardos-lady"
+  },
+  {
+   "claim": "Cecilia spoke and wrote Latin and composed sonnets; contemporaries called her a muse and 'donna docta'; her poetry is lost.",
+   "source": "https://www.gutenberg.org/cache/epub/25622/pg25622.txt ; https://mnk.pl/en/collections/lady-with-an-ermine/"
+  },
+  {
+   "claim": "Ludovico was engaged to Beatrice d'Este, daughter of the Duke of Ferrara, and married her in January 1491; Cecilia bore Ludovico's son Cesare in 1491, and after the marriage she and her son were dismissed from court; she later married Count Bergamini.",
+   "source": "https://mnk.pl/en/collections/lady-with-an-ermine/ ; https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history"
+  },
+  {
+   "claim": "On 26 April 1498 Isabella d'Este, Beatrice's sister, wrote from Mantua asking Cecilia to lend her the portrait so she could compare Leonardo's work with portraits by Giovanni Bellini.",
+   "source": "https://www.gutenberg.org/cache/epub/25622/pg25622.txt ; https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history"
+  },
+  {
+   "claim": "Cecilia sent it on 29 April 1498, writing that it was 'painted when I was still at so young and imperfect an age. Since then I have changed altogether' (Cartwright's translation of 'per esser fatto esso ritratto in una età sì imperfetta… io ho poi cambiata tutta quella effigie'). She was born c. 1473, so about twenty-five.",
+   "source": "https://www.gutenberg.org/cache/epub/25622/pg25622.txt ; https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history ; https://mnk.pl/en/collections/lady-with-an-ermine/"
+  },
+  {
+   "claim": "Around 1800 the painting was bought in Italy by Prince Adam Jerzy Czartoryski, son of Princess Izabela Czartoryska, who gave it to her museum at Puławy.",
+   "source": "https://mnk.pl/en/collections/lady-with-an-ermine/"
+  },
+  {
+   "claim": "A golden inscription in the upper left corner, 'La bele feroniere / Leonard D'Awinci', is apocryphal, probably added in the 19th century; at Puławy the portrait was wrongly taken for 'La Belle Ferronnière', the name of another woman's portrait.",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history ; https://mnk.pl/en/collections/lady-with-an-ermine/"
+  },
+  {
+   "claim": "In 1939 the Czartoryski family failed to hide the collection at Sieniawa; the painting fell into Nazi hands. The Gestapo earmarked 85 works, including the Leonardo, for Hitler's museum in Linz.",
+   "source": "https://daily.jstor.org/lady-with-an-ermine-meets-nazi-art-thief-hans-frank ; https://www.theartnewspaper.com/2017/02/01/the-history-of-leonardos-lady"
+  },
+  {
+   "claim": "Hans Frank was Hitler's personal legal adviser and, after the war began, Governor General of occupied Poland; he took a particular shine to the painting.",
+   "source": "https://encyclopedia.ushmm.org/content/en/article/hans-frank ; https://www.theartnewspaper.com/2017/02/01/the-history-of-leonardos-lady"
+  },
+  {
+   "claim": "Frank was responsible for the exploitation and murder of hundreds of thousands of Polish civilians and oversaw the deportation and murder of Polish Jews.",
+   "source": "https://encyclopedia.ushmm.org/content/en/article/hans-frank"
+  },
+  {
+   "claim": "At the end of the war Frank took the painting with him; it was found at his home in Bavaria (Neuhaus am Schliersee), where he was arrested in May 1945. The Monuments Men returned it to Kraków in April 1946.",
+   "source": "https://www.latimes.com/archives/la-xpm-2003-apr-01-et-muchnic1-story.html ; https://daily.jstor.org/lady-with-an-ermine-meets-nazi-art-thief-hans-frank ; https://www.pbs.org/newshour/arts/why-finding-nazi-looted-art-is-a-question-of-justice ; https://en.wikipedia.org/wiki/Lady_with_an_Ermine"
+  },
+  {
+   "claim": "Frank was sentenced to death by the International Military Tribunal at Nuremberg and executed on 16 October 1946.",
+   "source": "https://encyclopedia.ushmm.org/content/en/article/hans-frank ; https://daily.jstor.org/lady-with-an-ermine-meets-nazi-art-thief-hans-frank"
+  },
+  {
+   "claim": "In 1488 Ludovico received the Order of the Ermine from Ferrante of Aragon, King of Naples, which gave him the nickname 'Ermellino Bianco' (white ermine); the animal may allude to him.",
+   "source": "https://mnk.pl/en/collections/lady-with-an-ermine/ ; https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history"
+  },
+  {
+   "claim": "Cecilia's surname resembles the Greek word for the animal (galê), possibly a pun; in iconography the ermine symbolises purity.",
+   "source": "https://mnk.pl/en/collections/lady-with-an-ermine/ ; https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history"
+  },
+  {
+   "claim": "In 2014 the French scientist Pascal Cotte, using his Layer Amplification Method (reflected light, layer by layer), reported that the ermine was absent in a first version and that a second version had a grey, thinner ermine before the final white one.",
+   "source": "https://time.com/3447660/scientist-secrets-from-leonardo-da-vinci-painting-lady-with-an-ermine ; https://www.foxnews.com/science/scientist-unlocks-da-vinci-paintings-secrets.print"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "Leonardo Painted the Duke's Teenage Mistress",
+   "Is This Girl Holding Her LOVER?"
+  ],
+  "description_lead": "Leonardo da Vinci's Lady with an Ermine (c. 1489–1491, oil on wood panel, Czartoryski Museum, National Museum in Kraków) shows Cecilia Gallerani, about sixteen, the mistress of Ludovico Sforza, who ruled Milan. She turns away as if someone has just come in; her long hand rests on an ermine, a wild weasel no court lady kept as a pet. In 1488 Ludovico had received the Order of the Ermine from the King of Naples and was nicknamed 'the white ermine'; the Greek word for the animal, galê, echoes her surname, and the ermine was a sign of purity. In January 1491 Ludovico married Beatrice d'Este; Cecilia bore his son that year and was sent away from court. In 1498 Beatrice's sister Isabella d'Este borrowed the portrait, and Cecilia warned her it was 'painted when I was still at so young and imperfect an age'. Bought in Italy around 1800 by Prince Adam Jerzy Czartoryski, it was seized by the Nazis in 1939 and hung in Hans Frank's office in Wawel Castle; the Monuments Men brought it back to Kraków in April 1946. In 2014 Pascal Cotte's scans suggested the ermine was added in stages: first no animal, then a thinner grey one, then the white one we see.",
+  "hashtags": [
+   "#arthistory",
+   "#leonardodavinci",
+   "#ladywithanermine"
+  ],
+  "credits": [
+   "Leonardo da Vinci, Lady with an Ermine, c. 1489–1491 (Czartoryski Museum, National Museum in Kraków), with a detail from the Google Art Project scan; Leonardo, The Ermine as a Symbol of Purity, c. 1494 (Fitzwilliam Museum, Cambridge); Leonardo, Portrait of Isabella d'Este, 1499–1500 (Louvre); presumed self-portrait of Leonardo (Biblioteca Reale, Turin): public domain, via Wikimedia Commons.",
+   "Giovanni Ambrogio de Predis, Ludovico Sforza (Donatus Grammatica, Biblioteca Trivulziana, Milan); Master of the Pala Sforzesca, Sforza Altarpiece, c. 1494 (Pinacoteca di Brera, Milan); Bernardo Bellincioni, Rime, 1493 (BEIC); Portrait of Prince Adam Jerzy Czartoryski (National Museum in Kraków): public domain, via Wikimedia Commons.",
+   "Wawel Castle, 1940, and Hans Frank with German generals at Wawel (Polish National Digital Archive); the return of Lady with an Ermine to Kraków, April 1946 (Monuments, Fine Arts, and Archives program): public domain, via Wikimedia Commons.",
+   "Music: Palestrina, Agnus Dei from Missa in Festis Apostolorum (public domain); Anonymous, Prelude, played by Magdalena Tomsinska, Collegium Vocale Bydgoszcz (CC BY 3.0); Chopin, Nocturne in C-sharp minor, Op. posth. (CC BY 3.0); Beethoven, Piano Sonata No. 14 'Moonlight', I (public domain): via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "ermine",
+   "focus": [
+    0.57,
+    0.44
+   ],
+   "span": 0.41
+  },
+  "intro_chapter": "This Is Not a Pet",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://mnk.pl/en/collections/lady-with-an-ermine/",
+   "https://www.gutenberg.org/cache/epub/25622/pg25622.txt",
+   "https://www.finestresullarte.info/en/works-and-artists/leonardo-da-vinci-s-lady-with-an-ermine-the-first-portrait-in-modern-history",
+   "https://www.theartnewspaper.com/2017/02/01/the-history-of-leonardos-lady",
+   "https://www.theartnewspaper.com/news/behind-the-scenes-of-polands-euro100m-art-deal",
+   "https://www.nationalgeographic.com/history/article/ermine-weasel-stoat-royal-renaissance-robes",
+   "https://daily.jstor.org/lady-with-an-ermine-meets-nazi-art-thief-hans-frank",
+   "https://encyclopedia.ushmm.org/content/en/article/hans-frank",
+   "https://www.pbs.org/newshour/arts/why-finding-nazi-looted-art-is-a-question-of-justice",
+   "https://www.latimes.com/archives/la-xpm-2003-apr-01-et-muchnic1-story.html",
+   "https://time.com/3447660/scientist-secrets-from-leonardo-da-vinci-painting-lady-with-an-ermine",
+   "https://www.foxnews.com/science/scientist-unlocks-da-vinci-paintings-secrets",
+   "https://en.wikipedia.org/wiki/Lady_with_an_Ermine"
+  ],
+  "pinned_comment": "Cecilia lent her portrait to Isabella d'Este in 1498 and warned her it no longer looked like her. She was about twenty-five. Would you have sent it? 👁️"
+ },
+ "chirp_ipa": {
+  "Gallerani": "ɡalleˈrani",
+  "Ludovico": "ludoˈviko",
+  "Ludovico's": "ludoˈvikos",
+  "Sforza": "ˈsfɔrtsa",
+  "Cecilia": "tʃeˈtʃilja",
+  "d'Este": "ˈdɛste",
+  "Kraków": "ˈkrakuf",
+  "Isabella": "izaˈbɛlla",
+  "Leonardo": "leoˈnardo"
+ }
+}
