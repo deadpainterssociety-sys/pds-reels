@@ -1,0 +1,292 @@
+{
+ "slug": "elgreco-beggar-stretched",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "say": {},
+ "nocap": [],
+ "sfx": [],
+ "hook_type": "hidden",
+ "teaser": "The beggar El Greco stretched on purpose",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_prelude4.ogg",
+    "commons": "File:Ivan Ilić-Chopin Prelude Opus 28 n.4.ogg",
+    "from": 0,
+    "start": 0.54,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Chopin, Prelude Op. 28 No. 4 · Ivan Ilić, CC BY 3.0"
+   }
+  ]
+ },
+ "ipa": {
+  "Greco": "ɡɹˈɛkoʊ"
+ },
+ "chirp_ipa": {
+  "Greco": "ˈɡɾeko"
+ },
+ "respell": {
+  "Greco": "GREH-koh"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This beggar's body is far *too long.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "theory",
+   "perf": [
+    [
+     "A famous theory says El Greco had a defect in his eyes.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "soldier",
+   "perf": [
+    [
+     "But Saint Martin, the soldier beside him, looks *normal.*",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "christ",
+   "perf": [
+    [
+     "The legend says the beggar was *Christ* in disguise.",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "His stretched body shows he is *not of this world.*",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the National Gallery of Art, in Washington.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "NATIONAL GALLERY OF ART · WASHINGTON"
+  }
+ ],
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:El Greco (Domenikos Theotokopoulos), Saint Martin and the Beggar, 1597-1599, NGA 1164.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "beggar": [
+     0.22,
+     0.56
+    ],
+    "beggarface": [
+     0.24,
+     0.31
+    ],
+    "martin": [
+     0.5,
+     0.19
+    ],
+    "cloak": [
+     0.32,
+     0.4
+    ],
+    "legs": [
+     0.17,
+     0.8
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "meta": {
+  "painter": "El Greco",
+  "born": 1541,
+  "died": 1614,
+  "painting": "Saint Martin and the Beggar",
+  "year": "1597–1599",
+  "museum": "National Gallery of Art",
+  "city": "Washington",
+  "image": "painting",
+  "image_credit": "National Gallery of Art, Washington, Open Access (CC0), via Wikimedia Commons"
+ },
+ "rights": {
+  "creator_died": 1614,
+  "note": "El Greco d. 1614: public domain; NGA Open Access image, Commons file CC0. Music: Chopin (d. 1849), Commons recording by Ivan Ilić, CC BY 3.0 (credited; used in ribera-clubfoot-note)."
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "beggar@1.62",
+   "to": "beggar@1.5"
+  },
+  {
+   "at": "theory-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "beggarface@2.6",
+   "to": "beggarface@2.45"
+  },
+  {
+   "at": "soldier-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "martin@1.8",
+   "to": "martin@1.95"
+  },
+  {
+   "at": "christ-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "cloak@2.2",
+   "to": "cloak@2.05",
+   "gray": 1
+  },
+  {
+   "at": "payoff-0.12",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "beggar@1.5",
+   "to": "beggar@1.62"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "El Greco, Saint Martin and the Beggar, 1597/1599, oil on canvas, 193.5 × 103 cm, National Gallery of Art, Washington (Widener Collection, 1942.9.25); commissioned 9 November 1597 for the Chapel of San José in Toledo (donor Martín Ramírez)",
+   "source": "https://www.nga.gov/artworks/1164-saint-martin-and-beggar ; https://web.archive.org/web/20230922160038/https://www.nga.gov/collection/art-object-page.1164.html"
+  },
+  {
+   "claim": "The beggar is nearly nude and elongated; 'The saint's relatively naturalistic proportions contrast with the attenuated form of the nearly nude beggar' (NGA)",
+   "source": "https://web.archive.org/web/20230922160038/https://www.nga.gov/collection/art-object-page.1164.html ; https://www.nga.gov/artworks/1164-saint-martin-and-beggar"
+  },
+  {
+   "claim": "El Greco's famously elongated figures 'have kindled speculation that the painter may have suffered from astigmatism' (a theory, not a fact: card says 'A famous theory says')",
+   "source": "https://www.scientificamerican.com/article/famous-paintings-can-reveal-visual-disorders/ ; https://muse.jhu.edu/article/19805"
+  },
+  {
+   "claim": "Against the eye theory: Anstis's 'artificial El Grecos' copied squares perfectly and adapted within two days; El Greco sketched figures in standard proportions first and elongated selectively (angels taller than people), so 'the lengthening was an aesthetic choice' (Scientific American; Anstis, 'Was El Greco Astigmatic?', Leonardo 35:2, 2002). Narrated only as: the soldier beside him looks normal",
+   "source": "https://www.scientificamerican.com/article/famous-paintings-can-reveal-visual-disorders/ ; https://muse.jhu.edu/article/19805"
+  },
+  {
+   "claim": "Legend (Sulpicius Severus, Life of St Martin, ch. 3): Martin, a soldier, cut his cloak in two at the gate of Amiens for a poor man; that night he saw Christ 'arrayed in that part of his cloak with which he had clothed the poor man', saying 'Martin, who is still but a catechumen, clothed me with this robe' (narrated as a legend: the beggar was Christ in disguise)",
+   "source": "https://ccel.org/ccel/schaff/npnf211.ii.ii.iv.html ; https://web.archive.org/web/20230922160038/https://www.nga.gov/collection/art-object-page.1164.html"
+  },
+  {
+   "claim": "'The obvious distortion of the beggar's form suggests that he is not of this world and hints at the later revelation of his true identity in Martin's dream' (NGA; narrated as 'His stretched body shows he is not of this world', the museum's reading)",
+   "source": "https://web.archive.org/web/20230922160038/https://www.nga.gov/collection/art-object-page.1164.html ; https://www.nga.gov/artworks/1164-saint-martin-and-beggar"
+  },
+  {
+   "claim": "On view: National Gallery of Art, West Building Main Floor, Gallery 28 (NGA page, April 2026)",
+   "source": "https://web.archive.org/web/20260428161213/https://www.nga.gov/artworks/1164-saint-martin-and-beggar"
+  }
+ ],
+ "cover": {
+  "question": "Why is his body <i>stretched</i>?",
+  "name": "EL GRECO",
+  "work": "Saint Martin and the Beggar, 1597–1599",
+  "focus": [
+   0.24,
+   0.3
+  ],
+  "span": 1.0,
+  "answered_by": "Not El Greco's eyes (the soldier beside him is painted with normal proportions): the beggar is Christ in the legend, and the NGA reads his distorted body as a sign he is not of this world",
+  "at": 0.45
+ },
+ "caption": "This beggar's body is far too long. 👁️\n\nEl Greco painted Saint Martin and the Beggar in 1597–1599 for the Chapel of San José in Toledo. Look at the man on the left: a small head on a body that seems to go on forever.\n\nA famous theory says El Greco's eyes were to blame: astigmatism, a defect that stretched everything he saw. But the soldier on the white horse, Saint Martin, painted with the same eyes, has nearly normal proportions. The beggar is the one El Greco stretched. (The vision scientist Stuart Anstis also showed that painters with distorted sight would copy shapes correctly anyway.)\n\nThe legend explains why. Martin cut his cloak in two for a freezing beggar at the gate of Amiens. That night, says his 4th-century biographer Sulpicius Severus, he saw Christ wearing that half of the cloak. The National Gallery of Art reads the beggar's distorted body as a sign that he is not of this world.\n\nP.S. The chapel sold the painting in 1906; it reached Washington with the Widener Collection.\n\nHad you noticed his legs? 👁️",
+ "caption_short": "This beggar's body is far too long. It isn't El Greco's eyesight. 👁️",
+ "youtube_title": "Why Is His Body Stretched? | El Greco, Saint Martin and the Beggar",
+ "hashtags": [
+  "#elgreco",
+  "#saintmartin",
+  "#saintmartinandthebeggar",
+  "#nationalgalleryofart",
+  "#washingtondc",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#mannerism",
+  "#artmystery"
+ ],
+ "hashtags_instagram": [
+  "#elgreco",
+  "#saintmartin",
+  "#arthistory",
+  "#washingtondc",
+  "#hiddendetails"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#elgreco",
+  "#saintmartin",
+  "#mystery"
+ ]
+}
