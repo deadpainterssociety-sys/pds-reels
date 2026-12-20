@@ -1,0 +1,2872 @@
+{
+ "slug": "david-lavoisier-long",
+ "format": "long",
+ "slot": "2026-12-28",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E4",
+  "arm": "A"
+ },
+ "meta": {
+  "painter": "Jacques-Louis David",
+  "born": 1748,
+  "died": 1825,
+  "painting": "Antoine-Laurent Lavoisier and Marie-Anne Lavoisier",
+  "year": "1788",
+  "museum": "Metropolitan Museum of Art",
+  "city": "New York",
+  "image": "couple",
+  "image_credit": "The Metropolitan Museum of Art, New York, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1825,
+  "note": "David d. 1825; Martini, Prieur, Houel, Demachy, Boze, Marie-Anne Lavoisier (d. 1836): public domain. Met, Rijksmuseum and Paris Musées files CC0. The IRR and MA-XRF figures come from an open-access article (Heritage Science 9:84, 2021, CC BY 4.0), credited on screen and in the description. Photograph of John D. Rockefeller Jr. (Library of Congress), public domain. Music: Mozart, Musopen recordings (public domain), no famous performers or label transfers."
+ },
+ "say": {
+  "1787": "seventeen eighty-seven",
+  "1788": "seventeen eighty-eight",
+  "1789": "seventeen eighty-nine",
+  "1793": "seventeen ninety-three",
+  "1794": "seventeen ninety-four",
+  "1925": "nineteen twenty-five",
+  "1977": "nineteen seventy-seven",
+  "2019": "twenty nineteen"
+ },
+ "ipa": {
+  "Lavoisier": "ləvwˈɑːzieɪ",
+  "Lavoisier's": "ləvwˈɑːzieɪz",
+  "Marie-Anne": "məɹˈiː ˈæn",
+  "Marie-Anne's": "məɹˈiː ˈænz",
+  "Jacques-Louis": "ʒˈɑːk lwˈiː",
+  "David": "dɑːvˈiːd",
+  "David's": "dɑːvˈiːdz",
+  "Marat": "mɑːɹˈɑː",
+  "Jean-Paul": "ʒˈɑːn pˈɔːl",
+  "Lagrange": "ləɡɹˈɑːnʒ",
+  "livres": "lˈiːvɹə"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "Under this couple,",
+     0.26,
+     0.93
+    ],
+    [
+     "there is another couple.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "Same faces.",
+     0.33,
+     0.93
+    ],
+    [
+     "Same pose.",
+     0.39,
+     0.93
+    ],
+    [
+     "A different story.",
+     1.04,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "Six years after this was painted,",
+     0.26,
+     0.95
+    ],
+    [
+     "the man in it was beheaded.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "For more than two centuries,",
+     0.2,
+     0.95
+    ],
+    [
+     "nobody knew what was under the paint.",
+     1.04,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "cold5",
+   "perf": [
+    [
+     "So who did the painter cover up?",
+     0.52,
+     0.91
+    ],
+    [
+     "And why?",
+     4.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Look at the size first.",
+     0.39,
+     0.93
+    ],
+    [
+     "Almost nine feet tall.",
+     0.52,
+     0.93
+    ],
+    [
+     "Full length,",
+     0.26,
+     0.93
+    ],
+    [
+     "a format painters usually kept for kings and queens.",
+     1.3,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Now look at her.",
+     0.52,
+     0.91
+    ],
+    [
+     "She leans on her husband's shoulder,",
+     0.26,
+     0.93
+    ],
+    [
+     "but she isn't looking at him.",
+     0.52,
+     0.93
+    ],
+    [
+     "She is looking at you.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "He looks up at her,",
+     0.26,
+     0.93
+    ],
+    [
+     "pen in hand,",
+     0.26,
+     0.93
+    ],
+    [
+     "as if she has just walked in",
+     0.2,
+     0.93
+    ],
+    [
+     "and interrupted his work.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "This is Antoine Lavoisier,",
+     0.39,
+     0.93
+    ],
+    [
+     "often called the father of modern chemistry.",
+     0.52,
+     0.93
+    ],
+    [
+     "And this is Marie-Anne,",
+     0.26,
+     0.93
+    ],
+    [
+     "who kept the records of his experiments",
+     0.2,
+     0.95
+    ],
+    [
+     "and drew the plates for his books.",
+     1.3,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Look at the table.",
+     0.39,
+     0.93
+    ],
+    [
+     "Glass and brass,",
+     0.26,
+     0.93
+    ],
+    [
+     "a gas flask on the floor:",
+     0.39,
+     0.93
+    ],
+    [
+     "the tools of the new chemistry.",
+     0.78,
+     0.91
+    ],
+    [
+     "And on the chair behind her,",
+     0.2,
+     0.95
+    ],
+    [
+     "a portfolio of drawings.",
+     0.52,
+     0.93
+    ],
+    [
+     "She took drawing lessons",
+     0.2,
+     0.95
+    ],
+    [
+     "from the man who painted this:",
+     0.26,
+     0.93
+    ],
+    [
+     "Jacques-Louis David.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "Now look again.",
+     0.52,
+     0.91
+    ],
+    [
+     "The museum points out that these instruments",
+     0.2,
+     0.95
+    ],
+    [
+     "would never be used together,",
+     0.39,
+     0.93
+    ],
+    [
+     "and that nobody does messy chemistry",
+     0.2,
+     0.93
+    ],
+    [
+     "on red velvet.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "Here is the secret of this painting.",
+     0.65,
+     0.91
+    ],
+    [
+     "It isn't a laboratory.",
+     0.52,
+     0.91
+    ],
+    [
+     "It's a stage.",
+     1.04,
+     0.87
+    ],
+    [
+     "A portrait like this",
+     0.2,
+     0.93
+    ],
+    [
+     "is how the rich choose",
+     0.2,
+     0.93
+    ],
+    [
+     "what the world will remember about them.",
+     0.78,
+     0.9
+    ],
+    [
+     "And on a stage,",
+     0.26,
+     0.93
+    ],
+    [
+     "what you leave out",
+     0.2,
+     0.91
+    ],
+    [
+     "matters as much as what you show.",
+     3.2,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "Start with the money.",
+     0.52,
+     0.91
+    ],
+    [
+     "Lavoisier's fortune didn't come from chemistry.",
+     0.52,
+     0.93
+    ],
+    [
+     "It came from taxes.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "He owned a share in the General Farm,",
+     0.26,
+     0.95
+    ],
+    [
+     "a private company",
+     0.2,
+     0.93
+    ],
+    [
+     "that collected taxes for the king,",
+     0.26,
+     0.93
+    ],
+    [
+     "and made its partners very rich.",
+     0.65,
+     0.93
+    ],
+    [
+     "Ordinary people hated it.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "Marie-Anne's father was a tax farmer too.",
+     0.52,
+     0.93
+    ],
+    [
+     "When she was thirteen,",
+     0.26,
+     0.93
+    ],
+    [
+     "a count of fifty asked for her hand.",
+     0.52,
+     0.93
+    ],
+    [
+     "To escape him,",
+     0.26,
+     0.93
+    ],
+    [
+     "her father married her to his colleague.",
+     0.52,
+     0.93
+    ],
+    [
+     "Lavoisier was twenty-eight.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "At his suggestion,",
+     0.26,
+     0.93
+    ],
+    [
+     "Paris was ringed with a new wall.",
+     0.52,
+     0.93
+    ],
+    [
+     "Not to keep enemies out,",
+     0.26,
+     0.93
+    ],
+    [
+     "but so that nothing came into the city",
+     0.2,
+     0.95
+    ],
+    [
+     "without paying the toll.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "In December 1788,",
+     0.26,
+     0.95
+    ],
+    [
+     "David signed a receipt for his portrait:",
+     0.26,
+     0.95
+    ],
+    [
+     "seven thousand livres.",
+     0.65,
+     0.89
+    ],
+    [
+     "A huge sum.",
+     0.52,
+     0.91
+    ],
+    [
+     "For one of his great history paintings,",
+     0.2,
+     0.95
+    ],
+    [
+     "the king himself had paid him six thousand.",
+     1.17,
+     0.91
+    ],
+    [
+     "Tax money,",
+     0.39,
+     0.89
+    ],
+    [
+     "turned into a picture.",
+     3.2,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "The plan was to show it at the Salon of 1789,",
+     0.26,
+     0.95
+    ],
+    [
+     "the great public exhibition in the Louvre.",
+     0.78,
+     0.93
+    ],
+    [
+     "Then came that summer.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "On the twelfth of July,",
+     0.26,
+     0.95
+    ],
+    [
+     "crowds set fire to the toll gates in the new wall.",
+     0.52,
+     0.93
+    ],
+    [
+     "Two days later,",
+     0.26,
+     0.93
+    ],
+    [
+     "they stormed the Bastille.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "Lavoisier also ran France's gunpowder.",
+     0.52,
+     0.93
+    ],
+    [
+     "In August,",
+     0.26,
+     0.93
+    ],
+    [
+     "a rumour spread that he was moving powder out of Paris,",
+     0.26,
+     0.95
+    ],
+    [
+     "away from the people.",
+     0.52,
+     0.93
+    ],
+    [
+     "A crowd came for him.",
+     0.52,
+     0.91
+    ],
+    [
+     "He was taken to the city hall,",
+     0.26,
+     0.93
+    ],
+    [
+     "and talked his way out.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "The royal authorities asked David",
+     0.2,
+     0.95
+    ],
+    [
+     "to withdraw the portrait.",
+     0.52,
+     0.93
+    ],
+    [
+     "At the last minute,",
+     0.26,
+     0.93
+    ],
+    [
+     "it was gone.",
+     0.78,
+     0.89
+    ],
+    [
+     "The museum says they feared it would inflame revolutionary zeal.",
+     0.65,
+     0.95
+    ],
+    [
+     "It would not be shown in public",
+     0.2,
+     0.93
+    ],
+    [
+     "for a hundred years.",
+     3.2,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "Now look at the painter.",
+     0.65,
+     0.91
+    ],
+    [
+     "David chose the Revolution.",
+     0.52,
+     0.91
+    ],
+    [
+     "He was elected to the new assembly,",
+     0.26,
+     0.93
+    ],
+    [
+     "the Convention.",
+     0.39,
+     0.93
+    ],
+    [
+     "He voted for the death of the king.",
+     0.78,
+     0.91
+    ],
+    [
+     "And during the Terror,",
+     0.26,
+     0.93
+    ],
+    [
+     "he sat on the Committee of General Security.",
+     1.3,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "Lavoisier had made enemies.",
+     0.52,
+     0.91
+    ],
+    [
+     "In his newspaper,",
+     0.26,
+     0.93
+    ],
+    [
+     "the radical Jean-Paul Marat",
+     0.2,
+     0.93
+    ],
+    [
+     "accused him of putting Paris in prison",
+     0.2,
+     0.95
+    ],
+    [
+     "behind his wall.",
+     0.78,
+     0.91
+    ],
+    [
+     "The same Marat",
+     0.26,
+     0.91
+    ],
+    [
+     "that David would paint,",
+     0.26,
+     0.93
+    ],
+    [
+     "dead in his bath.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "In 1793,",
+     0.26,
+     0.95
+    ],
+    [
+     "the Convention ordered the arrest of the old tax farmers.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "On the eighth of May, 1794,",
+     0.26,
+     0.95
+    ],
+    [
+     "they were tried in a few hours.",
+     0.52,
+     0.93
+    ],
+    [
+     "Twenty-eight were condemned.",
+     0.65,
+     0.89
+    ],
+    [
+     "That afternoon,",
+     0.26,
+     0.93
+    ],
+    [
+     "Antoine Lavoisier was guillotined,",
+     0.39,
+     0.91
+    ],
+    [
+     "together with Marie-Anne's father.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "The mathematician Lagrange",
+     0.2,
+     0.93
+    ],
+    [
+     "is said to have put it like this:",
+     0.52,
+     0.93
+    ],
+    [
+     "*Only a moment to chop off that head,*",
+     0.26,
+     0.88
+    ],
+    [
+     "*and a hundred years may not give us another like it.*",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "Marie-Anne was thrown in prison too.",
+     0.52,
+     0.91
+    ],
+    [
+     "When she came out,",
+     0.26,
+     0.93
+    ],
+    [
+     "she had nothing.",
+     0.52,
+     0.89
+    ],
+    [
+     "A former servant supported her.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "That summer the Terror ended,",
+     0.26,
+     0.93
+    ],
+    [
+     "and David was arrested in his turn.",
+     0.52,
+     0.93
+    ],
+    [
+     "He escaped the guillotine by a whisker.",
+     0.65,
+     0.93
+    ],
+    [
+     "From prison he wrote:",
+     0.39,
+     0.93
+    ],
+    [
+     "*No one could call me a bloodthirsty painter.*",
+     3.2,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "Marie-Anne got her husband's fortune back.",
+     0.39,
+     0.93
+    ],
+    [
+     "And she kept the portrait",
+     0.2,
+     0.93
+    ],
+    [
+     "for the rest of her life.",
+     0.52,
+     0.91
+    ],
+    [
+     "Forty-two years.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "Two young visitors remembered seeing it in her drawing room,",
+     0.26,
+     0.95
+    ],
+    [
+     "and, under it,",
+     0.26,
+     0.93
+    ],
+    [
+     "the old widow herself,",
+     0.26,
+     0.93
+    ],
+    [
+     "*coiffed and rigged out in the most bizarre way.*",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "Her family kept it after her.",
+     0.39,
+     0.93
+    ],
+    [
+     "In 1925,",
+     0.26,
+     0.95
+    ],
+    [
+     "John D. Rockefeller Junior bought it,",
+     0.26,
+     0.93
+    ],
+    [
+     "and for half a century",
+     0.2,
+     0.93
+    ],
+    [
+     "it belonged to a medical research institute in New York.",
+     0.65,
+     0.95
+    ],
+    [
+     "In 1977,",
+     0.26,
+     0.95
+    ],
+    [
+     "it went to the Metropolitan Museum of Art.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "In March 2019,",
+     0.26,
+     0.95
+    ],
+    [
+     "a conservator, Dorothy Mahon,",
+     0.26,
+     0.93
+    ],
+    [
+     "began removing its old, yellowed varnish.",
+     0.52,
+     0.93
+    ],
+    [
+     "It took her nearly ten months.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c5e",
+   "perf": [
+    [
+     "Day after day,",
+     0.26,
+     0.93
+    ],
+    [
+     "she noticed things.",
+     0.65,
+     0.91
+    ],
+    [
+     "Specks of red paint,",
+     0.26,
+     0.93
+    ],
+    [
+     "poking through the grey wall above Marie-Anne's head.",
+     0.65,
+     0.93
+    ],
+    [
+     "Red in the cracks of her blue ribbons.",
+     0.65,
+     0.93
+    ],
+    [
+     "And tiny cracks in the tablecloth,",
+     0.26,
+     0.93
+    ],
+    [
+     "as if something were hiding underneath.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5f",
+   "perf": [
+    [
+     "The museum's scientists mapped the hidden paint",
+     0.2,
+     0.95
+    ],
+    [
+     "with infrared and X-rays.",
+     0.52,
+     0.93
+    ],
+    [
+     "The scans alone took about two hundred and seventy hours.",
+     1.3,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c5g",
+   "perf": [
+    [
+     "And there they were.",
+     0.78,
+     0.88
+    ],
+    [
+     "The first couple.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5h",
+   "perf": [
+    [
+     "Look above her head.",
+     0.52,
+     0.91
+    ],
+    [
+     "She was wearing an enormous hat,",
+     0.26,
+     0.93
+    ],
+    [
+     "black and red,",
+     0.26,
+     0.91
+    ],
+    [
+     "with feathers, ribbons and flowers:",
+     0.39,
+     0.93
+    ],
+    [
+     "the latest fashion of the autumn of 1787.",
+     0.78,
+     0.93
+    ],
+    [
+     "Her blue ribbons were red.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c5i",
+   "perf": [
+    [
+     "He wore a brown suit with gold buttons,",
+     0.26,
+     0.93
+    ],
+    [
+     "and a red cloak around his shoulders.",
+     0.78,
+     0.93
+    ],
+    [
+     "Under the velvet,",
+     0.26,
+     0.93
+    ],
+    [
+     "a writing desk trimmed with gilt bronze.",
+     0.39,
+     0.93
+    ],
+    [
+     "Behind them,",
+     0.26,
+     0.93
+    ],
+    [
+     "shelves of books and boxes of papers.",
+     0.39,
+     0.93
+    ],
+    [
+     "A globe.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5j",
+   "perf": [
+    [
+     "And the instruments?",
+     0.78,
+     0.89
+    ],
+    [
+     "None of them were there.",
+     0.65,
+     0.89
+    ],
+    [
+     "The glass,",
+     0.26,
+     0.91
+    ],
+    [
+     "the brass,",
+     0.26,
+     0.91
+    ],
+    [
+     "the science:",
+     0.39,
+     0.89
+    ],
+    [
+     "all added later.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5k",
+   "perf": [
+    [
+     "So who did David paint first?",
+     0.65,
+     0.89
+    ],
+    [
+     "Not two scientists.",
+     0.52,
+     0.89
+    ],
+    [
+     "A rich tax collector",
+     0.26,
+     0.91
+    ],
+    [
+     "and his fashionable wife.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5l",
+   "perf": [
+    [
+     "Why did he change it?",
+     0.52,
+     0.91
+    ],
+    [
+     "Nobody wrote it down.",
+     0.52,
+     0.91
+    ],
+    [
+     "The museum's curators say the portrait moved away from the taxes",
+     0.2,
+     0.95
+    ],
+    [
+     "that paid for it,",
+     0.26,
+     0.93
+    ],
+    [
+     "and towards their science.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c5m",
+   "perf": [
+    [
+     "They painted over the money.",
+     0.78,
+     0.88
+    ],
+    [
+     "The Revolution didn't.",
+     0.78,
+     0.88
+    ],
+    [
+     "Lavoisier went to the guillotine as a tax farmer,",
+     0.26,
+     0.93
+    ],
+    [
+     "not as a scientist.",
+     1.56,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5n",
+   "perf": [
+    [
+     "Look at her one last time.",
+     0.65,
+     0.91
+    ],
+    [
+     "She is still looking at you.",
+     0.78,
+     0.89
+    ],
+    [
+     "And under that grey wall,",
+     0.39,
+     0.89
+    ],
+    [
+     "she is still wearing the hat.",
+     0.39,
+     0.87
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "couple": {
+   "file": "src/couple.jpg",
+   "commons": "File:David - Portrait of Monsieur Lavoisier and His Wife.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "her": [
+     0.47,
+     0.3
+    ],
+    "him": [
+     0.61,
+     0.41
+    ],
+    "both": [
+     0.55,
+     0.37
+    ],
+    "wall": [
+     0.47,
+     0.25
+    ],
+    "hat": [
+     0.47,
+     0.27
+    ],
+    "ribbon": [
+     0.435,
+     0.47
+    ],
+    "pen": [
+     0.6,
+     0.57
+    ],
+    "cloth": [
+     0.75,
+     0.72
+    ],
+    "instr": [
+     0.85,
+     0.5
+    ],
+    "flask": [
+     0.83,
+     0.86
+    ],
+    "folio": [
+     0.08,
+     0.47
+    ],
+    "shelves": [
+     0.86,
+     0.36
+    ],
+    "papers": [
+     0.68,
+     0.6
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "faces": {
+   "file": "src/faces.jpg",
+   "commons": "File:Antoine Laurent Lavoisier (1743–1794) and His Wife (Marie Anne Pierrette Paulze, 1758–1836) MET DP-13140-002.jpg",
+   "points": {
+    "her": [
+     0.37,
+     0.25
+    ],
+    "him": [
+     0.68,
+     0.41
+    ],
+    "both": [
+     0.5,
+     0.33
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "table": {
+   "file": "src/table.jpg",
+   "commons": "File:Antoine Laurent Lavoisier (1743–1794) and His Wife (Marie Anne Pierrette Paulze, 1758–1836) MET DP-13140-003.jpg",
+   "points": {
+    "gaso": [
+     0.49,
+     0.4
+    ],
+    "quills": [
+     0.33,
+     0.78
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "floor": {
+   "file": "src/floor.jpg",
+   "commons": "File:Antoine Laurent Lavoisier (1743–1794) and His Wife (Marie Anne Pierrette Paulze, 1758–1836) MET DP-13140-004.jpg",
+   "points": {
+    "balloon": [
+     0.5,
+     0.4
+    ],
+    "shoe": [
+     0.18,
+     0.6
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "irr": {
+   "file": "src/irr.jpg",
+   "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40494-021-00551-y/MediaObjects/40494_2021_551_Fig1_HTML.jpg",
+   "credit": "Centeno, Mahon, Carò, Pullins, Heritage Science 2021, CC BY 4.0",
+   "crop": [
+    0.505,
+    0.105,
+    0.0,
+    0.0
+   ],
+   "upscale": 2,
+   "points": {
+    "her": [
+     0.32,
+     0.25
+    ],
+    "desk": [
+     0.72,
+     0.65
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "hat": {
+   "file": "src/hat.jpg",
+   "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40494-021-00551-y/MediaObjects/40494_2021_551_Fig4_HTML.jpg",
+   "credit": "Centeno, Mahon, Carò, Pullins, Heritage Science 2021, CC BY 4.0",
+   "crop": [
+    0.0,
+    0.06,
+    0.56,
+    0.51
+   ],
+   "upscale": 2.5,
+   "points": {
+    "hat": [
+     0.62,
+     0.42
+    ],
+    "face": [
+     0.6,
+     0.8
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "cloak": {
+   "file": "src/cloak.jpg",
+   "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40494-021-00551-y/MediaObjects/40494_2021_551_Fig4_HTML.jpg",
+   "credit": "Centeno, Mahon, Carò, Pullins, Heritage Science 2021, CC BY 4.0",
+   "crop": [
+    0.0,
+    0.575,
+    0.55,
+    0.0
+   ],
+   "upscale": 2.5,
+   "points": {
+    "cloak": [
+     0.65,
+     0.45
+    ],
+    "face": [
+     0.44,
+     0.12
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "desk": {
+   "file": "src/desk.jpg",
+   "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40494-021-00551-y/MediaObjects/40494_2021_551_Fig4_HTML.jpg",
+   "credit": "Centeno, Mahon, Carò, Pullins, Heritage Science 2021, CC BY 4.0",
+   "crop": [
+    0.52,
+    0.7,
+    0.0,
+    0.0
+   ],
+   "upscale": 2.5,
+   "points": {
+    "leg": [
+     0.3,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "fashion": {
+   "file": "src/fashion.jpg",
+   "commons": "File:Magasin des Modes Nouvelles Françaises et Anglaises, 10 novembre 1787, 36e cahier, 2e année, Pl. 1, RP-P-2009-1663A.jpg",
+   "points": {
+    "hat": [
+     0.55,
+     0.3
+    ],
+    "figure": [
+     0.55,
+     0.42
+    ],
+    "center": [
+     0.55,
+     0.5
+    ]
+   }
+  },
+  "lab": {
+   "file": "src/lab.jpg",
+   "commons": "File:Lavoisier humanexp.jpg",
+   "upscale": 2,
+   "points": {
+    "her": [
+     0.88,
+     0.6
+    ],
+    "him": [
+     0.72,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "plates": {
+   "file": "src/plates.jpg",
+   "commons": "File:Traité Élémentaire de Chimie - DPLA - 7f69f306652cefd113d85b858be8b900 (page 17).jpg",
+   "points": {
+    "sig": [
+     0.86,
+     0.9
+    ],
+    "fig": [
+     0.7,
+     0.4
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "salon": {
+   "file": "src/salon.jpg",
+   "commons": "File:Exposition au Salon du Louvre en 1787 Met DP-15578-001.jpg",
+   "points": {
+    "crowd": [
+     0.5,
+     0.78
+    ],
+    "walls": [
+     0.5,
+     0.45
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "gate": {
+   "file": "src/gate.jpg",
+   "commons": "File:Vue de Paris. Barrière du Faubg. St. Martin. G.1147.jpg",
+   "crop": [
+    0.08,
+    0.08,
+    0.08,
+    0.22
+   ],
+   "points": {
+    "rotunda": [
+     0.2,
+     0.72
+    ],
+    "gate": [
+     0.45,
+     0.72
+    ],
+    "center": [
+     0.5,
+     0.65
+    ]
+   }
+  },
+  "fire": {
+   "file": "src/fire.jpg",
+   "commons": "File:Incendie de la barrière de l'octroi de la Conférence, actuel 64, avenue de New-York, le 12 juillet 1789, 16ème arrondissement. 10ème Tableau du recueil des tableaux historiques de la Révolution française 1791-1817. G.27718.jpg",
+   "crop": [
+    0.2,
+    0.17,
+    0.2,
+    0.27
+   ],
+   "points": {
+    "house": [
+     0.3,
+     0.45
+    ],
+    "crowd": [
+     0.45,
+     0.78
+    ],
+    "smoke": [
+     0.5,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "bastille": {
+   "file": "src/bastille.jpg",
+   "commons": "File:Prise de la Bastille le 14 juillet 1789. Vue du côté de la porte au double pont-levis, entre la tour de la Bazinières et, D.1544.jpg",
+   "crop": [
+    0.02,
+    0.02,
+    0.02,
+    0.04
+   ],
+   "points": {
+    "tower": [
+     0.3,
+     0.38
+    ],
+    "fight": [
+     0.55,
+     0.75
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "brutus": {
+   "file": "src/brutus.jpg",
+   "commons": "File:David Brutus.jpg",
+   "points": {
+    "brutus": [
+     0.17,
+     0.6
+    ],
+    "women": [
+     0.75,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "fermes": {
+   "file": "src/fermes.jpg",
+   "commons": "File:La cour de l'Horloge à l'Hotel des Fermes, Paris Musées 20231004090732.jpg",
+   "crop": [
+    0.02,
+    0.03,
+    0.02,
+    0.12
+   ],
+   "points": {
+    "door": [
+     0.6,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "david": {
+   "file": "src/david.jpg",
+   "commons": "File:Jacques-Louis David - Self-portrait, 1794.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.22
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "marat": {
+   "file": "src/marat.jpg",
+   "commons": "File:Joseph Boze - Portrait de Jean-Paul Marat (1743-1793), homme politique - P28 - Musée Carnavalet.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "bath": {
+   "file": "src/bath.jpg",
+   "commons": "File:Death of Marat by David.jpg",
+   "points": {
+    "face": [
+     0.13,
+     0.45
+    ],
+    "letter": [
+     0.7,
+     0.53
+    ],
+    "center": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  "execution": {
+   "file": "src/execution.jpg",
+   "commons": "File:Pierre-Antoine Demachy - Une exécution capitale, place de la Révolution - P1980 - Musée Carnavalet.jpg",
+   "crop": [
+    0.03,
+    0.04,
+    0.03,
+    0.04
+   ],
+   "points": {
+    "guillotine": [
+     0.47,
+     0.45
+    ],
+    "crowd": [
+     0.5,
+     0.72
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "lagrange": {
+   "file": "src/lagrange.png",
+   "commons": "File:Portrait de Lagrange (tome 1 des Œuvres complètes).png",
+   "points": {
+    "face": [
+     0.36,
+     0.38
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "rockefeller": {
+   "file": "src/rockefeller.jpg",
+   "commons": "File:John D. Rockefeller Jr. cph.3a03736.jpg",
+   "points": {
+    "face": [
+     0.42,
+     0.3
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "expo": {
+   "file": "src/expo.jpg",
+   "commons": "File:Exposition Universelle de Paris 1889 - Universitäts- und Landesbibliothek Darmstadt.jpg",
+   "points": {
+    "tower": [
+     0.6,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "couple",
+   "from": "both@2.0",
+   "to": "both@2.1"
+  },
+  {
+   "at": "cold2",
+   "img": "couple",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold3",
+   "img": "couple",
+   "from": "him@2.0",
+   "to": "him@2.1",
+   "fade": 0.9
+  },
+  {
+   "at": "cold4",
+   "img": "couple",
+   "from": "wall@1.5",
+   "to": "wall@1.58",
+   "fade": 0.9
+  },
+  {
+   "at": "cold5",
+   "img": "couple",
+   "from": "her@2.4",
+   "to": "her@2.5",
+   "fade": 0.9
+  },
+  {
+   "at": "c1a",
+   "img": "couple",
+   "from": "whole@0.98",
+   "to": "whole@1.02",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c1b",
+   "img": "couple",
+   "from": "her@1.6",
+   "to": "her@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.11-0.10",
+   "img": "couple",
+   "from": "her@2.1",
+   "to": "her@2.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "couple",
+   "from": "him@1.8",
+   "to": "him@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "faces",
+   "from": "both@1.0",
+   "to": "both@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.11-0.10",
+   "img": "lab",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.23-0.30",
+   "img": "plates",
+   "from": "fig@1.1",
+   "to": "sig@1.18",
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "table",
+   "from": "gaso@1.0",
+   "to": "gaso@1.07",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.19-0.10",
+   "img": "couple",
+   "from": "folio@1.5",
+   "to": "folio@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.33-0.10",
+   "img": "david",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "table",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f.15-0.10",
+   "img": "couple",
+   "from": "cloth@1.4",
+   "to": "cloth@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "couple",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.14-0.10",
+   "img": "couple",
+   "from": "both@1.3",
+   "to": "both@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.30-0.10",
+   "img": "couple",
+   "from": "wall@1.25",
+   "to": "wall@1.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "fermes",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dim": 0.25,
+   "fade": 1.2
+  },
+  {
+   "at": "c2b",
+   "img": "fermes",
+   "from": "door@1.2",
+   "to": "door@1.28",
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.23-0.10",
+   "img": "couple",
+   "from": "him@1.5",
+   "to": "him@1.6",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "faces",
+   "from": "her@1.3",
+   "to": "her@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c.19-0.10",
+   "img": "faces",
+   "from": "both@1.1",
+   "to": "both@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "gate",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.15-0.10",
+   "img": "gate",
+   "from": "gate@1.25",
+   "to": "gate@1.33",
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "couple",
+   "from": "pen@1.6",
+   "to": "pen@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e.16-0.10",
+   "img": "brutus",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e.31-0.10",
+   "img": "couple",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "salon",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dim": 0.25,
+   "fade": 1.2
+  },
+  {
+   "at": "c3b",
+   "img": "fire",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.16-0.10",
+   "img": "bastille",
+   "from": "tower@1.1",
+   "to": "tower@1.17",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "couple",
+   "from": "him@1.4",
+   "to": "him@1.5",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.27-0.10",
+   "img": "lab",
+   "from": "him@1.5",
+   "to": "him@1.58",
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "couple",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.9-0.10",
+   "img": "salon",
+   "from": "crowd@1.3",
+   "to": "crowd@1.38",
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.16-0.10",
+   "img": "couple",
+   "from": "her@1.5",
+   "to": "her@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.26-0.10",
+   "img": "expo",
+   "from": "tower@1.0",
+   "to": "tower@1.06",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "david",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.2
+  },
+  {
+   "at": "c4a.9-0.10",
+   "img": "david",
+   "from": "face@1.0",
+   "to": "face@1.07",
+   "fade": 1.0
+  },
+  {
+   "at": "c4a.18-0.10",
+   "img": "david",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c4b",
+   "img": "marat",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.11-0.30",
+   "img": "gate",
+   "from": "rotunda@1.2",
+   "to": "rotunda@1.28",
+   "dim": 0.25,
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.21-0.10",
+   "img": "bath",
+   "from": "face@1.0",
+   "to": "face@1.07",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "couple",
+   "from": "him@1.6",
+   "to": "him@1.7",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "execution",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.13-0.10",
+   "img": "execution",
+   "from": "guillotine@1.3",
+   "to": "guillotine@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.18-0.10",
+   "img": "couple",
+   "from": "him@2.0",
+   "to": "him@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "lagrange",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4e.11-0.10",
+   "img": "couple",
+   "from": "him@2.2",
+   "to": "him@2.3",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "faces",
+   "from": "her@1.4",
+   "to": "her@1.5",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c4g",
+   "img": "david",
+   "from": "face@1.1",
+   "to": "face@1.18",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.19-0.10",
+   "img": "david",
+   "from": "face@1.25",
+   "to": "face@1.33",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c5a",
+   "img": "couple",
+   "from": "her@1.5",
+   "to": "her@1.6",
+   "fade": 1.2
+  },
+  {
+   "at": "c5b",
+   "img": "couple",
+   "from": "both@1.2",
+   "to": "both@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c5b.13-0.10",
+   "img": "faces",
+   "from": "her@1.4",
+   "to": "her@1.5",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c5c",
+   "img": "couple",
+   "from": "whole@0.98",
+   "to": "whole@1.02",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5c.8-0.10",
+   "img": "rockefeller",
+   "from": "face@0.62",
+   "to": "face@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c5c.29-0.10",
+   "img": "couple",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d",
+   "img": "couple",
+   "from": "wall@1.6",
+   "to": "wall@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e",
+   "img": "couple",
+   "from": "hat@2.0",
+   "to": "hat@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e.8-0.10",
+   "img": "couple",
+   "from": "ribbon@2.3",
+   "to": "ribbon@2.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e.26-0.10",
+   "img": "couple",
+   "from": "cloth@1.6",
+   "to": "cloth@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f",
+   "img": "irr",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.11-0.10",
+   "img": "irr",
+   "from": "her@1.4",
+   "to": "her@1.48",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g",
+   "img": "hat",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h.4-0.10",
+   "img": "hat",
+   "from": "hat@1.3",
+   "to": "hat@1.38",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h.18-0.10",
+   "img": "fashion",
+   "from": "hat@1.5",
+   "to": "hat@1.58",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h.26-0.10",
+   "img": "couple",
+   "from": "ribbon@2.2",
+   "to": "ribbon@2.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i",
+   "img": "cloak",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i.15-0.10",
+   "img": "desk",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i.25-0.10",
+   "img": "couple",
+   "from": "shelves@1.3",
+   "to": "shelves@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c5j",
+   "img": "table",
+   "from": "gaso@1.0",
+   "to": "gaso@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5j.8-0.10",
+   "img": "floor",
+   "from": "balloon@1.0",
+   "to": "balloon@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5k",
+   "img": "couple",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c5k.9-0.10",
+   "img": "couple",
+   "from": "both@1.3",
+   "to": "both@1.4",
+   "fade": 1.0
+  },
+  {
+   "at": "c5l",
+   "img": "faces",
+   "from": "both@1.0",
+   "to": "both@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5l.9-0.10",
+   "img": "couple",
+   "from": "cloth@1.3",
+   "to": "cloth@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c5m",
+   "img": "couple",
+   "from": "him@1.6",
+   "to": "him@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c5m.8-0.10",
+   "img": "execution",
+   "from": "guillotine@1.4",
+   "to": "guillotine@1.48",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c5n",
+   "img": "couple",
+   "from": "her@1.8",
+   "to": "her@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c5n.12-0.10",
+   "img": "couple",
+   "from": "hat@1.6",
+   "to": "hat@1.68",
+   "fade": 1.2
+  },
+  {
+   "at": "c5n$+0.30",
+   "img": "couple",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold5$+0.20",
+   "to": "cold5$+2.40",
+   "kicker": "JACQUES-LOUIS DAVID · 1788",
+   "text": "Antoine-Laurent and Marie-Anne Lavoisier"
+  },
+  {
+   "type": "chapter",
+   "from": "cold5$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "The Perfect Couple"
+  },
+  {
+   "type": "chapter",
+   "from": "c1g$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "The Tax Man"
+  },
+  {
+   "type": "chapter",
+   "from": "c2e$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Summer of 1789"
+  },
+  {
+   "type": "chapter",
+   "from": "c3d$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "The Blade"
+  },
+  {
+   "type": "chapter",
+   "from": "c4g$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "Under the Paint"
+  },
+  {
+   "type": "label",
+   "from": "c1d.11+0.40",
+   "to": "c1d.23-0.50",
+   "text": "HER DRAWING · c. 1790"
+  },
+  {
+   "type": "lower",
+   "from": "c1e.33+0.40",
+   "to": "c1e$+0.60",
+   "text": "Jacques-Louis David",
+   "sub": "1748–1825 · SELF-PORTRAIT, 1794"
+  },
+  {
+   "type": "label",
+   "from": "c2a+0.40",
+   "to": "c2b.23-0.40",
+   "text": "HÔTEL DES FERMES · PARIS"
+  },
+  {
+   "type": "label",
+   "from": "c2d+0.40",
+   "to": "c2d$+0.30",
+   "text": "BARRIÈRE ST-MARTIN · PARIS"
+  },
+  {
+   "type": "label",
+   "from": "c2e.16+0.40",
+   "to": "c2e.31-0.40",
+   "text": "DAVID, BRUTUS · 1789"
+  },
+  {
+   "type": "label",
+   "from": "c3a+0.40",
+   "to": "c3a$+0.30",
+   "text": "SALON DU LOUVRE · 1787"
+  },
+  {
+   "type": "label",
+   "from": "c3b+0.40",
+   "to": "c3b.16-0.40",
+   "text": "PARIS · 12 JULY 1789"
+  },
+  {
+   "type": "label",
+   "from": "c4d+0.40",
+   "to": "c4d.13-0.40",
+   "text": "PLACE DE LA RÉVOLUTION"
+  },
+  {
+   "type": "lower",
+   "from": "c4b+0.40",
+   "to": "c4b.11-0.40",
+   "text": "Jean-Paul Marat",
+   "sub": "1743–1793 · PORTRAIT BY JOSEPH BOZE"
+  },
+  {
+   "type": "lower",
+   "from": "c4e+0.40",
+   "to": "c4e.11-0.40",
+   "text": "Joseph-Louis Lagrange",
+   "sub": "MATHEMATICIAN · 1736–1813"
+  },
+  {
+   "type": "quote",
+   "from": "c4e.11",
+   "to": "c4e$+0.60",
+   "text": "Only a moment to chop off that head and a hundred years may not give us another like it.",
+   "sub": "ATTRIBUTED TO LAGRANGE"
+  },
+  {
+   "type": "quote",
+   "from": "c4g.19+0.30",
+   "to": "c4g$+1.00",
+   "text": "No one could call me a bloodthirsty painter.",
+   "sub": "DAVID, FROM PRISON, 1794"
+  },
+  {
+   "type": "lower",
+   "from": "c5c.8+0.40",
+   "to": "c5c.29-0.40",
+   "text": "John D. Rockefeller Jr.",
+   "sub": "OWNER FROM 1925"
+  },
+  {
+   "type": "label",
+   "from": "c5h.18+0.40",
+   "to": "c5h.26-0.40",
+   "text": "FASHION PLATE · NOV. 1787"
+  },
+  {
+   "type": "credit",
+   "from": "c5f+0.20",
+   "to": "c5f$+0.60",
+   "text": "IRR / MA-XRF: Centeno, Mahon, Carò, Pullins, The Met · Heritage Science 2021 · CC BY 4.0"
+  },
+  {
+   "type": "credit",
+   "from": "c5g+0.20",
+   "to": "c5h.18-0.20",
+   "text": "IRR / MA-XRF: Centeno, Mahon, Carò, Pullins, The Met · Heritage Science 2021 · CC BY 4.0"
+  },
+  {
+   "type": "credit",
+   "from": "c5i+0.20",
+   "to": "c5i.25-0.20",
+   "text": "IRR / MA-XRF: Centeno, Mahon, Carò, Pullins, The Met · Heritage Science 2021 · CC BY 4.0"
+  },
+  {
+   "type": "end",
+   "from": "c5n$+5.60",
+   "to": "c5n$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold5$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2e$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3d$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (20 Dec 2026), all Mozart from the years of the portrait, Musopen recordings: the D-minor quartet's Andante (K421) under the cold open and the looking, its first note at 0 s (silence 0.22 s); the same quartet's first movement for the money (silence 1.63 s); Symphony No. 40 (1788, the year of the portrait), first movement, for the summer of 1789 (silence 0.32 s); the slow, dissonant opening of the 'Dissonance' quartet (K465) under the Terror (silence 0.32 s); Symphony No. 40's Andante for the scan and the ending, from its first note (silence 0.44 s), so its loud passages (−18/−19 dB at 155–170 s) swell under the closing frame. Loudness in 5-s windows: K421/II −23…−39, K421/I −21…−33, K550/I −17…−36, K465/I −20…−38, K550/II −16…−40.",
+  "tracks": [
+   {
+    "file": "src/music/m_andante.flac",
+    "commons": "File:Mozart - String Quartet No. 15 in D minor, K421 - II. Andante (Musopen String Quartet).flac",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0.17,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Mozart, String Quartet No. 15 in D minor, K421, II. Andante · Musopen String Quartet, public domain"
+   },
+   {
+    "file": "src/music/m_dminor.flac",
+    "commons": "File:Mozart - String Quartet No. 15 in D minor, K421 - I. Allegro moderato (Musopen String Quartet).flac",
+    "from": "c1g$-0.50",
+    "to": "c3a+1.50",
+    "start": 1.58,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Mozart, String Quartet No. 15 in D minor, K421, I. Allegro moderato · Musopen String Quartet, public domain"
+   },
+   {
+    "file": "src/music/m_sym40.flac",
+    "commons": "File:Mozart - Symphony No. 40 in G minor, K550 - I. Molto allegro (Musopen Symphony).flac",
+    "from": "c2e$-0.50",
+    "to": "c4a+1.50",
+    "start": 0.27,
+    "gain_db": -2,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Mozart, Symphony No. 40 in G minor, K550, I. Molto allegro · Musopen Symphony, public domain"
+   },
+   {
+    "file": "src/music/m_dissonance.flac",
+    "commons": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - I. Adagio - Allegro (Musopen String Quartet).flac",
+    "from": "c3d$-0.50",
+    "to": "c5a+1.50",
+    "start": 0.27,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Mozart, String Quartet No. 19, K465 'Dissonance', I. Adagio · Musopen String Quartet, public domain"
+   },
+   {
+    "file": "src/music/m_sym40b.flac",
+    "commons": "File:Mozart - Symphony No. 40 in G minor, K550 - II. Andante (Musopen Symphony).flac",
+    "from": "c4g$-0.50",
+    "start": 0.39,
+    "gain_db": 0,
+    "fade_in": 1.5,
+    "fade_out": 8.0,
+    "credit": "Mozart, Symphony No. 40 in G minor, K550, II. Andante · Musopen Symphony, public domain"
+   }
+  ],
+  "drops": [
+   [
+    "c1g-0.90",
+    "c1g"
+   ],
+   [
+    "c5g-0.90",
+    "c5g"
+   ],
+   [
+    "c5k-0.90",
+    "c5k"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "The portrait is 259.7 × 194.6 cm (nearly nine feet high) and uses a full-length format associated with royal sitters.",
+   "source": "https://www.metmuseum.org/art/collection/search/436106 ; https://www.metmuseum.org/perspectives/david-lavoisier-conservation ; https://doi.org/10.1186/s40494-021-00551-y"
+  },
+  {
+   "claim": "Marie-Anne leans on her husband and looks out at the viewer; the pose stages an interruption of Lavoisier at work, pen in hand.",
+   "source": "https://www.metmuseum.org/art/collection/search/436106 ; https://doi.org/10.1186/s40494-021-00551-y"
+  },
+  {
+   "claim": "Lavoisier is often called the father of modern chemistry; Marie-Anne kept logbooks of his experiments and made the illustrations (etched plates) for his publications, including the Traité élémentaire de chimie (1789).",
+   "source": "https://www.metmuseum.org/art/collection/search/436106 ; https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries ; https://blog.sciencemuseum.org.uk/celebrating-madame-lavoisier/"
+  },
+  {
+   "claim": "Marie-Anne studied drawing with Jacques-Louis David.",
+   "source": "https://blog.sciencemuseum.org.uk/celebrating-madame-lavoisier/ ; https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836"
+  },
+  {
+   "claim": "The Met notes the staging: an array of instruments that would not necessarily be used together, and a red velvet cloth inappropriate for messy scientific experiments.",
+   "source": "https://www.metmuseum.org/art/collection/search/436106"
+  },
+  {
+   "claim": "Lavoisier's income came from his share in the General Farm (Ferme générale), the private company that collected taxes for the crown; it became a symbol of social inequality.",
+   "source": "https://www.britannica.com/biography/Antoine-Lavoisier ; https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/ ; https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836"
+  },
+  {
+   "claim": "Marie-Anne's father Jacques Paulze was a tax farmer; she was 13 when he married her to the 28-year-old Lavoisier (1771), after blocking a proposal from the Count d'Amerval, a 50-year-old aristocrat.",
+   "source": "https://www.metmuseum.org/art/collection/search/436106 ; https://blog.sciencemuseum.org.uk/celebrating-madame-lavoisier/ ; https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836"
+  },
+  {
+   "claim": "The toll wall around Paris (mur d'octroi) was erected at Lavoisier's suggestion; Marat accused him of putting Paris in prison with it.",
+   "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836 ; https://jornal.usp.br/?p=913227"
+  },
+  {
+   "claim": "David's payment of 7,000 livres is recorded in a receipt dated 16 December 1788, a huge sum: Louis XVI had paid only 6,000 livres for The Lictors Returning to Brutus the Bodies of His Sons.",
+   "source": "https://www.metmuseum.org/art/collection/search/436106 ; https://www.metmuseum.org/perspectives/david-lavoisier-conservation"
+  },
+  {
+   "claim": "David planned to show the portrait at the Salon of 1789 (the public exhibition held in the Louvre), but it was withdrawn at the last minute, on the royal authorities' recommendation, for fears it would inflame revolutionary zeal; it was not exhibited publicly until 1889.",
+   "source": "https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries ; https://www.metmuseum.org/art/collection/search/436106 ; https://www.metmuseum.org/art/collection/search/393346"
+  },
+  {
+   "claim": "On 12 July 1789 the toll gate of La Conférence was set on fire; the Bastille was taken on 14 July 1789.",
+   "source": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/incendie-de-la-barriere-de-l-octroi-de-la-conference-actuel-64-avenue-de ; https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/prise-de-la-bastille-le-14-juillet-1789-vue-du-cote-de-la-porte-au-double"
+  },
+  {
+   "claim": "Lavoisier ran the royal gunpowder administration; in August 1789 a rumour that he was removing gunpowder sparked a crowd that demanded his arrest; he was taken to the Hôtel de Ville and released after explaining himself.",
+   "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836 ; https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries ; https://www.metmuseum.org/art/collection/search/436106"
+  },
+  {
+   "claim": "David was elected to the National Convention in 1792, voted for the death of the king, and served on the Committee of General Security during the Terror.",
+   "source": "https://www.ngv.vic.gov.au/napoleon/art-and-design/jacques-louis-david.html ; https://www.newstatesman.com/culture/2021/04/jacques-louis-david-view-from-luxembourg"
+  },
+  {
+   "claim": "Marat attacked Lavoisier in his newspaper L'Ami du peuple; David painted Marat dead in his bath (1793).",
+   "source": "https://jornal.usp.br/?p=913227 ; https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836 ; https://www.newstatesman.com/culture/2021/04/jacques-louis-david-view-from-luxembourg"
+  },
+  {
+   "claim": "In 1793 the Convention ordered the arrest of the former Farmers General; Lavoisier was arrested in 1793.",
+   "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836 ; https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/"
+  },
+  {
+   "claim": "On 8 May 1794 the tax farmers were tried in a few hours; 28 were condemned and guillotined that afternoon, including Lavoisier and his father-in-law Jacques Paulze.",
+   "source": "https://www.britannica.com/biography/Antoine-Lavoisier ; https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836 ; https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries"
+  },
+  {
+   "claim": "Lagrange is reported to have said: 'Only a moment to chop off that head and a hundred years may not give us another like it.'",
+   "source": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/ ; https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836"
+  },
+  {
+   "claim": "Marie-Anne was jailed after the execution and released in August 1794, destitute, supported by a former servant; she later inherited the bulk of her husband's wealth.",
+   "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836"
+  },
+  {
+   "claim": "After Robespierre's fall David was arrested (August 1794) and narrowly escaped the guillotine; from prison he protested: 'No one could call me a bloodthirsty painter'.",
+   "source": "https://www.newstatesman.com/culture/2021/04/jacques-louis-david-view-from-luxembourg ; https://www.ngv.vic.gov.au/napoleon/art-and-design/jacques-louis-david.html"
+  },
+  {
+   "claim": "Marie-Anne owned the portrait from 1794 until her death in 1836 (42 years); visitors (the Delahante brothers) recalled the portrait and the old widow 'coiffed and rigged out in the most bizarre way'.",
+   "source": "https://www.metmuseum.org/art/collection/search/436106 ; https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836"
+  },
+  {
+   "claim": "Provenance: her great-niece's family until 1923–24; Wildenstein; John D. Rockefeller Jr. (1925–27); Rockefeller Institute for Medical Research (1927–77); bought for the Met in 1977 by Charles and Jayne Wrightsman.",
+   "source": "https://www.metmuseum.org/art/collection/search/436106 ; https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries"
+  },
+  {
+   "claim": "In March 2019 the painting went to the Met's Paintings Conservation for removal of a degraded varnish; Dorothy Mahon spent nearly ten months removing it and noticed red paint protruding above Madame Lavoisier's head, red in the cracks of the blue ribbons, and drying cracks in the tablecloth.",
+   "source": "https://www.metmuseum.org/perspectives/david-lavoisier-conservation ; https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries"
+  },
+  {
+   "claim": "Infrared reflectography and macro X-ray fluorescence mapping were used; the scanning took about 270 hours.",
+   "source": "https://www.metmuseum.org/perspectives/david-lavoisier-conservation ; https://doi.org/10.1186/s40494-021-00551-y"
+  },
+  {
+   "claim": "The first version: Marie-Anne wore an enormous feathered hat with ribbons, bows and flowers, black with red ornaments, a chapeau à la Tarare of late summer and autumn 1787; her ribbons and belt were red.",
+   "source": "https://doi.org/10.1186/s40494-021-00551-y ; https://www.metmuseum.org/perspectives/david-lavoisier-conservation ; https://www.metmuseum.org/art/collection/search/436106"
+  },
+  {
+   "claim": "Lavoisier first wore a brown suit with gold buttons and a red mantle; the red cloth covered a desk decorated with gilt bronze, probably the sitters' own; shelves of books and boxes of papers and a globe were painted out.",
+   "source": "https://doi.org/10.1186/s40494-021-00551-y ; https://www.metmuseum.org/art/collection/search/436106 ; https://www.metmuseum.org/perspectives/david-lavoisier-conservation"
+  },
+  {
+   "claim": "In the first version the scientific instruments were entirely absent; they were painted later, on top of the red tablecloth.",
+   "source": "https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries ; https://doi.org/10.1186/s40494-021-00551-y ; https://www.metmuseum.org/art/collection/search/436106"
+  },
+  {
+   "claim": "The first version showed the couple as wealthy tax collectors and fashionable luxury consumers; the changes were made by David between 1787 and 1788; there is little documentation about the commission.",
+   "source": "https://doi.org/10.1186/s40494-021-00551-y ; https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries ; https://www.metmuseum.org/perspectives/david-lavoisier-conservation"
+  },
+  {
+   "claim": "The Met's curators: the portrait's development moved away from foregrounding their identity as tax collectors (the source of their fortune) toward their scientific work.",
+   "source": "https://www.metmuseum.org/perspectives/david-lavoisier-conservation ; https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries"
+  },
+  {
+   "claim": "His status as a tax collector, with the gunpowder episode, led to Lavoisier's execution.",
+   "source": "https://www.metmuseum.org/art/collection/search/436106 ; https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries ; https://www.britannica.com/biography/Antoine-Lavoisier"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "The Tax Man Under This Painting Lost His HEAD",
+   "Who Is Hiding UNDER This Famous Couple?"
+  ],
+  "description_lead": "Jacques-Louis David's portrait of Antoine-Laurent Lavoisier, the father of modern chemistry, and his wife and collaborator Marie-Anne Paulze (1788, The Metropolitan Museum of Art, New York) looks like a scene in a laboratory: glass and brass instruments, a pen, a portfolio of her drawings. But Lavoisier's fortune came from the General Farm, the private company that collected the king's taxes, and the couple paid David 7,000 livres for the picture (receipt of 16 December 1788). The portrait was withdrawn from the Salon of 1789 at the last minute and not shown in public until 1889. On 8 May 1794 Lavoisier was guillotined with his father-in-law and 26 other tax farmers; David, a deputy of the Convention, had voted for the king's death and sat on the Committee of General Security. In 2019–2021 the Met's conservators and scientists (Dorothy Mahon, Silvia A. Centeno, Federico Carò, David Pullins) found a first version under the paint: Marie-Anne in an enormous feathered hat of autumn 1787, Lavoisier in a brown suit and a red cloak at a gilt-bronze desk, bookshelves, a globe, and none of the scientific instruments.",
+  "hashtags": [
+   "#arthistory",
+   "#jacqueslouisdavid",
+   "#lavoisier"
+  ],
+  "credits": [
+   "Paintings and drawings by Jacques-Louis David (The Metropolitan Museum of Art, New York; Musée du Louvre, Paris; Royal Museums of Fine Arts of Belgium, Brussels): public domain, via Wikimedia Commons; details of the Lavoisier portrait: The Metropolitan Museum of Art, CC0.",
+   "Infrared reflectogram and macro X-ray fluorescence maps of the Lavoisier portrait: Silvia A. Centeno, Dorothy Mahon, Federico Carò and David Pullins, The Metropolitan Museum of Art, Heritage Science 9, 84 (2021), CC BY 4.0.",
+   "Magasin des Modes Nouvelles, 10 November 1787 (Rijksmuseum, Amsterdam), CC0; Pietro Antonio Martini, Exposition au Salon du Louvre en 1787 (The Metropolitan Museum of Art), CC0; Jean-Louis Prieur, the toll gate of La Conférence burning, 12 July 1789, and the Barrière du Faubourg Saint-Martin (Musée Carnavalet, Paris Musées), CC0; Jean Houel, the taking of the Bastille, 1789 (Musée Carnavalet), CC0; Pierre-Antoine Demachy, An Execution on the Place de la Révolution (Musée Carnavalet), public domain; Joseph Boze, Jean-Paul Marat (Musée Carnavalet), public domain.",
+   "Marie-Anne Lavoisier, drawing of a respiration experiment, c. 1790; plates engraved by Marie-Anne Paulze Lavoisier for the Traité élémentaire de chimie, 1789; portrait of Joseph-Louis Lagrange; John D. Rockefeller Jr. (Library of Congress); L'Exposition universelle de Paris, 1889: public domain, via Wikimedia Commons.",
+   "Music: Mozart, String Quartet No. 15 in D minor, K421 (Musopen String Quartet); String Quartet No. 19, K465 'Dissonance' (Musopen String Quartet); Symphony No. 40 in G minor, K550 (Musopen Symphony): public domain, via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "couple",
+   "focus": [
+    0.54,
+    0.36
+   ],
+   "span": 0.4
+  },
+  "intro_chapter": "Another Couple",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://www.metmuseum.org/art/collection/search/436106",
+   "https://www.metmuseum.org/perspectives/david-lavoisier-conservation",
+   "https://www.metmuseum.org/press/news/2021/lavoisier-portrait-discoveries",
+   "https://doi.org/10.1186/s40494-021-00551-y",
+   "https://www.britannica.com/biography/Antoine-Lavoisier",
+   "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/",
+   "https://blog.sciencemuseum.org.uk/celebrating-madame-lavoisier/",
+   "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lavoisier-marie-1758-1836",
+   "https://www.ngv.vic.gov.au/napoleon/art-and-design/jacques-louis-david.html",
+   "https://www.newstatesman.com/culture/2021/04/jacques-louis-david-view-from-luxembourg",
+   "https://jornal.usp.br/?p=913227",
+   "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/incendie-de-la-barriere-de-l-octroi-de-la-conference-actuel-64-avenue-de",
+   "https://www.metmuseum.org/essays/the-legacy-of-jacques-louis-david-1748-1825"
+  ],
+  "pinned_comment": "Under the grey wall above Marie-Anne's head, the Met's scans found a black hat with red ribbons, feathers and flowers, the fashion of autumn 1787. David covered it with paint so thin and so well matched that nobody noticed for 230 years.\n\nIf you could have your portrait repainted, what would you ask the painter to leave out? 👁️"
+ },
+ "chirp_ipa": {
+  "Lavoisier": "lavwaˈzje",
+  "Lavoisier's": "lavwaˈzjes",
+  "Marie-Anne": "maʁi ˈan",
+  "Marie-Anne's": "maʁi ˈans",
+  "Jacques-Louis": "ʒak ˈlwi",
+  "David": "daˈvid",
+  "David's": "daˈvids",
+  "Marat": "maˈʁa",
+  "Jean-Paul": "ʒɑ̃ ˈpɔl",
+  "Lagrange": "laˈɡʁɑ̃ʒ",
+  "livres": "ˈlivʁ"
+ }
+}
