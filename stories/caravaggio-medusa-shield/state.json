@@ -1,11 +1,23 @@
 {
- "status": "approved",
- "updated": "2026-12-21T11:49:57+01:00",
+ "status": "posted",
+ "updated": "2026-12-21T21:01:48+01:00",
  "problems": null,
  "validated_at": "2026-12-16T12:13:46+01:00",
  "rescued": "16 Dec 2026: rejected only by the old tail ≥ 2 s check, which F5 doesn't use",
  "duration_s": 19.5,
  "review_message": 1146,
  "sent_at": "2026-12-21T09:12:48+01:00",
- "approved_at": "2026-12-21T11:49:57+01:00"
+ "approved_at": "2026-12-21T11:49:57+01:00",
+ "instagram": {
+  "id": "18384202594241245",
+  "url": "https://www.instagram.com/reel/DhOSbkuP5MK/"
+ },
+ "youtube": {
+  "id": "45fjO3Hg6iU",
+  "url": "https://youtube.com/shorts/45fjO3Hg6iU"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-21T21:01:48+01:00"
 }
