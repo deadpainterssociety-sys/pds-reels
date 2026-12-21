@@ -1,0 +1,291 @@
+{
+ "slug": "piero-montefeltro-nose",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "say": {},
+ "nocap": [],
+ "sfx": [],
+ "hook_type": "dark",
+ "teaser": "The duke with a notch cut in his nose",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_tallis.ogg",
+    "commons": "File:The Tudor Consort - 07 - Thomas Tallis - Lamentations I.ogg",
+    "from": 0,
+    "start": 0.69,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Tallis, Lamentations I · The Tudor Consort, CC BY 3.0"
+   }
+  ]
+ },
+ "ipa": {
+  "Federico": "fˌɛdəɹˈikoʊ",
+  "Urbino": "ʊɹbˈinoʊ",
+  "Piero": "pjˈɛɹoʊ"
+ },
+ "chirp_ipa": {
+  "Federico": "fedeˈriːko",
+  "Urbino": "urˈbiːno",
+  "Piero": "ˈpjɛːro"
+ },
+ "respell": {
+  "Federico": "feh-deh-REE-koh",
+  "Urbino": "oor-BEE-noh",
+  "Piero": "PYEH-roh"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "A piece of this man's nose is *missing.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "joust",
+   "perf": [
+    [
+     "Federico, Duke of Urbino, lost his right eye in a joust.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "surgeons",
+   "perf": [
+    [
+     "Some historians say surgeons then cut away the bridge of his nose.",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "perf": [
+    [
+     "To widen what his one good eye could see.",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "Piero hid the lost eye, but he painted the *notch.*",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Uffizi, in Florence.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "UFFIZI · FLORENCE"
+  }
+ ],
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:Piero della Francesca - Ritratti dei Duchi di Urbino Federico da Montefeltro e Battista Sforza - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "nose": [
+     0.26,
+     0.43
+    ],
+    "notch": [
+     0.24,
+     0.4
+    ],
+    "eye": [
+     0.29,
+     0.41
+    ],
+    "face": [
+     0.33,
+     0.47
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "meta": {
+  "painter": "Piero della Francesca",
+  "born": 1416,
+  "died": 1492,
+  "painting": "Portrait of Federico da Montefeltro (Duke of Urbino diptych)",
+  "year": "c. 1473–1475",
+  "museum": "Uffizi Gallery",
+  "city": "Florence",
+  "image": "painting",
+  "image_credit": "Google Art Project (Uffizi), public domain, via Wikimedia Commons"
+ },
+ "rights": {
+  "creator_died": 1492,
+  "note": "Piero della Francesca d. 1492: public domain; Commons file (Google Art Project) public domain. Music: Tallis (d. 1585), The Tudor Consort recording on Commons, CC BY 3.0 (credited; used in bruegel-saul-long)."
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "nose@2.5",
+   "to": "nose@2.35"
+  },
+  {
+   "at": "joust-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "eye@2.6",
+   "to": "eye@2.75"
+  },
+  {
+   "at": "surgeons-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "notch@3.4",
+   "to": "notch@3.25",
+   "gray": 1
+  },
+  {
+   "at": "why-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "face@1.7",
+   "to": "face@1.85",
+   "gray": 1
+  },
+  {
+   "at": "payoff-0.12",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "nose@2.35",
+   "to": "nose@2.5"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Piero della Francesca, The Duke and Duchess of Urbino Federico da Montefeltro and Battista Sforza, c. 1473–1475, oil on wood, 47 × 33 cm each, Uffizi, Florence (came to Florence in 1637 with Vittoria della Rovere)",
+   "source": "https://uffizi.it/en/artworks/the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza ; https://artsandculture.google.com/asset/portraits-of-the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza-piero-della-francesca/7wFMxQJ2RPz78Q"
+  },
+  {
+   "claim": "Federico da Montefeltro (1422–1482), Duke of Urbino, lost his right eye (and nasal bridge) in a jousting accident/tournament, in 1450 (D'Antoni & Terzulli); narrated: 'lost his right eye in a joust'",
+   "source": "https://doi.org/10.4137/OED.S40918 ; https://europepmc.org/article/PMC/PMC5154693 ; https://doi.org/10.1186/1752-1947-2-11 ; https://europepmc.org/article/PMC/PMC2244617"
+  },
+  {
+   "claim": "'Some historians teach that the Duke subsequently underwent nasal surgery to remove tissue from the bridge of his nose in order to expand his visual field in an attempt to compensate for the lost eye'; 'Whether or not the Duke actually underwent the surgery cannot be proven' (Schwartz et al., Ophthalmology and Eye Diseases 2016). Narrated hedged: 'Some historians say surgeons then cut away the bridge of his nose. To widen what his one good eye could see.'",
+   "source": "https://doi.org/10.4137/OED.S40918 ; https://europepmc.org/article/PMC/PMC5154693"
+  },
+  {
+   "claim": "The profile 'made it possible for the artist not to show the disfigured side of Federico's face' (Uffizi text on Google Arts & Culture); almost every profile of him shows the left side so the right side of his face cannot be seen (D'Antoni & Terzulli 2008)",
+   "source": "https://artsandculture.google.com/asset/portraits-of-the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza-piero-della-francesca/7wFMxQJ2RPz78Q ; https://doi.org/10.1186/1752-1947-2-11 ; https://europepmc.org/article/PMC/PMC2244617"
+  },
+  {
+   "claim": "Piero's diptych shows the missing nasal bridge (D'Antoni & Terzulli, figure 1: 'Notice the missing nasal bridge'); the painting 'highlights his oddly shaped nose' (Schwartz et al. 2016)",
+   "source": "https://doi.org/10.1186/1752-1947-2-11 ; https://europepmc.org/article/PMC/PMC2244617 ; https://doi.org/10.4137/OED.S40918 ; https://europepmc.org/article/PMC/PMC5154693"
+  },
+  {
+   "claim": "The diptych is in the Uffizi Gallery, Florence",
+   "source": "https://uffizi.it/en/artworks/the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza"
+  }
+ ],
+ "cover": {
+  "question": "Why is his nose <i>notched</i>?",
+  "name": "PIERO DELLA FRANCESCA",
+  "work": "Federico da Montefeltro, c. 1473–1475",
+  "focus": [
+   0.27,
+   0.4
+  ],
+  "span": 0.45,
+  "answered_by": "He lost his right eye in a joust; some historians say surgeons then cut away the bridge of his nose to widen what his good eye could see. Piero hid the lost eye by painting his left profile, but painted the notch",
+  "at": 0.6
+ },
+ "caption": "A piece of this man's nose is missing. 👁️\n\nThis is Federico da Montefeltro, Duke of Urbino, painted by Piero della Francesca around 1473–1475. Look at the bridge of his nose: there is a notch where bone should be.\n\nFederico lost his right eye in a jousting accident, in 1450 according to the medical historians who studied his portraits. Some historians say he then had surgeons cut away the bridge of his nose, to widen what his one remaining eye could see. Nobody can prove the operation happened, and eye doctors who studied the idea in 2016 doubt it helped much.\n\nThat is why almost every portrait of him shows only his left side. Piero kept the lost eye out of sight, as the Uffizi notes, but he painted the notch exactly as it was.\n\nP.S. The portrait is one half of a diptych: his wife, Battista Sforza, faces him from the other panel.\n\nHad you noticed his nose? 👁️",
+ "caption_short": "A piece of this man's nose is missing. The duke who lost an eye in a joust 👁️",
+ "youtube_title": "Why Is His Nose Notched? | Piero della Francesca, Duke of Urbino",
+ "hashtags": [
+  "#pierodellafrancesca",
+  "#federicodamontefeltro",
+  "#dukeofurbino",
+  "#uffizi",
+  "#florence",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#renaissance",
+  "#medicalhistory"
+ ],
+ "hashtags_instagram": [
+  "#pierodellafrancesca",
+  "#dukeofurbino",
+  "#arthistory",
+  "#uffizi",
+  "#medicalhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#pierodellafrancesca",
+  "#dukeofurbino",
+  "#darkhistory"
+ ]
+}
