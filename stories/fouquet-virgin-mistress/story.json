@@ -1,0 +1,331 @@
+{
+ "slug": "fouquet-virgin-mistress",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "hook_type": "sacred-strange",
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "teaser": "The Virgin with a royal mistress's face",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_palestrina_lilium.ogg",
+    "from": 0,
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Palestrina, Sicut lilium inter spinas · The Tudor Consort, CC BY 3.0",
+    "commons": "File:The Tudor Consort - 01 - Palestrina - Sicut lilium inter spinas.ogg"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This Virgin Mary is probably a king's *mistress.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "tomb",
+   "perf": [
+    [
+     "The mistress, Agnès Sorel, has a similar face on her *tomb.*",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "will",
+   "perf": [
+    [
+     "The man who ordered the painting had carried out her will.",
+     0.6,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "half",
+   "perf": [
+    [
+     "The other half shows him praying to *her.*",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "So this Virgin may be his tribute to the king's *mistress.*",
+     0.7,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Royal Museum of Fine Arts, in Antwerp.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {},
+ "ipa": {
+  "Agnès": "ɑnjˈɛs",
+  "Sorel": "sɔɹˈɛl"
+ },
+ "chirp_ipa": {
+  "Agnès": "aˈɲɛs",
+  "Sorel": "sɔˈʁɛl"
+ },
+ "respell": {
+  "Agnès": "ah-NYESS",
+  "Sorel": "soh-REL"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1340,
+  "captionMode": "card"
+ },
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:Madonna omringd door serafijnen en cherubijnen, Jean Fouquet, (1454-1456), Koninklijk Museum voor Schone Kunsten Antwerpen, 132.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "face": [
+     0.49,
+     0.2
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "tomb": {
+   "file": "src/tomb.jpg",
+   "commons": "File:Eglise Saint-Ours de Loches – tombeau d’Agnès Sorel 1.jpg",
+   "credit": "Tomb of Agnès Sorel, Loches: Bastenbas, CC BY-SA 4.0, via Wikimedia Commons",
+   "points": {
+    "face": [
+     0.46,
+     0.5
+    ]
+   }
+  },
+  "chevalier": {
+   "file": "src/chevalier.jpg",
+   "commons": "File:Jean Fouquet - Etienne Chevalier with St. Stephen - Google Art Project.jpg",
+   "points": {
+    "face": [
+     0.3,
+     0.4
+    ],
+    "pray": [
+     0.34,
+     0.5
+    ]
+   }
+  },
+  "paintingwhole": {
+   "file": "src/painting.jpg",
+   "commons": "File:Madonna omringd door serafijnen en cherubijnen, Jean Fouquet, (1454-1456), Koninklijk Museum voor Schone Kunsten Antwerpen, 132.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "face@2.6",
+   "to": "face@2.5"
+  },
+  {
+   "at": "tomb-0.12",
+   "img": "tomb",
+   "kind": "image",
+   "from": "face@1.0",
+   "to": "face@1.06"
+  },
+  {
+   "at": "will-0.12",
+   "img": "chevalier",
+   "kind": "image",
+   "from": "face@2.2",
+   "to": "face@2.1"
+  },
+  {
+   "at": "half-0.12",
+   "img": "chevalier",
+   "kind": "image",
+   "from": "pray@1.0",
+   "to": "pray@1.06"
+  },
+  {
+   "at": "payoff-0.12",
+   "img": "paintingwhole",
+   "kind": "image",
+   "from": "center@0.58",
+   "to": "center@0.61",
+   "frame": true,
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "face@2.5",
+   "to": "face@2.6"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "credit",
+   "from": "tomb",
+   "to": "tomb$+0.3",
+   "text": "Photo: Bastenbas, CC BY-SA 4.0"
+  },
+  {
+   "type": "label",
+   "from": "tomb",
+   "to": "tomb$+0.3",
+   "text": "HER TOMB · LOCHES"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "KMSKA · ANTWERP"
+  }
+ ],
+ "nocap": [],
+ "sfx": [],
+ "meta": {
+  "painter": "Jean Fouquet",
+  "born": "c. 1420",
+  "died": 1481,
+  "painting": "Madonna Surrounded by Seraphim and Cherubim",
+  "year": "c. 1450",
+  "museum": "Royal Museum of Fine Arts",
+  "city": "Antwerp",
+  "image": "painting",
+  "image_credit": "Royal Museum of Fine Arts Antwerp (KMSKA), via Wikimedia Commons (CC0)",
+  "nude": true
+ },
+ "rights": {
+  "creator_died": 1481,
+  "note": "Fouquet d. c. 1481: public domain; both panels PD/CC0 on Commons. Tomb photo CC BY-SA 4.0 (credited). Music: Tudor Consort, CC BY 3.0 (credited)."
+ },
+ "cover": {
+  "question": "Mary, or the king's <i>mistress</i>?",
+  "name": "JEAN FOUQUET",
+  "work": "Madonna with Seraphim and Cherubim, c. 1450",
+  "focus": [
+   0.51,
+   0.19
+  ],
+  "span": 0.42,
+  "at": 0.46,
+  "answered_by": "Probably both: KMSKA calls the tradition that the Virgin has the features of Agnès Sorel, mistress of Charles VII, 'probably true'; the man who ordered it was the executor of her will, so it may be a tribute to her"
+ },
+ "facts": [
+  {
+   "claim": "Jean Fouquet, Madonna Surrounded by Seraphim and Cherubim, c. 1450, oil on panel, 92 × 83.5 cm, Royal Museum of Fine Arts Antwerp (KMSKA), inv. 132. Other sources date it c. 1452–1458 (Berlin: c. 1455), so no year is narrated",
+   "source": "https://kmska.be/en/masterpiece/madonna-surrounded-seraphim-and-cherubim ; https://www.smb.museum/en/exhibitions/detail/jean-fouquet-the-melun-diptych/"
+  },
+  {
+   "claim": "'An old tradition has it that the figure of the Madonna is based on Agnes Sorel (1422-1450), a mistress of Charles VII… That tradition is probably true' (KMSKA). Some art historians disagree, hence 'probably'",
+   "source": "https://kmska.be/en/masterpiece/madonna-surrounded-seraphim-and-cherubim ; https://kmska.be/en/6-things-you-need-know-about-fouquets-madonna"
+  },
+  {
+   "claim": "The Madonna 'resembles Sorel's tomb portrait in Loches, which is the only surviving 15th-century depiction of her' (KMSKA; narrated as 'a similar face on her tomb')",
+   "source": "https://kmska.be/en/masterpiece/madonna-surrounded-seraphim-and-cherubim ; https://kmska.be/en/6-things-you-need-know-about-fouquets-madonna"
+  },
+  {
+   "claim": "It was commissioned by Étienne Chevalier, treasurer to Charles VII, and 'he was the executor of her will' (KMSKA)",
+   "source": "https://kmska.be/en/masterpiece/madonna-surrounded-seraphim-and-cherubim"
+  },
+  {
+   "claim": "It is the right half of a diptych; the left half (Gemäldegalerie, Berlin) shows Chevalier praying beside St Stephen, 'with Chevalier directing his prayer to the right-hand panel'",
+   "source": "https://kmska.be/en/masterpiece/madonna-surrounded-seraphim-and-cherubim ; https://www.smb.museum/en/exhibitions/detail/jean-fouquet-the-melun-diptych/"
+  },
+  {
+   "claim": "'Chevalier may have been paying homage to Charles VII with this work, or to Sorel herself' (KMSKA; hedged as 'may be his tribute')",
+   "source": "https://kmska.be/en/masterpiece/madonna-surrounded-seraphim-and-cherubim"
+  },
+  {
+   "claim": "Caption: six red seraphim (love, fire) and three blue cherubim (purity, air); Sorel introduced bared shoulders at the French court; the Melun church sold the painting in 1775; a friend advised the later owner Van Ertborn to hang it in a dark corner",
+   "source": "https://kmska.be/en/masterpiece/madonna-surrounded-seraphim-and-cherubim ; https://kmska.be/en/sensuality-and-holiness-in-a-single-painting"
+  },
+  {
+   "claim": "Caption: she died in 1450; a 2005 forensic study of her bones found a massive amount of mercury, medicine or murder unknown",
+   "source": "https://kmska.be/en/agnes-sorel-trendsetting-madonna"
+  }
+ ],
+ "caption": "This Virgin Mary is probably a king's mistress. 👁️\n\nJean Fouquet painted her around 1450: skin as white as marble, a fashionably high forehead, a crown of pearls, and six red and three blue angels crowding her throne. An old tradition says the face belongs to Agnès Sorel, the mistress of King Charles VII of France, famous for her beauty and for bringing bare shoulders to court. The museum in Antwerp thinks the tradition is probably true: the Virgin looks like the statue on Agnès's tomb in Loches. (Some art historians disagree.)\n\nThe man who ordered it, Étienne Chevalier, was the king's treasurer and the executor of Agnès's will. On the other half of the painting, now in Berlin, he had himself shown in prayer, turned towards her. It may be a homage to his king, or to Agnès herself.\n\nP.S. Agnès died suddenly in 1450. When her bones were studied in 2005, they held a huge dose of mercury. Medicine or murder? Nobody knows.\n\nWould you have prayed to her? 👁️",
+ "caption_short": "This Virgin Mary is probably a king's mistress. The man who ordered it prays to her. 👁️",
+ "youtube_title": "This Virgin Mary Is Probably a King's Mistress | Jean Fouquet",
+ "hashtags": [
+  "#jeanfouquet",
+  "#fouquet",
+  "#agnessorel",
+  "#virginmary",
+  "#melundiptych",
+  "#kmska",
+  "#antwerp",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety"
+ ],
+ "hashtags_instagram": [
+  "#jeanfouquet",
+  "#virginmary",
+  "#arthistory",
+  "#antwerp",
+  "#agnessorel"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#jeanfouquet",
+  "#virginmary",
+  "#historytok"
+ ]
+}
