@@ -1,0 +1,2728 @@
+{
+ "slug": "raphael-sistine-long",
+ "format": "long",
+ "slot": "2026-12-31",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "sacred-strange",
+ "experiment": {
+  "id": "E4",
+  "arm": "A"
+ },
+ "meta": {
+  "painter": "Raphael",
+  "born": 1483,
+  "died": 1520,
+  "painting": "The Sistine Madonna",
+  "year": "1512–1513",
+  "museum": "Gemäldegalerie Alte Meister",
+  "city": "Dresden",
+  "image": "sistine",
+  "image_credit": "Gemäldegalerie Alte Meister, Dresden, via Wikimedia Commons / Google Arts & Culture (public domain)"
+ },
+ "rights": {
+  "creator_died": 1520,
+  "note": "Raphael d. 1520, Silvestre d. 1760, Bellotto d. 1780, Ruhl d. 1887, Preusser d. before 1910, Halberstadt d. 1940: public domain. Grossman's portrait (Ogonyok, 1941, unknown author) is PD-Russia on Commons. CC photographs (Mongolo1984, Gppaless: CC BY-SA 4.0; Richard Peter/Deutsche Fotothek: CC BY-SA 3.0 de) credited on screen and in the description. Grossman's essay is quoted in one short phrase (trans. Robert Chandler). Music: Scarlatti, Lobo, Vivaldi, Chopin (all d. before 1900); performer-released CC BY 3.0 recordings (The Tudor Consort, Ivan Ilić) and a Musopen recording: no famous performers or label transfers."
+ },
+ "say": {
+  "1512": "fifteen twelve",
+  "1513": "fifteen thirteen",
+  "1754": "seventeen fifty-four",
+  "1900": "nineteen hundred",
+  "1945": "nineteen forty-five",
+  "1955": "nineteen fifty-five",
+  "1941": "nineteen forty-one",
+  "1944": "nineteen forty-four",
+  "1991": "nineteen ninety-one",
+  "2020": "twenty twenty"
+ },
+ "ipa": {
+  "Raphael": "ɹˈæfeɪəl",
+  "Raphael's": "ɹˈæfeɪəlz",
+  "Sixtus": "sˈɪkstəs",
+  "San": "sˈæn",
+  "Sisto": "sˈiːstoʊ",
+  "Piacenza": "pjɑːtʃˈɛntsə",
+  "Schopenhauer": "ʃˈoʊpənhˌaʊɚ",
+  "Dresden": "dɹˈɛzdən",
+  "Vasily": "vəsˈiːli",
+  "Grossman": "ɡɹˈɔːsmən",
+  "Treblinka": "tɹəblˈɪŋkə",
+  "Assisi": "əsˈiːsi",
+  "Sigmund": "sˈɪɡmənd",
+  "Freud": "fɹˈɔɪd"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "This child has just seen something terrible.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "You know this painting.",
+     0.52,
+     0.93
+    ],
+    [
+     "You know the two bored angels at the bottom.",
+     0.91,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "Now look up.",
+     0.65,
+     0.89
+    ],
+    [
+     "Look at his eyes.",
+     0.78,
+     0.89
+    ],
+    [
+     "Those are not a baby's eyes.",
+     1.04,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "His mother has seen it too.",
+     0.78,
+     0.91
+    ],
+    [
+     "So what are they looking at?",
+     4.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Start with the curtain.",
+     0.52,
+     0.93
+    ],
+    [
+     "Raphael painted it, with its rod and its little rings,",
+     0.26,
+     0.95
+    ],
+    [
+     "as if someone has just pulled it open.",
+     0.65,
+     0.93
+    ],
+    [
+     "And there they are.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Now look at what is behind her.",
+     0.52,
+     0.93
+    ],
+    [
+     "It looks like mist.",
+     0.78,
+     0.93
+    ],
+    [
+     "Come closer.",
+     0.78,
+     0.89
+    ],
+    [
+     "The mist is made of faces.",
+     0.65,
+     0.89
+    ],
+    [
+     "Dozens of them,",
+     0.26,
+     0.93
+    ],
+    [
+     "watching.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "You've seen Raphael's other Madonnas.",
+     0.39,
+     0.95
+    ],
+    [
+     "The mother is gentle.",
+     0.33,
+     0.93
+    ],
+    [
+     "The child plays with a bird,",
+     0.26,
+     0.95
+    ],
+    [
+     "or almost smiles at you.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "Not here.",
+     0.78,
+     0.87
+    ],
+    [
+     "His hair is a mess.",
+     0.39,
+     0.93
+    ],
+    [
+     "His mouth is shut tight.",
+     0.39,
+     0.93
+    ],
+    [
+     "He is pressing himself against her cheek,",
+     0.26,
+     0.93
+    ],
+    [
+     "the way a child does",
+     0.2,
+     0.93
+    ],
+    [
+     "when a stranger walks into the room.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Now look down, at her feet.",
+     0.52,
+     0.93
+    ],
+    [
+     "They are bare.",
+     0.39,
+     0.93
+    ],
+    [
+     "And one is in front of the other.",
+     0.91,
+     0.91
+    ],
+    [
+     "She is walking.",
+     1.04,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "That is the uncomfortable thing about this picture.",
+     0.52,
+     0.93
+    ],
+    [
+     "She isn't showing you her baby.",
+     0.52,
+     0.91
+    ],
+    [
+     "She is carrying him",
+     0.2,
+     0.91
+    ],
+    [
+     "towards the thing that scares him.",
+     0.78,
+     0.89
+    ],
+    [
+     "And she doesn't stop.",
+     1.56,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "Two saints are with her.",
+     0.39,
+     0.95
+    ],
+    [
+     "The old man on the left is Sixtus,",
+     0.26,
+     0.95
+    ],
+    [
+     "a pope who was killed for his faith.",
+     0.78,
+     0.93
+    ],
+    [
+     "Follow his hand.",
+     0.52,
+     0.91
+    ],
+    [
+     "It points straight out of the painting.",
+     0.78,
+     0.91
+    ],
+    [
+     "Whatever they are looking at,",
+     0.26,
+     0.93
+    ],
+    [
+     "he is pointing at it.",
+     0.78,
+     0.89
+    ],
+    [
+     "It is on your side.",
+     3.2,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "For a while,",
+     0.26,
+     0.93
+    ],
+    [
+     "some people thought they had the answer.",
+     0.65,
+     0.93
+    ],
+    [
+     "It starts with the man who paid.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "This is Pope Julius the Second.",
+     0.52,
+     0.93
+    ],
+    [
+     "Raphael painted him too:",
+     0.26,
+     0.95
+    ],
+    [
+     "tired, silent, looking at the floor.",
+     0.78,
+     0.91
+    ],
+    [
+     "In 1512, he almost certainly ordered our Madonna.",
+     0.52,
+     0.95
+    ],
+    [
+     "In February 1513,",
+     0.26,
+     0.95
+    ],
+    [
+     "he was dead.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "Now look at the very bottom of the painting.",
+     0.52,
+     0.93
+    ],
+    [
+     "What are those two angels leaning on?",
+     1.04,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "A German scholar asked exactly that.",
+     0.52,
+     0.95
+    ],
+    [
+     "It looks like a plank of wood.",
+     0.78,
+     0.91
+    ],
+    [
+     "His answer was a coffin.",
+     1.43,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "In his theory,",
+     0.26,
+     0.95
+    ],
+    [
+     "Raphael made this picture for the days when a dead pope lay on display.",
+     0.52,
+     0.95
+    ],
+    [
+     "It rested on the coffin itself.",
+     0.78,
+     0.91
+    ],
+    [
+     "So the Virgin was stepping down out of heaven",
+     0.2,
+     0.93
+    ],
+    [
+     "towards a corpse.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "It is a wonderful story.",
+     0.39,
+     0.93
+    ],
+    [
+     "One of the most famous essays of the twentieth century repeated it as a fact.",
+     0.91,
+     0.95
+    ],
+    [
+     "But the museum that owns the painting tells it differently,",
+     0.26,
+     0.95
+    ],
+    [
+     "and so does the oldest source we have.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "Raphael painted it for the high altar of a monastery,",
+     0.26,
+     0.95
+    ],
+    [
+     "San Sisto,",
+     0.26,
+     0.93
+    ],
+    [
+     "in a town called Piacenza.",
+     0.78,
+     0.93
+    ],
+    [
+     "In that version there is no coffin.",
+     0.65,
+     0.91
+    ],
+    [
+     "But there was something else in that church.",
+     3.2,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "And then the painting was taken away from it.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "For almost two hundred and fifty years,",
+     0.26,
+     0.95
+    ],
+    [
+     "hardly anyone outside that church noticed her.",
+     0.78,
+     0.93
+    ],
+    [
+     "Then the monks ran out of money.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "The buyer was Augustus the Third,",
+     0.26,
+     0.95
+    ],
+    [
+     "king of Poland and ruler of Saxony.",
+     0.65,
+     0.95
+    ],
+    [
+     "The haggling took nearly two years.",
+     0.52,
+     0.95
+    ],
+    [
+     "She crossed Europe in winter,",
+     0.26,
+     0.93
+    ],
+    [
+     "standing upright in a box.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "On the first of March, 1754,",
+     0.26,
+     0.95
+    ],
+    [
+     "they opened it in Dresden.",
+     0.65,
+     0.93
+    ],
+    [
+     "The story goes that the king pushed his own throne aside.",
+     0.52,
+     0.93
+    ],
+    [
+     "*Make room for the great Raphael!*",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "The box held the painting.",
+     0.52,
+     0.91
+    ],
+    [
+     "It didn't hold the reason he is afraid.",
+     1.43,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "Dresden made her a star.",
+     0.65,
+     0.93
+    ],
+    [
+     "The two angels were copied on their own,",
+     0.26,
+     0.95
+    ],
+    [
+     "and ended up on everything.",
+     0.52,
+     0.93
+    ],
+    [
+     "She even sold soap.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c3g",
+   "perf": [
+    [
+     "But some people looked at the child.",
+     0.78,
+     0.91
+    ],
+    [
+     "The philosopher Schopenhauer wrote about his horrified stare.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c3h",
+   "perf": [
+    [
+     "And around 1900,",
+     0.26,
+     0.95
+    ],
+    [
+     "a teenage girl walked into the gallery alone,",
+     0.26,
+     0.95
+    ],
+    [
+     "and stood here for two hours.",
+     0.78,
+     0.91
+    ],
+    [
+     "Her doctor asked her what she had seen in it.",
+     0.52,
+     0.95
+    ],
+    [
+     "She couldn't explain.",
+     0.52,
+     0.93
+    ],
+    [
+     "In the end she just said:",
+     0.26,
+     0.93
+    ],
+    [
+     "*the Madonna.*",
+     1.17,
+     0.87
+    ],
+    [
+     "Her doctor was Sigmund Freud.",
+     3.2,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "One man thought he knew that look.",
+     0.78,
+     0.91
+    ],
+    [
+     "He had seen where it leads.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "In February 1945,",
+     0.26,
+     0.95
+    ],
+    [
+     "Dresden burned.",
+     0.78,
+     0.89
+    ],
+    [
+     "The Madonna was safe,",
+     0.26,
+     0.93
+    ],
+    [
+     "hidden in a tunnel outside the city.",
+     0.65,
+     0.93
+    ],
+    [
+     "Soviet soldiers found her,",
+     0.26,
+     0.95
+    ],
+    [
+     "and took her to Moscow.",
+     0.52,
+     0.93
+    ],
+    [
+     "She was kept from the public for ten years.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "In 1955,",
+     0.26,
+     0.95
+    ],
+    [
+     "just before she was sent home,",
+     0.26,
+     0.95
+    ],
+    [
+     "Moscow was allowed to see her.",
+     0.78,
+     0.93
+    ],
+    [
+     "In the crowd was a writer,",
+     0.26,
+     0.95
+    ],
+    [
+     "Vasily Grossman.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "Grossman was Jewish.",
+     0.52,
+     0.93
+    ],
+    [
+     "His mother had been murdered in 1941,",
+     0.26,
+     0.93
+    ],
+    [
+     "with the Jews of her town.",
+     0.78,
+     0.91
+    ],
+    [
+     "In 1944 he had walked into what was left of Treblinka,",
+     0.26,
+     0.95
+    ],
+    [
+     "the death camp.",
+     0.78,
+     0.89
+    ],
+    [
+     "He found a child's building block in the ruins,",
+     0.26,
+     0.93
+    ],
+    [
+     "and kept it on his desk",
+     0.2,
+     0.93
+    ],
+    [
+     "until he died.",
+     1.56,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "He stood where you are now,",
+     0.26,
+     0.93
+    ],
+    [
+     "looked up,",
+     0.39,
+     0.91
+    ],
+    [
+     "and recognised them.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "He wrote that he knew her",
+     0.2,
+     0.93
+    ],
+    [
+     "by the look in her eyes.",
+     0.65,
+     0.91
+    ],
+    [
+     "He knew her son",
+     0.2,
+     0.93
+    ],
+    [
+     "*by the strange, unchildlike look on his own face.*",
+     1.43,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "This, he wrote,",
+     0.26,
+     0.93
+    ],
+    [
+     "was how mothers and children looked",
+     0.26,
+     0.91
+    ],
+    [
+     "when they saw the gas chambers.",
+     1.56,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c4h",
+   "perf": [
+    [
+     "He didn't believe in God.",
+     0.52,
+     0.93
+    ],
+    [
+     "And in 1955,",
+     0.26,
+     0.93
+    ],
+    [
+     "nobody had yet explained that stare.",
+     0.78,
+     0.93
+    ],
+    [
+     "He only knew what he was looking at:",
+     0.39,
+     0.91
+    ],
+    [
+     "a mother,",
+     0.39,
+     0.89
+    ],
+    [
+     "and a child who understands.",
+     3.2,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "So let's put her back where she belongs.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "San Sisto was a church for monks.",
+     0.52,
+     0.95
+    ],
+    [
+     "Between them and everyone else",
+     0.2,
+     0.95
+    ],
+    [
+     "stood a wall, a choir screen.",
+     0.78,
+     0.93
+    ],
+    [
+     "It is gone now.",
+     0.52,
+     0.91
+    ],
+    [
+     "But in 1991,",
+     0.26,
+     0.95
+    ],
+    [
+     "an art historian worked out",
+     0.2,
+     0.95
+    ],
+    [
+     "what had been standing on top of it.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "A cross.",
+     1.56,
+     0.83
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "A crucifix,",
+     0.26,
+     0.91
+    ],
+    [
+     "high up, across from the altar,",
+     0.26,
+     0.93
+    ],
+    [
+     "with its back to the painting.",
+     0.78,
+     0.91
+    ],
+    [
+     "An old fresco in Assisi shows you what that looks like from behind.",
+     0.52,
+     0.95
+    ],
+    [
+     "Bare wood.",
+     1.17,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5e",
+   "perf": [
+    [
+     "That is what the child is staring at.",
+     0.78,
+     0.89
+    ],
+    [
+     "He is looking at the way he is going to die.",
+     1.56,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c5f",
+   "perf": [
+    [
+     "In 2020,",
+     0.26,
+     0.95
+    ],
+    [
+     "the museum in Dresden put it back.",
+     0.52,
+     0.93
+    ],
+    [
+     "They built a screen opposite the painting,",
+     0.26,
+     0.95
+    ],
+    [
+     "with a crucifix on top.",
+     0.65,
+     0.93
+    ],
+    [
+     "And suddenly,",
+     0.26,
+     0.93
+    ],
+    [
+     "their fear made sense.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c5g",
+   "perf": [
+    [
+     "Now you can read it.",
+     0.52,
+     0.91
+    ],
+    [
+     "The old pope points at the cross.",
+     0.65,
+     0.91
+    ],
+    [
+     "The child sees it,",
+     0.26,
+     0.91
+    ],
+    [
+     "and shrinks back.",
+     0.65,
+     0.89
+    ],
+    [
+     "His mother sees it.",
+     0.78,
+     0.89
+    ],
+    [
+     "And she takes another step.",
+     1.56,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c5h",
+   "perf": [
+    [
+     "The exhibition ended.",
+     0.52,
+     0.93
+    ],
+    [
+     "The cross was taken down again.",
+     0.78,
+     0.91
+    ],
+    [
+     "If you go to Dresden today,",
+     0.26,
+     0.93
+    ],
+    [
+     "there is nothing in front of her.",
+     0.78,
+     0.91
+    ],
+    [
+     "Only you.",
+     1.56,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c5i",
+   "perf": [
+    [
+     "Look at his eyes one last time.",
+     0.78,
+     0.89
+    ],
+    [
+     "You are standing where the cross stood.",
+     1.04,
+     0.87
+    ],
+    [
+     "What frightens him now,",
+     0.39,
+     0.87
+    ],
+    [
+     "is us.",
+     0.39,
+     0.83
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "sistine": {
+   "file": "src/sistine.jpg",
+   "commons": "File:Raphael - The Sistine Madonna - Google Arts & Culture.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "child": [
+     0.415,
+     0.19
+    ],
+    "mother": [
+     0.47,
+     0.155
+    ],
+    "faces": [
+     0.445,
+     0.18
+    ],
+    "pair": [
+     0.47,
+     0.25
+    ],
+    "rod": [
+     0.5,
+     0.06
+    ],
+    "curtain": [
+     0.2,
+     0.14
+    ],
+    "curtain2": [
+     0.8,
+     0.14
+    ],
+    "mist": [
+     0.12,
+     0.31
+    ],
+    "mist2": [
+     0.17,
+     0.26
+    ],
+    "robe": [
+     0.5,
+     0.5
+    ],
+    "feet": [
+     0.555,
+     0.71
+    ],
+    "sixtus": [
+     0.22,
+     0.41
+    ],
+    "finger": [
+     0.22,
+     0.54
+    ],
+    "barbara": [
+     0.8,
+     0.42
+    ],
+    "angels": [
+     0.53,
+     0.925
+    ],
+    "ledge": [
+     0.53,
+     0.96
+    ]
+   }
+  },
+  "babbitt": {
+   "file": "src/babbitt.jpg",
+   "commons": "File:Raphael's Madonna brought to you by B.T. Babbitt, 1898.jpg",
+   "points": {
+    "faces": [
+     0.4,
+     0.33
+    ],
+    "center": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "cowper": {
+   "file": "src/cowper.jpg",
+   "commons": "File:Raphael - The Small Cowper Madonna - Google Art Project.jpg",
+   "long": 3840,
+   "points": {
+    "faces": [
+     0.55,
+     0.26
+    ],
+    "center": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  "cardellino": {
+   "file": "src/cardellino.jpg",
+   "commons": "File:Raffaello Sanzio - Madonna del Cardellino - Google Art Project.jpg",
+   "long": 3840,
+   "points": {
+    "bird": [
+     0.5,
+     0.5
+    ],
+    "mother": [
+     0.53,
+     0.28
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "seggiola": {
+   "file": "src/seggiola.jpg",
+   "commons": "File:Raphael Madonna della seggiola.jpg",
+   "points": {
+    "faces": [
+     0.5,
+     0.28
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "raphael": {
+   "file": "src/raphael.jpg",
+   "commons": "File:Raffaello Sanzio.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.36
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "julius": {
+   "file": "src/julius.jpg",
+   "commons": "File:Pope Julius II.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.31
+    ],
+    "hands": [
+     0.6,
+     0.72
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "nave": {
+   "file": "src/nave.jpg",
+   "commons": "File:Chiesa di San Sisto (Piacenza), interno 01.jpg",
+   "credit": "Photo: Mongolo1984, CC BY-SA 4.0",
+   "points": {
+    "altar": [
+     0.5,
+     0.48
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "copy": {
+   "file": "src/copy.jpg",
+   "commons": "File:Sixtina-Piacenza.jpg",
+   "credit": "Photo: Gppaless, CC BY-SA 4.0",
+   "points": {
+    "madonna": [
+     0.21,
+     0.48
+    ],
+    "cross": [
+     0.62,
+     0.24
+    ],
+    "center": [
+     0.45,
+     0.4
+    ]
+   }
+  },
+  "court": {
+   "file": "src/court.jpg",
+   "commons": "File:Cortile-triportico-san-sisto.jpg",
+   "points": {
+    "door": [
+     0.45,
+     0.45
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "august": {
+   "file": "src/august.jpg",
+   "commons": "File:Louis de Silvestre - Portrait of Augustus III of Poland (after 1733) - Google Art Project.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.28
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "neumarkt": {
+   "file": "src/neumarkt.jpg",
+   "commons": "File:Bernardo Bellotto, Neumarkt in Dresden, 1747.jpg",
+   "points": {
+    "gallery": [
+     0.2,
+     0.42
+    ],
+    "square": [
+     0.55,
+     0.65
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "gallery1830": {
+   "file": "src/gallery1830.jpg",
+   "commons": "File:German (?) - View of the Gallery inside the former stables at the Jüdenhofe - Google Art Project.jpg",
+   "long": 3840,
+   "points": {
+    "people": [
+     0.82,
+     0.7
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "gallery1881": {
+   "file": "src/gallery1881.jpg",
+   "commons": "File:Museum der Museen. Eine Zeitreise durch die Kunst des Ausstellens und Sehens - In der Dresdner Galerie -Karl Louis Preusser-7437 (without frame).jpg",
+   "points": {
+    "bench": [
+     0.42,
+     0.75
+    ],
+    "stairs": [
+     0.25,
+     0.6
+    ],
+    "center": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  "schopenhauer": {
+   "file": "src/schopenhauer.jpg",
+   "commons": "File:Arthur Schopenhauer Portrait by Ludwig Sigismund Ruhl 1815.jpeg",
+   "points": {
+    "face": [
+     0.45,
+     0.34
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "freud": {
+   "file": "src/freud.jpg",
+   "commons": "File:Sigmund Freud, by Max Halberstadt (cropped).jpg",
+   "points": {
+    "face": [
+     0.52,
+     0.24
+    ],
+    "center": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  "ruins": {
+   "file": "src/ruins.jpg",
+   "commons": "File:Fotothek df ps 0000010 Blick vom Rathausturm.jpg",
+   "credit": "Photo: Richard Peter, Deutsche Fotothek, CC BY-SA 3.0 de",
+   "points": {
+    "statue": [
+     0.66,
+     0.35
+    ],
+    "city": [
+     0.35,
+     0.35
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "visitors": {
+   "file": "src/visitors.jpg",
+   "commons": "File:Fotothek df ps 0003271 Museen ^ Kunstmuseen ^ Besucher ^ Museumsbesucher ^ Kunst.jpg",
+   "credit": "Photo: Richard Peter, Deutsche Fotothek, CC BY-SA 3.0 de",
+   "points": {
+    "couple": [
+     0.45,
+     0.6
+    ],
+    "painting": [
+     0.66,
+     0.4
+    ],
+    "center": [
+     0.52,
+     0.52
+    ]
+   }
+  },
+  "grossman": {
+   "file": "src/grossman.jpg",
+   "commons": "File:Grossman V.S.jpg",
+   "points": {
+    "face": [
+     0.45,
+     0.36
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "tracks": {
+   "file": "src/tracks.jpg",
+   "commons": "File:Treblinka - Rail tracks.JPG",
+   "points": {
+    "far": [
+     0.53,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.6
+    ]
+   }
+  },
+  "greccio": {
+   "file": "src/greccio.jpg",
+   "commons": "File:Giotto - Legend of St Francis - -13- - Institution of the Crib at Greccio.jpg",
+   "points": {
+    "cross": [
+     0.51,
+     0.2
+    ],
+    "center": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  "mond": {
+   "file": "src/mond.jpg",
+   "commons": "File:CrocefissioneRaffaello.jpg",
+   "points": {
+    "christ": [
+     0.5,
+     0.25
+    ],
+    "mary": [
+     0.13,
+     0.6
+    ],
+    "center": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": "cold1",
+   "img": "sistine",
+   "from": "child@2.3",
+   "to": "child@2.45"
+  },
+  {
+   "at": "cold2",
+   "img": "sistine",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold2.4-0.10",
+   "img": "sistine",
+   "from": "angels@1.5",
+   "to": "angels@1.58",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "sistine",
+   "from": "faces@1.6",
+   "to": "faces@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "cold3.7-0.10",
+   "img": "sistine",
+   "from": "child@2.6",
+   "to": "child@2.72",
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "sistine",
+   "from": "mother@2.4",
+   "to": "mother@2.5",
+   "fade": 0.8
+  },
+  {
+   "at": "cold4.6-0.10",
+   "img": "sistine",
+   "from": "faces@1.5",
+   "to": "faces@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1a",
+   "img": "sistine",
+   "from": "curtain@1.5",
+   "to": "curtain@1.57",
+   "fade": 1.2
+  },
+  {
+   "at": "c1a.22-1.20",
+   "img": "sistine",
+   "from": "pair@1.05",
+   "to": "pair@1.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b",
+   "img": "sistine",
+   "from": "mist@1.5",
+   "to": "mist@1.58",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.11-0.10",
+   "img": "sistine",
+   "from": "mist@2.6",
+   "to": "mist@2.72",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.19-0.10",
+   "img": "sistine",
+   "from": "mist2@2.75",
+   "to": "mist2@2.85",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "cowper",
+   "from": "faces@1.0",
+   "to": "faces@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.9-0.10",
+   "img": "cardellino",
+   "from": "bird@1.5",
+   "to": "bird@1.57",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d-0.40",
+   "img": "sistine",
+   "from": "faces@1.8",
+   "to": "faces@1.88",
+   "fade": 0.8
+  },
+  {
+   "at": "c1d.7-0.10",
+   "img": "sistine",
+   "from": "child@2.35",
+   "to": "child@2.45",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.19-0.10",
+   "img": "sistine",
+   "from": "faces@2.4",
+   "to": "faces@2.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e-0.40",
+   "img": "sistine",
+   "from": "feet@1.6",
+   "to": "feet@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.17-0.90",
+   "img": "sistine",
+   "from": "robe@1.0",
+   "to": "robe@1.04",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "sistine",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f.14-0.10",
+   "img": "sistine",
+   "from": "pair@1.2",
+   "to": "pair@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "sistine",
+   "from": "sixtus@1.2",
+   "to": "sixtus@1.26",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.21-0.10",
+   "img": "sistine",
+   "from": "finger@1.8",
+   "to": "finger@1.92",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.31-0.50",
+   "img": "sistine",
+   "from": "faces@1.4",
+   "to": "faces@1.47",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.40-0.10",
+   "img": "visitors",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.2
+  },
+  {
+   "at": "c2a",
+   "img": "sistine",
+   "from": "robe@1.0",
+   "to": "robe@1.05",
+   "fade": 1.2
+  },
+  {
+   "at": "c2b",
+   "img": "julius",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.10-0.10",
+   "img": "julius",
+   "from": "face@1.6",
+   "to": "face@1.68",
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.24-0.10",
+   "img": "julius",
+   "from": "center@0.62",
+   "to": "center@0.64",
+   "frame": true,
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "sistine",
+   "from": "angels@1.1",
+   "to": "angels@1.16",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "sistine",
+   "from": "ledge@1.8",
+   "to": "ledge@1.88",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.13-0.30",
+   "img": "sistine",
+   "from": "ledge@2.4",
+   "to": "ledge@2.48",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "sistine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c2e.23-0.10",
+   "img": "sistine",
+   "from": "feet@1.2",
+   "to": "feet@1.28",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "sistine",
+   "from": "ledge@1.3",
+   "to": "ledge@1.36",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.20-0.10",
+   "img": "gallery1881",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "court",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c2g.12-0.10",
+   "img": "nave",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g.24-0.10",
+   "img": "nave",
+   "from": "altar@1.4",
+   "to": "altar@1.5",
+   "gray": 0.4,
+   "fade": 1.2
+  },
+  {
+   "at": "c3a",
+   "img": "copy",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.2
+  },
+  {
+   "at": "c3b",
+   "img": "nave",
+   "from": "altar@1.7",
+   "to": "altar@1.78",
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.14-0.50",
+   "img": "copy",
+   "from": "madonna@1.6",
+   "to": "madonna@1.68",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "august",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.19-0.10",
+   "img": "neumarkt",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "neumarkt",
+   "from": "gallery@1.4",
+   "to": "gallery@1.5",
+   "dim": 0.15,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.11-0.10",
+   "img": "gallery1830",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "sistine",
+   "from": "child@2.2",
+   "to": "child@2.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "sistine",
+   "from": "angels@1.55",
+   "to": "angels@1.66",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.13-0.10",
+   "img": "babbitt",
+   "from": "faces@0.9",
+   "to": "faces@0.95",
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f$+0.40",
+   "img": "sistine",
+   "from": "child@2.0",
+   "to": "child@2.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g.7-0.10",
+   "img": "schopenhauer",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c3h",
+   "img": "gallery1881",
+   "from": "stairs@1.3",
+   "to": "stairs@1.38",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c3h.11-1.20",
+   "img": "sistine",
+   "from": "pair@1.0",
+   "to": "pair@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3h.17-0.10",
+   "img": "gallery1881",
+   "from": "bench@1.7",
+   "to": "bench@1.8",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c3h.27+0.20",
+   "img": "sistine",
+   "from": "mother@2.1",
+   "to": "mother@2.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c3h.38-0.10",
+   "img": "freud",
+   "from": "face@1.0",
+   "to": "face@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "sistine",
+   "from": "faces@1.5",
+   "to": "faces@1.58",
+   "gray": 0.6,
+   "fade": 1.2
+  },
+  {
+   "at": "c4b",
+   "img": "ruins",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.5-0.10",
+   "img": "sistine",
+   "from": "robe@1.0",
+   "to": "robe@1.05",
+   "gray": 0.8,
+   "dim": 0.25,
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.16-0.10",
+   "img": "ruins",
+   "from": "city@1.4",
+   "to": "city@1.48",
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.25-0.10",
+   "img": "sistine",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "gray": 1,
+   "dim": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "sistine",
+   "from": "pair@1.0",
+   "to": "pair@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.14-0.10",
+   "img": "grossman",
+   "from": "face@0.5",
+   "to": "face@0.52",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "grossman",
+   "from": "face@0.56",
+   "to": "face@0.58",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.16-0.10",
+   "img": "tracks",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "gray": 0.7,
+   "dim": 0.25,
+   "fade": 1.2
+  },
+  {
+   "at": "c4d.30-0.10",
+   "img": "tracks",
+   "from": "far@1.4",
+   "to": "far@1.48",
+   "gray": 0.7,
+   "dim": 0.2,
+   "fade": 1.2
+  },
+  {
+   "at": "c4e",
+   "img": "sistine",
+   "from": "pair@1.0",
+   "to": "pair@1.08",
+   "fade": 1.2
+  },
+  {
+   "at": "c4f",
+   "img": "sistine",
+   "from": "mother@2.4",
+   "to": "mother@2.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.12-0.10",
+   "img": "sistine",
+   "from": "child@2.4",
+   "to": "child@2.52",
+   "fade": 1.0
+  },
+  {
+   "at": "c4g",
+   "img": "sistine",
+   "from": "faces@2.0",
+   "to": "faces@2.1",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c4h",
+   "img": "grossman",
+   "from": "face@0.5",
+   "to": "face@0.52",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c4h.14-0.10",
+   "img": "sistine",
+   "from": "faces@1.4",
+   "to": "faces@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c5a-0.40",
+   "img": "copy",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "fade": 1.2
+  },
+  {
+   "at": "c5b",
+   "img": "nave",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c5b.22-0.10",
+   "img": "sistine",
+   "from": "finger@1.3",
+   "to": "finger@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c5c",
+   "img": "copy",
+   "from": "cross@1.5",
+   "to": "cross@1.62",
+   "hit": "big"
+  },
+  {
+   "at": "c5d.14-0.10",
+   "img": "greccio",
+   "from": "center@0.95",
+   "to": "center@1.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.25-0.10",
+   "img": "greccio",
+   "from": "cross@1.5",
+   "to": "cross@1.55",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d$+0.20",
+   "img": "sistine",
+   "from": "child@2.2",
+   "to": "child@2.3",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e.8-0.10",
+   "img": "mond",
+   "from": "christ@1.35",
+   "to": "christ@1.42",
+   "fade": 1.2
+  },
+  {
+   "at": "c5f",
+   "img": "gallery1881",
+   "from": "center@1.1",
+   "to": "center@1.16",
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.9-0.10",
+   "img": "sistine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.21-0.10",
+   "img": "sistine",
+   "from": "robe@1.0",
+   "to": "robe@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g",
+   "img": "sistine",
+   "from": "finger@1.6",
+   "to": "finger@1.68",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g.12-0.10",
+   "img": "sistine",
+   "from": "faces@2.0",
+   "to": "faces@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g.23-0.10",
+   "img": "sistine",
+   "from": "feet@1.3",
+   "to": "feet@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h",
+   "img": "visitors",
+   "from": "painting@1.5",
+   "to": "painting@1.57",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h.9-0.10",
+   "img": "visitors",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.2
+  },
+  {
+   "at": "c5i",
+   "img": "sistine",
+   "from": "faces@1.8",
+   "to": "faces@1.9",
+   "fade": 1.2
+  },
+  {
+   "at": "c5i.14-0.30",
+   "img": "sistine",
+   "from": "child@2.5",
+   "to": "child@2.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i$+0.60",
+   "img": "sistine",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold4$+0.20",
+   "to": "cold4$+2.30",
+   "kicker": "RAPHAEL · 1512–13",
+   "text": "The Sistine Madonna"
+  },
+  {
+   "type": "chapter",
+   "from": "cold4$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Look Up"
+  },
+  {
+   "type": "chapter",
+   "from": "c1g$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "The Coffin"
+  },
+  {
+   "type": "chapter",
+   "from": "c2g$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Sale"
+  },
+  {
+   "type": "chapter",
+   "from": "c3h$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "The Man Who Knew"
+  },
+  {
+   "type": "chapter",
+   "from": "c4h$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "What He Sees"
+  },
+  {
+   "type": "credit",
+   "from": "c1g.40+0.20",
+   "to": "c1g$+0.30",
+   "text": "Photo: Richard Peter, Deutsche Fotothek, CC BY-SA 3.0 de"
+  },
+  {
+   "type": "lower",
+   "from": "c2b+0.40",
+   "to": "c2b.10-0.30",
+   "text": "Pope Julius II",
+   "sub": "1443–1513 · PORTRAIT BY RAPHAEL, 1511"
+  },
+  {
+   "type": "label",
+   "from": "c2g+0.40",
+   "to": "c2g.12-0.30",
+   "text": "SAN SISTO, PIACENZA"
+  },
+  {
+   "type": "credit",
+   "from": "c2g.12+0.20",
+   "to": "c2g$+0.30",
+   "text": "Photo: Mongolo1984, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "label",
+   "from": "c3a+1.90",
+   "to": "c3a$+0.80",
+   "text": "A COPY HANGS THERE NOW"
+  },
+  {
+   "type": "credit",
+   "from": "c3a+1.90",
+   "to": "c3a$+0.80",
+   "text": "Photo: Gppaless, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "credit",
+   "from": "c3b+0.20",
+   "to": "c3b.14-0.30",
+   "text": "Photo: Mongolo1984, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "credit",
+   "from": "c3b.14+0.20",
+   "to": "c3b$+0.60",
+   "text": "Photo: Gppaless, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "lower",
+   "from": "c3c+0.40",
+   "to": "c3c.13-0.30",
+   "text": "Augustus III",
+   "sub": "KING OF POLAND, ELECTOR OF SAXONY"
+  },
+  {
+   "type": "label",
+   "from": "c3d+0.40",
+   "to": "c3d.11-0.30",
+   "text": "DRESDEN · 1747"
+  },
+  {
+   "type": "label",
+   "from": "c3f.13+0.30",
+   "to": "c3f$+0.20",
+   "text": "SOAP ADVERTISEMENT · 1898"
+  },
+  {
+   "type": "lower",
+   "from": "c3g.7+0.40",
+   "to": "c3g$+0.60",
+   "text": "Arthur Schopenhauer",
+   "sub": "1788–1860 · PORTRAIT, c. 1815"
+  },
+  {
+   "type": "label",
+   "from": "c4b+0.40",
+   "to": "c4b.5-0.30",
+   "text": "DRESDEN · 1945"
+  },
+  {
+   "type": "credit",
+   "from": "c4b+0.20",
+   "to": "c4b.5-0.30",
+   "text": "Photo: Richard Peter, Deutsche Fotothek, CC BY-SA 3.0 de"
+  },
+  {
+   "type": "credit",
+   "from": "c4b.16+0.20",
+   "to": "c4b.25-0.30",
+   "text": "Photo: Richard Peter, Deutsche Fotothek, CC BY-SA 3.0 de"
+  },
+  {
+   "type": "lower",
+   "from": "c4c.14+0.40",
+   "to": "c4c$+0.60",
+   "text": "Vasily Grossman",
+   "sub": "WRITER · 1905–1964"
+  },
+  {
+   "type": "label",
+   "from": "c4d.16+0.40",
+   "to": "c4d.30-0.30",
+   "text": "TREBLINKA · THE MEMORIAL"
+  },
+  {
+   "type": "credit",
+   "from": "c5a+1.90",
+   "to": "c5a$+0.60",
+   "text": "Photo: Gppaless, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "credit",
+   "from": "c5b+0.20",
+   "to": "c5b.22-0.30",
+   "text": "Photo: Mongolo1984, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "credit",
+   "from": "c5c+0.20",
+   "to": "c5d.14-0.30",
+   "text": "Photo: Gppaless, CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "type": "label",
+   "from": "c5d.14+0.40",
+   "to": "c5d.25-0.20",
+   "text": "ASSISI · c. 1295"
+  },
+  {
+   "type": "quote",
+   "from": "c5f.21",
+   "to": "c5f$+0.90",
+   "text": "The frightened gazes of the Infant Christ and his mother are directed … towards the back of the crucifix.",
+   "sub": "DRESDEN STATE ART COLLECTIONS, 2020"
+  },
+  {
+   "type": "credit",
+   "from": "c5h+0.20",
+   "to": "c5h$+0.60",
+   "text": "Photo: Richard Peter, Deutsche Fotothek, CC BY-SA 3.0 de"
+  },
+  {
+   "type": "end",
+   "from": "c5i$+5.90",
+   "to": "c5i$+25.90",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold4$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (23 Dec 2026): Domenico Scarlatti's Stabat Mater (the mother standing at the cross: the answer, hidden in the music) for the cold open and the looking, first note at 0 s; Lobo's funeral motet Versa est in luctum for the dead pope and the coffin (-12…-24 dB, so -4 dB); Vivaldi's Andante for two mandolins (Augustus's century) for the sale (-30…-38 dB, +7 dB); Chopin's E minor Prelude for Dresden, Grossman and Treblinka (-31…-40 dB, +6 dB); Scarlatti's 'Fac ut animae' (the last verse: when my body dies) for the cross and the ending: its loud close (-17…-20 dB, 100-129 s) lands under the closing frame and the end screen.",
+  "tracks": [
+   {
+    "file": "src/music/m_stabat.ogg",
+    "commons": "File:The Tudor Consort - 01 - Stabat Mater.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Domenico Scarlatti, Stabat Mater · The Tudor Consort (Free Music Archive), CC BY 3.0"
+   },
+   {
+    "file": "src/music/m_lobo.ogg",
+    "commons": "File:The Tudor Consort - 06 - Alonso Lobo - Versa est in Luctum.ogg",
+    "from": "c1g$-0.50",
+    "to": "c3a+1.50",
+    "start": 1.1,
+    "gain_db": -4,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Alonso Lobo, Versa est in luctum · The Tudor Consort (Free Music Archive), CC BY 3.0"
+   },
+   {
+    "file": "src/music/m_mandolins.ogg",
+    "commons": "File:The Modena Chamber Orchestra - Vivaldi's Concerto for 2 Mandolins in G major, RV 532 - II. Andante.ogg",
+    "from": "c2g$-0.50",
+    "to": "c4a+1.50",
+    "start": 0.93,
+    "gain_db": 7,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Vivaldi, Concerto for 2 Mandolins RV 532, Andante · The Modena Chamber Orchestra (Musopen), public domain"
+   },
+   {
+    "file": "src/music/m_prelude4.ogg",
+    "commons": "File:Ivan Ilić-Chopin Prelude Opus 28 n.4.ogg",
+    "from": "c3h$-0.50",
+    "to": "c5a+1.50",
+    "start": 0.54,
+    "gain_db": 6,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Chopin, Prelude Op. 28 No. 4 · Ivan Ilić, CC BY 3.0"
+   },
+   {
+    "file": "src/music/m_facut.ogg",
+    "commons": "File:The Tudor Consort - 09 - Fac ut animae.ogg",
+    "from": "c4h$-0.50",
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 1.5,
+    "fade_out": 8.0,
+    "credit": "Domenico Scarlatti, Stabat Mater: Fac ut animae · The Tudor Consort (Free Music Archive), CC BY 3.0"
+   }
+  ],
+  "drops": [
+   [
+    "c1d-0.90",
+    "c1d"
+   ],
+   [
+    "c4e-0.90",
+    "c4e"
+   ],
+   [
+    "c5c-0.90",
+    "c5c"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "The Sistine Madonna by Raphael, 1512/13, oil on canvas, 269.5 × 201 cm, Gemäldegalerie Alte Meister, Dresden (Gal.-Nr. 93)",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "The child and his mother have frightened gazes ('the frightened gazes of the Infant Christ and his mother'); the child's look is 'knowing', 'fear of death' (Ryza-Gersch, Stephan)",
+   "source": "https://gemaeldegalerie.skd.museum/en/exhibitions/raphael-and-the-madonna/ ; https://literaturkritik.de/koja-raffael-und-die-madonna,29149.html"
+  },
+  {
+   "claim": "The two angels at the lower edge are known even to people who don't know the painting; painted at the very end; copied on their own from about 1800 and marketed everywhere",
+   "source": "https://gemaeldegalerie.skd.museum/en/exhibitions/archiv/the-sistine-madonna/ ; https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "Raphael painted the open curtain, with its rod and rings; the vision happens in front of the viewer",
+   "source": "https://literaturkritik.de/koja-raffael-und-die-madonna,29149.html ; https://www.murrer-rahmen.de/en/blog/raphael-s-em-sistine-madonna-em-and-her-frames.html"
+  },
+  {
+   "claim": "The sky behind the Virgin is made of countless angels' heads",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "Mary strides out of heaven towards the earthly world, carrying the child; Pope Sixtus II shows her the way",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf ; https://literaturkritik.de/koja-raffael-und-die-madonna,29149.html"
+  },
+  {
+   "claim": "In Raphael's Madonna del Cardellino (Uffizi) the children play with a goldfinch",
+   "source": "https://www.uffizi.it/en/artworks/mary-christ-and-the-young-john-the-baptist-known-as-the-madonna-of-the-goldfinch"
+  },
+  {
+   "claim": "Sixtus II was a pope and martyr of the 3rd century; Saint Barbara kneels opposite; both were venerated at the high altar of San Sisto",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "Sixtus's right hand, sharply foreshortened, points out of the picture, at the crucifix on the choir screen",
+   "source": "https://literaturkritik.de/koja-raffael-und-die-madonna,29149.html"
+  },
+  {
+   "claim": "Pope Julius II almost certainly ordered the painting himself after Piacenza joined the Papal States (news reached the Vatican in July 1512); he died in February 1513, when it was probably finished",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "Raphael's portrait of Julius II, National Gallery, London",
+   "source": "https://www.nationalgallery.org.uk/paintings/raphael-portrait-of-pope-julius-ii"
+  },
+  {
+   "claim": "Hubert Grimme asked what the wooden strip under the two putti was, and argued that the picture was made for a pope's lying in state, resting on the coffin, the Madonna approaching the papal coffin in clouds; Walter Benjamin repeats it as established in 'The Work of Art in the Age of Mechanical Reproduction'",
+   "source": "https://monoskop.org/images/9/9f/Benjamin_Walter_1936_1980_Das_Kunstwerk_im_Zeitalter_seiner_technischen_Reproduzierbarkeit_Dritte_Fassung.pdf ; https://web.mit.edu/allanmc/www/benjamin.pdf"
+  },
+  {
+   "claim": "The museum: the painting was meant for the monastery church of San Sisto in Piacenza, on the high altar at the latest by the 1514 consecration; Vasari (1550, 1568): painted 'for the Black Friars of S. Sisto in Piacenza ... the picture for their high-altar'",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf ; https://www.gutenberg.org/files/28420/28420-8.txt ; https://www.murrer-rahmen.de/en/blog/raphael-s-em-sistine-madonna-em-and-her-frames.html"
+  },
+  {
+   "claim": "For almost 250 years the painting went almost unnoticed in Piacenza",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf ; https://gemaeldegalerie.skd.museum/en/exhibitions/archiv/the-sistine-madonna/"
+  },
+  {
+   "claim": "The monks sold it because they were short of money; the negotiations took almost two years; it went to Augustus III, Elector of Saxony and King of Poland",
+   "source": "https://literaturkritik.de/koja-raffael-und-die-madonna,29149.html ; https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf ; https://www.murrer-rahmen.de/en/blog/raphael-s-em-sistine-madonna-em-and-her-frames.html"
+  },
+  {
+   "claim": "It was taken from its frame on 1 December 1753, travelled upright in a box in winter and was unpacked in the Dresden palace on 1 March 1754",
+   "source": "https://www.murrer-rahmen.de/en/blog/raphael-s-em-sistine-madonna-em-and-her-frames.html ; https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "The legend that Augustus moved his throne aside, 'Make room for the great Raphael!' (Menzel's pastel, 1855/59, records the legendary saying)",
+   "source": "https://gemaeldegalerie.skd.museum/en/exhibitions/archiv/the-sistine-madonna/ ; https://apollo-magazine.com/?p=947623"
+  },
+  {
+   "claim": "The Sistine Madonna used to sell soap: B. T. Babbitt advertising print, 1898",
+   "source": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/09500/09551v.jpg"
+  },
+  {
+   "claim": "Schopenhauer spoke of the 'horrified gazing of the child Jesus'",
+   "source": "https://literaturkritik.de/koja-raffael-und-die-madonna,29149.html"
+  },
+  {
+   "claim": "Freud's patient 'Dora' (Ida Bauer, born 1882, treated in 1900) went to the Dresden gallery alone and 'remained two hours in front of the Sistine Madonna, rapt in silent admiration'; asked what pleased her, she could find no clear answer; 'At last she said: The Madonna' (SE VII, 96)",
+   "source": "https://www.lacanonline.com/2014/08/the-dora-parallax/"
+  },
+  {
+   "claim": "Dresden was bombed on 13-15 February 1945; the painting had been moved out and was found by Soviet troops in a tunnel in a sandstone quarry; it reached Moscow in August 1945 and stayed there ten years",
+   "source": "https://www.gw2ru.com/arts/3980-ussr-return-trophey-dresden-gallery ; https://www.currenttime.tv/a/rabinovich-in-dresden/30432348.html ; https://apollo-magazine.com/?p=947623"
+  },
+  {
+   "claim": "In 1955, before the return to Dresden, the paintings were shown at the Pushkin Museum from 2 May to 20 August",
+   "source": "https://www.tretyakovgallerymagazine.com/articles/1-2020-66/sistine-madonna-dresden-and-moscow ; https://www.gw2ru.com/arts/3980-ussr-return-trophey-dresden-gallery"
+  },
+  {
+   "claim": "Vasily Grossman was Jewish; his mother was murdered with the Jews of Berdichev in 1941; he was an atheist; he saw the painting in Moscow in 1955 and linked the faces of mother and child to Treblinka",
+   "source": "https://ahc.leeds.ac.uk/fine-art/events/event/2491/ukraine-on-my-mind-raphael-after-the-holocaust ; https://jewishreviewofbooks.com/articles/164/lucky-grossman/"
+  },
+  {
+   "claim": "Grossman reached the ruins of Treblinka with the Red Army in 1944; he kept on his desk until the end of his life a child's building block he found there",
+   "source": "https://lareviewofbooks.org/article/vasily-grossman-from-front-line-stalingrad-treblinka-reporting/"
+  },
+  {
+   "claim": "Grossman, 'The Sistine Madonna' (1955, trans. Robert Chandler): he knew her 'by the look in her eyes' and recognised her son 'by the strange, unchildlike look on his own face'; 'This was how mothers and children looked ... when they saw ... the white walls of the Treblinka gas chambers'",
+   "source": "https://jewishreviewofbooks.com/articles/164/lucky-grossman/ ; https://ahc.leeds.ac.uk/fine-art/events/event/2491/ukraine-on-my-mind-raphael-after-the-holocaust ; https://ussrsimulation2.wordpress.com/2014/02/25/teaching-a-class/"
+  },
+  {
+   "claim": "Andreas Prater first explained the gaze in 1991 by the crucifix on the choir screen of San Sisto, opposite the altarpiece; the screen that divided off the monks' choir and the crucifix are gone",
+   "source": "https://literaturkritik.de/koja-raffael-und-die-madonna,29149.html ; https://gemaeldegalerie.skd.museum/en/exhibitions/raphael-and-the-madonna/"
+  },
+  {
+   "claim": "In San Sisto mother and child looked towards the back of the crucifix",
+   "source": "https://gemaeldegalerie.skd.museum/en/exhibitions/raphael-and-the-madonna/ ; https://literaturkritik.de/koja-raffael-und-die-madonna,29149.html"
+  },
+  {
+   "claim": "The Institution of the Crib at Greccio (Upper Church, Assisi, attributed to Giotto) shows a crucifix on a choir screen from behind",
+   "source": "https://www.finestresullarte.info/en/works-and-artists/the-greccio-nativity-scene-of-st-francis-according-to-giotto"
+  },
+  {
+   "claim": "From 4 December 2020 to May 2021 the Dresden gallery installed the painting opposite a recreated choir screen with a crucifix: 'The frightened gazes of the Infant Christ and his mother are directed – as formerly in the abbey church of San Sisto in Piacenza – towards the back of the crucifix'",
+   "source": "https://gemaeldegalerie.skd.museum/en/exhibitions/raphael-and-the-madonna/"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "Baby Jesus Just Saw How He Will DIE",
+   "Why Is Baby Jesus So TERRIFIED?"
+  ],
+  "description_lead": "Raphael's Sistine Madonna (1512–1513, Gemäldegalerie Alte Meister, Dresden) is famous for the two bored angels at the bottom. Look up, and the mother and child are frightened. Pope Julius II almost certainly ordered the picture for the high altar of San Sisto, a monastery church in Piacenza. In 1754 the monks, short of money, sold it to Augustus III of Saxony and Poland, and it lost the thing it was painted to face. The philosopher Schopenhauer wrote of the child's horrified stare; Freud's patient 'Dora' stood in front of it for two hours and could not say why; Walter Benjamin repeated a theory that it was made for a dead pope's coffin; and in Moscow in 1955 the writer Vasily Grossman recognised the child's 'strange, unchildlike look' from Treblinka. In 1991 the art historian Andreas Prater explained the gaze: a crucifix stood on the choir screen opposite the altar. In 2020 the Dresden museum rebuilt that screen, and the frightened eyes met the cross again.",
+  "hashtags": [
+   "#arthistory",
+   "#raphael",
+   "#sistinemadonna"
+  ],
+  "credits": [
+   "Raphael, The Sistine Madonna (Gemäldegalerie Alte Meister, Dresden; Google Arts & Culture), Self-Portrait and Madonna del Cardellino (Uffizi), Small Cowper Madonna (National Gallery of Art, Washington), Portrait of Pope Julius II and The Mond Crucifixion (National Gallery, London): public domain, via Wikimedia Commons.",
+   "Louis de Silvestre, Portrait of Augustus III; Bernardo Bellotto, The Neumarkt in Dresden, 1747; view of the Dresden gallery, 1830; Karl Louis Preusser, In the Dresden Gallery, 1881; Ludwig Sigismund Ruhl, Arthur Schopenhauer, 1815; Max Halberstadt, Sigmund Freud, c. 1921; B. T. Babbitt advertising print, 1898 (Library of Congress); Vasily Grossman, Ogonyok, 1941; Institution of the Crib at Greccio, attributed to Giotto (Assisi); the Treblinka memorial, photo by Little Savage; cloister of San Sisto, photo by Andreaberselli (CC0): public domain or CC0, via Wikimedia Commons.",
+   "San Sisto, Piacenza, interior: photo Mongolo1984, CC BY-SA 4.0; the copy of the Sistine Madonna in San Sisto: photo Gppaless, CC BY-SA 4.0; Dresden from the town hall tower, 1945, and visitors in the Dresden gallery: photos Richard Peter, Deutsche Fotothek, CC BY-SA 3.0 de: via Wikimedia Commons.",
+   "Music: Domenico Scarlatti, Stabat Mater (Stabat Mater; Fac ut animae) and Alonso Lobo, Versa est in luctum · The Tudor Consort (Free Music Archive), CC BY 3.0; Vivaldi, Concerto for 2 Mandolins RV 532, Andante · The Modena Chamber Orchestra (Musopen), public domain; Chopin, Prelude Op. 28 No. 4 · Ivan Ilić, CC BY 3.0: via Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "sistine",
+   "focus": [
+    0.465,
+    0.195
+   ],
+   "span": 0.23,
+   "at": [
+    0.52,
+    0.46
+   ]
+  },
+  "intro_chapter": "The Child's Eyes",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://gemaeldegalerie.skd.museum/en/exhibitions/raphael-and-the-madonna/",
+   "https://gemaeldegalerie.skd.museum/en/exhibitions/archiv/the-sistine-madonna/",
+   "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf",
+   "https://literaturkritik.de/koja-raffael-und-die-madonna,29149.html",
+   "https://www.murrer-rahmen.de/en/blog/raphael-s-em-sistine-madonna-em-and-her-frames.html",
+   "https://www.nationalgallery.org.uk/paintings/raphael-portrait-of-pope-julius-ii",
+   "https://www.gutenberg.org/files/28420/28420-8.txt",
+   "https://web.mit.edu/allanmc/www/benjamin.pdf",
+   "https://www.lacanonline.com/2014/08/the-dora-parallax/",
+   "https://apollo-magazine.com/?p=947623",
+   "https://www.tretyakovgallerymagazine.com/articles/1-2020-66/sistine-madonna-dresden-and-moscow",
+   "https://www.gw2ru.com/arts/3980-ussr-return-trophey-dresden-gallery",
+   "https://ahc.leeds.ac.uk/fine-art/events/event/2491/ukraine-on-my-mind-raphael-after-the-holocaust",
+   "https://jewishreviewofbooks.com/articles/164/lucky-grossman/",
+   "https://lareviewofbooks.org/article/vasily-grossman-from-front-line-stalingrad-treblinka-reporting/",
+   "https://www.finestresullarte.info/en/works-and-artists/the-greccio-nativity-scene-of-st-francis-according-to-giotto"
+  ],
+  "pinned_comment": "The mist behind the Virgin is made of angels' faces, dozens of them. Most people never notice.\n\nWhen you look at the child's eyes, what do YOU see: fear, or something else? 👁️"
+ },
+ "chirp_ipa": {
+  "Sisto": "ˈsisto",
+  "Piacenza": "pjaˈtʃɛntsa",
+  "Schopenhauer": "ˈʃoːpn̩ˌhaʊɐ",
+  "Dresden": "ˈdʁeːsdn̩",
+  "Vasily": "vɐˈsʲilʲɪj",
+  "Grossman": "ˈɡrosmən",
+  "Treblinka": "trɛˈblinka",
+  "Assisi": "asˈsizi",
+  "Sigmund": "ˈziːkmʊnt",
+  "Freud": "fʁɔʏt",
+  "Raphael": "ˈræfeɪəl",
+  "Raphael's": "ˈræfeɪəlz",
+  "Sixtus": "ˈsɪkstəs",
+  "San": "san"
+ }
+}
