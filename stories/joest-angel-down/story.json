@@ -1,0 +1,296 @@
+{
+ "slug": "joest-angel-down",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "say": {
+  "350": "three hundred and fifty"
+ },
+ "nocap": [],
+ "sfx": [],
+ "hook_type": "time-gap",
+ "teaser": "The angel doctors noticed after 500 years",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_silent.mp3",
+    "commons": "File:Silent Night - Singing Sergeants - United States Air Force Band.mp3",
+    "from": 0,
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Gruber, Silent Night · United States Air Force Band, Singing Sergeants, public domain"
+   }
+  ]
+ },
+ "ipa": {},
+ "chirp_ipa": {},
+ "respell": {},
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This angel appears to have *Down syndrome.*",
+     0.38,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "doctors",
+   "perf": [
+    [
+     "Two doctors spotted how different this face is.",
+     0.38,
+     0.96
+    ]
+   ]
+  },
+  {
+   "id": "gap",
+   "perf": [
+    [
+     "It was painted some 350 years before Doctor Down described the condition.",
+     0.38,
+     0.98
+    ]
+   ]
+  },
+  {
+   "id": "unknown",
+   "perf": [
+    [
+     "We don't know who posed, or who painted it.",
+     0.38,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "But the artist placed this angel beside *Mary,* at Christ's birth.",
+     0.38,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Metropolitan Museum of Art, in New York.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "THE MET · NEW YORK"
+  },
+  {
+   "type": "ring",
+   "at": "doctors.1",
+   "to": "doctors$+0.2",
+   "img": "painting",
+   "point": "face",
+   "rx": 170,
+   "ry": 200,
+   "rot": 0
+  }
+ ],
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:The Adoration of the Christ Child MET DT8852.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "angel": [
+     0.407,
+     0.585
+    ],
+    "face": [
+     0.405,
+     0.561
+    ],
+    "others": [
+     0.475,
+     0.595
+    ],
+    "shepherd": [
+     0.485,
+     0.35
+    ],
+    "pair": [
+     0.4,
+     0.6
+    ],
+    "singers": [
+     0.33,
+     0.13
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "meta": {
+  "painter": "Follower of Jan Joest of Kalkar",
+  "born": 1480,
+  "died": 1560,
+  "painting": "The Adoration of the Christ Child",
+  "year": "c. 1515",
+  "museum": "Metropolitan Museum of Art",
+  "city": "New York",
+  "image": "painting",
+  "image_credit": "The Metropolitan Museum of Art, New York, Open Access (CC0), via Wikimedia Commons"
+ },
+ "rights": {
+  "creator_died": 1560,
+  "note": "Anonymous follower of Jan Joest, active c. 1515 (Met 1982.60.22): long dead; the born/died years are conservative placeholders, not documented dates. Met Open Access image, CC0. Music: Gruber (d. 1863), U.S. Air Force Band recording, public domain."
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "angel@4.3",
+   "to": "angel@4.1"
+  },
+  {
+   "at": "doctors-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "others@2.5",
+   "to": "others@2.6"
+  },
+  {
+   "at": "gap-0.12",
+   "img": "painting",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "sway": 0.006
+  },
+  {
+   "at": "unknown-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "angel@2.9",
+   "to": "angel@3.05"
+  },
+  {
+   "at": "payoff-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "pair@1.9",
+   "to": "pair@1.75",
+   "hit": "big"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "angel@4.1",
+   "to": "angel@4.3"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Adoration of the Christ Child, follower of Jan Joest of Kalkar (active c. 1515), oil on wood, 104.1 x 71.8 cm, Met 1982.60.22, Jack and Belle Linsky Collection; on view in Gallery 537",
+   "source": "https://www.metmuseum.org/art/collection/search/436781"
+  },
+  {
+   "claim": "The Met's catalogue entry [2012]: 'Of special note are the angel next to the Virgin and the shepherd at the center embracing a column who appear to show the facial abnormalities of Down's Syndrome, and may be an early representation of this phenomenon' (narrated with the museum's hedge: 'appears to have')",
+   "source": "https://www.metmuseum.org/art/collection/search/436781 ; https://pubmed.ncbi.nlm.nih.gov/12522800/"
+  },
+  {
+   "claim": "Levitas and Reid, 'An angel with Down syndrome in a sixteenth century Flemish Nativity painting', Am J Med Genet A 116A:399-405, 2003: 'one angelic figure appears distinctly different from other individuals in the painting with an appearance of Down syndrome'",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/12522800/ ; https://doi.org/10.1002/ajmg.a.10043"
+  },
+  {
+   "claim": "Down's paper describing the condition appeared in 1866, about 350 years after c. 1515; it came to be called Down's syndrome only from the 1960s (Lancet, 1961)",
+   "source": "https://embryo.asu.edu/pages/john-langdon-down-1828-1896 ; https://www.cambridge.org/core/blog/2020/11/23/how-did-down-syndrome-get-its-name"
+  },
+  {
+   "claim": "The painter is unknown: the Met thinks it 'more likely painted by a close follower of Joest'; the entry names no sitter for the angel, and Levitas and Reid only raise questions about the status of such a person in late medieval times",
+   "source": "https://www.metmuseum.org/art/collection/search/436781 ; https://pubmed.ncbi.nlm.nih.gov/12522800/"
+  },
+  {
+   "claim": "The scene is Christ's birth at night after Saint Bridget's vision, with the light coming from the Child; the angel in question is 'next to the Virgin'",
+   "source": "https://www.metmuseum.org/art/collection/search/436781"
+  }
+ ],
+ "cover": {
+  "question": "Why is this angel <i>different</i>?",
+  "name": "FOLLOWER OF JAN JOEST",
+  "work": "The Adoration of the Christ Child, c. 1515",
+  "focus": [
+   0.415,
+   0.565
+  ],
+  "span": 0.34,
+  "answered_by": "The angel beside Mary appears to have Down syndrome (Met catalogue; Levitas and Reid 2003), painted about 350 years before Dr Down described the condition"
+ },
+ "caption": "This angel appears to have Down syndrome. 👁️\n\nLook at the face just behind Mary's shoulder, in a night Nativity painted around 1515. The angels beside it share the same long, delicate features. This one doesn't.\n\nIn 2003 Andrew Levitas and Cheryl Reid wrote in the American Journal of Medical Genetics that this angel has \"an appearance of Down syndrome\", and that the painting may be one of the earliest European images of it. The Metropolitan Museum of Art mentions their reading in its own catalogue entry. It can't be proven from a painting, and we don't know who posed, or if anyone did.\n\nJohn Langdon Down described the condition in 1866, about 350 years after the painting was made. The artist's name is lost too: the museum calls them a follower of Jan Joest of Kalkar.\n\nBut we can all see where this angel was placed: beside Mary, a step from the newborn Christ, lit by the light that comes from the Child.\n\nP.S. The museum says the shepherd hugging the column in the background appears to have the same features.\n\nHad you noticed the angel? 👁️",
+ "caption_short": "This angel, painted around 1515, appears to have Down syndrome. 👁️",
+ "youtube_title": "Why Is This Angel Different? | The Adoration of the Christ Child",
+ "hashtags": [
+  "#janjoest",
+  "#adorationofthechristchild",
+  "#nativity",
+  "#metmuseum",
+  "#newyork",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#downsyndrome",
+  "#christmasart"
+ ],
+ "hashtags_instagram": [
+  "#nativity",
+  "#downsyndrome",
+  "#arthistory",
+  "#metmuseum",
+  "#christmasart"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#nativity",
+  "#downsyndrome",
+  "#historytok"
+ ]
+}
