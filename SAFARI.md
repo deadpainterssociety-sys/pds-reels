@@ -593,3 +593,13 @@ channel whose other episodes sit at 3–62k); art decoded · Einstein's tongue p
 Queen Victoria painting vs camera · 1.4M · 40× · 36 s both close by restating the opening claim.
 Test: the next 4 F5 Shorts (two with the echo, two without), compared on VVSA and on AVD % (the echo should push AVD %
 past 100 % if the replay feels seamless).
+
+### Lab addendum, 24 Dec (numbers only)
+
+The runner got no video for its 8 dossiers. Entries not covered above are not for us: Artelic's Paul McCarthy *Tree*
+(457k, 13.8×, living artist), Pillar-Biter wood carving (260k, 7.8×, sculpture) and Ron Francis (181k, 5.5×, living
+painter); Art, explained. "Werewolves vs Asia" (242k, 8.9×); Old_History01's art performance; Jesse Speaks' Uber story;
+3 more Samita "Rate this painting".
+The brief proposes the echo ending (P1) with two changes: it starts only after E6's last Short (29 Dec), so it doesn't
+blur the test, and all 4 trial Shorts use it, compared with E6's 14 (two against two would be too few).
+Ours, F5 so far (n = 5 with 72-h data): median 1,048 views, VVSA 33.1 %, 14 s / 60 % viewed. Grünewald 2,996 views, 40 subs.
