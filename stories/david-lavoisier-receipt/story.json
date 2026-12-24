@@ -1,0 +1,715 @@
+{
+ "slug": "david-lavoisier-receipt",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.6,
+ "formula": "F1",
+ "format": "reel",
+ "hook_type": "craft",
+ "related_long": "david-lavoisier-long",
+ "teaser": "The tax man who paid more than the king",
+ "images": {
+  "couple": {
+   "file": "src/couple.jpg",
+   "commons": "File:David - Portrait of Monsieur Lavoisier and His Wife.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "him": [
+     0.61,
+     0.41
+    ],
+    "himup": [
+     0.61,
+     0.455
+    ],
+    "her": [
+     0.47,
+     0.3
+    ],
+    "both": [
+     0.55,
+     0.4
+    ],
+    "cloth": [
+     0.7,
+     0.72
+    ],
+    "instr": [
+     0.86,
+     0.5
+    ],
+    "pen": [
+     0.62,
+     0.58
+    ],
+    "flask": [
+     0.83,
+     0.86
+    ],
+    "gilt": [
+     0.6,
+     0.8
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "louis": {
+   "file": "src/louis.jpg",
+   "commons": "File:Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793), revêtu du grand costume royal en 1779 - Google Art Project.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.3
+    ],
+    "faceup": [
+     0.52,
+     0.37
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "brutus": {
+   "file": "src/brutus.jpg",
+   "commons": "File:David Brutus.jpg",
+   "points": {
+    "brutus": [
+     0.19,
+     0.62
+    ],
+    "women": [
+     0.75,
+     0.55
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "fermes": {
+   "file": "src/fermes.jpg",
+   "commons": "File:La cour de l'Horloge à l'Hotel des Fermes, Paris Musées 20231004090732.jpg",
+   "points": {
+    "door": [
+     0.53,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.48
+    ]
+   }
+  },
+  "david": {
+   "file": "src/david.jpg",
+   "commons": "File:Jacques-Louis David - Self-portrait, 1794.jpg",
+   "points": {
+    "face": [
+     0.52,
+     0.25
+    ],
+    "faceup": [
+     0.52,
+     0.34
+    ],
+    "center": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  "porter": {
+   "file": "src/porter.jpg",
+   "commons": "File:Études prises dans le bas peuple ou les Cris de Paris - Crocheteur.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.48
+    ],
+    "face": [
+     0.47,
+     0.3
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This tax man paid his painter",
+     0.25,
+     0.95
+    ],
+    [
+     "more than the *king* did.",
+     0.5,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "size",
+   "perf": [
+    [
+     "The canvas is almost nine feet tall.",
+     0.35,
+     0.95
+    ],
+    [
+     "Private citizens rarely got *that.*",
+     0.5,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "velvet",
+   "perf": [
+    [
+     "Now look at the table.",
+     0.35,
+     0.94
+    ],
+    [
+     "Nobody does chemistry",
+     0.15,
+     0.94
+    ],
+    [
+     "on red *velvet.*",
+     0.5,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "who",
+   "perf": [
+    [
+     "Antoine Lavoisier was a great chemist.",
+     0.35,
+     0.94
+    ],
+    [
+     "His *money* came from somewhere else.",
+     0.5,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "farm",
+   "perf": [
+    [
+     "He belonged to a private company",
+     0.2,
+     0.95
+    ],
+    [
+     "that collected the king's *taxes,*",
+     0.3,
+     0.9
+    ],
+    [
+     "and took a large cut.",
+     0.55,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "david",
+   "perf": [
+    [
+     "In 1788,",
+     0.2,
+     0.94
+    ],
+    [
+     "he was painted by Jacques-Louis David.",
+     0.45,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "king",
+   "perf": [
+    [
+     "For this Roman tragedy,",
+     0.25,
+     0.94
+    ],
+    [
+     "he charged the king",
+     0.2,
+     0.95
+    ],
+    [
+     "6,000 *livres.*",
+     0.55,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "receipt",
+   "perf": [
+    [
+     "A receipt shows what the tax man paid.",
+     0.4,
+     0.94
+    ],
+    [
+     "*7,000.*",
+     0.8,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "wage",
+   "perf": [
+    [
+     "A day laborer would have needed",
+     0.2,
+     0.95
+    ],
+    [
+     "more than seventeen *years*",
+     0.2,
+     0.86
+    ],
+    [
+     "to earn that.",
+     0.6,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "again",
+   "perf": [
+    [
+     "Look at him again.",
+     0.4,
+     0.92
+    ],
+    [
+     "The king's money bought a Roman hero.",
+     0.35,
+     0.94
+    ],
+    [
+     "The tax man's bought *himself.*",
+     0.9,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "film",
+   "perf": [
+    [
+     "The whole story is a film on our channel.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Metropolitan Museum of Art, in New York.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "1788": "seventeen eighty-eight",
+  "6,000": "six thousand",
+  "7,000": "seven thousand"
+ },
+ "ipa": {
+  "Lavoisier": "ləvwˈɑːzieɪ",
+  "Jacques-Louis": "ʒˈɑːk lwˈiː",
+  "David": "dɑːvˈiːd",
+  "livres": "lˈiːvɹə",
+  "Antoine": "ɑːntwˈɑːn"
+ },
+ "chirp_ipa": {
+  "Lavoisier": "lavwaˈzje",
+  "Jacques-Louis": "ʒak ˈlwi",
+  "David": "daˈvid",
+  "livres": "ˈlivʁ",
+  "Antoine": "ɑ̃ˈtwan"
+ },
+ "respell": {
+  "Lavoisier": "lah-vwah-ZYAY",
+  "Jacques-Louis": "zhahk-LWEE",
+  "David": "dah-VEED",
+  "livres": "LEE-vruh",
+  "Antoine": "ahn-TWAHN"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "couple",
+   "from": "himup@2.6",
+   "to": "himup@2.4",
+   "kind": "image"
+  },
+  {
+   "at": "hook.8-0.05",
+   "img": "couple",
+   "from": "both@1.5",
+   "to": "both@1.6",
+   "hit": "small"
+  },
+  {
+   "at": "size-0.1",
+   "img": "couple",
+   "from": "center@0.74",
+   "to": "center@0.77",
+   "kind": "image",
+   "frame": true,
+   "hit": "big"
+  },
+  {
+   "at": "size.7-0.05",
+   "img": "couple",
+   "from": "both@1.4",
+   "to": "both@1.5"
+  },
+  {
+   "at": "velvet-0.1",
+   "img": "couple",
+   "from": "cloth@1.5",
+   "to": "cloth@1.6"
+  },
+  {
+   "at": "velvet.5-0.05",
+   "img": "couple",
+   "from": "instr@2.2",
+   "to": "instr@2.35",
+   "kind": "image"
+  },
+  {
+   "at": "velvet.8-0.05",
+   "img": "couple",
+   "from": "flask@2.0",
+   "to": "flask@2.1",
+   "kind": "image"
+  },
+  {
+   "at": "who-0.1",
+   "img": "couple",
+   "from": "himup@2.0",
+   "to": "himup@2.15"
+  },
+  {
+   "at": "who.6-0.05",
+   "img": "couple",
+   "from": "pen@2.2",
+   "to": "pen@2.35",
+   "kind": "image"
+  },
+  {
+   "at": "farm-0.1",
+   "img": "fermes",
+   "from": "door@1.25",
+   "to": "door@1.35",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "farm.6-0.05",
+   "img": "louis",
+   "from": "faceup@1.7",
+   "to": "faceup@1.8",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "farm.11-0.05",
+   "img": "couple",
+   "from": "himup@2.3",
+   "to": "himup@2.45",
+   "kind": "image"
+  },
+  {
+   "at": "david-0.1",
+   "img": "couple",
+   "from": "both@1.7",
+   "to": "both@1.8",
+   "kind": "image"
+  },
+  {
+   "at": "david.4-0.05",
+   "img": "david",
+   "from": "faceup@1.4",
+   "to": "faceup@1.5",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "king-0.1",
+   "img": "brutus",
+   "from": "center@0.42",
+   "to": "center@0.45",
+   "kind": "image",
+   "frame": true,
+   "dim": -0.3
+  },
+  {
+   "at": "king.4-0.05",
+   "img": "brutus",
+   "from": "brutus@1.3",
+   "to": "brutus@1.4",
+   "kind": "image",
+   "dim": -0.4
+  },
+  {
+   "at": "king.7-0.05",
+   "img": "louis",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "kind": "image",
+   "gray": 1
+  },
+  {
+   "at": "receipt-0.1",
+   "img": "couple",
+   "from": "pen@1.9",
+   "to": "pen@2.05",
+   "kind": "image"
+  },
+  {
+   "at": "receipt.8-0.05",
+   "img": "couple",
+   "from": "himup@2.5",
+   "to": "himup@2.65",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "wage-0.1",
+   "img": "porter",
+   "from": "center@1.0",
+   "to": "center@1.07",
+   "kind": "image",
+   "gray": 1,
+   "dim": 0.25
+  },
+  {
+   "at": "wage.6-0.05",
+   "img": "porter",
+   "from": "face@1.5",
+   "to": "face@1.6",
+   "kind": "image",
+   "gray": 1,
+   "dim": 0.25
+  },
+  {
+   "at": "again-0.1",
+   "img": "couple",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "again.4-0.05",
+   "img": "brutus",
+   "from": "brutus@1.4",
+   "to": "brutus@1.5",
+   "kind": "image",
+   "dim": -0.4
+  },
+  {
+   "at": "again.11-0.05",
+   "img": "couple",
+   "from": "himup@2.2",
+   "to": "himup@2.35"
+  },
+  {
+   "at": "film-0.1",
+   "img": "couple",
+   "from": "center@1.05",
+   "to": "center@1.1",
+   "sway": 0.006
+  },
+  {
+   "at": "ending-0.1",
+   "img": "couple",
+   "from": "both@1.6",
+   "to": "both@1.7"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "king",
+   "to": "king.4-0.05",
+   "text": "DAVID'S BRUTUS · 1789"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "THE MET · NEW YORK"
+  }
+ ],
+ "nocap": [],
+ "music": {
+  "transpose": -3,
+  "bar": 4.5,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    40,
+    47,
+    56
+   ]
+  ],
+  "sections": {
+   "cold": [
+    "farm-0.2",
+    "king$+0.2"
+   ],
+   "choir": [
+    "again-0.1",
+    "again$+0.5"
+   ]
+  },
+  "heartbeat": [
+   "receipt",
+   "receipt.8-0.15"
+  ]
+ },
+ "sfx": [
+  {
+   "at": "king.8",
+   "fx": "tick",
+   "gain": 0.3
+  }
+ ],
+ "meta": {
+  "painter": "Jacques-Louis David",
+  "born": 1748,
+  "died": 1825,
+  "painting": "Antoine-Laurent Lavoisier and Marie-Anne Lavoisier",
+  "year": "1788",
+  "museum": "Metropolitan Museum of Art",
+  "city": "New York",
+  "image": "couple",
+  "image_credit": "The Metropolitan Museum of Art, New York, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1825,
+  "note": "David d. 1825, Callet d. 1823, Bouchardon d. 1762 (Cris de Paris etchings after his drawings): public domain. Paris Musées view of the Hôtel des Fermes: CC0. Music: our own score."
+ },
+ "cover": {
+  "question": "Who outspent <i>the king</i>?",
+  "name": "JACQUES-LOUIS DAVID",
+  "work": "Antoine-Laurent and Marie-Anne Lavoisier, 1788",
+  "focus": [
+   0.64,
+   0.405
+  ],
+  "span": 0.36,
+  "answered_by": "Lavoisier, a tax collector: his receipt of 16 Dec 1788 is for 7,000 livres; David charged Louis XVI 6,000 for Brutus (Met catalogue entry)"
+ },
+ "facts": [
+  {
+   "claim": "'David's payment of 7,000 livres is recorded in a receipt dated December 16, 1788 (Grimaux 1888 and Brière 1909). This was a huge sum: David had charged Louis XVI only 6,000 livres for The Lictors Returning to Brutus the Bodies of His Sons (Musée du Louvre, Paris)' (Met catalogue entry). The comparison is with this one royal picture",
+   "source": "https://www.metmuseum.org/art/collection/search/436106"
+  },
+  {
+   "claim": "The canvas is 259.7 x 194.6 cm (102 1/4 in., about 8 ft 6 in: 'almost nine feet'); 'Full-length standing portraits of private citizens are rare in French eighteenth-century painting' (Met)",
+   "source": "https://www.metmuseum.org/art/collection/search/436106"
+  },
+  {
+   "claim": "The red velvet cloth is 'inappropriate for messy scientific experiments' and the instruments 'would not necessarily be used together' (Met)",
+   "source": "https://www.metmuseum.org/art/collection/search/436106"
+  },
+  {
+   "claim": "Lavoisier is known as the founder of modern chemistry; the couple's 'income and social standing came from Lavoisier's own position of fermier-général' (Met)",
+   "source": "https://www.metmuseum.org/art/collection/search/436106"
+  },
+  {
+   "claim": "In 1768 he joined the Ferme générale, which collected taxes on behalf of the monarchy under six-year contracts; its members 'took home large bonuses for themselves' (Science History Institute)",
+   "source": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/"
+  },
+  {
+   "claim": "Jacques-Louis David painted the portrait in 1788 and painted Brutus (Louvre, 1789) for Louis XVI",
+   "source": "https://www.metmuseum.org/art/collection/search/436106"
+  },
+  {
+   "claim": "An income of 400 livres a year was 'an amount higher than the annual earnings of a day laborer' in 1789 (Derejski, Studia Historiae Oeconomicae 42/2, 2024, p. 31): 7,000 / 400 = 17.5, so more than seventeen years' pay",
+   "source": "https://pressto.amu.edu.pl/index.php/sho/article/download/45439/37353/107176"
+  },
+  {
+   "claim": "It is in the Metropolitan Museum of Art, New York (1977.10, Wrightsman gift)",
+   "source": "https://www.metmuseum.org/art/collection/search/436106"
+  }
+ ],
+ "caption": "This tax man paid his painter more than the king did.\n\nJacques-Louis David painted Antoine Lavoisier and his wife Marie-Anne in 1788, on a canvas almost nine feet tall. The Met notes that full-length portraits of private citizens were rare in France, and that a red velvet cloth is no place for messy experiments.\n\nLavoisier is remembered as the founder of modern chemistry. But his income came from the General Farm, the private company that collected taxes for the crown and kept a rich share for its members.\n\nA receipt dated 16 December 1788 records the price of the portrait: 7,000 livres. For the huge Brutus now in the Louvre, David had charged Louis XVI only 6,000. A day laborer earned less than 400 livres a year, so this picture cost more than seventeen years of work.\n\nP.S. The woman leaning on his shoulder drew the illustrations for his great book on chemistry.\n\n🎬 The whole story is a film on our YouTube channel: “The Tax Man Under This Painting Lost His HEAD”\n\n👁️ Did you notice the velvet?",
+ "caption_short": "This tax man paid his painter more than the king did 👁️ David's portrait of the Lavoisiers",
+ "youtube_title": "Who Outspent the King? Jacques-Louis David's Lavoisier Portrait",
+ "hashtags_instagram": [
+  "#jacqueslouisdavid",
+  "#lavoisier",
+  "#arthistory",
+  "#metmuseum",
+  "#frenchhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#jacqueslouisdavid",
+  "#lavoisier",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#jacqueslouisdavid",
+  "#lavoisier",
+  "#marieannelavoisier",
+  "#metmuseum",
+  "#newyork",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#frenchhistory",
+  "#chemistry"
+ ]
+}
