@@ -1,0 +1,302 @@
+{
+ "slug": "ingres-odalisque-back",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.97,
+ "tail": 0.8,
+ "next": false,
+ "formula": "F5",
+ "format": "caption",
+ "silent": true,
+ "experiment": {
+  "id": "E6",
+  "arm": "B"
+ },
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1255,
+  "captionMode": "card"
+ },
+ "say": {
+  "1819": "eighteen nineteen"
+ },
+ "nocap": [],
+ "sfx": [],
+ "hook_type": "hidden",
+ "teaser": "The woman with five bones too many",
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_gnossienne.ogg",
+    "commons": "File:Erik Satie - Gnossienne no 1.ogg",
+    "from": 0,
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 0.15,
+    "credit": "Satie, Gnossienne No. 1 · Jmfayard, CC BY-SA 3.0"
+   }
+  ]
+ },
+ "ipa": {
+  "Louvre": "lˈuvɹə"
+ },
+ "chirp_ipa": {
+  "Louvre": "luvʁ"
+ },
+ "respell": {},
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This woman has five bones *too many* in her back.",
+     0.45,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "critics",
+   "perf": [
+    [
+     "In 1819, critics said the painter got her body *wrong.*",
+     0.45,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "purpose",
+   "perf": [
+    [
+     "But doctors think he may have stretched her *on purpose.*",
+     0.45,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "harem",
+   "perf": [
+    [
+     "She is kept in a harem, for a sultan's pleasure.",
+     0.45,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "perf": [
+    [
+     "The long back may keep her mind far from her *body.*",
+     0.55,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Louvre, in Paris.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "LOUVRE · PARIS"
+  }
+ ],
+ "images": {
+  "painting": {
+   "file": "src/painting.jpg",
+   "commons": "File:La grande odalisque - Jean-Auguste Dominique Ingres - Musée du Louvre Peintures RF 1158.jpg",
+   "depth": true,
+   "long": 7000,
+   "points": {
+    "back": [
+     0.172,
+     0.335
+    ],
+    "spine": [
+     0.135,
+     0.5
+    ],
+    "face": [
+     0.215,
+     0.24
+    ],
+    "fan": [
+     0.57,
+     0.7
+    ]
+   }
+  },
+  "paintingwhole": {
+   "file": "src/painting.jpg",
+   "commons": "File:La grande odalisque - Jean-Auguste Dominique Ingres - Musée du Louvre Peintures RF 1158.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.95
+    ]
+   }
+  }
+ },
+ "meta": {
+  "painter": "Jean-Auguste-Dominique Ingres",
+  "born": 1780,
+  "died": 1867,
+  "painting": "La Grande Odalisque",
+  "year": "1814",
+  "museum": "Louvre",
+  "city": "Paris",
+  "image": "painting",
+  "image_credit": "Musée du Louvre, Paris, via Wikimedia Commons (public domain)",
+  "nude": true
+ },
+ "rights": {
+  "creator_died": 1867,
+  "note": "Ingres d. 1867: public domain; Commons file tagged public domain. Music: Satie (d. 1925), Commons recording by Jmfayard, CC BY-SA 3.0 (credited)."
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "painting",
+   "kind": "image",
+   "from": "back@1.72",
+   "to": "back@1.6",
+   "contrast": 1.12
+  },
+  {
+   "at": "critics-0.12",
+   "img": "paintingwhole",
+   "kind": "image",
+   "from": "center@0.29",
+   "to": "center@0.31",
+   "frame": true,
+   "contrast": 1.12,
+   "hit": "big"
+  },
+  {
+   "at": "purpose-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "spine@1.62",
+   "to": "spine@1.75",
+   "contrast": 1.12
+  },
+  {
+   "at": "harem-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "fan@2.5",
+   "to": "fan@2.65",
+   "contrast": 1.12
+  },
+  {
+   "at": "payoff-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "face@2.5",
+   "to": "face@2.7",
+   "contrast": 1.12
+  },
+  {
+   "at": "ending-0.12",
+   "img": "painting",
+   "kind": "image",
+   "from": "back@1.6",
+   "to": "back@1.72",
+   "contrast": 1.12
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Ingres, Une odalisque, dite La grande odalisque, 1814, oil on canvas, 0.91 × 1.62 m, RF 1158, Louvre, room 702 (Denon wing); painted for Caroline Murat, queen of Naples; Salon of 1819; bought 1899",
+   "source": "https://collections.louvre.fr/en/ark:/53355/cl010065566"
+  },
+  {
+   "claim": "Models' backs were measured and the values transferred to the painting: five, rather than three, extra lumbar vertebrae (narrated as 'five bones too many in her back')",
+   "source": "https://journals.sagepub.com/doi/pdf/10.1177/014107680409700715 ; https://pubmed.ncbi.nlm.nih.gov/15229267/"
+  },
+  {
+   "claim": "At the Salon of 1819 critics were hostile and attacked her anatomy ('neither bones, nor muscles, nor blood, nor life'); one quipped she had three vertebrae too many",
+   "source": "https://www.metmuseum.org/audio-guide/6024 ; https://www.frick.org/exhibitions/courtauld/ingres"
+  },
+  {
+   "claim": "The authors (Maigne, Chatellier, Norlöff, J R Soc Med 2004; first author a doctor of physical medicine at the Hôtel-Dieu, Paris) suggest the deformation 'may have been introduced for psychological reasons' (narrated with 'may')",
+   "source": "https://journals.sagepub.com/doi/pdf/10.1177/014107680409700715 ; https://pubmed.ncbi.nlm.nih.gov/15229267/"
+  },
+  {
+   "claim": "An odalisque is a slave or concubine in the harem of a Turkish sultan; the medical paper calls her 'the harem woman'",
+   "source": "https://risdmuseum.org/art-design/collection/grand-odalisque-76036 ; https://journals.sagepub.com/doi/pdf/10.1177/014107680409700715 ; https://pubmed.ncbi.nlm.nih.gov/15229267/"
+  },
+  {
+   "claim": "By placing her head further from her pelvis the artist 'may have been marking the gulf between her thoughts (expressed by her aloof, resigned look) and her social role' (hedged reading by the same authors)",
+   "source": "https://journals.sagepub.com/doi/pdf/10.1177/014107680409700715 ; https://pubmed.ncbi.nlm.nih.gov/15229267/"
+  },
+  {
+   "claim": "Caption P.S.: the painting remained undelivered when the Murats lost their throne in May 1815",
+   "source": "https://www.metmuseum.org/toah/works-of-art/38.65 ; https://unframed.lacma.org/node/3886"
+  }
+ ],
+ "cover": {
+  "question": "What is wrong with <i>her back</i>?",
+  "name": "INGRES",
+  "work": "La Grande Odalisque, 1814",
+  "focus": [
+   0.222,
+   0.23
+  ],
+  "span": 0.45,
+  "at": 0.5,
+  "style": "B",
+  "answered_by": "It is about five vertebrae too long (J R Soc Med 2004), possibly on purpose, to set her mind apart from her body"
+ },
+ "caption": "This woman has five bones too many in her back. 👁️\n\nIngres painted La Grande Odalisque in 1814 for Caroline Murat, Napoleon's sister and queen of Naples. When Paris saw it at the Salon of 1819, critics attacked her body: no bones, no muscles, no life. One joked that she had three vertebrae too many.\n\nIn 2004, a Paris doctor and two colleagues checked. They measured the backs of real models and compared them with the painting. The joke was too kind: she has about five extra vertebrae, and her pelvis is too long as well.\n\nA mistake? They suggest it may not be. An odalisque was a woman kept in a sultan's harem. By moving her head so far from her pelvis, Ingres may have been showing the distance between her thoughts and the role she was given. Look at her face: she is cool, resigned, somewhere else.\n\nP.S. Caroline Murat's family lost the throne of Naples in 1815, and the painting was never delivered to her.\n\nWould you have noticed her back? 👁️",
+ "caption_short": "She has five bones too many in her back. It may not be a mistake. 👁️",
+ "youtube_title": "What Is Wrong With Her Back? | Ingres, La Grande Odalisque",
+ "hashtags": [
+  "#ingres",
+  "#grandeodalisque",
+  "#lagrandeodalisque",
+  "#louvre",
+  "#paris",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#anatomy",
+  "#hiddendetails"
+ ],
+ "hashtags_instagram": [
+  "#ingres",
+  "#grandeodalisque",
+  "#arthistory",
+  "#louvre",
+  "#anatomy"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#ingres",
+  "#grandeodalisque",
+  "#anatomy"
+ ]
+}
