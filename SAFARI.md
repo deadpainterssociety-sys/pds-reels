@@ -603,3 +603,9 @@ painter); Art, explained. "Werewolves vs Asia" (242k, 8.9×); Old_History01's ar
 The brief proposes the echo ending (P1) with two changes: it starts only after E6's last Short (29 Dec), so it doesn't
 blur the test, and all 4 trial Shorts use it, compared with E6's 14 (two against two would be too few).
 Ours, F5 so far (n = 5 with 72-h data): median 1,048 views, VVSA 33.1 %, 14 s / 60 % viewed. Grünewald 2,996 views, 40 subs.
+
+### Second lab run, 24 Dec (numbers only)
+
+39 breakouts in the window; the 4 new dossiers are numbers only and none is for us (3 more Samita "Rate this painting",
+Artelic's Ron Francis again). Nothing new was watched, so the counts stay at n = 28. Bronzino is now at 1.27M, 910×.
+Ours: F5 median at 72 h is 650 with the stalled Medusa (n = 6), 1,048 without it. P1 (the echo ending) is unchanged.
