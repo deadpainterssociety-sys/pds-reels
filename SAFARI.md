@@ -499,3 +499,97 @@ our F2 (≈ 110 s, one painting, our best VVSA and subs since 18 Nov). Watch two
 safari before proposing anything.
 Counts unchanged (n = 24 art-history Shorts studied by eye). Ours, Shorts 10–16 Dec (stalls left out, n=7): VVSA 48.3 %,
 AVD 21 s / 72 %, 1.3 subs/1k. E6 has its first F5 (Gonsalvus): 83 views at 18.5 h (our median at that age: 790).
+
+## 2026-12-24 — sixth safari (scheduled, watched in the built-in browser)
+
+Search (Data API, last 60 days, 625 units) found 42 breakouts; most already studied or not storytelling (the airline's
+plane-painting ad at 44.6M, 10 Samita "Rate this painting" clips, 4 "How Europe depicted X vs Asia" memes from Art,
+explained., a woodwork "secret door", a WWII tank-paint clip, Artelic news and sculpture, a living Indian painter). Watched
+5 new candidates plus 1 older one from "To watch next" (Rivière), muted (frame sheet + 4 large frames; transcripts where
+YouTube had one). Two turned out not to count: deadboystudio is a living artist's trompe-l'oeil (excluded), and R3alism's
+"I CANT UNSEE IT" (l88AyjuHdkY, 1.25M, 6.8×, 57 s) is a re-upload of the Sinai Christ Short already studied on 2 Dec
+(same face-mirroring and hand-over-half-the-face trick): the same Short broke out twice.
+
+| Short | channel (subs, median Short) | views | × median | length | voice | frame 1 |
+|---|---|---|---|---|---|---|
+| "That's His Mother" (Bronzino, *Allegory with Venus and Cupid*) | Art After Dark (1.4k, ~1.4k) | 1.25M | 915× | 52 s | voice-over in fragments + 1–3-word captions | extreme close-up of Cupid's and Venus's lips touching + "That's his mother." |
+| *Homecoming G.I.* (Rockwell, 1945) | ARTSTORY (median ~5k) | 2.7M | 524× | 46 s | none, music (a French song); sentence captions | the whole street scene + "Everyone is excited to see this soldier return home. But look closely…." |
+| Queen Victoria in painting vs in camera photos | Historix Cyma (median ~35k) | 1.4M | 40× | 36 s | AI-style voice-over, one-word captions, key words in red | Winterhalter's young Victoria in white satin + "Queen Victoria looked *perfect*…" |
+| *Daniel in the Lions' Den* (Briton Rivière, 1872) | Artelic (median ~21k) | 209k | 9.8× | 23 s | none, music; sentence captions | Daniel from behind among the lions + "Daniel has been abandoned inside the lair" |
+| This Painting Isn't What It Seems (fishbowl trompe-l'oeil) | deadboystudio | 2.9M | 28× | 18 s | none, one-word captions | a brush over a drawn fishbowl: a living artist, excluded |
+
+Per Short:
+- **That's His Mother (Bronzino)** — premise: the boy kissing the naked woman is Cupid, and she is his mother, Venus. Frame
+  1 is the kiss itself, lips touching, at a zoom the museum visitor never gets, with the three-word verdict. The voice
+  talks like two people looking at the painting together, in fragments: "That's his mother. Yes. Really? Who's he? Cupid.
+  And this is Venus. His mother. This kiss, not a mom kiss." Then one detail per 2–4 s, each worse: her hand stealing his
+  arrow while he reaches for her crown ("They're robbing each other mid-kiss") → the laughing boy with a thorn through his
+  foot ("Hasn't noticed") → the sweet girl: "look closer", a snake's tail, lion's legs, hands on backwards, offering honey
+  ("Classic trap") → Father Time pulling the curtain → the figure with no back to her head → masks on the floor → one line
+  of history ("A Medici duke sent this to the king of France as a gift") → "500 years later, nobody agrees on what it means
+  except one thing. **That's his mother.**" over the kiss again: the last line IS the first line, so the replay is
+  seamless. Description ends "Which detail is the worst?". Why: VVSA from a taboo the eye checks in one glance (a kiss
+  that's wrong); AVD from a chain of ever-stranger details on one canvas; the echo makes it loop. A 1.4k-sub channel's
+  14th "After Hours" episode; its other episodes sit at 3–62k, so it's the topic and the opening, not the audience. It is
+  an F5 story told almost exactly as F5 asks, except that it's voiced and 52 s.
+- **Homecoming G.I. (Rockwell)** — "the scene, figure by figure" again: the soldier from behind → the mother with open
+  arms → the neighbours leaning out → children in the trees → the boy running → "But look at the young woman standing
+  quietly against the brick wall" → "Unlike everyone else, she doesn't rush forward" → "She watches him from a distance, as
+  if words cannot express what this moment means to her" → whole painting: "perhaps his eyes are searching for just one
+  person." Present tense, one figure per card, the turn on the quietest figure at ~60 %, a hedged romantic ending, back to
+  the full painting (loop). Rockwell (d. 1978) is outside our rights rules: pattern only.
+- **Queen Victoria, painting vs camera** — premise: the paintings flattered her, the photographs didn't. Winterhalter's
+  portraits (tall, slim, a long neck, flawless skin) for 13 s, then a hard switch to photographs (about 4 ft 11, round,
+  heavy chin, tired eyes, never smiling, worn out); last line "The paintings showed a dream. The camera showed the real
+  Victoria." Cut every ~2.5 s, one keyword per caption. Why: a beauty-standards before/after anyone can judge in one
+  glance (the 1st safari's Past Cover theme); the comments argue over which is "real". It is the "paintings vs reality"
+  angle (Artelic's "Paintings vs reality!" 820k · 25× and its Victoria's height 5.9× are the same idea, not watched).
+- **Daniel in the Lions' Den (Rivière)** — "the scene" at 23 s: Daniel from behind (0 s) → "To be devoured alive by
+  lions" → "His hands are tied up" (macro on the bound hands) → "Some lions look at him seriously" → "Whereas others
+  appear poised to strike" → "Yet Daniel remains composed" → "Because God has sent an angel to shut the lions' mouths" →
+  the whole painting, letterboxed: "So they cannot hurt him." Never leaves the canvas; a cut every ~2 s; the outcome is
+  told (unlike Stories Behind Art's comment cliffhangers); ends wide, loops to Daniel.
+
+Patterns (n = 28 art-history Shorts studied by eye, six safaris; the trompe-l'oeil, the smiley and the Sinai re-upload not
+counted):
+- Length 6–170 s, median ≈ 28 s; 18 of 28 ≤ 37 s.
+- Frame 1 states the premise or dares the viewer about the image on screen: 26/28.
+- The scene, figure by figure: 7/28 (Rockwell 524×, Rivière 9.8× and Bronzino 915× added; Bronzino reads an allegory, not
+  a plot, figure by figure). One painting for the whole Short: 15/28, now more than half.
+- NEW — **the echo ending**: the last line repeats the first line word for word over the first image (Bronzino "That's his
+  mother." 915×); Victoria and Einstein close on the opening claim restated. 3/28, and the 915× one does it exactly.
+  Our F5 loops the IMAGE (last shot = first shot) but its last words are the museum line, so the replay starts on
+  different words than it ended on.
+- NEW — **a 3-word verdict as hook and title**: "That's his mother." (Bronzino); the channel's other titles that worked
+  are also short verdicts ("She's Cheating on Him, and He's Wearing the Proof" 62k). Shortest hook in this notebook.
+- A body or family that looks wrong or forbidden in one glance (the mother's kiss, Godiva's ride, the stripped St Agnes,
+  Elizabeth's make-up, Victoria's real body): 5/28, among them three of the four highest ratios with a painting at the
+  centre (Bronzino 915×, Godiva 305×, St Agnes 296×). It is the bet F5 makes.
+- Ending: a loop back to the first image or the whole painting 11/28; a question to the viewer 5/28 (+ Bronzino's in the
+  description); payoff in the comments 3/28.
+- Voice: no voice, music + text 16/28; voice 10/28. Both voiced ones this week break the voice into fragments or single
+  captioned words, never a narrated paragraph.
+
+Not for us (noted so we don't drift): living artists (the fishbowl), re-uploads, post-1956 painters (Rockwell),
+commercial songs under a Short (Rockwell's track).
+
+Our own case to watch: Bronzino's *Allegory with Venus and Cupid* (National Gallery, London; Bronzino d. 1572) is not in
+our stories yet and fits F5 exactly (a nude: `meta.nude`, safe framing on the faces and hands).
+
+To watch next: Art After Dark's "She's Cheating on Him, and He's Wearing the Proof" (62k) and "The Devil Is Hiding in This
+Face" (18k) to see whether the echo ending is their habit; Artelic "Paintings vs reality!" (3LR0ER44_kA, 820k, 25×);
+Stories Behind Art's all-time top Shorts (Mary Hoare's *Antigonus*, NmhXQb4WVl8); Realidad B's 3-minute voiced tragic
+lives (two of them); Spanish-language breakouts.
+
+### Proposals for the lab
+
+**ONE change: F5 ends on an echo.** In F5 the line just before the plain ending repeats card 1's words exactly (card 1 is
+a verdict of ≤ 6 words: "That's his mother.", "Her neck is far too long."), shown over the first shot's image and point,
+so the final words before the museum line are the words the replay opens on; the twist card leads into it ("…nobody agrees
+on what it means. Except one thing."). The ending card stays the plain "It hangs in …" and keeps F5's 4–6 cards (the echo
+counts as one), 25–60 words, 13–24 s and the image loop. validate.py could check that the second-to-last line equals line 1.
+Evidence: Art After Dark · "That's His Mother" (Bronzino, *Allegory with Venus and Cupid*) · 1.25M · 915× · 52 s (a 1.4k-sub
+channel whose other episodes sit at 3–62k); art decoded · Einstein's tongue photo · 2.0M · 40× · 24 s and Historix Cyma ·
+Queen Victoria painting vs camera · 1.4M · 40× · 36 s both close by restating the opening claim.
+Test: the next 4 F5 Shorts (two with the echo, two without), compared on VVSA and on AVD % (the echo should push AVD %
+past 100 % if the replay feels seamless).
