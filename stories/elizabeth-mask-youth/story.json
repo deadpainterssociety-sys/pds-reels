@@ -478,43 +478,29 @@
   }
  ],
  "music": {
-  "transpose": -2,
+  "pad": false,
+  "music_db": -8,
+  "duck_db": -8,
+  "fx_db": -9,
+  "transpose": 0,
   "bar": 4.5,
-  "chords": [
+  "drops": [
    [
-    45,
-    52,
-    57
-   ],
-   [
-    41,
-    48,
-    57
-   ],
-   [
-    43,
-    50,
-    59
-   ],
-   [
-    40,
-    47,
-    56
+    "payoff-0.6",
+    "payoff"
    ]
   ],
-  "sections": {
-   "cold": [
-    "y1596-0.2",
-    "y1596$"
-   ],
-   "choir": [
-    "payoff.14-0.1",
-    "ending$+0.8"
-   ]
-  },
-  "heartbeat": [
-   0.3,
-   "hook.8-0.15"
+  "tracks": [
+   {
+    "file": "src/music/m_nocturne20.flac",
+    "commons": "File:Chopin - Nocturne No. 20 in C-sharp minor, B. 49 (Frank Levy).flac",
+    "from": 0,
+    "start": "auto",
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 1.5,
+    "credit": "Chopin, Nocturne No. 20 in C-sharp minor · Frank Levy, Musopen, public domain"
+   }
   ]
  },
  "meta": {

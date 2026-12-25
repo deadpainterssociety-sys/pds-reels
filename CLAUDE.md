@@ -28,7 +28,7 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
 - Read `STORY_QUEUE.md` **Pinned** first: a dated row within 5 days of today, or a *next days* row, is your first story
   (a dated one is scheduled ON its date: `python automation/plan.py add <slug> <date>`). Then the Ideas, and the last
   3–5 stories' moods/museums/`hook_type`s; alternate mood and museum (PLAYBOOK §3). Two reels go out each day (17:00
-  and 21:00), so the two reels of a day should differ in mood and museum too.
+  and 21:00; one a day until 31 Dec 2026), so the two reels of a day should differ in mood and museum too.
 - Hard filters: painter died before 1956 (EU 70-year rule; for works after 1930 also mind the US rule), the painting hangs
   in a visitable museum, and Wikimedia Commons has a public-domain image of it ≥ 2000 px. If an idea fails, take another.
 - One throughline only. If you need a second story to explain the first, pick a different angle.
@@ -36,13 +36,12 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   `hidden`). Never the same type three reels in a row. If you can't say the promise in one of these, the angle is weak:
   pick another. About one story in four may be a lesser-known painting with a dark or uncanny story.
 - Nudity in the painting → `meta.nude: true` and plan safe framing from the start (PLAYBOOK §1 "Nudes").
-- **E6, 15–28 Dec 2026 (Gigi, 14 Dec: "One bolder short / day. Not two. And post at 21:00"): EVERY new Short is F5,
-  the Bold Short (FORMULAS.md), one a day at 21:00; the rotation below is paused, trailer Shorts too.** Pick F5 stories
-  first (a body, face or detail that looks wrong or forbidden in one glance, on a famous painting).
-- **Formula (`FORMULAS.md`, Gigi 15 Nov 2026).** Every new story follows the formula rotation F1 → F3 → F4 → F2: take
-  the formula after the one in the BOTTOM row of `STORY_QUEUE.md` **Done** (the last story written; an empty Formula
-  cell = F1), write your row there with its formula when you schedule it (step 9), never the same formula for the two reels of one day, and follow that
-  formula's section (format, length, structure, style). Record `"formula": "F…"` in story.json. The word counts and
+- **Formula: run `python automation/plan.py next` BEFORE you pick each story (Gigi, 25 Dec 2026: "From 1/1/2027 back to
+  two Shorts a day").** It prints the next free slots and the formula each one needs: every day from 1 Jan 2027 is one
+  **reach** Short (F5 and F3 in turn: silent, one glance) and one **subscriber** Short (F2 two days in three, else F1 or
+  F4), never two of a kind (`FORMULAS.md`, "The daily mix"). Take the first line's formula, pick a story that fits it,
+  and follow that formula's section (format, length, structure, style). A pinned trailer fills its day's slot of its own
+  kind. Write your row in `STORY_QUEUE.md` **Done** with its formula when you schedule it (step 9). Record `"formula": "F…"` in story.json. The word counts and
   durations in steps 4-5 are F1's; F2-F4 have their own in FORMULAS.md (`validate.py` checks them by `format`).
 - **A test running in `EXPERIMENTS.md`?** Give each new story the arm that keeps the two arms balanced (count the
   stories that already have `"experiment": {"id": …}` for it; on a tie take A), follow that arm's instruction, and
@@ -55,8 +54,7 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   verbal cue YouTube recommends in the last 5 s), then the usual last line; `tail` 2.6 (the end card shows the film's
   thumbnail and title with an arrow to the link, instead of the NEXT card; still write a `teaser`). Caption: one line
   before the closing question, "🎬 The whole story is a film on our YouTube channel: “<film title>”". Formula: F1, or F3
-  when the other reel of that day is F1. Trailers stay outside the rotation: put the trailer's Done row just ABOVE the
-  current bottom row, so the next story still follows the bottom row's formula.
+  when the day already has a subscriber Short. Trailers don't move the formula turn on (`plan.py next` skips them).
 
 ### 2. Research and verify (this is what protects the channel)
 - WebSearch, then WebFetch the best results. **Reliable sources first (Gigi, 28 Nov 2026: pedants caught shaky
@@ -150,10 +148,21 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   strips), `stamp` (max one per reel, usually none), `credit` (CC photos, required). `validate.py` counts labels.
 - Recordings (F3 and any reel with `music.tracks`): never a famous performer, conductor or orchestra, or a transfer of a
   commercial record, even when public domain (Gigi, 5 Dec 2026: the Flavitsky Short was blocked in some regions by a
-  claim on "Sergei Rachmaninoff performs…"). Musopen, U.S. military bands, performer-released CC0/CC BY recordings, or
-  our own score. `pipeline/music_blocklist.json` + `validate.py` check.
-- Music: change `transpose` vs. the last three stories; sections `cold` (backstory), `drop` (a comic beat), `choir`
-  (the payoff), `heartbeat` (before the reveal). SFX on key words: `snip`, `tick`, `shutter`, `impact`, `chime`, `pop`.
+  claim on "Sergei Rachmaninoff performs…"). Musopen, U.S. military bands, performer-released CC0/CC BY recordings.
+  `pipeline/music_blocklist.json` + `validate.py` check.
+- **Music: a famous classical piece in a good recording, in EVERY Short, narrated ones too, and never the same piece
+  twice within 10 days (Gigi, 25 Dec 2026: "use higher quality maybe more popular / viral classical music (I feel you
+  are using the same three tracks in every short, and that DOES look copy paste)").** The synthesized pad with its four
+  chords is retired. `python pipeline/music_pick.py <mood words>` lists what is free, best match first (★ = heard
+  everywhere in edits), with the `tracks` entry to paste. Choose for the STORY (the storm for an attack, the Mountain King
+  for madness, a waltz for a ball, the country and the year when they fit), vary the instruments (not piano or choir
+  again if the last Short had it), and start where the piece is famous, not in a quiet intro: `"start": "auto"` finds the
+  first note, or set the second so its climax lands on the twist. Narrated Short: `"music": {"pad": false, "music_db": -8,
+  "duck_db": -8, "fx_db": -9, "drops": [["payoff-0.6", "payoff"]], "tracks": [{…}]}` (the drop = silence just before the
+  line that must land). Silent (F3, F5): `"pad": false, "whooshes": false, "music_db": -4`. Another piece you know
+  fits better: check the Commons file page (real performers, PD/CC0/CC BY(-SA), ≥ 120 kbps, no label transfer, no
+  MuseScore rendering), use it, and add it to `pipeline/music_library.json`. `validate.py` rejects repeats and pads.
+  SFX on key words: `snip`, `tick`, `shutter`, `impact`, `chime`, `pop`.
 - Dark paintings or copies: brighten that shot with `"dim": -0.3`.
 
 ### 7. Build and LOOK
@@ -192,9 +201,8 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   `meta` and every image with `"credit"`).
 
 ### 9. Schedule and log
-- `python automation/plan.py add <slug>` (first free slot; two a day) — or `add <slug> <YYYY-MM-DD>` for a pinned date. Move the idea to **Done** in `STORY_QUEUE.md` with that date
-  and its formula (append at the BOTTOM of the table: the next story's formula follows it), or add a new row there if it
-  wasn't on the list.
+- `python automation/plan.py add <slug>` (first free slot; two a day from 1 Jan 2027) — or `add <slug> <YYYY-MM-DD>` for a pinned date. Move the idea to **Done** in `STORY_QUEUE.md` with that date
+  and its formula (append at the BOTTOM of the table), or add a new row there if it wasn't on the list.
 
 ### 10. Self-check before moving on
 - [ ] Every narrated claim has a source in `facts`; hedges where sources hedge.
@@ -236,5 +244,6 @@ maps      {id: {bbox [[lon,lat],[lon,lat]], focus [...], cities {name: [lon,lat]
 shots     [{at, img, kind? ("image" = flat, omit for 2.5D on depth images; "map"), from, to, gray?, dim?, frame?,
             dolly?, sway?, hit? ("big"|"small"), whoosh?}]
 overlays  [{type, from|at, to, text?, kicker?, img?, point?, rx?, ry?, rot?, box?, shade?}]
-nocap [[from, to]]   music {transpose, bar, chords, sections, heartbeat}   sfx [{at, fx, gain}]
+nocap [[from, to]]   sfx [{at, fx, gain}]
+music     {pad: false, music_db, duck_db, fx_db, drops [[a, b]], heartbeat?, tracks [{file, commons, from, to?, start: s|"auto", gain_db, fade_in, fade_out, credit}]}
 ```

@@ -1,9 +1,7 @@
 {
- "status": "scheduled",
- "youtube_id": "NAyJTylczkc",
- "youtube_url": "https://youtu.be/NAyJTylczkc",
- "publish_at": "2026-12-21T19:00:00+01:00",
- "captions": true,
- "updated": "2026-12-21T20:13:12+01:00",
- "comment_id": "UgxnOa-WG2DnDyHUvhF4AaABAg"
+ "status": "deleted",
+ "note": "Gigi deleted this film on YouTube (told Claude on 25 Dec 2026): it went public on 21 Dec before she had time to review it. The film itself is finished; it can be uploaded again on a new date once she has watched it.",
+ "old_youtube_id": "NAyJTylczkc",
+ "old_publish_at": "2026-12-21T19:00:00+01:00",
+ "updated": "2026-12-25T20:00:00+01:00"
 }

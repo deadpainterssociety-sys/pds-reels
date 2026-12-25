@@ -18,7 +18,7 @@ for f in ("automation/bot_state.json", "schedule.json"):   # start from a clean 
     if os.path.exists(os.path.join(W, f)): os.remove(os.path.join(W, f))
 def set_cfg(**kv):
     c = json.load(open(os.path.join(W, "config.json"))); c.update(kv); json.dump(c, open(os.path.join(W, "config.json"), "w"), indent=1)
-set_cfg(slots=["18:00"], publish_until="22:30", stories_per_run=2, paused=False)   # sections 1-12: one reel a day at 18:00
+set_cfg(slots=["18:00"], slots_from={}, publish_until="22:30", stories_per_run=2, paused=False, platforms={"instagram": True, "youtube": True, "tiktok": True})   # sections 1-12: one reel a day at 18:00
 bin_dir = os.path.join(tmp, "bin"); os.makedirs(bin_dir)
 open(os.path.join(bin_dir, "gh"), "w").write("#!/bin/sh\necho \"gh $*\" >> %s/gh.log\ncase \"$*\" in *\"secret set\"*) cat >> %s/gh.log;; esac\necho >> %s/gh.log\n" % (tmp, tmp, tmp))
 os.chmod(os.path.join(bin_dir, "gh"), 0o755)
@@ -238,6 +238,40 @@ _, o = run("automation/publish.py", "decide", now="2026-12-02T21:01"); check(o.g
 json.dump({"status": "sent"}, open(os.path.join(W, "stories", "t2-pin", "state.json"), "w"))
 n0 = len(srv.tg("sendMessage")); run("automation/bot.py", "poll", now="2026-12-02T20:15")
 check(len(srv.tg("sendMessage")) > n0 and "21:00" in srv.tg("sendMessage")[-1]["body"]["text"], "20:15: reminder for the 21:00 reel still waiting")
+
+print("\n13b. Slots that change on a date (config slots_from), and the daily mix")
+set_cfg(slots=["21:00"], slots_from={"2027-01-01": ["17:00", "21:00"]}, publish_until="23:00", stories_per_run=9, buffer_days=3, paused=False)
+json.dump([], open(os.path.join(W, "schedule.json"), "w"))
+_, o = run("automation/plan.py", "needed", now="2026-12-31T02:20"); check(o.get("n") == "5", f"31 Dec + two 2-reel days = 5 to write (got {o.get('n')})")
+def formula(slug, f):
+    p = os.path.join(W, "stories", slug, "story.json"); st = json.load(open(p)); st["formula"] = f; st.pop("related_long", None); json.dump(st, open(p, "w"))
+for i in range(5): fake_story(f"t2b-{i}", f"Painter {i}"); run("automation/plan.py", "add", f"t2b-{i}", now="2026-12-30T10:30")
+sch = json.load(open(os.path.join(W, "schedule.json")))
+check([e["date"] for e in sch] == ["2026-12-31", "2027-01-01", "2027-01-01", "2027-01-02", "2027-01-02"], f"one on 31 Dec, two a day from 1 Jan: {[e['date'] for e in sch]}")
+for i, f in enumerate(["F2", "F5", "F2", "F1", "F3"]): formula(f"t2b-{i}", f)
+r, _ = run("automation/plan.py", "next", "4", now="2026-12-30T10:40"); L = r.stdout.split("\n")
+check("2027-01-03 17:00  F5" in L[0] and "21:00  F2" in L[1] and "2027-01-04 17:00  F2" in L[2] and "21:00  F3" in L[3], f"every day one reach + one subscriber Short, alternating the 17:00 slot: {L[:4]}")
+for i in (1, 2): json.dump({"status": "approved"}, open(os.path.join(W, "stories", f"t2b-{i}", "state.json"), "w"))
+json.dump({"status": "posted", "posted_at": "2026-12-31T21:01:00+01:00"}, open(os.path.join(W, "stories", "t2b-0", "state.json"), "w"))
+_, o = run("automation/publish.py", "decide", now="2027-01-01T16:50"); check(o.get("slug") == "", "1 Jan 16:50: nothing yet")
+_, o = run("automation/publish.py", "decide", now="2027-01-01T17:02"); check(o.get("slug") == "t2b-1", "1 Jan 17:02: the first reel")
+set_cfg(slots=["14:00", "21:00"], slots_from={}, stories_per_run=3)
+json.dump([], open(os.path.join(W, "schedule.json"), "w"))
+json.dump({"status": "draft"}, open(os.path.join(W, "stories", "t2-c", "state.json"), "w")); run("automation/plan.py", "add", "t2-c", "2026-12-09", now="2026-12-08T10:30")
+
+print("\n13c. Music variety and borrowed fame (Gigi, 25 Dec 2026)")
+def edit(slug, fn): p = os.path.join(W, "stories", slug, "story.json"); st = json.load(open(p)); fn(st); json.dump(st, open(p, "w"))
+MK = "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac"
+json.dump([{"date": "2026-12-03", "slug": "t2-a"}, {"date": "2026-12-08", "slug": "t2-b"}, {"date": "2026-12-20", "slug": "t2-c"}], open(os.path.join(W, "schedule.json"), "w"))
+for x in ("t2-a", "t2-b", "t2-c"): edit(x, lambda st: st.update(music={"pad": False, "tracks": [{"commons": MK, "file": "src/music/m.flac"}]})); json.dump({"status": "draft"}, open(os.path.join(W, "stories", x, "state.json"), "w"))
+r, _ = run("automation/validate.py", "t2-b", "--report-only", now="2026-12-08T10:00", ok=False); check("music used by another Short within 10 days: Grieg, In the Hall of the Mountain King (t2-a, 2026-12-03)" in r.stdout, "the same piece 5 days apart is refused")
+r, _ = run("automation/validate.py", "t2-c", "--report-only", now="2026-12-08T10:00", ok=False); check("music used by another" not in r.stdout, "12 days apart is fine")
+edit("t2-c", lambda st: st.update(music={"chords": [[45, 52, 57]]}))
+r, _ = run("automation/validate.py", "t2-c", "--report-only", now="2026-12-08T10:00", ok=False); check("no recording" in r.stdout, "the synthesized pad alone is refused")
+r, _ = run("pipeline/music_pick.py", "madness", "--date", "2026-12-09"); check("mountainking" not in r.stdout and "winterwind" in r.stdout, "music_pick leaves out what the neighbours use")
+r = subprocess.run(["python3", "-c", "import sys, json; sys.path.insert(0, 'automation'); from common import story, famous_untitled as f; st = story('holbein-deadchrist-long'); print(f(st, st['youtube']['titles']), f(st, ['This Painting Tormented Dostoevsky', 'B']))"], cwd=W, capture_output=True, text=True)
+check("('Dostoevsky', 5)" in r.stdout and r.stdout.strip().endswith("[]"), f"a famous name in the film must be in a title ({r.stdout.strip()} {r.stderr[-200:]})")
+json.dump([], open(os.path.join(W, "schedule.json"), "w")); run("automation/plan.py", "add", "t2-c", "2026-12-09", now="2026-12-08T10:30")
 
 print("\n14. A story written at night goes out the same day; the night run only re-checks its own stories")
 fake_story("t3-night", "Painter N")

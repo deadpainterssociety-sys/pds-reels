@@ -16,6 +16,7 @@ Automatic SFX: whoosh on every cut ("whoosh": false on a shot to skip), "hit": "
 Extra cues: "sfx": [{"at": anchor, "fx": "chime|impact|impact_big|whoosh|tick|riser|sting|shutter|heartbeat|pop", "gain": 0.5}]
 Classical recordings: "tracks" (see the comment above the tracks code), with "music_db", "duck_db", "pad": false,
 "whooshes": false to match (long videos, from 11 Nov 2026).
+Classical recordings keep their stereo width (25 Dec 2026).
 Loudness: the mono mix is normalised to -14 LUFS (≈ -11 LUFS once written as identical stereo channels).
 """
 import json, os, sys, shutil
@@ -69,7 +70,7 @@ music /= np.abs(music).max() + 1e-9
 
 
 # Classical recordings instead of (or over) the synthesized pad: "tracks" in story.json music (long videos, 11 Nov 2026).
-#   {"file": "src/music/x.ogg", "from": "c1a" | "c1a$" | 12.5 | "c1a+2", "to": ..., "start": seconds into the recording,
+#   {"file": "src/music/x.ogg", "from": "c1a" | "c1a$" | 12.5 | "c1a+2", "to": ..., "start": seconds into the recording | "auto",
 #    "gain_db": 0, "fade_in": 2.5, "fade_out": 4, "credit": "Chopin, Prelude Op. 28 No. 4 · Ivan Ilić · CC BY 3.0"}
 # Each recording is levelled to the same loudness, faded at both ends, and ducked under the voice like the pad.
 def _at(x):
@@ -80,32 +81,40 @@ def _at(x):
     return (ln["e"] if m.group(2) else ln["s"]) + float(m.group(3) or 0)
 
 
+side = np.zeros(len(t))   # the recordings' stereo width (L-R)/2; `music` is the mono mid. Everything below that shapes the
+                          # mid shapes the side too, and it is added back at the very end (25 Dec 2026: real stereo music;
+                          # on a mono speaker the mix is exactly what it was)
 if M.get("tracks"):
     import subprocess
     if not M.get("pad"): music = np.zeros(len(t))
     for tr in M["tracks"]:
-        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", os.path.join(sdir, tr["file"]), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", os.path.join(sdir, tr["file"]), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"],
                              capture_output=True, check=True).stdout
-        a = np.frombuffer(raw, np.float32).copy()
-        a = a[int(float(tr.get("start", 0)) * SR):]
+        lr = np.frombuffer(raw, np.float32).reshape(-1, 2); st0 = tr.get("start", 0)
+        if st0 == "auto":   # the first note: where the sound first passes -45 dB, minus 0.05 s (25 Dec 2026)
+            env = np.sqrt(signal.fftconvolve(lr.mean(1) ** 2, np.ones(SR // 100) / (SR // 100), mode="same").clip(0))
+            st0 = max(0.0, float(np.argmax(env > 10 ** (-45 / 20))) / SR - 0.05); print(f"{os.path.basename(tr['file'])}: first note at {st0:.2f} s")
+        lr = lr[int(float(st0) * SR):]
+        a, w = lr.mean(1), (lr[:, 0] - lr[:, 1]) / 2
         lufs = pyln.Meter(SR).integrated_loudness(a[: SR * 120] if len(a) > SR * 120 else a)
-        a *= 10 ** ((-23.0 - lufs + float(tr.get("gain_db", 0))) / 20)          # every recording at the same loudness
+        g = 10 ** ((-23.0 - lufs + float(tr.get("gain_db", 0))) / 20); a = a * g; w = w * g          # every recording at the same loudness
         t0 = _at(tr["from"]); t1 = min(D, _at(tr["to"]) if tr.get("to") is not None else D)
-        n = max(0, min(len(a), int((t1 - t0) * SR))); a = a[:n]
+        n = max(0, min(len(a), int((t1 - t0) * SR))); a = a[:n]; w = w[:n]
         fi, fo = int(float(tr.get("fade_in", 2.5)) * SR), int(float(tr.get("fade_out", 4)) * SR)
-        if fi and n: a[:min(fi, n)] *= np.linspace(0, 1, min(fi, n))
-        if fo and n: a[-min(fo, n):] *= np.linspace(1, 0, min(fo, n))
-        i0 = int(t0 * SR); music[i0:i0 + n] += a[: len(music) - i0]
+        for x in (a, w):
+            if fi and n: x[:min(fi, n)] *= np.linspace(0, 1, min(fi, n))
+            if fo and n: x[-min(fo, n):] *= np.linspace(1, 0, min(fo, n))
+        i0 = int(t0 * SR); music[i0:i0 + n] += a[: len(music) - i0]; side[i0:i0 + n] += w[: len(side) - i0]
         print(f"track {os.path.basename(tr['file'])}: {t0:.1f}-{t0 + n / SR:.1f} s")
-    music *= 10 ** (23.0 / 20) / 10                    # back to roughly the pad's scale (peak ~1 for a -23 LUFS piano)
-    if "drop" in sec and not M.get("pad"): music *= 1 - 0.95 * mask(*sec["drop"], 0.25)       # the silences stay silent
+    music *= 10 ** (23.0 / 20) / 10; side *= 10 ** (23.0 / 20) / 10   # back to roughly the pad's scale (peak ~1 for a -23 LUFS piano)
+    if "drop" in sec and not M.get("pad"): k = 1 - 0.95 * mask(*sec["drop"], 0.25); music *= k; side *= k       # the silences stay silent
     if M.get("heartbeat") and not M.get("pad"):                                                 # and the heartbeats stay
         a, b = M["heartbeat"]; tt = a
         while tt < b: S.place(music, S.heartbeat() * float(M.get("heartbeat_gain", 0.25)), tt, 0.9); tt += max(0.5, 0.86 - 0.08 * (tt - a))
-    music = np.clip(music, -1.5, 1.5)
+    music = np.clip(music, -1.5, 1.5); side = np.clip(side, -1.0, 1.0)
 # "drops": [[a, b], …] the music cuts to silence just before a line that must land (long videos, 28 Nov 2026: the
 # Etternitum study; 0.5–1.0 s, fades of 0.15 s). Works with the pad and with recordings.
-for a, b in M.get("drops", []): music *= 1 - 0.97 * mask(a, b, 0.15)
+for a, b in M.get("drops", []): k = 1 - 0.97 * mask(a, b, 0.15); music *= k; side *= k
 
 fx = np.zeros(len(t))
 for i, (ct, hit, wh) in enumerate(rs["cuts"]):
@@ -125,15 +134,18 @@ for x in rs["sfx"]:
 fx /= max(1.0, np.abs(fx).max())
 
 if rs.get("silent"):   # FORMULAS.md F3 (caption Short): the voice only times the captions; music and effects carry the sound
+    side *= 10 ** (M.get("music_db", -12) / 20)
     mix = music * 10 ** (M.get("music_db", -12) / 20) + fx * 10 ** (M.get("fx_db", -6.5) / 20)
 else:
-    long = rs.get("format") == "long"   # long videos: a steady bed under the voice that breathes only in real pauses
+    long = rs.get("format") == "long" or bool(M.get("tracks"))   # recordings: a steady bed under the voice that breathes only in real pauses
     duck = S.duck_env(v, M.get("duck_db", -10), rel=float(M.get("duck_release", 1.0 if long else 0.35)), hold=float(M.get("duck_hold", 0.7 if long else 0.0)))
+    side *= 10 ** (M.get("music_db", -12) / 20) * duck
     mix = v + music * 10 ** (M.get("music_db", -12) / 20) * duck + fx * 10 ** (M.get("fx_db", -6.5) / 20)
-fade = int(0.8 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
-mix *= 10 ** ((-14.0 - pyln.Meter(SR).integrated_loudness(mix)) / 20)
-mix = np.where(np.abs(mix) > 0.7, np.sign(mix) * (0.7 + 0.28 * np.tanh((np.abs(mix) - 0.7) / 0.28)), mix)   # soft clip
+fade = int(0.8 * SR); mix[-fade:] *= np.linspace(1, 0, fade); side[-fade:] *= np.linspace(1, 0, fade)
+g = 10 ** ((-14.0 - pyln.Meter(SR).integrated_loudness(mix)) / 20); mix *= g; side *= g   # measured on the mono mix, as before
+soft = lambda x: np.where(np.abs(x) > 0.7, np.sign(x) * (0.7 + 0.28 * np.tanh((np.abs(x) - 0.7) / 0.28)), x)   # soft clip
+L, R = soft(mix + side), soft(mix - side)
 out = os.path.join(sdir, "build", "mix.wav")
-sf.write(out, np.stack([mix, mix], 1).astype(np.float32), SR)
+sf.write(out, np.stack([L, R], 1).astype(np.float32), SR)
 pub = os.path.join(PUBLIC, rs["audio"]); os.makedirs(os.path.dirname(pub), exist_ok=True); shutil.copy(out, pub)
-print(f"mix {D:.1f} s, peak {np.abs(mix).max():.2f}")
+print(f"mix {D:.1f} s, peak {max(np.abs(L).max(), np.abs(R).max()):.2f}, stereo width {np.sqrt(np.mean(side ** 2) / (np.mean(mix ** 2) + 1e-12)):.2f}")

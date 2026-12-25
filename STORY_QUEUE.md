@@ -4,11 +4,14 @@ Claude picks from **Ideas** (or finds better ones), verifies everything, and mov
 Every idea here is a lead to check, not a fact. Gigi can suggest ideas any time with the *stories* workflow's `idea` field
 or by telling Claude in a chat. Types are the `hook_type`s of PLAYBOOK §2 (a suggestion: the angle decides).
 
-## Parked (ready, old formats; 14 Dec 2026)
+## Parked
 
-Written and validated, taken off the calendar for E6 (one bold F5 Short a day, 15–28 Dec). After the test, put them back
-with `python automation/plan.py add <slug>` (and set their state back to "draft"): `gentileschi-galileo` (F1, trailer
-for `gentileschi-judith-long`), `matejko-stanczyk-gaga` (F3), `elizabeth-mask-youth` (F4), `bouguereau-dante-bite` (F3).
+Nothing. The four Shorts parked for E6 are back on the calendar since 25 Dec 2026, with new music: `elizabeth-mask-youth`
+(F4) and `matejko-stanczyk-gaga` (F3) on 2 Jan 2027, `gentileschi-galileo` (F1, trailer) on 3 Jan, `bouguereau-dante-bite`
+(F3) on 4 Jan.
+
+**Finished film without a date:** `goya-saturn-long`. It went public on 21 Dec before Gigi had time to review it, so she deleted
+it. Don't write another film on the Black Paintings; Gigi decides when it comes back.
 
 ## Pinned (write these first)
 

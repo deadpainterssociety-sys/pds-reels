@@ -6,7 +6,7 @@ step output: ok=<slugs> rejected=<json [{slug, problems}]>
 """
 import datetime, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import CONFIG, ROOT, now, gh_output, save_schedule, schedule, set_state, state, story, unsourced_facts, risky_music, missing_chirp_ipa, hyphen_respellings, anglicised_ipa
+from common import CONFIG, ROOT, now, gh_output, save_schedule, schedule, set_state, state, story, unsourced_facts, risky_music, repeated_music, date_for, missing_chirp_ipa, hyphen_respellings, anglicised_ipa
 
 MIN_YEARS = 70
 HOOK_TYPES = ("dark", "time-gap", "craft", "sacred-strange", "dark-legend", "damage", "hidden")   # PLAYBOOK §2
@@ -98,6 +98,10 @@ def problems(slug):
     if hy: p.append(f"hyphenated chirp_say respelling for {', '.join(hy)}: Chirp spells those out letter by letter; use chirp_ipa")
     rm = risky_music(st)
     if rm: p.append(f"recording at risk of a copyright claim: {rm[0][:90]} (famous performer/label transfer; pipeline/music_blocklist.json)")
+    # Gigi, 25 Dec 2026: real, varied, well-known music
+    if not (st.get("music") or {}).get("tracks"): p.append('no recording: every Short runs on a real classical piece ("music": {"tracks": […]}), never on the synthesized pad alone. Pick one: python pipeline/music_pick.py <mood>')
+    rep = repeated_music(st, date_for(slug))
+    if rep: p.append(f"music used by another Short within 10 days: {'; '.join(rep)}. Pick another: python pipeline/music_pick.py <mood>")
     weak = unsourced_facts(facts)   # Gigi, 28 Nov 2026: reliable sources first, Wikipedia only as a pointer (CLAUDE.md step 2)
     if weak: p.append(f"{len(weak)} fact(s) rest only on Wikipedia/blogs/social media: add a museum, scholar, archive, catalogue or serious newspaper URL, or cut the claim (first: {weak[0][:70]})")
     labels = [o for o in st.get("overlays", []) if o.get("type") == "label"]   # bare-minimum text on screen (Gigi, 28 Nov 2026)

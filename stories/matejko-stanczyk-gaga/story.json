@@ -22,14 +22,14 @@
   "bar": 4.5,
   "tracks": [
    {
-    "file": "src/music/m_mazurka.flac",
-    "commons": "File:Chopin - Mazurka No. 13 in A minor, Op. 17 No. 4 (Edward Neeman).flac",
+    "file": "src/music/m_waltz_am.flac",
+    "commons": "File:Chopin - Waltz No. 19 in A minor, B. 150 (Aya Higuchi).flac",
     "from": 0,
-    "start": 1.45,
-    "gain_db": 2,
-    "fade_in": 0.1,
+    "start": "auto",
+    "gain_db": 0,
+    "fade_in": 0.05,
     "fade_out": 2.0,
-    "credit": "Chopin, Mazurka in A minor, Op. 17 No. 4 · Edward Neeman, public domain, via Wikimedia Commons"
+    "credit": "Chopin, Waltz in A minor, B. 150 · Aya Higuchi, Musopen, public domain"
    }
   ]
  },

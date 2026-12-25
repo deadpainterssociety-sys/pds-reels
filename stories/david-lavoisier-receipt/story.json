@@ -575,43 +575,33 @@
  ],
  "nocap": [],
  "music": {
-  "transpose": -3,
+  "pad": false,
+  "music_db": -8,
+  "duck_db": -8,
+  "fx_db": -9,
+  "transpose": 0,
   "bar": 4.5,
-  "chords": [
+  "drops": [
    [
-    45,
-    52,
-    57
+    "receipt-0.5",
+    "receipt"
    ],
    [
-    41,
-    48,
-    57
-   ],
-   [
-    43,
-    50,
-    59
-   ],
-   [
-    40,
-    47,
-    56
+    "again-0.6",
+    "again"
    ]
   ],
-  "sections": {
-   "cold": [
-    "farm-0.2",
-    "king$+0.2"
-   ],
-   "choir": [
-    "again-0.1",
-    "again$+0.5"
-   ]
-  },
-  "heartbeat": [
-   "receipt",
-   "receipt.8-0.15"
+  "tracks": [
+   {
+    "file": "src/music/m_mozart40.flac",
+    "commons": "File:Mozart - Symphony No. 40 in G minor, K550 - I. Molto allegro (Musopen Symphony).flac",
+    "from": 0,
+    "start": "auto",
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 1.5,
+    "credit": "Mozart, Symphony No. 40: I. Molto allegro · Musopen Symphony, public domain"
+   }
   ]
  },
  "sfx": [

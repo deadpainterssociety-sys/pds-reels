@@ -1,0 +1,598 @@
+{
+ "_why": "Gigi, 25 Dec 2026: 'use higher quality maybe more popular / viral classical music (I feel you are using the same three tracks in every short, and that DOES look copy paste)'. She was right: every narrated Short ran on one synthesized four-chord progression, only transposed, and the first F5s alternated two choral pieces. Famous pieces in real performances. Licence and performer were read on each Commons file page on 25 Dec 2026, or the recording already ran in one of our videos (no label transfers, no computer renderings except 'danse' and 'babbino'). Pick with `python pipeline/music_pick.py <mood>`; add pieces you check yourself.",
+ "_fields": "viral = heard everywhere in edits; cues = where the famous part is; info = length and bitrate of the original file. Track starts: use \"start\": \"auto\" (score.py finds the first note) or a time from cues.",
+ "pieces": [
+  {
+   "id": "winter1",
+   "piece": "Vivaldi, Winter: I. Allegro non molto",
+   "commons": "File:The Modena Chamber Orchestra - Vivaldi's Winter, RV 297 - I. Allegro non molto.ogg",
+   "credit": "Vivaldi, Winter: I. Allegro non molto · The Modena Chamber Orchestra, Musopen, public domain",
+   "moods": ["dread", "chase", "cold", "revenge"],
+   "family": "strings",
+   "viral": true,
+   "info": "3 min 26 s, 156 kbps, file size: 3.81 MB",
+   "cues": "the most used Vivaldi in edits: icy tremolo, then the violin's attack"
+  },
+  {
+   "id": "winter2",
+   "piece": "Vivaldi, Winter: II. Largo",
+   "commons": "File:The Modena Chamber Orchestra - Vivaldi's Winter, RV 297 - II. Largo.ogg",
+   "credit": "Vivaldi, Winter: II. Largo · The Modena Chamber Orchestra, Musopen, public domain",
+   "moods": ["tender", "nostalgia", "love"],
+   "family": "strings",
+   "viral": true,
+   "info": "2 min 44 s, 155 kbps, file size: 3.02 MB"
+  },
+  {
+   "id": "summer3",
+   "piece": "Vivaldi, Summer: III. Presto (the storm)",
+   "commons": "File:The Modena Chamber Orchestra - Vivaldi's Summer, RV 315 - III. Presto.ogg",
+   "credit": "Vivaldi, Summer: III. Presto (the storm) · The Modena Chamber Orchestra, Musopen, public domain",
+   "moods": ["violence", "attack", "damage", "fury"],
+   "family": "strings",
+   "viral": true,
+   "info": "2 min 57 s, 156 kbps, file size: 3.28 MB",
+   "cues": "full speed from bar 1: attacks, thefts, beheadings"
+  },
+  {
+   "id": "summer1",
+   "piece": "Vivaldi, Summer: I. Allegro non molto",
+   "commons": "File:The Modena Chamber Orchestra - Vivaldi's Summer, RV 315 - I. Allegro non molto.ogg",
+   "credit": "Vivaldi, Summer: I. Allegro non molto · The Modena Chamber Orchestra, Musopen, public domain",
+   "moods": ["heat", "unease"],
+   "family": "strings",
+   "viral": false,
+   "info": "5 min 28 s, 154 kbps, file size: 6.02 MB"
+  },
+  {
+   "id": "mountainking",
+   "piece": "Grieg, In the Hall of the Mountain King",
+   "commons": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac",
+   "credit": "Grieg, In the Hall of the Mountain King · Musopen Symphony, public domain",
+   "moods": ["mischief", "madness", "monster", "crescendo"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "2 min 34 s, 1.34 Mbps, file size: 24.58 MB",
+   "cues": "creeps from 0.9 s; the build starts at ~80 s, the explosion lands at 100 s: set start = 100 - (seconds into the reel where the twist lands)"
+  },
+  {
+   "id": "morning",
+   "piece": "Grieg, Morning Mood",
+   "commons": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (Musopen Symphony).flac",
+   "credit": "Grieg, Morning Mood · Musopen Symphony, public domain",
+   "moods": ["calm", "irony", "nature", "innocence"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "3 min 49 s, 1.37 Mbps, file size: 37.52 MB"
+  },
+  {
+   "id": "aase",
+   "piece": "Grieg, The Death of Åse",
+   "commons": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - II. The Death of Aase (Musopen Symphony).flac",
+   "credit": "Grieg, The Death of Åse · Musopen Symphony, public domain",
+   "moods": ["death", "mourning"],
+   "family": "strings",
+   "viral": false,
+   "info": "4 min 34 s, 1.28 Mbps, file size: 41.74 MB"
+  },
+  {
+   "id": "anitra",
+   "piece": "Grieg, Anitra's Dance",
+   "commons": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - III. Anitra's Dance (Musopen Symphony).flac",
+   "credit": "Grieg, Anitra's Dance · Musopen Symphony, public domain",
+   "moods": ["seduction", "intrigue"],
+   "family": "strings",
+   "viral": false,
+   "info": "4 min 0 s, 1.27 Mbps, file size: 36.26 MB"
+  },
+  {
+   "id": "aquarium",
+   "piece": "Saint-Saëns, The Carnival of the Animals: Aquarium",
+   "commons": "File:Saint-Saens - The Carnival of the Animals - 07 Aquarium.ogg",
+   "credit": "Saint-Saëns, Aquarium · Seattle Youth Symphony, cond. Vilem Sokol, CC BY-SA 2.0",
+   "moods": ["magic", "dream", "uncanny", "underwater"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "2 min 28 s, 106 kbps, file size: 1.88 MB",
+   "cues": "the 'magic' sound of half the internet"
+  },
+  {
+   "id": "fossils",
+   "piece": "Saint-Saëns, The Carnival of the Animals: Fossils",
+   "commons": "File:Saint-Saens - The Carnival of the Animals - 12 Fossiles.ogg",
+   "credit": "Saint-Saëns, Fossils · Seattle Youth Symphony, cond. Vilem Sokol, CC BY-SA 2.0",
+   "moods": ["skeletons", "macabre", "comic"],
+   "family": "orchestra",
+   "viral": false,
+   "info": "1 min 16 s, 110 kbps, file size: 1 MB"
+  },
+  {
+   "id": "swan2",
+   "piece": "Saint-Saëns, The Swan",
+   "commons": "File:Camille Saint-Saëns - Le Cygne (No. 13) - Matilda Colliard and Stefano Ligoratti.ogg",
+   "credit": "Saint-Saëns, The Swan · Matilda Colliard and Stefano Ligoratti, CC BY 4.0",
+   "moods": ["grace", "love", "elegy"],
+   "family": "cello",
+   "viral": true,
+   "info": "2 min 38 s, 108 kbps, file size: 2.04 MB"
+  },
+  {
+   "id": "danse",
+   "piece": "Saint-Saëns, Danse macabre",
+   "commons": "File:Kevin MacLeod - Camille Saint-Sans Danse Macabre.ogg",
+   "credit": "Saint-Saëns, Danse macabre · Kevin MacLeod, CC BY 3.0",
+   "moods": ["skeletons", "macabre", "death"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "6 min 46 s, 182 kbps, file size: 8.83 MB",
+   "cues": "a computer orchestra: only when the story is skeletons"
+  },
+  {
+   "id": "brahms3",
+   "piece": "Brahms, Symphony No. 3: III. Poco allegretto",
+   "commons": "File:Brahms - Symphony No. 3 in F major, Op. 90 - III. Poco allegretto (Musopen Symphony).flac",
+   "credit": "Brahms, Symphony No. 3: III. Poco allegretto · Musopen Symphony, public domain",
+   "moods": ["longing", "doomed love", "memory"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "6 min 10 s, 1.14 Mbps, file size: 50.26 MB"
+  },
+  {
+   "id": "egmont",
+   "piece": "Beethoven, Egmont Overture",
+   "commons": "File:Beethoven - Egmont Overture, Op. 84 (Musopen Symphony).flac",
+   "credit": "Beethoven, Egmont Overture · Musopen Symphony, public domain",
+   "moods": ["power", "tyranny", "execution"],
+   "family": "orchestra",
+   "viral": false,
+   "info": "9 min 1 s, 1.4 Mbps, file size: 90.39 MB",
+   "cues": "grave chords at 0.3 s; the famous drive from ~85 s"
+  },
+  {
+   "id": "coriolan",
+   "piece": "Beethoven, Coriolan Overture",
+   "commons": "File:Beethoven - Coriolan Overture, Op. 62 (Musopen Symphony).flac",
+   "credit": "Beethoven, Coriolan Overture · Musopen Symphony, public domain",
+   "moods": ["conflict", "fate", "war"],
+   "family": "orchestra",
+   "viral": false,
+   "info": "8 min 19 s, 1.42 Mbps, file size: 84.31 MB"
+  },
+  {
+   "id": "beethoven5",
+   "piece": "Beethoven, Symphony No. 5: I. Allegro con brio",
+   "commons": "File:Ludwig van Beethoven - symphony no. 5 in c minor, op. 67 - i. allegro con brio.ogg",
+   "credit": "Beethoven, Symphony No. 5: I. Allegro con brio · Skidmore College Orchestra, public domain",
+   "moods": ["fate", "shock"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "8 min 20 s, 141 kbps, file size: 8.42 MB"
+  },
+  {
+   "id": "mozart40",
+   "piece": "Mozart, Symphony No. 40: I. Molto allegro",
+   "commons": "File:Mozart - Symphony No. 40 in G minor, K550 - I. Molto allegro (Musopen Symphony).flac",
+   "credit": "Mozart, Symphony No. 40: I. Molto allegro · Musopen Symphony, public domain",
+   "moods": ["urgency", "society", "money", "intrigue"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "5 min 59 s, 1.46 Mbps, file size: 62.25 MB",
+   "cues": "written in 1788"
+  },
+  {
+   "id": "figaro",
+   "piece": "Mozart, The Marriage of Figaro: Overture",
+   "commons": "File:Mozart - Le nozze di Figaro, K492 - Overture (Musopen Symphony).flac",
+   "credit": "Mozart, The Marriage of Figaro: Overture · Musopen Symphony, public domain",
+   "moods": ["farce", "scandal", "fun"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "4 min 1 s, 1.46 Mbps, file size: 42.06 MB"
+  },
+  {
+   "id": "magicflute",
+   "piece": "Mozart, The Magic Flute: Overture",
+   "commons": "File:Mozart - Die Zauberflöte, K620 - Overture (Musopen Symphony).flac",
+   "credit": "Mozart, The Magic Flute: Overture · Musopen Symphony, public domain",
+   "moods": ["grandeur", "mystery"],
+   "family": "orchestra",
+   "viral": false,
+   "info": "6 min 41 s, 1.43 Mbps, file size: 68.44 MB"
+  },
+  {
+   "id": "borodin_notturno",
+   "piece": "Borodin, String Quartet No. 2: Notturno",
+   "commons": "File:Borodin - String Quartet No. 2 in D major - III. Notturno. Andante (Musopen String Quartet).flac",
+   "credit": "Borodin, String Quartet No. 2: Notturno · Musopen String Quartet, public domain",
+   "moods": ["love", "night"],
+   "family": "strings",
+   "viral": false,
+   "info": "9 min 7 s, 1.31 Mbps, file size: 85.36 MB"
+  },
+  {
+   "id": "nocturne92",
+   "piece": "Chopin, Nocturne in E-flat major, Op. 9 No. 2",
+   "commons": "File:Chopin - Nocturne No. 2 in E-flat major, Op. 9 No. 2 (Frank Levy).flac",
+   "credit": "Chopin, Nocturne in E-flat major, Op. 9 No. 2 · Frank Levy, Musopen, public domain",
+   "moods": ["romance", "tenderness", "irony"],
+   "family": "piano",
+   "viral": true,
+   "info": "4 min 31 s, 1.84 Mbps, file size: 59.61 MB",
+   "cues": "2.6 million TikTok posts (NZ Herald)"
+  },
+  {
+   "id": "nocturne20",
+   "piece": "Chopin, Nocturne No. 20 in C-sharp minor",
+   "commons": "File:Chopin - Nocturne No. 20 in C-sharp minor, B. 49 (Frank Levy).flac",
+   "credit": "Chopin, Nocturne No. 20 in C-sharp minor · Frank Levy, Musopen, public domain",
+   "moods": ["grief", "memory", "old age"],
+   "family": "piano",
+   "viral": true,
+   "info": "3 min 45 s, 1.84 Mbps, file size: 49.44 MB",
+   "cues": "The Pianist"
+  },
+  {
+   "id": "fantaisie",
+   "piece": "Chopin, Fantaisie-Impromptu",
+   "commons": "File:Chopin - Impromptu No. 4 in C-sharp minor, Op. 66 'Fantaisie-Impromptu' (Frank Levy).flac",
+   "credit": "Chopin, Fantaisie-Impromptu · Frank Levy, Musopen, public domain",
+   "moods": ["obsession", "storm", "genius"],
+   "family": "piano",
+   "viral": true,
+   "info": "5 min 27 s, 1.93 Mbps, file size: 75.06 MB"
+  },
+  {
+   "id": "waltz_am",
+   "piece": "Chopin, Waltz in A minor, B. 150",
+   "commons": "File:Chopin - Waltz No. 19 in A minor, B. 150 (Aya Higuchi).flac",
+   "credit": "Chopin, Waltz in A minor, B. 150 · Aya Higuchi, Musopen, public domain",
+   "moods": ["melancholy", "a ball", "irony"],
+   "family": "piano",
+   "viral": true,
+   "info": "2 min 11 s, 1.19 Mbps, file size: 18.47 MB"
+  },
+  {
+   "id": "waltz_csm",
+   "piece": "Chopin, Waltz in C-sharp minor, Op. 64 No. 2",
+   "commons": "File:Chopin - Waltz No. 7 in C-sharp minor, Op. 64 No. 2 (Olga Gurevich).flac",
+   "credit": "Chopin, Waltz in C-sharp minor, Op. 64 No. 2 · Olga Gurevich, Musopen, public domain",
+   "moods": ["elegance", "jealousy", "secrets"],
+   "family": "piano",
+   "viral": true,
+   "info": "3 min 50 s, 971 kbps, file size: 26.63 MB"
+  },
+  {
+   "id": "winterwind",
+   "piece": "Chopin, Étude 'Winter Wind'",
+   "commons": "File:Chopin - 12 Études, Op. 25 - No. 11 in A minor 'Winter Wind' (Edward Neeman).flac",
+   "credit": "Chopin, Étude 'Winter Wind' · Edward Neeman, Musopen, public domain",
+   "moods": ["storm", "madness"],
+   "family": "piano",
+   "viral": false,
+   "info": "3 min 46 s, 483 kbps, file size: 13.03 MB"
+  },
+  {
+   "id": "revolutionary",
+   "piece": "Chopin, 'Revolutionary' Étude",
+   "commons": "File:Chopin - 12 Études, Op. 10 - No. 12 in C minor 'Revolutionary' (Edward Neeman).flac",
+   "credit": "Chopin, 'Revolutionary' Étude · Edward Neeman, Musopen, public domain",
+   "moods": ["revolution", "rage"],
+   "family": "piano",
+   "viral": true,
+   "info": "2 min 45 s, 511 kbps, file size: 10.04 MB"
+  },
+  {
+   "id": "tristesse",
+   "piece": "Chopin, Étude 'Tristesse'",
+   "commons": "File:Chopin - 12 Études, Op. 10 - No. 3 in E major 'Tristesse' (Edward Neeman).flac",
+   "credit": "Chopin, Étude 'Tristesse' · Edward Neeman, Musopen, public domain",
+   "moods": ["farewell", "tenderness"],
+   "family": "piano",
+   "viral": true,
+   "info": "4 min 36 s, 430 kbps, file size: 14.14 MB"
+  },
+  {
+   "id": "torrent",
+   "piece": "Chopin, Étude 'Torrent'",
+   "commons": "File:Chopin - 12 Études, Op. 10 - No. 4 in C-Sharp minor 'Torrent' (Edward Neeman).flac",
+   "credit": "Chopin, Étude 'Torrent' · Edward Neeman, Musopen, public domain",
+   "moods": ["panic", "chase"],
+   "family": "piano",
+   "viral": false,
+   "info": "2 min 13 s, 521 kbps, file size: 8.23 MB"
+  },
+  {
+   "id": "gymno1",
+   "also": ["File:Erik Satie - gymnopedies - la 1 ere. lent et douloureux.ogg"],
+   "piece": "Satie, Gymnopédie No. 1",
+   "commons": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
+   "credit": "Satie, Gymnopédie No. 1 · Michael Laucke (guitar), CC BY-SA 4.0",
+   "moods": ["stillness", "sadness", "solitude"],
+   "family": "guitar",
+   "viral": true,
+   "info": "2 min 52 s, 476 kbps, file size: 9.76 MB"
+  },
+  {
+   "id": "gnoss1",
+   "also": ["File:Erik Satie - Gnossienne no 1.ogg"],
+   "piece": "Satie, Gnossienne No. 1",
+   "commons": "File:Satie - Gnossienne 1.ogg",
+   "credit": "Satie, Gnossienne No. 1 · La Pianista, CC BY-SA 3.0",
+   "moods": ["mystery", "seduction", "uncanny"],
+   "family": "piano",
+   "viral": true,
+   "info": "3 min 38 s, 131 kbps, file size: 3.41 MB"
+  },
+  {
+   "id": "clair",
+   "piece": "Debussy, Clair de lune",
+   "commons": "File:Clair de Lune - Wright Brass - United States Air Force Band of Flight.mp3",
+   "credit": "Debussy, Clair de lune · Wright Brass, United States Air Force Band of Flight, public domain",
+   "moods": ["night", "tenderness", "reveal"],
+   "family": "brass",
+   "viral": true,
+   "info": "4 min 2 s, 128 kbps, file size: 3.76 MB"
+  },
+  {
+   "id": "arabesque1",
+   "piece": "Debussy, Arabesque No. 1",
+   "commons": "File:Claude Debussy - Première Arabesque - Patrizia Prati.ogg",
+   "credit": "Debussy, Arabesque No. 1 · Patrizia Prati, CC BY-SA 4.0",
+   "moods": ["beauty", "light", "youth"],
+   "family": "piano",
+   "viral": true,
+   "info": "4 min 53 s, 426 kbps, file size: 14.88 MB"
+  },
+  {
+   "id": "mars2",
+   "piece": "Holst, The Planets: Mars, the Bringer of War",
+   "commons": "File:Gustav Holst - the planets, op. 32 - i. mars, the bringer of war.ogg",
+   "credit": "Holst, The Planets: Mars, the Bringer of War · Skidmore College Orchestra, Musopen, public domain",
+   "moods": ["war", "menace", "machine"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "8 min 18 s, 177 kbps, file size: 10.51 MB"
+  },
+  {
+   "id": "overture1812",
+   "piece": "Tchaikovsky, 1812 Overture",
+   "commons": "File:1812 Overture - United States Marine Band.opus",
+   "credit": "Tchaikovsky, 1812 Overture · United States Marine Band, public domain",
+   "moods": ["war", "victory", "Russia"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "12 min 35 s, 138 kbps, file size: 12.4 MB"
+  },
+  {
+   "id": "pathetique2",
+   "piece": "Beethoven, 'Pathétique' Sonata: II. Adagio cantabile",
+   "commons": "File:Daniel Veesey - 02 - Sonata 8 Pathetique - II Adagio cantabile.ogg",
+   "credit": "Beethoven, 'Pathétique' Sonata: II. Adagio cantabile · Daniel Veesey, CC0",
+   "moods": ["tenderness", "consolation"],
+   "family": "piano",
+   "viral": true,
+   "info": "6 min 21 s, 153 kbps, file size: 6.93 MB"
+  },
+  {
+   "id": "toccata565",
+   "piece": "Bach, Toccata and Fugue in D minor",
+   "commons": "File:Toccata et Fugue BWV565.ogg",
+   "credit": "Bach, Toccata and Fugue in D minor · Ashtar Moïra, public domain",
+   "moods": ["horror", "devil", "church"],
+   "family": "organ",
+   "viral": true,
+   "info": "8 min 34 s, 95 kbps, file size: 5.84 MB"
+  },
+  {
+   "id": "cello1",
+   "piece": "Bach, Cello Suite No. 1: Prelude",
+   "commons": "File:IMSLP173147-PMLP164349-Bach BWV1007 CelloSuite1 01 darjac.ogg",
+   "credit": "Bach, Cello Suite No. 1: Prelude · Darrell Jacobi, CC BY 3.0",
+   "moods": ["dignity", "craft", "light"],
+   "family": "cello",
+   "viral": true,
+   "info": "2 min 54 s, 88 kbps, file size: 1.83 MB"
+  },
+  {
+   "id": "air",
+   "piece": "Bach, Air on the G String",
+   "commons": "File:Air - Air Force Strings - United States Air Force Band.mp3",
+   "credit": "Bach, Air on the G String · Air Force Strings, United States Air Force Band, public domain",
+   "moods": ["calm", "sacred", "irony"],
+   "family": "strings",
+   "viral": true,
+   "info": "3 min 3 s, 320 kbps, file size: 7.19 MB"
+  },
+  {
+   "id": "jesu",
+   "piece": "Bach, Jesu, Joy of Man's Desiring",
+   "commons": "File:Bach, BWV 147, 10. Jesus bleibet meine Freude.ogg",
+   "credit": "Bach, Jesu, Joy of Man's Desiring · Orchestra Gli Armonici, Musopen, CC0",
+   "moods": ["sacred", "joy"],
+   "family": "orchestra",
+   "viral": true,
+   "info": "3 min 22 s, 147 kbps, file size: 3.55 MB"
+  },
+  {
+   "id": "zadok",
+   "piece": "Handel, Zadok the Priest",
+   "commons": "File:Handel - Zadok the Priest, HWV 258 (St Matthew's Concert Choir).oga",
+   "credit": "Handel, Zadok the Priest · St Matthew's Concert Choir, CC BY 3.0",
+   "moods": ["coronation", "power", "reveal"],
+   "family": "choir",
+   "viral": true,
+   "info": "6 min 2 s, 100 kbps, file size: 4.31 MB",
+   "cues": "the long build, then the choir bursts in"
+  },
+  {
+   "id": "asturias",
+   "piece": "Albéniz, Asturias (Leyenda)",
+   "commons": "File:Legend (Leyenda) performed by Michael Laucke.flac",
+   "credit": "Albéniz, Asturias (Leyenda) · Michael Laucke, CC BY-SA 4.0",
+   "moods": ["Spain", "passion", "unease"],
+   "family": "guitar",
+   "viral": true,
+   "info": "6 min 53 s, 665 kbps, file size: 32.71 MB"
+  },
+  {
+   "id": "thais",
+   "piece": "Massenet, Meditation from Thaïs",
+   "commons": "File:Jules Massenet - Meditation from Thais - David Hernando Vitores - Kayoko Morimoto (Wasei Duo).ogg",
+   "credit": "Massenet, Meditation from Thaïs · Wasei Dúo (David Hernando Vitores, Kayoko Morimoto), CC BY-SA 4.0",
+   "moods": ["sin and faith", "desire"],
+   "family": "saxophone",
+   "viral": true,
+   "info": "4 min 1 s, 381 kbps, file size: 10.93 MB"
+  },
+  {
+   "id": "consolation3",
+   "piece": "Liszt, Consolation No. 3",
+   "commons": "File:Franz Liszt - Consolation No. 3, Lento placido.ogg",
+   "credit": "Liszt, Consolation No. 3 · Benedikt Kramer, CC BY-SA 4.0",
+   "moods": ["tenderness", "farewell"],
+   "family": "piano",
+   "viral": false,
+   "info": "3 min 46 s, 155 kbps, file size: 4.19 MB"
+  },
+  {
+   "id": "liebestraum",
+   "piece": "Liszt, Liebestraum No. 3",
+   "commons": "File:Franz Liszt - Liebestraum, Ab Major.ogg",
+   "credit": "Liszt, Liebestraum No. 3 · Al Goldstein archive (Pandora Records), CC BY-SA 2.0",
+   "moods": ["romance"],
+   "family": "piano",
+   "viral": true,
+   "info": "4 min 43 s, 147 kbps, file size: 4.96 MB"
+  },
+  {
+   "id": "vocalise",
+   "piece": "Rachmaninoff, Vocalise",
+   "commons": "File:Rachmaninoff - Vocalise transcribed for Violin and Piano.ogg",
+   "credit": "Rachmaninoff, Vocalise · Goldstein String Duo, CC BY-SA 2.0",
+   "moods": ["grief", "Russia"],
+   "family": "violin",
+   "viral": true,
+   "info": "4 min 26 s, 157 kbps, file size: 4.96 MB"
+  },
+  {
+   "id": "caprice24",
+   "piece": "Paganini, Caprice No. 24",
+   "commons": "File:Paganini Caprice-24.ogg",
+   "credit": "Paganini, Caprice No. 24 (viola and piano) · Elias Goldstein and Christina Lalog, public domain",
+   "moods": ["devil", "virtuosity"],
+   "family": "viola",
+   "viral": true,
+   "info": "5 min 11 s, 219 kbps, file size: 8.13 MB"
+  },
+  {
+   "id": "impromptu3",
+   "piece": "Schubert, Impromptu in G-flat major",
+   "commons": "File:Schubert's Impromptu no. 3 in G-flat major, D.899 - Chiara Bertoglio.ogg",
+   "credit": "Schubert, Impromptu in G-flat major · Chiara Bertoglio, CC BY 3.0",
+   "moods": ["serenity", "memory"],
+   "family": "piano",
+   "viral": true,
+   "info": "5 min 58 s, 91 kbps, file size: 3.89 MB"
+  },
+  {
+   "id": "stabat",
+   "piece": "Domenico Scarlatti, Stabat Mater",
+   "commons": "File:The Tudor Consort - 01 - Stabat Mater.ogg",
+   "credit": "Domenico Scarlatti, Stabat Mater · The Tudor Consort, CC BY 3.0",
+   "moods": ["the Virgin", "sorrow", "sacred"],
+   "family": "choir",
+   "viral": false,
+   "info": "2 min 40 s, 163 kbps, file size: 3.11 MB"
+  },
+  {
+   "id": "clair_piano",
+   "piece": "Debussy, Clair de lune",
+   "commons": "File:Clair de lune (Claude Debussy) Suite bergamasque.ogg",
+   "credit": "Debussy, Clair de lune · Laurens Goedhart, CC BY 3.0",
+   "moods": ["night", "tenderness", "reveal"],
+   "family": "piano",
+   "viral": true,
+   "info": ""
+  },
+  {
+   "id": "moonlight",
+   "piece": "Beethoven, Moonlight Sonata: I. Adagio sostenuto",
+   "commons": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "credit": "Beethoven, Moonlight Sonata: I · Musopen, public domain",
+   "moods": ["night", "mourning", "secrets"],
+   "family": "piano",
+   "viral": true,
+   "info": ""
+  },
+  {
+   "id": "miserere",
+   "piece": "Allegri, Miserere",
+   "commons": "File:Allegri - Miserere Mei, Deus - Ensamble Escénico Vocal (audio).ogg",
+   "credit": "Allegri, Miserere mei, Deus · Ensamble Escénico Vocal, CC BY 3.0",
+   "moods": ["sin", "church", "mourning"],
+   "family": "choir",
+   "viral": true,
+   "info": ""
+  },
+  {
+   "id": "prelude4",
+   "piece": "Chopin, Prelude in E minor, Op. 28 No. 4",
+   "commons": "File:Ivan Ilić-Chopin Prelude Opus 28 n.4.ogg",
+   "credit": "Chopin, Prelude Op. 28 No. 4 · Ivan Ilić, CC BY 3.0",
+   "moods": ["grief", "illness"],
+   "family": "piano",
+   "viral": true,
+   "info": ""
+  },
+  {
+   "id": "babbino",
+   "piece": "Puccini, O mio babbino caro (orchestral)",
+   "commons": "File:Giacomo Puccini - Gianni Schicchi - O mio babbino caro - Versione solo orchestrale.ogg",
+   "credit": "Puccini, Gianni Schicchi: O mio babbino caro (orchestral version) · recording by Pracchia-78, public domain (Wikimedia Commons)",
+   "moods": ["love", "Florence", "pleading"],
+   "family": "orchestra",
+   "viral": true,
+   "info": ""
+  },
+  {
+   "id": "bald_mountain",
+   "piece": "Mussorgsky, Night on Bald Mountain",
+   "commons": "File:Modest Mussorgsky - night on bald mountain.ogg",
+   "credit": "Mussorgsky, Night on Bald Mountain · Musopen, public domain",
+   "moods": ["witches", "devil", "horror"],
+   "family": "orchestra",
+   "viral": true,
+   "info": ""
+  },
+  {
+   "id": "goldberg",
+   "piece": "Bach, Goldberg Variations: Aria",
+   "commons": "File:Goldberg Variations 01 Aria.ogg",
+   "credit": "Bach, Goldberg Variations: Aria · Kimiko Ishizaka (Open Goldberg Variations), public domain",
+   "moods": ["calm", "mind", "precision"],
+   "family": "piano",
+   "viral": true,
+   "info": ""
+  },
+  {
+   "id": "catacombs",
+   "piece": "Mussorgsky, Pictures at an Exhibition: Catacombs",
+   "commons": "File:Modest Mussorgsky - pictures at an exhibition - viii. catacombae. sepulcrum romanum - largo.ogg",
+   "credit": "Mussorgsky, Pictures at an Exhibition, Catacombae (Musopen), public domain",
+   "moods": ["tomb", "dread"],
+   "family": "piano",
+   "viral": false,
+   "info": ""
+  },
+  {
+   "id": "lachrimae",
+   "piece": "Tallis, Lamentations of Jeremiah I",
+   "commons": "File:The Tudor Consort - 07 - Thomas Tallis - Lamentations I.ogg",
+   "credit": "Tallis, Lamentations of Jeremiah I · The Tudor Consort (Free Music Archive), CC BY 3.0",
+   "moods": ["England", "sacred", "mourning"],
+   "family": "choir",
+   "viral": false,
+   "info": ""
+  }
+ ]
+}

@@ -46,7 +46,7 @@ def when_text(slug):
     hm = now().strftime("%H:%M")
     if hm < t: return f"today at {t}"
     if hm <= publish_until(): return "in the next few minutes"
-    return f"tomorrow at {slots()[0]}"
+    return f"tomorrow at {slots((now().date() + datetime.timedelta(days=1)).isoformat())[0]}"
 
 
 def nice_date(d): return datetime.date.fromisoformat(d).strftime("%a %d %b") if d else "unscheduled"

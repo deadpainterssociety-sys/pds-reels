@@ -57,9 +57,8 @@ marked "(1 Nov)" below come from that review and from the Inspiraggio competitor
 - No Vincent branding or watermark for now.
 
 **Sound**
-- Dark pad (transposed per story so reels don't sound identical), ducked under the voice.
-- A "cold" section (thin high drone) for the backstory.
-- A heartbeat before the big return; a choir for the painting's big moment; a near-silence "drop" for a comic beat.
+- A famous classical recording under every reel, ducked under the voice, a different piece each time (25 Dec 2026; the synthesized pad is retired).
+- A heartbeat before the big return if it helps; 0.6 s of silence (`drops`) before the line that must land.
 - Whoosh on every cut, reverse sting + impact on reveals, ticks on map pins.
 - Final mix normalised to −14 LUFS mono (≈ −11 LUFS measured as stereo), the same as the Artemisia reel.
 
@@ -207,5 +206,9 @@ Rules Gigi added after watching reels or reading the analytics. They override an
 - (14 Dec 2026) Titles: simple and big beats clever. ONE confident claim about the painting itself ("This Is the Most Beautiful Death in Art", Gigi's model), honest superlatives welcome; no ellipses, CAPS tricks, three-fact lists or crammed backstory. Gigi writes the final titles herself for now; the writer's candidates must aim at this level. LONG.md step 6.
 - (18 Dec 2026) Every Short makes its point plainly, however short (Gigi on the Mantegna feet F5: "0 storytelling skills… what is the point? why did he paint it this way?"). A strange detail is only the hook: the cards must then say WHY it is so (the artist's reason, as the sources give it) and what it does to the viewer, in a chain a stranger can follow with no art knowledge (what is odd → what the "correct" version would look like → why he chose otherwise → what that means for you). No cryptic fragments, no loose facts beside the point (e.g. who owned it), nothing the viewer must already know.
 - (19 Dec 2026) The main image is the CLEANEST scan, not just the biggest file: compare the 2–3 best Commons files at a close crop of the face (natural colour, visible brushwork, no glare, no heavy JPEG) before choosing. Repin's Ivan: Gigi's pick "Iván el Terrible y su hijo, por Iliá Repin.jpg" (2023 px) looks far better than the 2992-px "Répine Ivan le Terrible…" file we used. Thumbnails come from that scan too.
-<!-- new rules go here -->
 - (19 Dec 2026) Short storytelling, again (Gigi on the Cossa Saint Lucy F5: "Again, I'm not quite getting the story"): each card is one plain step that follows from the one before, and the chain ends on the point (odd detail → the usual explanation → why it's wrong → the real reason → what it means for the picture in front of you). Name the subject the first time it matters ("Saint Lucy", not "she"); never reuse a word in two senses in one reel (the "legend" of the eyes vs. the Golden "Legend"); no bare puns or terms ("a pun", "attribute") a stranger must decode; the twist card points back at the painting.
+- (25 Dec 2026) Two Shorts a day again from 1 Jan 2027, 17:00 and 21:00: one reach Short (F5 or F3) and one subscriber Short (F2 two days in three, else F1 or F4). F3 at most one Short in three. `python automation/plan.py next` says which formula each free slot needs. This replaces "one Short a day" (14 Dec) and "one F3 every day" (7 Dec).
+- (25 Dec 2026) Music: famous, high-quality classical recordings, and variety. "I feel you are using the same three tracks in every short, and that DOES look copy paste." Every Short (narrated ones too) runs on a real recording of a piece people know, never the synthesized pad; no piece twice within 10 days in Shorts or 14 days in films; the piece fits the story and starts where it is famous. Long films: at least two pieces people recognise, three different kinds of ensemble, one unexpected choice. `pipeline/music_pick.py` + `pipeline/music_library.json`; the validators check. This replaces "keep the reels' own audio style" (4 Nov).
+- (25 Dec 2026) Night on Bald Mountain stays allowed (Gigi: "Don't" retire it); the no-repeat rule applies to it like to any piece.
+- (25 Dec 2026) Long-video titles name the famous person when the film has one: the Dead Christ film tells how it tormented Dostoevsky and neither title said so; Gigi had to change it on YouTube. Said on 11 and 22 Nov already; now `validate_long.py` checks it (a famous name spoken 3+ times must be in a title). LONG.md step 6.
+<!-- new rules go here -->

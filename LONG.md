@@ -113,9 +113,16 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   record (European Archive LPs, "(Conductor, 1953)"), even when public domain: labels register remasters in Content ID.
   Prefer Musopen, U.S. military bands and recordings their performer released under CC0/CC BY. `pipeline/music_blocklist.json`
   lists claimed recordings and risky patterns; `validate_long.py` rejects them.
-- Music: 4–8 public-domain recordings from Commons (Musopen and similar; composer died before 1956, check the
-  recording's licence) that fit the country/period/mood; declare them in `MUSIC["tracks"]` with `commons` titles
-  (3–5 for an E4 arm-B film).
+- **Music: be creative, never the same shelf (Gigi, 25 Dec 2026: "try to use higher quality maybe more popular / viral
+  classical music … also, in long videos, could be more creative with music too").** 4–8 public-domain or CC recordings
+  from Commons (composer died before 1956, check the recording's licence and performers; 3–5 for an E4 arm-B film),
+  declared in `MUSIC["tracks"]` with `commons` titles. `python pipeline/music_pick.py --long --date <slot> <moods>` lists
+  famous pieces the films within 14 days don't use; `validate_long.py` rejects repeats. Every film has: at least two
+  pieces people recognise (★), at the cold open or the twist; at least three different forces (orchestra, choir, organ,
+  strings, solo piano, guitar…), never piano after piano; one unexpected choice that comments on the story (a farce
+  overture under a disaster, the music written the year of the painting, the piece the painting inspired); and a real
+  climax under the reveal. Say in notes.txt why each piece is there, in five words. Our old shelf (Schumann's Scenes from
+  Childhood, Mussorgsky's Pictures on the piano, Palestrina's Agnus Dei, Allegri, Satie's Gnossienne) rests until February.
 - Declare all of them in `visuals.py` (`IM`), run `python stories/<slug>/plan.py`, then
   `python pipeline/fetch_images.py <slug> --minutes 40` (it downloads images and music; it falls back to big
   thumbnails when Wikimedia rate-limits). Check every file exists and is large enough; replace what failed.
@@ -180,6 +187,12 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   answers ("RUDEST Letter in History", "Why Are They LAUGHING?"), never a vague label. The title makes a concrete claim
   about what is on screen BEFORE naming the painting (Inspiraggio's pattern: "This Painting Terrified an Entire
   Government"); title and thumbnail words complement each other, never repeat each other.
+- **The famous name goes in the title (Gigi, 25 Dec 2026, who had to fix it herself: the Dead Christ film "talks about how
+  it tormented Dostoevsky, and you didn't mention it in the title, like we said earlier on").** Before you write titles, list
+  every world-famous person in your script (writer, dictator, scientist, star, royal) and what this painting did to them.
+  If one is a real beat of the film, title A says so in one claim ("This Painting Tormented Dostoevsky"), and so do at
+  least 4 of the 10 candidates. "Simple and big" below is about the wording, never a reason to leave the name out.
+  `validate_long.py` rejects a film that says a famous name 3+ times with no title naming it.
 - **Simple and big beats clever (Gigi, 14 Dec 2026, after rejecting Claude's lists again: "Think of something like
   'This is the Most Beautiful Death in Art'").** The best title is ONE confident claim about the painting itself, the
   feeling it gives, not the plot behind it: "This Is the Most Beautiful Death in Art". An honest superlative is welcome.
@@ -202,7 +215,7 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
 
 ## 7. YouTube fields (`plan.py` → `story["youtube"]`) and checks
 - `titles`: A and B, 30–50 characters (≤ 60 at most), the film's taboo as a claim or question (step 6, "Cook the
-  title"; 10 candidates in notes.txt), no numbers, no "you won't believe"; borrowed fame when there is one. `description_lead` (facts, names), `hashtags` (3), `credits` (all images: PD lines + every CC author/licence),
+  title"; 10 candidates in notes.txt), no numbers, no "you won't believe"; the famous name in title A when the film has one (step 6). `description_lead` (facts, names), `hashtags` (3), `credits` (all images: PD lines + every CC author/licence),
   `sources` (12–18 best public URLs: museums, scholars, archives, newspapers first; at most 2 Wikipedia links, no blogs), `thumbnail`, `intro_chapter`, `outro_chapter` (not a chapter name),
   `pinned_comment` (one line of extra fact + a question, ending with our signature 👁️, never a heart). `"next": False`. Add `"slot": "<YYYY-MM-DD>"` at the top level.
 - `python automation/validate_long.py <slug>` must print no problems. Fix everything it lists and run it again.

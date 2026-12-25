@@ -40,8 +40,14 @@ def save_schedule(s): jsave("schedule.json", sorted(s, key=lambda e: e["date"]))
 
 # Posting slots (Madrid time). Two a day from 5 Nov 2026: the first scheduled reel of a day goes out at slots[0],
 # the second at slots[1]. A reel approved late goes out as soon as it's approved (until publish_until).
-def slots(): return list(CONFIG.get("slots") or [CONFIG.get("publish_window", ["18:00"])[0]])
-def per_day(): return len(slots())
+# "slots_from" in config.json changes them from a date on ({"2027-01-01": ["17:00", "21:00"]}): the latest date reached wins,
+# so a change can be saved days ahead and the reels written for those days are planned with their own slots (25 Dec 2026).
+def slots(date=None):
+    d = date or today(); s = CONFIG.get("slots") or [CONFIG.get("publish_window", ["18:00"])[0]]
+    for k, v in sorted((CONFIG.get("slots_from") or {}).items()):
+        if k <= d and v: s = v
+    return list(s)
+def per_day(date=None): return len(slots(date))
 def publish_until(): return CONFIG.get("publish_until") or CONFIG.get("publish_window", ["", "22:30"])[1]
 DROPPED = ("rejected", "skipped")
 
@@ -56,7 +62,7 @@ def slot_time(slug):
     if not d: return slots()[0]
     names = [e["slug"] for e in day_entries(d)]
     i = names.index(slug) if slug in names else 0
-    return slots()[min(i, per_day() - 1)]
+    return slots(d)[min(i, per_day(d) - 1)]
 
 
 def slug_for(date):
@@ -199,6 +205,56 @@ def risky_music(st):
         c = t.get("commons", "") or ""
         if c in b["claimed"] or any(re.search(p, c, re.I) for p in b["risky_patterns"]): out.append(c)
     return out
+
+
+# --- music variety (Gigi, 25 Dec 2026: "I feel you are using the same three tracks in every short, and that DOES look
+# copy paste"): no piece twice within MUSIC_GAP days, Shorts and films counted apart.
+MUSIC_GAP = {"short": 10, "long": 14}
+
+
+def music_library(): return jload("pipeline/music_library.json", {"pieces": []})["pieces"]
+
+
+def music_pieces(st):
+    """the pieces a story uses: the library's name when the recording is in it ("also" = our earlier recordings of it), else the file"""
+    ids = {f: p["piece"] for p in music_library() for f in [p["commons"], *p.get("also", [])]}
+    return {ids.get(t.get("commons"), t.get("commons") or os.path.basename(t.get("file", ""))) for t in (st.get("music") or {}).get("tracks") or []}
+
+
+def music_near(date, long=False, but=None):
+    """{piece: (slug, date)} used by the other Shorts (or films) within MUSIC_GAP days of a date, before or after it"""
+    d0 = datetime.date.fromisoformat(date); gap = MUSIC_GAP["long" if long else "short"]; out = {}
+    if long: near = [(s, story(s).get("slot")) for s in _story_slugs() if is_long(s)]
+    else: near = [(e["slug"], e["date"]) for e in schedule() if state(e["slug"])["status"] not in DROPPED]
+    for s, d in sorted((x for x in near if x[1] and x[0] != but), key=lambda x: x[1]):
+        if abs((datetime.date.fromisoformat(d) - d0).days) <= gap:
+            for p in music_pieces(story(s)): out[p] = (s, d)
+    return out
+
+
+def repeated_music(st, date, long=False):
+    """["Satie, Gnossienne No. 1 (ingres-odalisque-back, 2026-12-26)", …] pieces this story shares with its neighbours"""
+    if not date: return []
+    near = music_near(date, long, st.get("slug"))
+    return [f"{p} ({near[p][0]}, {near[p][1]})" for p in sorted(music_pieces(st)) if p in near]
+
+
+# --- borrowed fame (Gigi, 25 Dec 2026: the Dead Christ film "talks about how it tormented Dostoevsky, and you didn't
+# mention it in the title"): a world-famous name the film says 3+ times must be in title A or B.
+FAMOUS = ("Dostoevsky", "Tolstoy", "Hitler", "Stalin", "Lenin", "Mussolini", "Göring", "Goebbels", "Napoleon", "Marie Antoinette",
+          "Queen Victoria", "Henry VIII", "Robespierre", "Rasputin", "Dalí", "Picasso", "Van Gogh", "Monet", "Frida",
+          "Warhol", "Freud", "Jung", "Nietzsche", "Marx", "Darwin", "Einstein", "Galileo", "Newton", "Kafka", "Proust", "Wilde",
+          "Shakespeare", "Dickens", "Dante", "Poe", "Twain", "Hemingway", "Orwell", "Virginia Woolf", "Sylvia Plath", "Baudelaire",
+          "Goethe", "Voltaire", "Casanova", "Sade", "Mozart", "Beethoven", "Wagner", "Rachmaninoff", "Chopin", "Bowie", "Lady Gaga",
+          "Beyoncé", "Madonna Ciccone", "Hitchcock", "Tarkovsky", "Scorsese", "Churchill", "Kennedy", "Trump", "Putin", "Obama",
+          "Dracula", "Jack the Ripper")
+
+
+def famous_untitled(st, titles, least=3):
+    """[(name, times)] famous names the narration says `least`+ times that neither title has (never the painter's own)"""
+    txt = " ".join(ph[0] for l in st.get("lines", []) for ph in l.get("perf", [])).replace("*", ""); own = st.get("meta", {}).get("painter", "")
+    n = [(f, len(re.findall(rf"\b{re.escape(f)}\b", txt))) for f in FAMOUS if f not in own]
+    return sorted(((f, k) for f, k in n if k >= least and not any(re.search(rf"\b{re.escape(f)}\b", t, re.I) for t in titles)), key=lambda x: -x[1])
 
 
 def missing_chirp_ipa(st):

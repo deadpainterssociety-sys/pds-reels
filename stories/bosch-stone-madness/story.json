@@ -31,14 +31,14 @@
   "bar": 4.5,
   "tracks": [
    {
-    "file": "src/music/m_frightening.ogg",
-    "commons": "File:Robert Schumann - scenes from childhood, op. 15 - xi. frightening.ogg",
+    "file": "src/music/m_mountainking.flac",
+    "commons": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac",
     "from": 0,
-    "start": 0.38,
+    "start": 86,
     "gain_db": 0,
     "fade_in": 0.05,
     "fade_out": 0.15,
-    "credit": "Schumann, Scenes from Childhood: Frightening · Musopen, public domain"
+    "credit": "Grieg, In the Hall of the Mountain King · Musopen Symphony, public domain"
    }
   ]
  },

@@ -2,7 +2,7 @@
 usage: python automation/validate_long.py <slug>      prints the problems; exit 1 if there are any
 """
 import datetime, json, math, os, re, sys
-from common import ROOT, unsourced_facts, source_domains, weak_source, risky_music, missing_chirp_ipa, hyphen_respellings, anglicised_ipa
+from common import ROOT, unsourced_facts, source_domains, weak_source, risky_music, repeated_music, famous_untitled, missing_chirp_ipa, hyphen_respellings, anglicised_ipa
 
 
 def words(t): return len(re.sub(r"[*_]", "", t).split())
@@ -61,9 +61,13 @@ def check(slug, light=False):
     for t in st.get("music", {}).get("tracks", []):
         if not light and not os.path.exists(os.path.join(d, t.get("file", ""))): p.append(f"music {t.get('file')} not downloaded")
         if not t.get("credit"): p.append(f"music {t.get('file')} has no credit line")
+    rep = repeated_music(st, st.get("slot"), long=True)   # Gigi, 25 Dec 2026: more creative with music
+    if rep: p.append(f"music used by another film within 14 days: {'; '.join(rep)}. Pick others: python pipeline/music_pick.py --long <mood>")
     yt = st.get("youtube", {})
     titles = yt.get("titles", [])
     if len(titles) != 2: p.append("youtube.titles: two titles (A and B)")
+    fam = famous_untitled(st, titles)   # Gigi, 25 Dec 2026: the Dead Christ film never named Dostoevsky in its title
+    if fam and not yt.get("fame_note"): p.append(f"the film says {', '.join(f'{f} {k} times' for f, k in fam)} and no title does: put the famous name in title A (or, if it truly doesn't belong there, say why in youtube.fame_note)")
     for t in titles:
         if len(t) > 60: p.append(f"title over 60 characters: {t}")
     for k in ("description_lead", "hashtags", "credits", "sources", "thumbnail", "intro_chapter", "outro_chapter", "pinned_comment"):

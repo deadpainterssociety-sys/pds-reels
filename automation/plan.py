@@ -5,14 +5,15 @@ usage:
   python automation/plan.py today            today's reels to render this morning (step outputs slugs=[…], slug=first)
   python automation/plan.py add <slug> [date] put a finished story in the first free slot (from today if it's before 07:00)
                                              (date = YYYY-MM-DD: pin it to that day, e.g. a film release or anniversary)
+  python automation/plan.py next [n]         the next free slots, with the formula each one needs (FORMULAS.md "The daily mix")
   python automation/plan.py posted           slugs already posted or scheduled (Claude: never repeat these)
   python automation/plan.py missing          render=true when today still has a free slot and there is still time (07-19 h)
 """
 import datetime, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import json, re
-from common import (CONFIG, DROPPED, ROOT, day_entries, gh_output, now, per_day, save_schedule, schedule, set_state, state,
-                    today, upcoming)
+from common import (CONFIG, DROPPED, ROOT, day_entries, gh_output, now, per_day, save_schedule, schedule, set_state, slots, state,
+                    story, today, upcoming)
 
 
 def pinned_due(days=5):
@@ -35,7 +36,9 @@ def needed(override=None):
     else:   # keep buffer_days × reels-per-day ready (pinned stories further ahead don't count)
         horizon = (datetime.date.fromisoformat(today()) + datetime.timedelta(days=CONFIG.get("buffer_days", 3))).isoformat()
         ready = len([e for e in upcoming(("draft", "built", "sent", "revising", "approved")) if e["date"] < horizon])
-        n = max(0, min(CONFIG.get("buffer_days", 3) * per_day() - ready, CONFIG.get("stories_per_run", 3)))
+        t0 = datetime.date.fromisoformat(today())
+        want = sum(per_day((t0 + datetime.timedelta(days=k)).isoformat()) for k in range(CONFIG.get("buffer_days", 3)))
+        n = max(0, min(want - ready, CONFIG.get("stories_per_run", 3)))
         if pinned_due() and n == 0: n = 1                 # a pinned date is coming up: write it even if the buffer is full
     print(f"stories to write now: {n}" + (f" (pinned dates coming up: {', '.join(pinned_due())})" if pinned_due() else ""))
     gh_output(n=n); return n
@@ -69,20 +72,58 @@ def add(slug, date=None):
         datetime.date.fromisoformat(date)
         e = {"date": date, "slug": slug, "pinned": True}
         day = day_entries(date, sch)
-        if len(day) >= per_day():                    # make room: the day's last unpinned reel moves to the next free day
+        if len(day) >= per_day(date):                   # make room: the day's last unpinned reel moves to the next free day
             mv = next((x for x in reversed(day) if not x.get("pinned")), None)
             if mv:
                 d = datetime.date.fromisoformat(date) + datetime.timedelta(days=1)
-                while len(day_entries(d.isoformat(), sch)) >= per_day(): d += datetime.timedelta(days=1)
+                while len(day_entries(d.isoformat(), sch)) >= per_day(d.isoformat()): d += datetime.timedelta(days=1)
                 print(f"moving {mv['slug']} from {date} to {d.isoformat()} to make room"); sch.remove(mv); mv["date"] = d.isoformat(); sch.append(mv)
     else:
         # written at night (before the 07:41 build)? it can still go out today; otherwise from tomorrow on
         d = datetime.date.fromisoformat(today()) + datetime.timedelta(days=0 if now().hour < 7 else 1)
-        while len(day_entries(d.isoformat(), sch)) >= per_day(): d += datetime.timedelta(days=1)
+        while len(day_entries(d.isoformat(), sch)) >= per_day(d.isoformat()): d += datetime.timedelta(days=1)
         e = {"date": d.isoformat(), "slug": slug}
     sch.append(e); save_schedule(sch)
     set_state(slug, status="draft")
     print(f"scheduled {slug} for {e['date']}" + (" (pinned)" if e.get("pinned") else ""))
+
+
+# The daily mix (Gigi, 25 Dec 2026, from 1 Jan 2027): every two-reel day = one REACH Short (F5 and F3 in turn) + one
+# SUBSCRIBER Short (F2, F2, then F1 or F4 in turn). A one-reel day is F5 until the E6 test ends, then a subscriber Short.
+REACH, E6_END = ("F5", "F3"), "2026-12-29"
+def kind_of(f): return "reach" if f in REACH else "subscriber"
+
+
+def next_formula(kind, before):
+    """the formula the next `kind` Short takes, given the formulas scheduled before it (oldest first)"""
+    if kind == "reach": return "F3" if ([f for f in before if f in REACH] or ["F3"])[-1] == "F5" else "F5"
+    subs = [f for f in before if f and f not in REACH]
+    if subs[-2:] != ["F2", "F2"]: return "F2"
+    return "F4" if ([f for f in subs if f in ("F1", "F4")] or ["F4"])[-1] == "F1" else "F1"
+
+
+def next_slots(n=4):
+    """[(date, time, kind, formula)] for the next n free slots, in the order plan.py add fills them. Trailer Shorts
+    (related_long) fill their day's slot but don't move the F2-F2-F1/F4 turn on."""
+    sch = [dict(e) for e in schedule() if state(e["slug"])["status"] not in DROPPED + ("parked",)]
+    fm = {e["slug"]: story(e["slug"]).get("formula") or "F1" for e in sch}
+    trailer = {e["slug"] for e in sch if story(e["slug"]).get("related_long")}
+    d = datetime.date.fromisoformat(today()) + datetime.timedelta(days=0 if now().hour < 7 else 1); out = []
+    while len(out) < n:
+        ds = d.isoformat(); times = slots(ds); day = [e for e in sch if e["date"] == ds]
+        for i in range(len(day), len(times)):
+            before = [fm[e["slug"]] for e in sorted(sch, key=lambda e: e["date"]) if e["date"] <= ds and e["slug"] not in trailer]
+            if len(times) == 1: f = "F5" if ds <= E6_END else next_formula("subscriber", before)
+            else:
+                have = {kind_of(fm[e["slug"]]) for e in day}
+                first = "reach" if d.day % 2 else "subscriber"          # odd dates: reach at 17:00; even dates: reach at 21:00
+                kind = first if not have else "subscriber" if "reach" in have else "reach"
+                f = next_formula(kind, before)
+            e = {"date": ds, "slug": f"_{ds}_{i}"}; sch.append(e); day.append(e); fm[e["slug"]] = f
+            out.append((ds, times[i], kind_of(f), f))
+            if len(out) == n: break
+        d += datetime.timedelta(days=1)
+    return out
 
 
 def used():
@@ -97,5 +138,7 @@ if __name__ == "__main__":
     elif c == "today": todays()
     elif c == "missing": missing_today()
     elif c == "add": add(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    elif c == "next":
+        for d, t, k, f in next_slots(int(sys.argv[2]) if len(sys.argv) > 2 else 4): print(f"{d} {t}  {f}  ({k} Short)")
     elif c == "posted": used()
     else: raise SystemExit(__doc__)

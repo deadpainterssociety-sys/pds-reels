@@ -9,7 +9,19 @@ whole channel), so variety is also our insurance for the Partner Program review.
 New formulas and changes come from the **breakout safari** (LAB.md): every week Claude studies art-history Shorts that
 broke out for other channels and proposes changes here; Gigi's ✅ on Telegram writes them into the last section.
 
-## Rotation (the story writer, CLAUDE.md step 1)
+## The daily mix (from 1 Jan 2027; Gigi approved it on 25 Dec 2026)
+
+Two Shorts a day, 17:00 and 21:00, one of each kind; `python automation/plan.py next` gives the formula of every free slot:
+
+- **Reach Short: F5 and F3 in turn.** Silent, one glance. They bring the views (F3 led E3 by 29 % on engaged views) but few
+  subscribers (0.8 per 1,000 views against 2.6 for the other formulas). F3 is never more than one Short in three.
+- **Subscriber Short: F2, F2, then F1 or F4 in turn.** Narrated. F2 converts best (3.1 per 1,000 since 18 Nov).
+- The reach Short takes 17:00 on odd dates and 21:00 on even dates, so the lab can compare the two slots.
+- E6 (F5 only, one a day) runs to 29 Dec 2026; 30 and 31 Dec are one subscriber Short a day. The lab's E6 verdict on 1 Jan
+  can change F5's share of the reach slot, not the two a day.
+- This replaces the rotation below and the 7 Dec rule ("one F3 every day").
+
+## Rotation (until 31 Dec 2026; replaced by the daily mix)
 
 - **The season started on 15 Nov 2026** (Gigi stopped E1 to start it): every story written from that night on follows
   the rotation. The reels already written before it (to 17 Nov, and 19 Nov 14:00) stay F1.
@@ -40,14 +52,14 @@ images or maps; the past = the same painting with `gray`); 3+ "Look at …" beat
 payoff a short coda (a later echo, then one reflective line); the plain ending. Case study: Brushstroke Secrets'
 Innocent X Short, 385k. In the rotation it replaces E2's A/B test: the lab compares F2 with F1 directly.
 
-## F5 — The Bold Short (E6, 14 Dec 2026: every Short until 28 Dec)
+## F5 — The Bold Short (E6, 14 Dec 2026: every Short until 29 Dec; then half of the reach slots)
 
 Evidence: after 89 Shorts, the median at 72 h has sat at ~1,000 views for six weeks (YouTube's first test audience) and
 nothing broke out. Every Short that jumped (Parmigianino 3.8k, Anne of Cleves 3.7k, Vigée Le Brun, Repin, Massys) was a
 silent caption Short about a body or a face that looks wrong or forbidden, readable in one glance with the sound off.
 Viewers watch 65 % of our Shorts; Shorts that break out loop past 100 %. Gigi: "One bolder short / day. Not two."
 
-F3's rules apply (`"format": "caption"`, `"silent": true`, channel font, caption cards, claim-safe music), plus:
+F3's rules apply (`"format": "caption"`, `"silent": true`, channel font, caption cards, claim-safe music that no other Short used within 10 days), plus:
 - **The topic is visible in one glance**: a famous (or instantly striking) painting where something is wrong, forbidden
   or hidden IN THE PICTURE: a deformed body, an impossible face, a nude that caused a scandal, a hidden skull, a
   disturbing detail. If the story needs words before the image means anything, it is not an F5 story.
@@ -87,7 +99,7 @@ self-portraits Short (11.9M, 20 s, 120×) also carries its whole story in captio
 - Write one line per card in `lines` (ids like `hook`, `parasol`, `death`…); numbers as digits with their `say` form.
 - **Reference: `stories/monet-camille-deathbed/story.json`** (Gigi's first F3, 18 Nov 2026): 8 cards, 61 words, 29.7 s, channel font,
   Satie's Gymnopédie No. 1 as the only sound (`music.tracks`, `"pad": false`, `music_db` -4), whose credit goes into the
-  caption automatically. A recognisable piece of public-domain music suits the format: the breakouts all ran on music. A `heartbeat` before the reveal
+  caption automatically. A recognisable piece of public-domain music suits the format: the breakouts all ran on music (`pipeline/music_pick.py`, never a piece another Short used within 10 days). A `heartbeat` before the reveal
   if it helps; no `cold` section needed.
 - Best stories: universal human themes that reach people who are not art fans (madness, cruelty, beauty standards, love,
   shame, death, a child). The cover question still follows PLAYBOOK §1 "Cover".
