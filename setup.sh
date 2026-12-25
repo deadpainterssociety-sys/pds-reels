@@ -26,12 +26,13 @@ dl https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.
 dl https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin "$MODELS/kokoro/voices-v1.0.bin"
 D=${DEPTH_MODEL:-vits}   # vits = Apache-2.0 (commercial OK); vitb/vitl are CC-BY-NC-4.0 (non-commercial only)
 dl https://github.com/fabio-sim/Depth-Anything-ONNX/releases/download/v2.0.0/depth_anything_v2_$D.onnx "$MODELS/depth/depth_anything_v2_$D.onnx"
-if [ ! -s "$MODELS/asr/encoder.int8.onnx" ]; then
+if [ ! -s "$MODELS/asr/tokens.txt" ]; then
   V=${ASR:-v2}   # v2 = English only (best for this channel), v3 = multilingual (25 European languages)
   A=sherpa-onnx-nemo-parakeet-tdt-0.6b-$V-int8
   mkdir -p "$MODELS/asr"; echo "get $A"
   curl -sSL --fail --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$A.tar.bz2 | tar xj -C "$MODELS/asr"
-  mv "$MODELS/asr/$A"/{encoder.int8.onnx,decoder.int8.onnx,joiner.int8.onnx,tokens.txt} "$MODELS/asr/" && rm -rf "$MODELS/asr/$A"
+  # 25 Dec 2026: the archive was repacked, the encoder's weights are now a separate file (encoder.int8.weights): keep it too
+  mv "$MODELS/asr/$A"/{*.int8.*,tokens.txt} "$MODELS/asr/" && chmod a+r "$MODELS/asr"/* && rm -rf "$MODELS/asr/$A"
 else echo "ok  asr"; fi
 
 echo "== textures"; python3 pipeline/textures.py

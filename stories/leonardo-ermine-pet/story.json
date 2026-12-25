@@ -1,0 +1,392 @@
+{
+ "slug": "leonardo-ermine-pet",
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "related_long": "leonardo-ermine-long",
+ "hook_type": "hidden",
+ "teaser": "The pet no lady would ever keep",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "tail": 2.6,
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "meta": {
+  "painter": "Leonardo da Vinci",
+  "born": 1452,
+  "died": 1519,
+  "painting": "Lady with an Ermine",
+  "year": "c. 1489–1491",
+  "museum": "Czartoryski Museum",
+  "city": "Kraków",
+  "image": "ermine",
+  "image_credit": "Google Art Project, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1519,
+  "note": "Leonardo d. 1519; supporting images: his own drawing and a 15th-century miniature (all public domain)."
+ },
+ "say": {},
+ "ipa": {
+  "Kraków": "kɹˈækaʊ",
+  "Czartoryski": "tʃˌɑːɹtəɹˈɪski"
+ },
+ "respell": {
+  "Kraków": "KRAK-ow",
+  "Czartoryski": "char-toh-RIS-kee"
+ },
+ "chirp_ipa": {
+  "Czartoryski": "t͡ʂartɔˈrɨskʲi"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "This is *not* her pet.",
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "claws",
+   "perf": [
+    [
+     "It's an ermine, a wild weasel with sharp claws.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "stinks",
+   "perf": [
+    [
+     "And it stinks.",
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "lap",
+   "perf": [
+    [
+     "No lady at court would cuddle one.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "purity",
+   "perf": [
+    [
+     "But a white ermine was a symbol of purity.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "mistress",
+   "perf": [
+    [
+     "And she was the mistress of the man who ruled Milan.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "question",
+   "perf": [
+    [
+     "So what is she *really* holding?",
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "film",
+   "perf": [
+    [
+     "The whole story is a film on our channel.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Czartoryski Museum, in Kraków.",
+     0.42,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "ermine": {
+   "file": "src/ermine.jpg",
+   "commons": "File:Lady with an Ermine - Leonardo da Vinci - Google Art Project.jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "beast": [
+     0.57,
+     0.645
+    ],
+    "paw": [
+     0.62,
+     0.735
+    ],
+    "hand": [
+     0.5,
+     0.72
+    ],
+    "face": [
+     0.585,
+     0.3
+    ],
+    "faceup": [
+     0.56,
+     0.35
+    ],
+    "both": [
+     0.55,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "purity": {
+   "file": "src/purity.jpg",
+   "commons": "File:Leonardo da Vinci - The ermine as a symbol of purity, c1494 - Fitzwilliam Museum.jpg",
+   "points": {
+    "ermine": [
+     0.575,
+     0.68
+    ],
+    "center": [
+     0.604,
+     0.52
+    ]
+   }
+  },
+  "ludovico": {
+   "file": "src/ludovico.jpg",
+   "commons": "File:Ludovico Sforza by G.A. de Predis (Donatus Grammatica).jpg",
+   "points": {
+    "face": [
+     0.42,
+     0.36
+    ],
+    "body": [
+     0.47,
+     0.42
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "ermine",
+   "kind": "image",
+   "from": "beast@2.7",
+   "to": "beast@2.55"
+  },
+  {
+   "at": "claws-0.12",
+   "img": "ermine",
+   "kind": "image",
+   "from": "paw@3.2",
+   "to": "paw@3.35",
+   "hit": "small"
+  },
+  {
+   "at": "stinks-0.12",
+   "img": "ermine",
+   "kind": "image",
+   "from": "beast@3.3",
+   "to": "beast@3.45"
+  },
+  {
+   "at": "lap-0.12",
+   "img": "ermine",
+   "kind": "image",
+   "from": "hand@1.9",
+   "to": "hand@2.0"
+  },
+  {
+   "at": "purity-0.12",
+   "img": "purity",
+   "kind": "image",
+   "from": "ermine@1.6",
+   "to": "ermine@1.7"
+  },
+  {
+   "at": "mistress-0.12",
+   "img": "ermine",
+   "kind": "image",
+   "from": "faceup@2.0",
+   "to": "faceup@2.1"
+  },
+  {
+   "at": "mistress.7-0.05",
+   "img": "ludovico",
+   "kind": "image",
+   "from": "body@1.05",
+   "to": "body@1.12"
+  },
+  {
+   "at": "question-0.12",
+   "img": "ermine",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "dolly": [
+    0,
+    0.15
+   ],
+   "sway": 0.01,
+   "hit": "big"
+  },
+  {
+   "at": "film-0.12",
+   "img": "ermine",
+   "kind": "image",
+   "from": "beast@2.2",
+   "to": "beast@2.3"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "ermine",
+   "kind": "image",
+   "from": "faceup@1.7",
+   "to": "faceup@1.8"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "purity",
+   "to": "mistress-0.12",
+   "text": "LEONARDO · C. 1494"
+  },
+  {
+   "type": "label",
+   "from": "mistress.7",
+   "to": "question-0.12",
+   "text": "LUDOVICO SFORZA"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "CZARTORYSKI MUSEUM · KRAKÓW"
+  }
+ ],
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "transpose": 0,
+  "bar": 4.5,
+  "tracks": [
+   {
+    "file": "src/music/m_nocturne.flac",
+    "commons": "File:Chopin - Nocturne No. 2 in E-flat major, Op. 9 No. 2 (Frank Levy).flac",
+    "from": 0,
+    "start": 1.07,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 1.5,
+    "credit": "Chopin, Nocturne in E-flat major, Op. 9 No. 2 · Frank Levy, Musopen, public domain"
+   }
+  ]
+ },
+ "sfx": [],
+ "cover": {
+  "question": "What is she <i>holding?</i>",
+  "name": "LEONARDO DA VINCI",
+  "work": "Lady with an Ermine, c. 1490",
+  "focus": [
+   0.57,
+   0.56
+  ],
+  "span": 0.5,
+  "answered_by": "An ermine: a wild weasel no court lady would cuddle, and a symbol of purity, held by the mistress of Milan's ruler"
+ },
+ "facts": [
+  {
+   "claim": "The animal is an ermine, a weasel species (Mustela erminea); weasels have sharp claws and pungent scent glands, which made them unsuitable as lap animals",
+   "source": "https://www.nationalgeographic.com/history/article/ermine-weasel-stoat-royal-renaissance-robes"
+  },
+  {
+   "claim": "In iconography the ermine symbolises purity and virginity",
+   "source": "https://mnk.pl/en/collections/lady-with-an-ermine/"
+  },
+  {
+   "claim": "Leonardo drew The Ermine as a Symbol of Purity, c. 1494 (Fitzwilliam Museum, Cambridge, PD.120-1961)",
+   "source": "https://data.fitzmuseum.cam.ac.uk/id/image/media-4245705817"
+  },
+  {
+   "claim": "The sitter is Cecilia Gallerani, about sixteen, mistress of Ludovico Sforza, who ruled Milan (regent; duke from 1494)",
+   "source": "https://mnk.pl/en/collections/lady-with-an-ermine/ ; https://www.theartnewspaper.com/2017/02/01/the-history-of-leonardos-lady"
+  },
+  {
+   "claim": "The painting hangs in the Czartoryski Museum, National Museum in Kraków",
+   "source": "https://mnk.pl/en/collections/lady-with-an-ermine/"
+  }
+ ],
+ "caption": "This is not her pet. 👁️\n\nAround 1490, Leonardo da Vinci painted Cecilia Gallerani, a poet of about sixteen, with an animal in her arms. It looks like something to cuddle. It isn't. An ermine is a wild weasel, with sharp claws and strong scent glands. It made a terrible lap animal, so nobody at court would have posed with one by accident.\n\nIt had to mean something. A white ermine was a symbol of purity, and even of virginity. Leonardo drew it that way himself, in a small round sketch now in Cambridge. But Cecilia was the mistress of Ludovico Sforza, the man who ruled Milan.\n\nSo look at the paw on her sleeve, and at the hand that holds it, and ask what she is really holding.\n\n🎬 The whole story is a film on our YouTube channel: “Leonardo Painted the Duke's Teenage Mistress”\n\nWhat do you think it is? 👁️",
+ "caption_short": "This is not her pet. Leonardo's Lady with an Ermine is holding a wild weasel with claws, and it means something. 👁️",
+ "youtube_title": "This Is Not Her Pet: Leonardo's Lady with an Ermine",
+ "hashtags": [
+  "#leonardodavinci",
+  "#ladywithanermine",
+  "#davinci",
+  "#krakow",
+  "#czartoryski",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#renaissance",
+  "#hiddensymbols"
+ ],
+ "hashtags_instagram": [
+  "#leonardodavinci",
+  "#ladywithanermine",
+  "#arthistory",
+  "#krakow",
+  "#renaissance"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#leonardodavinci",
+  "#ladywithanermine",
+  "#historytok"
+ ]
+}
