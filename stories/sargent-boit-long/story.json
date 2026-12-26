@@ -1,0 +1,2025 @@
+{
+ "slug": "sargent-boit-long",
+ "format": "long",
+ "slot": "2027-01-02",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "hidden",
+ "experiment": {
+  "id": "E4",
+  "arm": "B"
+ },
+ "meta": {
+  "painter": "John Singer Sargent",
+  "born": 1856,
+  "died": 1925,
+  "painting": "The Daughters of Edward Darley Boit",
+  "year": "1882",
+  "museum": "Museum of Fine Arts, Boston",
+  "city": "Boston",
+  "image": "boit",
+  "image_credit": "Museum of Fine Arts, Boston, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1925,
+  "note": "Sargent d. 1925, Velázquez d. 1660, Boit d. 1915, Brouillet d. 1914: public domain. Close-up photographs of the painting by David.Monniaux, CC BY-SA 4.0 (credited). Music: Musopen public-domain recordings and CC BY / CC BY-SA recordings by their performers (credited)."
+ },
+ "say": {
+  "1882": "eighteen eighty-two",
+  "1986": "nineteen eighty-six",
+  "1888": "eighteen eighty-eight"
+ },
+ "ipa": {
+  "Boit": "bˈɔɪt",
+  "Meninas": "mənˈiːnəs",
+  "Las": "lˈɑːs"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "These four sisters are *disappearing.*",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "The youngest sits in the light.",
+     0.52,
+     0.9
+    ],
+    [
+     "The two eldest stand in the dark.",
+     0.52,
+     0.9
+    ],
+    [
+     "And one of them has turned her face away.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "In the museum,",
+     0.2,
+     0.92
+    ],
+    [
+     "people have wept in front of them.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "And someone is missing from this room.",
+     0.78,
+     0.88
+    ],
+    [
+     "*Who?*",
+     4.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Start with the smallest.",
+     0.65,
+     0.9
+    ],
+    [
+     "Julia is four.",
+     0.52,
+     0.9
+    ],
+    [
+     "The light falls full on her,",
+     0.26,
+     0.92
+    ],
+    [
+     "and she is looking straight at you.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Look at the doll in her lap.",
+     0.52,
+     0.9
+    ],
+    [
+     "She named it after a French politician,",
+     0.26,
+     0.92
+    ],
+    [
+     "a man famous for fighting duels.",
+     0.65,
+     0.9
+    ],
+    [
+     "As an old lady,",
+     0.26,
+     0.92
+    ],
+    [
+     "she still remembered.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "Now look left.",
+     0.65,
+     0.9
+    ],
+    [
+     "Mary Louisa is eight.",
+     0.52,
+     0.9
+    ],
+    [
+     "Red dress,",
+     0.26,
+     0.9
+    ],
+    [
+     "white apron,",
+     0.26,
+     0.9
+    ],
+    [
+     "hands behind her back.",
+     0.52,
+     0.88
+    ],
+    [
+     "Nobody stands with her.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "Now step into the doorway.",
+     0.65,
+     0.9
+    ],
+    [
+     "Jane is twelve.",
+     0.52,
+     0.9
+    ],
+    [
+     "The light finds her face,",
+     0.26,
+     0.92
+    ],
+    [
+     "and the dark takes the rest.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "And beside her,",
+     0.26,
+     0.9
+    ],
+    [
+     "Florence.",
+     0.52,
+     0.86
+    ],
+    [
+     "Fourteen,",
+     0.26,
+     0.9
+    ],
+    [
+     "the eldest.",
+     0.52,
+     0.88
+    ],
+    [
+     "She leans on a vase taller than she is,",
+     0.26,
+     0.92
+    ],
+    [
+     "and she looks into the dark.",
+     0.52,
+     0.88
+    ],
+    [
+     "You can barely find her face.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "Four,",
+     0.39,
+     0.88
+    ],
+    [
+     "eight,",
+     0.39,
+     0.88
+    ],
+    [
+     "twelve,",
+     0.39,
+     0.88
+    ],
+    [
+     "fourteen.",
+     1.04,
+     0.86
+    ],
+    [
+     "Here is what this room seems to say.",
+     0.65,
+     0.9
+    ],
+    [
+     "You don't grow up.",
+     0.52,
+     0.86
+    ],
+    [
+     "You fade.",
+     1.56,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "No game.",
+     0.52,
+     0.88
+    ],
+    [
+     "No smile.",
+     0.52,
+     0.88
+    ],
+    [
+     "No mother,",
+     0.39,
+     0.88
+    ],
+    [
+     "no father.",
+     3.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "John Singer Sargent was twenty-six.",
+     0.52,
+     0.9
+    ],
+    [
+     "He painted this in Paris,",
+     0.26,
+     0.92
+    ],
+    [
+     "in 1882,",
+     0.26,
+     0.92
+    ],
+    [
+     "in the home of rich Americans",
+     0.2,
+     0.92
+    ],
+    [
+     "called Boit.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "Three years earlier, in Madrid,",
+     0.26,
+     0.92
+    ],
+    [
+     "he had copied another little girl",
+     0.2,
+     0.92
+    ],
+    [
+     "in another big dark room.",
+     0.65,
+     0.9
+    ],
+    [
+     "*Las Meninas.*",
+     0.78,
+     0.86
+    ],
+    [
+     "There, a mirror on the back wall",
+     0.2,
+     0.92
+    ],
+    [
+     "shows you her parents.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "Now look at the back of *this* room.",
+     0.78,
+     0.9
+    ],
+    [
+     "Sargent painted a mirror too.",
+     0.65,
+     0.9
+    ],
+    [
+     "There is a window in it.",
+     0.65,
+     0.88
+    ],
+    [
+     "And no one.",
+     1.56,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "When Paris saw the painting,",
+     0.26,
+     0.92
+    ],
+    [
+     "one critic could not bear it.",
+     0.65,
+     0.9
+    ],
+    [
+     "*Cold and cruel,*",
+     0.39,
+     0.88
+    ],
+    [
+     "he wrote.",
+     0.52,
+     0.9
+    ],
+    [
+     "*They disturb me.*",
+     1.04,
+     0.84
+    ],
+    [
+     "He saw an abrupt black hole",
+     0.2,
+     0.9
+    ],
+    [
+     "where the wall ends.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "He even wanted to cut the girls out,",
+     0.26,
+     0.92
+    ],
+    [
+     "one by one.",
+     0.65,
+     0.88
+    ],
+    [
+     "The big vase,",
+     0.26,
+     0.9
+    ],
+    [
+     "he said,",
+     0.2,
+     0.9
+    ],
+    [
+     "would sell for a lot.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "This is that vase.",
+     0.65,
+     0.88
+    ],
+    [
+     "Six feet tall.",
+     0.52,
+     0.9
+    ],
+    [
+     "It crossed the Atlantic with the family",
+     0.2,
+     0.92
+    ],
+    [
+     "more than a dozen times.",
+     0.65,
+     0.9
+    ],
+    [
+     "When the pair reached the museum in 1986,",
+     0.26,
+     0.92
+    ],
+    [
+     "there were things inside.",
+     0.78,
+     0.88
+    ],
+    [
+     "A pink ribbon.",
+     0.52,
+     0.88
+    ],
+    [
+     "A tennis ball.",
+     0.52,
+     0.88
+    ],
+    [
+     "A paper airplane.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "So somebody in that house did play.",
+     0.65,
+     0.9
+    ],
+    [
+     "Just not in this painting.",
+     3.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "Some viewers believe Sargent saw something coming.",
+     0.65,
+     0.9
+    ],
+    [
+     "Because of what happened",
+     0.2,
+     0.9
+    ],
+    [
+     "to the two girls in the dark.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "Jane broke down at eighteen.",
+     0.65,
+     0.88
+    ],
+    [
+     "They called it hysteria.",
+     0.52,
+     0.9
+    ],
+    [
+     "She was sent from one cure to the next,",
+     0.26,
+     0.92
+    ],
+    [
+     "and she never seems to have fully recovered.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "She played the piano, stubbornly.",
+     0.52,
+     0.9
+    ],
+    [
+     "Her family mostly took it",
+     0.2,
+     0.92
+    ],
+    [
+     "for one more symptom.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "Florence made a life of her own.",
+     0.52,
+     0.9
+    ],
+    [
+     "She played golf.",
+     0.39,
+     0.9
+    ],
+    [
+     "She helped build a golf course.",
+     0.52,
+     0.9
+    ],
+    [
+     "She made her home with another woman.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "Then,",
+     0.26,
+     0.9
+    ],
+    [
+     "during the First World War,",
+     0.26,
+     0.92
+    ],
+    [
+     "the melancholy came.",
+     0.65,
+     0.88
+    ],
+    [
+     "*Crazy,*",
+     0.39,
+     0.86
+    ],
+    [
+     "her uncle wrote.",
+     0.65,
+     0.88
+    ],
+    [
+     "She was sent to an institution.",
+     0.78,
+     0.88
+    ],
+    [
+     "Two years later,",
+     0.26,
+     0.9
+    ],
+    [
+     "she was dead.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "Be careful here.",
+     0.52,
+     0.9
+    ],
+    [
+     "The two younger sisters,",
+     0.26,
+     0.92
+    ],
+    [
+     "as far as anyone knows,",
+     0.26,
+     0.92
+    ],
+    [
+     "were well.",
+     0.52,
+     0.88
+    ],
+    [
+     "And no painter can see the future.",
+     1.17,
+     0.88
+    ],
+    [
+     "But the first child this family lost to an institution",
+     0.26,
+     0.9
+    ],
+    [
+     "was not Florence.",
+     3.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "So who is missing?",
+     0.78,
+     0.88
+    ],
+    [
+     "We call this painting the *Daughters* of Edward Darley Boit.",
+     0.52,
+     0.92
+    ],
+    [
+     "But that title came thirty years later.",
+     0.65,
+     0.9
+    ],
+    [
+     "Sargent showed it under another name.",
+     0.78,
+     0.9
+    ],
+    [
+     "*Portraits of Children.*",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "And there were other children.",
+     0.65,
+     0.88
+    ],
+    [
+     "Two boys.",
+     0.78,
+     0.86
+    ],
+    [
+     "One had died small,",
+     0.26,
+     0.9
+    ],
+    [
+     "and was buried in Rome.",
+     0.78,
+     0.88
+    ],
+    [
+     "The other was alive.",
+     1.56,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "He was the firstborn.",
+     0.52,
+     0.9
+    ],
+    [
+     "They called him Neddie.",
+     0.78,
+     0.86
+    ],
+    [
+     "The doctors had a word for him too.",
+     0.65,
+     0.9
+    ],
+    [
+     "*Idiocy.*",
+     1.3,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "He was about five",
+     0.2,
+     0.9
+    ],
+    [
+     "when he was put in an institution in Massachusetts,",
+     0.26,
+     0.92
+    ],
+    [
+     "for what they called feeble-minded youth.",
+     0.78,
+     0.9
+    ],
+    [
+     "His family moved to Europe.",
+     0.52,
+     0.9
+    ],
+    [
+     "Neddie stayed.",
+     1.3,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "When his sisters posed in this hall,",
+     0.26,
+     0.92
+    ],
+    [
+     "he was still there,",
+     0.26,
+     0.9
+    ],
+    [
+     "an ocean away.",
+     0.65,
+     0.88
+    ],
+    [
+     "He died there,",
+     0.26,
+     0.9
+    ],
+    [
+     "in 1888.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "Now look at the dark again.",
+     0.78,
+     0.88
+    ],
+    [
+     "All that empty space in the middle.",
+     0.65,
+     0.9
+    ],
+    [
+     "One historian has suggested",
+     0.2,
+     0.92
+    ],
+    [
+     "that Sargent may have kept it",
+     0.2,
+     0.9
+    ],
+    [
+     "for *him.*",
+     1.3,
+     0.82
+    ],
+    [
+     "Nobody can prove it.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "But four sisters are fading in this room.",
+     0.52,
+     0.9
+    ],
+    [
+     "And their brother is already gone.",
+     1.56,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "c4h",
+   "perf": [
+    [
+     "Look at Julia one last time.",
+     0.78,
+     0.88
+    ],
+    [
+     "She is looking at the place",
+     0.2,
+     0.9
+    ],
+    [
+     "where a mother and father would stand.",
+     0.91,
+     0.88
+    ],
+    [
+     "There is only *you.*",
+     0.39,
+     0.8
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "boit": {
+   "file": "src/boit.jpg",
+   "commons": "File:The Daughters of Edward Darley Boit, John Singer Sargent, 1882 (unfree frame crop).jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "julia": [
+     0.61,
+     0.76
+    ],
+    "mary": [
+     0.14,
+     0.5
+    ],
+    "flor": [
+     0.385,
+     0.37
+    ],
+    "pair": [
+     0.45,
+     0.42
+    ],
+    "vase": [
+     0.31,
+     0.45
+    ],
+    "mirror": [
+     0.69,
+     0.18
+    ],
+    "void": [
+     0.67,
+     0.4
+    ],
+    "empty": [
+     0.79,
+     0.42
+    ],
+    "florface": [
+     0.4,
+     0.335
+    ],
+    "upper": [
+     0.5,
+     0.36
+    ],
+    "lower": [
+     0.5,
+     0.68
+    ],
+    "vaser": [
+     0.86,
+     0.4
+    ]
+   }
+  },
+  "julia": {
+   "file": "src/julia.jpg",
+   "commons": "File:Sargent IMG 9027.jpg",
+   "long": 3840,
+   "credit": "photo by David.Monniaux, CC BY-SA 4.0",
+   "points": {
+    "face": [
+     0.52,
+     0.42
+    ],
+    "eyes": [
+     0.52,
+     0.38
+    ]
+   }
+  },
+  "doll": {
+   "file": "src/doll.jpg",
+   "commons": "File:Sargent IMG 9049.jpg",
+   "long": 3840,
+   "credit": "photo by David.Monniaux, CC BY-SA 4.0",
+   "points": {
+    "doll": [
+     0.5,
+     0.58
+    ],
+    "center": [
+     0.52,
+     0.48
+    ],
+    "face": [
+     0.57,
+     0.28
+    ]
+   }
+  },
+  "maryl": {
+   "file": "src/maryl.jpg",
+   "commons": "File:Sargent IMG 9050.jpg",
+   "long": 3840,
+   "credit": "photo by David.Monniaux, CC BY-SA 4.0",
+   "points": {
+    "face": [
+     0.55,
+     0.17
+    ],
+    "body": [
+     0.55,
+     0.25
+    ]
+   }
+  },
+  "two": {
+   "file": "src/two.jpg",
+   "commons": "File:Sargent IMG 9048.jpg",
+   "long": 3840,
+   "credit": "photo by David.Monniaux, CC BY-SA 4.0",
+   "points": {
+    "pair": [
+     0.52,
+     0.25
+    ],
+    "jane": [
+     0.59,
+     0.17
+    ],
+    "hands": [
+     0.54,
+     0.33
+    ]
+   }
+  },
+  "vase": {
+   "file": "src/vase.jpg",
+   "commons": "File:SC218371 - vase with birds and flowers.jpg",
+   "points": {
+    "top": [
+     0.5,
+     0.26
+    ],
+    "belly": [
+     0.5,
+     0.62
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "mother": {
+   "file": "src/mother.jpg",
+   "commons": "File:John Singer Sargent - Mrs. Edward Darley Boit (Mary Louisa Cushing) - 63.2688 - Museum of Fine Arts.jpg",
+   "points": {
+    "bust": [
+     0.55,
+     0.3
+    ]
+   }
+  },
+  "self": {
+   "file": "src/self.jpg",
+   "commons": "File:John Singer Sargent, Autoportrait, 1886.jpg",
+   "points": {
+    "face": [
+     0.5,
+     0.46
+    ]
+   }
+  },
+  "meninas": {
+   "file": "src/meninas.jpg",
+   "commons": "File:Las Meninas (1656), by Velazquez.jpg",
+   "long": 3840,
+   "points": {
+    "girl": [
+     0.5,
+     0.68
+    ],
+    "mirror": [
+     0.42,
+     0.56
+    ]
+   }
+  },
+  "hysteria": {
+   "file": "src/hysteria.jpg",
+   "commons": "File:Une leçon clinique à la Salpêtrière.jpg",
+   "points": {
+    "woman": [
+     0.8,
+     0.5
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "poppi": {
+   "file": "src/poppi.jpg",
+   "commons": "File:Edward Darley Boit - Poppi in the Casentino, Tuscany - Google Art Project.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.55
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "julia",
+   "from": "eyes@1.0",
+   "to": "eyes@1.08"
+  },
+  {
+   "at": "cold1.4-0.10",
+   "img": "boit",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "cold2",
+   "img": "doll",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 0.8
+  },
+  {
+   "at": "cold2.6-0.10",
+   "img": "boit",
+   "from": "pair@1.7",
+   "to": "pair@1.78",
+   "fade": 0.8
+  },
+  {
+   "at": "cold2.13-0.10",
+   "img": "boit",
+   "from": "flor@2.1",
+   "to": "flor@2.2",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "boit",
+   "from": "upper@1.0",
+   "to": "upper@1.05",
+   "fade": 0.8
+  },
+  {
+   "at": "cold4",
+   "img": "boit",
+   "from": "empty@2.1",
+   "to": "empty@2.2",
+   "dim": -0.2,
+   "fade": 0.8
+  },
+  {
+   "at": "cold4$+0.10",
+   "img": "boit",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "dim": 0.3,
+   "fade": 1.2
+  },
+  {
+   "at": "c1a",
+   "img": "boit",
+   "from": "julia@1.4",
+   "to": "julia@1.5",
+   "fade": 1.2
+  },
+  {
+   "at": "c1a.7-0.10",
+   "img": "julia",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b",
+   "img": "doll",
+   "from": "doll@1.4",
+   "to": "doll@1.5",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b.20-0.10",
+   "img": "doll",
+   "from": "face@1.5",
+   "to": "face@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "boit",
+   "from": "mary@1.5",
+   "to": "mary@1.58",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.7-0.10",
+   "img": "maryl",
+   "from": "body@1.13",
+   "to": "body@1.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.15-0.10",
+   "img": "boit",
+   "from": "upper@1.0",
+   "to": "upper@1.04",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d",
+   "img": "boit",
+   "from": "pair@1.5",
+   "to": "pair@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.8-0.10",
+   "img": "two",
+   "from": "jane@2.5",
+   "to": "jane@2.6",
+   "dim": -0.35,
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "boit",
+   "from": "flor@1.8",
+   "to": "flor@1.88",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.7-0.10",
+   "img": "boit",
+   "from": "vase@1.5",
+   "to": "vase@1.56",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.22-0.10",
+   "img": "boit",
+   "from": "florface@2.8",
+   "to": "florface@2.92",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "boit",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f.4-0.10",
+   "img": "two",
+   "from": "pair@1.75",
+   "to": "pair@1.85",
+   "dim": -0.35,
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "boit",
+   "from": "lower@1.0",
+   "to": "lower@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c2a",
+   "img": "self",
+   "from": "face@1.35",
+   "to": "face@1.42",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c2a.12-0.10",
+   "img": "mother",
+   "from": "bust@0.62",
+   "to": "bust@0.64",
+   "frame": true,
+   "fade": 1.0
+  },
+  {
+   "at": "c2b",
+   "img": "meninas",
+   "from": "girl@1.0",
+   "to": "girl@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c2b.18-0.10",
+   "img": "meninas",
+   "from": "mirror@2.2",
+   "to": "mirror@2.35",
+   "fade": 1.0
+  },
+  {
+   "at": "c2c",
+   "img": "boit",
+   "from": "mirror@1.5",
+   "to": "mirror@1.65",
+   "dim": -0.15,
+   "fade": 1.0
+  },
+  {
+   "at": "c2c.13-0.10",
+   "img": "boit",
+   "from": "mirror@2.1",
+   "to": "mirror@2.25",
+   "dim": -0.15,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "boit",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.11-0.10",
+   "img": "two",
+   "from": "hands@1.6",
+   "to": "hands@1.72",
+   "dim": -0.1,
+   "gray": 0.6,
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.19-0.10",
+   "img": "boit",
+   "from": "void@1.4",
+   "to": "void@1.52",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e",
+   "img": "boit",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e.11-0.10",
+   "img": "boit",
+   "from": "vase@1.6",
+   "to": "vase@1.68",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "vase",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.19-0.10",
+   "img": "vase",
+   "from": "belly@1.0",
+   "to": "belly@1.06",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.31-0.10",
+   "img": "vase",
+   "from": "top@1.0",
+   "to": "top@1.08",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "doll",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g.7-0.10",
+   "img": "boit",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "boit",
+   "from": "upper@1.1",
+   "to": "upper@1.18",
+   "fade": 1.2
+  },
+  {
+   "at": "c3a.7-0.10",
+   "img": "two",
+   "from": "pair@1.7",
+   "to": "pair@1.78",
+   "dim": -0.35,
+   "fade": 1.0
+  },
+  {
+   "at": "c3b.5-0.10",
+   "img": "hysteria",
+   "from": "woman@1.3",
+   "to": "woman@1.4",
+   "kind": "image",
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c3c",
+   "img": "two",
+   "from": "jane@2.45",
+   "to": "jane@2.6",
+   "dim": -0.35,
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "boit",
+   "from": "flor@1.7",
+   "to": "flor@1.8",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d.10-0.10",
+   "img": "boit",
+   "from": "flor@1.9",
+   "to": "flor@2.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "boit",
+   "from": "flor@2.1",
+   "to": "flor@2.2",
+   "gray": 0.4,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e.9-0.10",
+   "img": "boit",
+   "from": "florface@2.6",
+   "to": "florface@2.75",
+   "gray": 0.7,
+   "fade": 1.0
+  },
+  {
+   "at": "c3e.19-0.10",
+   "img": "boit",
+   "from": "vase@1.4",
+   "to": "vase@1.46",
+   "gray": 1,
+   "dim": 0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "maryl",
+   "from": "face@1.15",
+   "to": "face@1.22",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.12-0.10",
+   "img": "doll",
+   "from": "center@1.05",
+   "to": "center@1.12",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.21-0.10",
+   "img": "boit",
+   "from": "empty@1.8",
+   "to": "empty@1.95",
+   "dim": -0.15,
+   "fade": 1.2
+  },
+  {
+   "at": "c4a",
+   "img": "boit",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "kind": "image",
+   "fade": 1.2
+  },
+  {
+   "at": "c4a.14-0.10",
+   "img": "boit",
+   "from": "lower@1.05",
+   "to": "lower@1.12",
+   "fade": 1.0
+  },
+  {
+   "at": "c4b",
+   "img": "boit",
+   "from": "upper@1.05",
+   "to": "upper@1.12",
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.16-0.10",
+   "img": "boit",
+   "from": "empty@2.1",
+   "to": "empty@2.2",
+   "dim": -0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "boit",
+   "from": "empty@2.25",
+   "to": "empty@2.45",
+   "dim": -0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "mother",
+   "from": "bust@0.62",
+   "to": "bust@0.64",
+   "frame": true,
+   "gray": 0.5,
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.19-0.10",
+   "img": "poppi",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "kind": "image",
+   "dim": 0.25,
+   "gray": 0.3,
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "boit",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e.14-0.10",
+   "img": "boit",
+   "from": "empty@2.1",
+   "to": "empty@2.2",
+   "gray": 1,
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "boit",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "hit": "big"
+  },
+  {
+   "at": "c4f.13-0.10",
+   "img": "boit",
+   "from": "empty@1.7",
+   "to": "empty@1.9",
+   "dim": -0.2,
+   "fade": 1.2
+  },
+  {
+   "at": "c4g",
+   "img": "two",
+   "from": "pair@1.75",
+   "to": "pair@1.85",
+   "dim": -0.35,
+   "fade": 1.0
+  },
+  {
+   "at": "c4g.8-0.10",
+   "img": "boit",
+   "from": "empty@2.1",
+   "to": "empty@2.18",
+   "dim": -0.2,
+   "fade": 1.0
+  },
+  {
+   "at": "c4h",
+   "img": "doll",
+   "from": "face@1.5",
+   "to": "face@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c4h.12-0.10",
+   "img": "julia",
+   "from": "eyes@1.0",
+   "to": "eyes@1.08",
+   "fade": 1.0
+  },
+  {
+   "at": "c4h$+0.30",
+   "img": "boit",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "kind": "image",
+   "fade": 1.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold4$+0.20",
+   "to": "cold4$+2.40",
+   "kicker": "JOHN SINGER SARGENT · 1882",
+   "text": "The Daughters of Edward Darley Boit"
+  },
+  {
+   "type": "chapter",
+   "from": "cold4$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "Four Girls"
+  },
+  {
+   "type": "chapter",
+   "from": "c1g$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "A Black Hole"
+  },
+  {
+   "type": "chapter",
+   "from": "c2g$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "Two in the Dark"
+  },
+  {
+   "type": "chapter",
+   "from": "c3f$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "The Missing Child"
+  },
+  {
+   "type": "lower",
+   "from": "c2a.5-0.20",
+   "to": "c2a.12-0.50",
+   "text": "John Singer Sargent",
+   "sub": "SELF-PORTRAIT · 1886"
+  },
+  {
+   "type": "lower",
+   "from": "c2a.12+0.50",
+   "to": "c2a$+0.80",
+   "text": "Mary Louisa Boit",
+   "sub": "THE GIRLS' MOTHER · BY SARGENT"
+  },
+  {
+   "type": "quote",
+   "from": "c2d.11-0.10",
+   "to": "c2d.19-0.40",
+   "text": "… cold and cruel. They disturb me.",
+   "sub": "PHILIPPE BURTY · PARIS CRITIC"
+  },
+  {
+   "type": "label",
+   "from": "c2b+0.30",
+   "to": "c2b.18-0.30",
+   "text": "VELÁZQUEZ · MADRID · 1656"
+  },
+  {
+   "type": "label",
+   "from": "c3b.5+0.60",
+   "to": "c3b$-0.60",
+   "text": "PARIS · 1887"
+  },
+  {
+   "type": "label",
+   "from": "c4d.19+0.40",
+   "to": "c4d$+0.60",
+   "text": "WATERCOLOUR BY E. D. BOIT"
+  },
+  {
+   "type": "credit",
+   "from": "cold2+0.30",
+   "to": "cold2.6-0.30",
+   "text": "photo by David.Monniaux, CC BY-SA 4.0"
+  },
+  {
+   "type": "credit",
+   "from": "c1a.7+0.30",
+   "to": "c1a$+0.20",
+   "text": "photo by David.Monniaux, CC BY-SA 4.0"
+  },
+  {
+   "type": "credit",
+   "from": "c1c.7+0.30",
+   "to": "c1c.15-0.30",
+   "text": "photo by David.Monniaux, CC BY-SA 4.0"
+  },
+  {
+   "type": "credit",
+   "from": "c1d.8+0.30",
+   "to": "c1d$+0.20",
+   "text": "photo by David.Monniaux, CC BY-SA 4.0"
+  },
+  {
+   "type": "end",
+   "from": "c4h$+5.60",
+   "to": "c4h$+25.60",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold4$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3f$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "_tracks_note": "Cue sheet (26 Dec 2026): Saint-Saëns' Aquarium, a children's piece turned uncanny, for the cold open and the four girls; Vivaldi's Winter for the empty mirror and the cold critic; Chopin's Waltz in A minor for the two eldest (Jane was the pianist); Grieg's Death of Åse for the missing brother (its swell, 45-130 s, under the answer); Saint-Saëns' Swan (the same suite as the opening) for the last look. 5-s windows: Aquarium -34, Winter -40 then -24, Waltz -23, Åse -32 to -23, Swan -21 dB, hence the gains.",
+  "tracks": [
+   {
+    "file": "src/music/m_aquarium.ogg",
+    "commons": "File:Saint-Saens - The Carnival of the Animals - 07 Aquarium.ogg",
+    "from": 0,
+    "to": "c2a+1.50",
+    "start": 0.06,
+    "gain_db": 9,
+    "fade_in": 0.1,
+    "fade_out": 3.0,
+    "credit": "Saint-Saëns, Aquarium · Seattle Youth Symphony, cond. Vilem Sokol (CC BY-SA 2.0)"
+   },
+   {
+    "file": "src/music/m_winter.ogg",
+    "commons": "File:The Modena Chamber Orchestra - Vivaldi's Winter, RV 297 - I. Allegro non molto.ogg",
+    "from": "c1g$-0.50",
+    "to": "c3a+1.50",
+    "start": 14.0,
+    "gain_db": 0,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Vivaldi, Winter: I. Allegro non molto · The Modena Chamber Orchestra (public domain)"
+   },
+   {
+    "file": "src/music/m_waltz.flac",
+    "commons": "File:Chopin - Waltz No. 19 in A minor, B. 150 (Aya Higuchi).flac",
+    "from": "c2g$-0.50",
+    "to": "c4a+1.50",
+    "start": 0.25,
+    "gain_db": -2,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Chopin, Waltz in A minor, B. 150 · Aya Higuchi (public domain)"
+   },
+   {
+    "file": "src/music/m_aase.flac",
+    "commons": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - II. The Death of Aase (Musopen Symphony).flac",
+    "from": "c3f$-0.50",
+    "to": "c4h+1.50",
+    "start": 45.0,
+    "gain_db": 1,
+    "fade_in": 2.5,
+    "fade_out": 3.0,
+    "credit": "Grieg, The Death of Åse · Musopen Symphony (public domain)"
+   },
+   {
+    "file": "src/music/m_swan.ogg",
+    "commons": "File:Camille Saint-Saëns - Le Cygne (No. 13) - Matilda Colliard and Stefano Ligoratti.ogg",
+    "from": "c4g$-0.50",
+    "start": 1.0,
+    "gain_db": -3,
+    "fade_in": 2.5,
+    "fade_out": 8.0,
+    "credit": "Saint-Saëns, The Swan · Matilda Colliard and Stefano Ligoratti (CC BY 4.0)"
+   }
+  ],
+  "drops": [
+   [
+    "cold4-0.90",
+    "cold4"
+   ],
+   [
+    "c2c.19-0.80",
+    "c2c.19"
+   ],
+   [
+    "c4b.16-0.90",
+    "c4b.16"
+   ],
+   [
+    "c4g.8-0.80",
+    "c4g.8"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "John Singer Sargent painted The Daughters of Edward Darley Boit in Paris in 1882 (oil on canvas, about seven feet square; Museum of Fine Arts, Boston, 19.124, gift of the four sisters, 1919).",
+   "source": "https://collections.mfa.org/objects/31782/the-daughters-of-edward-darley-boit ; https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "The youngest girls are in the light; the two eldest stand back in deep shadow, and each child's distance from the viewer grows with age.",
+   "source": "https://art.stanford.edu/news/looking-and-feeling-psychological-intensity-unusual-parisian-portrait ; https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Erica Hirshler, curator at the MFA, reports that visitors linger in front of the painting and on occasion weep.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Julia, four, sits on the floor in the light and looks straight out at the viewer; she is the only one painted with the clarity expected of a portrait.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters ; https://www.wbur.org/news/2025/02/25/mfa-john-singer-sargent-edward-darley-boit"
+  },
+  {
+   "claim": "In old age Julia remembered that she had christened the doll 'Popau', the nickname of the right-wing politician Paul de Cassagnac, famous for his skill as a duellist.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Mary Louisa, eight, stands alone at the left in a red dress and white pinafore.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters ; https://art.stanford.edu/news/looking-and-feeling-psychological-intensity-unusual-parisian-portrait"
+  },
+  {
+   "claim": "Jane (Jeanie), twelve, stands in the doorway beside Florence, fourteen, the eldest, who leans against an oversized vase with her profile turned towards the darkness.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters ; https://art.stanford.edu/news/looking-and-feeling-psychological-intensity-unusual-parisian-portrait"
+  },
+  {
+   "claim": "The painting has been read as a comment on adolescence and the leaving of childhood (an interpretation; narrated as 'seems to say').",
+   "source": "https://art.stanford.edu/news/looking-and-feeling-psychological-intensity-unusual-parisian-portrait"
+  },
+  {
+   "claim": "The parents are absent from the picture.",
+   "source": "https://art.stanford.edu/news/looking-and-feeling-psychological-intensity-unusual-parisian-portrait ; https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Sargent was 26 when he painted it, in the hall of the Paris apartment of the Boits, wealthy American expatriates.",
+   "source": "https://www.wbur.org/news/2025/02/25/mfa-john-singer-sargent-edward-darley-boit ; https://americanart.si.edu/node/888 ; https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Sargent copied Velázquez's Las Meninas in Madrid in 1879; it influenced this painting. In Las Meninas the king and queen are dimly reflected in the mirror at the back.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters ; https://www.museodelprado.es/en/whats-on/exhibition/invited-work-the-daughters-of-edward-darley-boit/0f06721d-0577-4c66-af76-e0f4ed83bd14"
+  },
+  {
+   "claim": "Sargent includes a mirror at the back too, but apart from a vague reflection of a window or windows its surface is blank; the object of the girls' gaze is left unspecified, where Velázquez implies the royal couple.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "The critic Philippe Burty wrote that the portraits have something 'false and insolent in the American style, cold and cruel. They disturb me', and saw 'an abrupt black hole' where the wall ends.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Burty would have liked to cut the figures out of the picture and said the big vase 'would sell for a lot' to an enthusiast of blue and white.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "The vases are six feet tall, crossed the Atlantic with the family more than a dozen times, and arrived at the museum in 1986 containing, among other things, a pink ribbon, a tennis ball and a paper airplane.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters ; https://americanart.si.edu/node/888"
+  },
+  {
+   "claim": "Some viewers have thought that by putting the two older girls in the shadows Sargent was uncannily anticipating their later lives.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Jane collapsed at eighteen, tried one fashionable cure for hysteria after another and seems never to have fully recovered; she was a determined pianist, but the family mostly regarded her music-making as another symptom.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Florence was a vigorous sportswoman, 'godmother' of Boston golf; she helped design and build a golf course on her uncle's estate in Wellesley, and lived in a 'Boston marriage' with a cousin who taught science.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters ; https://americanart.si.edu/node/888"
+  },
+  {
+   "claim": "During the First World War Florence succumbed to 'melancholy' and grew 'crazy' enough (her uncle's word) to be sent to an institution; she died two years later.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "There is no evidence that either of the two younger sisters suffered from mental troubles.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Sargent exhibited the painting in Paris in the winter of 1882 and at the Salon as Portraits d'enfants (Portraits of Children); the current title was given only in 1912, when it was lent to the museum.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "The Boits had buried one small son in the Protestant Cemetery in Rome and left another, their firstborn, in a Massachusetts institution for the feeble-minded.",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Neddie Boit, the eldest son, was diagnosed with 'idiocy' and lived at the Elm Hill Private Institution for Feeble-Minded Youth in Barre, Massachusetts, from the age of five until his death in 1888 (SAAM says institutionalized at six: narrated as 'about five').",
+   "source": "https://preprint.press.jhu.edu/bhm/sites/default/files/2024-01/Irving.pdf ; https://muse.jhu.edu/pub/1/article/929784 ; https://americanart.si.edu/node/888"
+  },
+  {
+   "claim": "Historian Kathryn Irving suggests that Sargent may have reserved the space on the canvas for the absent member of the family; Hirshler's lecture raised the same question (does he 'inhabit the darker parts of the canvas somehow?').",
+   "source": "https://preprint.press.jhu.edu/bhm/sites/default/files/2024-01/Irving.pdf ; https://muse.jhu.edu/pub/1/article/929784 ; https://americanart.si.edu/node/888"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "Someone Is MISSING From This Family Portrait",
+   "What Happened to the Two Girls in the Dark?"
+  ],
+  "description_lead": "John Singer Sargent painted The Daughters of Edward Darley Boit in Paris in 1882 (oil on canvas, Museum of Fine Arts, Boston). Julia, four, sits in the light with her doll; Mary Louisa, eight, stands alone; Jane, twelve, and Florence, fourteen, stand back in the dark between two vases six feet tall. There are no parents, and the mirror at the back shows only a window, the opposite of Velázquez's Las Meninas, which Sargent had copied in Madrid in 1879. The critic Philippe Burty called the picture 'cold and cruel' and saw 'an abrupt black hole' in it. Jane later broke down at eighteen; Florence, a pioneer of golf in Boston, was sent to an institution during the First World War and died two years later. Sargent first showed the painting as 'Portraits of Children'. The Boits had two more: a small son buried in Rome, and Neddie, their firstborn, who lived from about the age of five in an institution in Barre, Massachusetts, and died there in 1888. The historian Kathryn Irving has suggested that Sargent may have kept the empty space in the picture for him.",
+  "hashtags": [
+   "#arthistory",
+   "#johnsingersargent",
+   "#darkart"
+  ],
+  "credits": [
+   "John Singer Sargent, The Daughters of Edward Darley Boit, 1882 (Museum of Fine Arts, Boston); Mrs. Edward Darley Boit, 1887 (Museum of Fine Arts, Boston); Self-Portrait, 1886 (Aberdeen Art Gallery): public domain, via Wikimedia Commons.",
+   "Details of The Daughters of Edward Darley Boit, photographed in Paris in 2025: photos by David.Monniaux, CC BY-SA 4.0, via Wikimedia Commons (cropped).",
+   "Diego Velázquez, Las Meninas, 1656 (Museo del Prado, Madrid); one of the two Boit vases, Japan, 19th century (Museum of Fine Arts, Boston); André Brouillet, Une leçon clinique à la Salpêtrière, 1887; Edward Darley Boit, Poppi in the Casentino, Tuscany (Museum of Fine Arts, Boston): public domain, via Wikimedia Commons.",
+   "Music: Saint-Saëns, Aquarium · Seattle Youth Symphony, cond. Vilem Sokol (CC BY-SA 2.0); Vivaldi, Winter, I · The Modena Chamber Orchestra (public domain); Chopin, Waltz in A minor, B. 150 · Aya Higuchi (public domain); Grieg, The Death of Åse · Musopen Symphony (public domain); Saint-Saëns, The Swan · Matilda Colliard and Stefano Ligoratti (CC BY 4.0): via Musopen and Wikimedia Commons."
+  ],
+  "thumbnail": {
+   "image": "boit",
+   "focus": [
+    0.43,
+    0.42
+   ],
+   "span": 0.42
+  },
+  "intro_chapter": "These Four Sisters Are Disappearing",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://collections.mfa.org/objects/31782/the-daughters-of-edward-darley-boit",
+   "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters",
+   "https://muse.jhu.edu/pub/1/article/929784",
+   "https://preprint.press.jhu.edu/bhm/sites/default/files/2024-01/Irving.pdf",
+   "https://pubmed.ncbi.nlm.nih.gov/38881470",
+   "https://americanart.si.edu/node/888",
+   "https://www.mfa.org/collections/publications/sargents-daughters",
+   "https://www.museodelprado.es/en/whats-on/exhibition/invited-work-the-daughters-of-edward-darley-boit/0f06721d-0577-4c66-af76-e0f4ed83bd14",
+   "https://www.metmuseum.org/art/collection/search/894914",
+   "https://www.wbur.org/news/2025/02/25/mfa-john-singer-sargent-edward-darley-boit",
+   "https://www.wbur.org/news/2010/03/15/mfa-prado",
+   "https://art.stanford.edu/news/looking-and-feeling-psychological-intensity-unusual-parisian-portrait"
+  ],
+  "pinned_comment": "One critic dismissed this painting as 'four corners and a void', and nobody knows who said it. Who do you think belongs in the empty space? 👁️"
+ },
+ "chirp_ipa": {
+  "Boit": "ˈbɔɪt",
+  "Meninas": "meˈninas",
+  "Las": "las"
+ }
+}
