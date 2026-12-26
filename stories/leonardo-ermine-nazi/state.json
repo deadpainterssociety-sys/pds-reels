@@ -1,6 +1,6 @@
 {
  "status": "posted",
- "updated": "2026-11-15T21:03:35+01:00",
+ "updated": "2026-12-26T20:11:46+01:00",
  "validated_at": "2026-11-13T03:37:16+01:00",
  "duration_s": 63.5,
  "review_message": 336,
@@ -19,5 +19,6 @@
   "manual": true
  },
  "posted_at": "2026-11-15T21:02:22+01:00",
- "manual_sent": true
+ "manual_sent": true,
+ "related_told": "leonardo-ermine-long"
 }
