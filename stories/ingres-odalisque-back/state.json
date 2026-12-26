@@ -1,11 +1,12 @@
 {
- "status": "sent",
- "updated": "2026-12-26T14:02:21+01:00",
+ "status": "approved",
+ "updated": "2026-12-26T14:19:13+01:00",
  "validated_at": "2026-12-24T08:35:54+01:00",
  "duration_s": 19.8,
  "review_message": 1212,
  "sent_at": "2026-12-26T14:02:21+01:00",
  "feedback": [
   "Bad storytelling again. 5 bones what? I don’t understand what is wrong with her?"
- ]
+ ],
+ "approved_at": "2026-12-26T14:19:13+01:00"
 }
