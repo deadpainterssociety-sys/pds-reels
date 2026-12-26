@@ -18,13 +18,11 @@
   "captionTop": 1255,
   "captionMode": "card"
  },
- "say": {
-  "1819": "eighteen nineteen"
- },
+ "say": {},
  "nocap": [],
  "sfx": [],
  "hook_type": "hidden",
- "teaser": "The woman with five bones too many",
+ "teaser": "The woman whose back is far too long",
  "music": {
   "pad": false,
   "whooshes": false,
@@ -56,18 +54,18 @@
    "id": "hook",
    "perf": [
     [
-     "This woman has five bones *too many* in her back.",
-     0.45,
-     0.95
+     "Her back is far too *long.*",
+     0.9,
+     0.93
     ]
    ]
   },
   {
-   "id": "critics",
+   "id": "bones",
    "perf": [
     [
-     "In 1819, critics said the painter got her body *wrong.*",
-     0.45,
+     "Your lower back has five bones, but hers would need *ten.*",
+     0.5,
      0.95
     ]
    ]
@@ -76,8 +74,8 @@
    "id": "purpose",
    "perf": [
     [
-     "But doctors think he may have stretched her *on purpose.*",
-     0.45,
+     "Critics mocked it, but doctors think it may be on *purpose.*",
+     0.5,
      0.95
     ]
    ]
@@ -86,8 +84,8 @@
    "id": "harem",
    "perf": [
     [
-     "She is kept in a harem, for a sultan's pleasure.",
-     0.45,
+     "She is a harem slave, and a sultan owns her *body.*",
+     0.5,
      0.95
     ]
    ]
@@ -96,8 +94,8 @@
    "id": "payoff",
    "perf": [
     [
-     "The long back may keep her mind far from her *body.*",
-     0.55,
+     "The painter may have stretched her to show her mind is far *away.*",
+     0.6,
      0.93
     ]
    ]
@@ -178,12 +176,12 @@
    "at": 0,
    "img": "painting",
    "kind": "image",
-   "from": "back@1.72",
-   "to": "back@1.6",
+   "from": "back@1.6",
+   "to": "spine@1.6",
    "contrast": 1.12
   },
   {
-   "at": "critics-0.12",
+   "at": "bones-0.12",
    "img": "paintingwhole",
    "kind": "image",
    "from": "center@0.29",
@@ -231,11 +229,11 @@
    "source": "https://collections.louvre.fr/en/ark:/53355/cl010065566"
   },
   {
-   "claim": "Models' backs were measured and the values transferred to the painting: five, rather than three, extra lumbar vertebrae (narrated as 'five bones too many in her back')",
+   "claim": "Measured against real models, her back has about five extra lumbar vertebrae (narrated as: a normal lower back has five bones, the lumbar vertebrae; hers would need ten); the pelvis is lengthened too",
    "source": "https://journals.sagepub.com/doi/pdf/10.1177/014107680409700715 ; https://pubmed.ncbi.nlm.nih.gov/15229267/"
   },
   {
-   "claim": "At the Salon of 1819 critics were hostile and attacked her anatomy ('neither bones, nor muscles, nor blood, nor life'); one quipped she had three vertebrae too many",
+   "claim": "At the Salon of 1819 critics were hostile and attacked her anatomy ('neither bones, nor muscles, nor blood, nor life') (narrated as 'critics mocked it')",
    "source": "https://www.metmuseum.org/audio-guide/6024 ; https://www.frick.org/exhibitions/courtauld/ingres"
   },
   {
@@ -243,11 +241,11 @@
    "source": "https://journals.sagepub.com/doi/pdf/10.1177/014107680409700715 ; https://pubmed.ncbi.nlm.nih.gov/15229267/"
   },
   {
-   "claim": "An odalisque is a slave or concubine in the harem of a Turkish sultan; the medical paper calls her 'the harem woman'",
+   "claim": "An odalisque is a slave or concubine in the harem of a Turkish sultan; the medical paper calls her 'the harem woman' (narrated as 'a harem slave, and a sultan owns her body')",
    "source": "https://risdmuseum.org/art-design/collection/grand-odalisque-76036 ; https://journals.sagepub.com/doi/pdf/10.1177/014107680409700715 ; https://pubmed.ncbi.nlm.nih.gov/15229267/"
   },
   {
-   "claim": "By placing her head further from her pelvis the artist 'may have been marking the gulf between her thoughts (expressed by her aloof, resigned look) and her social role' (hedged reading by the same authors)",
+   "claim": "By placing her head further from her pelvis the artist 'may have been marking the gulf between her thoughts (expressed by her aloof, resigned look) and her social role' (hedged reading by the same authors) (narrated as 'may have stretched her to show her mind is far away')",
    "source": "https://journals.sagepub.com/doi/pdf/10.1177/014107680409700715 ; https://pubmed.ncbi.nlm.nih.gov/15229267/"
   },
   {
@@ -256,7 +254,7 @@
   }
  ],
  "cover": {
-  "question": "What is wrong with <i>her back</i>?",
+  "question": "Why is her back <i>so long</i>?",
   "name": "INGRES",
   "work": "La Grande Odalisque, 1814",
   "focus": [
@@ -266,11 +264,11 @@
   "span": 0.45,
   "at": 0.5,
   "style": "B",
-  "answered_by": "It is about five vertebrae too long (J R Soc Med 2004), possibly on purpose, to set her mind apart from her body"
+  "answered_by": "The painter may have stretched it on purpose, to show that her mind is far away from the body a sultan owns (J R Soc Med 2004)"
  },
- "caption": "This woman has five bones too many in her back. 👁️\n\nIngres painted La Grande Odalisque in 1814 for Caroline Murat, Napoleon's sister and queen of Naples. When Paris saw it at the Salon of 1819, critics attacked her body: no bones, no muscles, no life. One joked that she had three vertebrae too many.\n\nIn 2004, a Paris doctor and two colleagues checked. They measured the backs of real models and compared them with the painting. The joke was too kind: she has about five extra vertebrae, and her pelvis is too long as well.\n\nA mistake? They suggest it may not be. An odalisque was a woman kept in a sultan's harem. By moving her head so far from her pelvis, Ingres may have been showing the distance between her thoughts and the role she was given. Look at her face: she is cool, resigned, somewhere else.\n\nP.S. Caroline Murat's family lost the throne of Naples in 1815, and the painting was never delivered to her.\n\nWould you have noticed her back? 👁️",
- "caption_short": "She has five bones too many in her back. It may not be a mistake. 👁️",
- "youtube_title": "What Is Wrong With Her Back? | Ingres, La Grande Odalisque",
+ "caption": "Her back is far too long. 👁️\n\nYour lower back has five bones, the lumbar vertebrae. To have a back like this, the woman in Ingres's La Grande Odalisque would need about ten.\n\nIngres painted her in 1814 for Caroline Murat, Napoleon's sister and queen of Naples. When Paris saw her at the Salon of 1819, critics attacked her body: no bones, no muscles, no life. For a long time people said she had three vertebrae too many.\n\nIn 2004, a Paris doctor and two colleagues checked. They measured the backs of real models and compared them with the painting. She has about five too many, and her pelvis is too long as well.\n\nA mistake? They suggest it may be on purpose. An odalisque was a slave or concubine in a sultan's harem. By moving her head so far from her pelvis, Ingres may have been showing the distance between her thoughts and the role she was given. Look at her face: she is cool, resigned, somewhere else.\n\nP.S. Caroline Murat's family lost the throne of Naples in 1815, and the painting was never delivered to her.\n\nWould you have noticed her back? 👁️",
+ "caption_short": "Her back is far too long, and it may not be a mistake. 👁️",
+ "youtube_title": "Why Is Her Back So Long? | Ingres, La Grande Odalisque",
  "hashtags": [
   "#ingres",
   "#grandeodalisque",
