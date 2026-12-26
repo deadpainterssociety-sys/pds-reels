@@ -137,6 +137,10 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   the canvas texture); crossfades `fade=0.8–1.2`; consecutive close-ups of the same painting move in ONE direction
   (don't zoom in, then out, then in again); hard cuts with `hit="big"` only on the reveal (after line 1) and on the
   finished painting; `gray=` for the past/backstory, colour for the painting. `validate_long.py` checks lengths and speeds.
+- **Two pictures never share the screen (Gigi, 26 Dec 2026: "two overlapping frames … looks very badly edited and
+  cheap, and it's a heavily recurring error").** A crossfade is only for two pictures that both FILL the frame. When either
+  one leaves bare sides (`"whole"`, z < 1, `frame`, a pair, a grid), Long.tsx takes the old one to black before the new
+  one appears: write `fade=` as usual, the renderer picks. Never build a second picture over the first one yourself.
 - **The title has its own moment (Gigi, 29 Nov 2026: "The Death of the Virgin" collided with chapter I).** The `title`
   card shows in the pause after the cold open and is gone ≥ 0.8 s before the chapter I card appears: give the cold
   open's last phrase a 4–4.5 s pause (title from its last word to +2.2 s, chapter I from +3.0 s). build_story.py moves
@@ -175,6 +179,10 @@ Telegram. You never publish, never call YouTube/Telegram, never read secrets. Bu
   `build/resolved.json`), assemble contact sheets of 20 and **Read every sheet**. Check: faces not cut, the right person
   under each lower third, labels readable, nothing blurry/black/empty, CC credits present, no awkward crops. Fix and
   re-check the fixed shots. Expect two or three rounds.
+- **Look at the changes, not only at the shots (Gigi, 26 Dec 2026):** `python pipeline/preview_stills.py <slug> changes` →
+  Read `out/changes.jpg`: five moments around every change where a picture doesn't fill the screen. One picture → black →
+  the next picture. Two at once = broken: fix it before anything else. (Stills at shot start + 1.5 s can't show this.)
+  `long_qa.py` checks the finished video too and stops the upload.
 - `python pipeline/thumb.py <slug>`: ONE thumbnail, no text (Gigi, 5 Dec 2026: the no-text close-ups were "clear
   winners"), a **medium-high zoom on the main scene of interest**, never a face fragment (Gigi, 7 Dec 2026: "I don't mean
   super zoomed face"): the main figure(s) and what they do fill the frame. `youtube.thumbnail.focus` = the centre of

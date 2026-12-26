@@ -34,14 +34,21 @@ export const Long: React.FC<{ slug: string }> = ({ slug }) => {
   const shots: Shot[] = S.shots;
   let si = 0; for (let k = 0; k < shots.length; k++) if (t >= shots[k].t) si = k;
   const sh = shots[si], prev = shots[si - 1];
-  const fade = sh.fade ?? 0;
-  const inFade = prev && fade > 0 && t < sh.t + fade;
+  const fade = sh.fade ?? 0, next = shots[si + 1];
+  // Two pictures never share the screen (Gigi, 26 Dec 2026: "two overlapping frames ... looks very badly edited and
+  // cheap"). A crossfade is only for two pictures that both FILL the frame; when either one leaves bare sides ("whole",
+  // a framed picture, a pair, a grid) the old one fades to black first, and only then the new one fades in.
+  const dip = !!prev && fade > 0 && !(fills(prev) && fills(sh));
+  const inFade = !!prev && fade > 0 && !dip && t < sh.t + fade;
+  const dipOut = !!next && (next.fade ?? 0) > 0 && !(fills(sh) && fills(next)) ? Math.min(next.fade! * DIP, (next.t - sh.t) * 0.3) : 0;
+  const alpha = (inFade ? easeOut(ramp(t, sh.t, sh.t + fade)) : dip ? ramp(t, sh.t, sh.t + fade * (1 - DIP)) : 1)
+    * (dipOut ? 1 - ramp(t, next.t - dipOut, next.t - 0.04) : 1);
   const flash = Math.max(0, ...S.flashes.map((c: number) => pulse(t, c, 0.02, 0.4)));
   const shake = Math.max(0, ...S.shakes.map((c: number) => pulse(t, c, 0.01, 0.28))) * 10;
   const sx = (random(`x${Math.floor(t * 30)}`) - 0.5) * shake, sy = (random(`y${Math.floor(t * 30)}`) - 0.5) * shake;
   // a shot keeps moving until the next one has fully faded in (Gigi, 29 Nov 2026: movements didn't feel smooth: the
   // outgoing picture used to freeze during the crossfade)
-  const end = (i: number) => (shots[i + 1] ? shots[i + 1].t + (shots[i + 1].fade ?? 0) : S.duration);
+  const end = (i: number) => (shots[i + 1] ? shots[i + 1].t + (fills(shots[i]) && fills(shots[i + 1]) ? shots[i + 1].fade ?? 0 : 0) : S.duration);
   const cur = shotPose(sh, t, end(si));
   const img = S.images[sh.img] as Img;
   const pt = (q: { x: number; y: number }) => { const pl = place(img.w, img.h, cur, true, W, H); return { x: pl.left + q.x * pl.dw, y: pl.top + q.y * pl.dh }; };
@@ -51,7 +58,7 @@ export const Long: React.FC<{ slug: string }> = ({ slug }) => {
     <AbsoluteFill style={{ background: st.bg }}>
       <AbsoluteFill style={{ transform: `translate(${sx}px, ${sy}px)` }}>
         {inFade && <ShotView key={`s${si - 1}`} S={S} sh={prev} t={t} te={end(si - 1)} st={st} />}
-        <AbsoluteFill key={`w${si}`} style={{ opacity: inFade ? easeOut(ramp(t, sh.t, sh.t + fade)) : 1 }}>
+        <AbsoluteFill key={`w${si}`} style={{ opacity: alpha }}>
           <ShotView key={`s${si}`} S={S} sh={sh} t={t} te={end(si)} st={st} />
         </AbsoluteFill>
       </AbsoluteFill>
@@ -63,6 +70,10 @@ export const Long: React.FC<{ slug: string }> = ({ slug }) => {
     </AbsoluteFill>
   );
 };
+
+const DIP = 0.45;   // the share of a fade spent taking the old picture to black
+/** true when the shot covers the whole 16:9 frame for as long as it is on screen */
+const fills = (sh: Shot) => sh.kind !== "pair" && sh.kind !== "grid" && !sh.frame && Math.min(sh.from[2], sh.to[2]) >= 0.999;
 
 function shotPose(sh: Shot, t: number, te: number): Pose {
   const p = clamp((t - sh.t) / Math.max(0.2, te - sh.t));

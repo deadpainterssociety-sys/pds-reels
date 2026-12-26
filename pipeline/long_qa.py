@@ -5,6 +5,8 @@ checks  - streams: 1920x1080, 24 fps, yuv420p H.264 + AAC, moov atom first, pict
         - every build/stills/<t>.jpg (rendered straight from the composition) matches the video's frame at t,
           so a bad chunk or a broken join shows up as a mismatch
         - the sound lines up with build/mix.wav (no offset), and its loudness / true peak
+        - two pictures never overlap (Gigi, 26 Dec 2026): at every soft change between pictures that don't both fill the
+          screen, the frame must be black; a close-up showing beside the incoming picture fails the film
         - black stretches longer than 0.4 s (listed, not always an error: fades are meant to go dark)
 writes  out/qa/contact.jpg: frames just after each chapter card and on both sides of every chunk seam
 """
@@ -12,7 +14,7 @@ import glob, json, os, re, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
 from scipy import signal
 from PIL import Image, ImageDraw, ImageFont
-from paths import story_dir
+from paths import story_dir, picture_changes
 
 sdir = story_dir(sys.argv[1]); video = sys.argv[2] if len(sys.argv) > 2 else f"{sdir}/build/video.mp4"
 rs = json.load(open(f"{sdir}/build/resolved.json")); FPS = 24; D = rs["duration"]
@@ -69,6 +71,22 @@ print(f"frames vs stills: {len(scores)} compared, worst {scores[0][0]:.1f} dB at
       f"largest brightness shift {max(abs(d) for *_, d in scores):.1f}/255")
 for s, t, d in scores:   # a stale still also shows up here: re-run preview_stills.py, then look again
     if s < min(24, med - 9) or abs(d) > 4: problems.append(f"frame at {t:.2f} s differs from its still ({s:.1f} dB, brightness {d:+.1f})")
+
+# ---------- overlapping pictures
+def overlapping(video, changes, fps, tmp):
+    """the changes where the old picture is still there when the new one starts: [(time, % of the screen lit)]"""
+    ns = sorted({int(t * fps + 1e-6): t for t, _ in changes}.items())
+    if not ns: return []
+    run(["ffmpeg", "-v", "error", "-i", video, "-vf", "select='" + "+".join(f"eq(n\\,{n})" for n, _ in ns) + "',scale=480:270,format=gray", "-fps_mode", "passthrough", f"{tmp}/c%04d.png"])
+    fs = sorted(glob.glob(f"{tmp}/c*.png"))
+    if len(fs) != len(ns): return [(-1.0, 100.0)]
+    lit = [(t, float((np.asarray(Image.open(f)) > 40).mean() * 100)) for (_, t), f in zip(ns, fs)]
+    return [x for x in lit if x[1] > 5]   # a caption or chapter card is under 5 % of the screen
+
+
+ch = picture_changes(rs); bad = overlapping(video, ch, FPS, tmp)
+print(f"picture changes checked for overlap: {len(ch)}, overlapping: {len(bad)}")
+if bad: problems.append("two pictures overlap on screen at " + ", ".join(f"{t:.1f} s ({x:.0f} % lit)" for t, x in bad[:12]) + ": the old one must be gone before the new one appears (studio/src/long/Long.tsx)")
 
 # ---------- sound: offset against the mix, loudness
 if a: run(["ffmpeg", "-v", "error", "-y", "-i", video, "-map", "0:a", "-ac", "1", "-ar", "44100", f"{tmp}/a.wav"])
