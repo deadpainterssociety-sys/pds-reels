@@ -1,0 +1,2685 @@
+{
+ "slug": "fuseli-nightmare-long",
+ "format": "long",
+ "slot": "2027-01-04",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "dark-legend",
+ "meta": {
+  "painter": "Henry Fuseli",
+  "born": 1741,
+  "died": 1825,
+  "painting": "The Nightmare",
+  "year": "1781",
+  "museum": "Detroit Institute of Arts",
+  "city": "Detroit",
+  "image": "nightmare",
+  "image_credit": "Detroit Institute of Arts, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1825,
+  "note": "Fuseli d. 1825, Northcote d. 1831, Opie d. 1807, Reynolds d. 1792, Rothwell d. 1868, Holst d. 1844, Cruikshank d. 1878, Halberstadt d. 1940: public domain. Rijksmuseum and NGA scans CC0. One Wellcome Collection photograph (CC BY 4.0) credited on screen and in the description. Music: Musopen and performer-released recordings; Meditation from Thaïs is CC BY-SA 4.0 (Wasei Dúo): no famous performers or label transfers."
+ },
+ "say": {
+  "1779": "seventeen seventy-nine",
+  "1782": "seventeen eighty-two",
+  "1940s": "nineteen forties"
+ },
+ "ipa": {
+  "Fuseli": "fjˈuːzəli",
+  "Zurich": "zˈʊɹɪk",
+  "Landolt": "lˈændɔlt",
+  "Lavater": "lˈɑːvɑːtɚ",
+  "Wollstonecraft": "wˈʊlstənkɹˌæft",
+  "Walpole": "wˈɔːlpoʊl",
+  "Sigmund": "sˈɪɡmənd",
+  "Freud": "fɹˈɔɪd",
+  "Anna": "ˈɑːnə",
+  "Anna's": "ˈɑːnəz"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "Something is sitting on this woman.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "She can't push it off.",
+     0.52,
+     0.92
+    ],
+    [
+     "She can't scream.",
+     0.78,
+     0.91
+    ],
+    [
+     "And it isn't looking at her.",
+     0.78,
+     0.91
+    ],
+    [
+     "It is looking at you.",
+     1.17,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "Everybody asks what that thing is.",
+     0.52,
+     0.94
+    ],
+    [
+     "There is a better question.",
+     0.91,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "Who is she?",
+     1.17,
+     0.86
+    ],
+    [
+     "The answer may be on the back of the painting.",
+     4.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Start with her hand.",
+     0.52,
+     0.93
+    ],
+    [
+     "It has dropped so far that it touches the floor.",
+     0.65,
+     0.93
+    ],
+    [
+     "Now her head.",
+     0.39,
+     0.92
+    ],
+    [
+     "It hangs off the end of the bed,",
+     0.26,
+     0.94
+    ],
+    [
+     "with her throat wide open.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Look at the little table.",
+     0.52,
+     0.93
+    ],
+    [
+     "A bottle,",
+     0.26,
+     0.93
+    ],
+    [
+     "a pink jar,",
+     0.26,
+     0.93
+    ],
+    [
+     "the things you leave by a bed.",
+     0.78,
+     0.93
+    ],
+    [
+     "This isn't hell.",
+     0.52,
+     0.91
+    ],
+    [
+     "This is a bedroom.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "Now look into the dark.",
+     0.65,
+     0.91
+    ],
+    [
+     "A horse has pushed its head through the curtain.",
+     0.65,
+     0.93
+    ],
+    [
+     "Its eyes are white.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "You'd think that's the joke:",
+     0.26,
+     0.94
+    ],
+    [
+     "the night,",
+     0.26,
+     0.92
+    ],
+    [
+     "and the mare.",
+     0.78,
+     0.92
+    ],
+    [
+     "But the word is much older than that.",
+     0.52,
+     0.94
+    ],
+    [
+     "A mare was a spirit.",
+     0.39,
+     0.92
+    ],
+    [
+     "It came at night,",
+     0.26,
+     0.93
+    ],
+    [
+     "and it sat on you,",
+     0.26,
+     0.91
+    ],
+    [
+     "until you couldn't breathe.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "So the horse isn't the nightmare.",
+     0.52,
+     0.92
+    ],
+    [
+     "That is.",
+     1.3,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "You may even have met it.",
+     0.52,
+     0.92
+    ],
+    [
+     "You wake up,",
+     0.26,
+     0.93
+    ],
+    [
+     "you can't move,",
+     0.26,
+     0.92
+    ],
+    [
+     "and something is in the room.",
+     0.78,
+     0.9
+    ],
+    [
+     "Doctors call it sleep paralysis.",
+     0.52,
+     0.95
+    ],
+    [
+     "And some of them see it in this picture.",
+     1.17,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "But look at her face.",
+     0.65,
+     0.91
+    ],
+    [
+     "Her cheeks are red.",
+     0.52,
+     0.92
+    ],
+    [
+     "Scholars see terror in this body.",
+     0.52,
+     0.94
+    ],
+    [
+     "They see pleasure, too.",
+     0.78,
+     0.91
+    ],
+    [
+     "And that brings us to the uncomfortable thing.",
+     0.91,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "c1h",
+   "perf": [
+    [
+     "It's her bed.",
+     0.65,
+     0.89
+    ],
+    [
+     "But it may not be her dream.",
+     3.2,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "The man who painted this used to be a preacher.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "Henry Fuseli was a minister of the church in Zurich,",
+     0.26,
+     0.95
+    ],
+    [
+     "until he exposed a corrupt official",
+     0.26,
+     0.95
+    ],
+    [
+     "and had to leave the country.",
+     0.78,
+     0.93
+    ],
+    [
+     "In London, he became a painter.",
+     0.78,
+     0.94
+    ],
+    [
+     "People said he ate raw meat at night,",
+     0.26,
+     0.94
+    ],
+    [
+     "to give himself *splendid dreams.*",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "In 1779, back in Zurich,",
+     0.26,
+     0.95
+    ],
+    [
+     "he met Anna Landolt.",
+     0.65,
+     0.91
+    ],
+    [
+     "She was about twenty.",
+     0.39,
+     0.93
+    ],
+    [
+     "He was nearly forty.",
+     0.78,
+     0.92
+    ],
+    [
+     "She was clever, funny, and rich.",
+     0.52,
+     0.94
+    ],
+    [
+     "He wanted to marry her.",
+     0.91,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "Her father said no.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "Fuseli went back to London",
+     0.26,
+     0.94
+    ],
+    [
+     "almost out of his mind.",
+     0.65,
+     0.91
+    ],
+    [
+     "And in June, he wrote a letter.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "*Last night I had her in bed with me,*",
+     0.52,
+     0.88
+    ],
+    [
+     "it says.",
+     0.91,
+     0.92
+    ],
+    [
+     "*Anyone who touches her now",
+     0.2,
+     0.89
+    ],
+    [
+     "commits adultery and incest.*",
+     0.78,
+     0.88
+    ],
+    [
+     "*She is mine.*",
+     0.52,
+     0.86
+    ],
+    [
+     "*And have her I will.*",
+     1.43,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "He says he'll do it,",
+     0.26,
+     0.93
+    ],
+    [
+     "or die trying.",
+     0.52,
+     0.92
+    ],
+    [
+     "And perhaps,",
+     0.26,
+     0.91
+    ],
+    [
+     "kill somebody too.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c2h",
+   "perf": [
+    [
+     "It was a dream.",
+     0.52,
+     0.91
+    ],
+    [
+     "None of it had happened.",
+     0.78,
+     0.91
+    ],
+    [
+     "And the man he sent it to,",
+     0.26,
+     0.94
+    ],
+    [
+     "his best friend, Lavater,",
+     0.39,
+     0.93
+    ],
+    [
+     "was Anna's uncle.",
+     1.43,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c2i",
+   "perf": [
+    [
+     "Anna married somebody else.",
+     0.78,
+     0.91
+    ],
+    [
+     "And two years after that letter,",
+     0.26,
+     0.94
+    ],
+    [
+     "Fuseli painted a woman on a bed,",
+     0.26,
+     0.92
+    ],
+    [
+     "with a creature on top of her",
+     0.26,
+     0.91
+    ],
+    [
+     "that won't get off.",
+     3.2,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "London saw her in the spring of 1782.",
+     0.91,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "In those days a serious painting had to have a story.",
+     0.39,
+     0.95
+    ],
+    [
+     "The Bible,",
+     0.26,
+     0.93
+    ],
+    [
+     "a myth,",
+     0.26,
+     0.93
+    ],
+    [
+     "a play.",
+     0.65,
+     0.93
+    ],
+    [
+     "This one had nothing to hide behind.",
+     0.65,
+     0.92
+    ],
+    [
+     "Just a woman,",
+     0.26,
+     0.91
+    ],
+    [
+     "and that.",
+     1.3,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "One newspaper admitted it was the work of a genius,",
+     0.26,
+     0.95
+    ],
+    [
+     "and *unfit for furniture.*",
+     0.91,
+     0.9
+    ],
+    [
+     "Horace Walpole had written the first Gothic novel in English.",
+     0.39,
+     0.95
+    ],
+    [
+     "Even he wrote just one word.",
+     0.65,
+     0.92
+    ],
+    [
+     "*Shocking.*",
+     1.43,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "Fuseli sold it for twenty guineas.",
+     0.65,
+     0.93
+    ],
+    [
+     "The man who printed copies of it",
+     0.2,
+     0.95
+    ],
+    [
+     "made more than five hundred pounds.",
+     0.91,
+     0.93
+    ],
+    [
+     "Soon the demon was everywhere.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "Cartoonists put it on politicians.",
+     0.65,
+     0.94
+    ],
+    [
+     "Fuseli painted it again, too,",
+     0.26,
+     0.94
+    ],
+    [
+     "and this time,",
+     0.26,
+     0.92
+    ],
+    [
+     "he made it grin.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "Everyone knew the title.",
+     0.52,
+     0.93
+    ],
+    [
+     "The Nightmare.",
+     0.78,
+     0.89
+    ],
+    [
+     "The demon got a name.",
+     0.52,
+     0.91
+    ],
+    [
+     "The woman never did.",
+     3.2,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "Ten years later,",
+     0.26,
+     0.93
+    ],
+    [
+     "a woman wanted Fuseli.",
+     1.04,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "Mary Wollstonecraft had just written a famous defence of women's rights.",
+     0.65,
+     0.95
+    ],
+    [
+     "She fell so hard for him",
+     0.2,
+     0.93
+    ],
+    [
+     "that she went to his wife,",
+     0.26,
+     0.93
+    ],
+    [
+     "and asked to live with them both.",
+     0.91,
+     0.91
+    ],
+    [
+     "His wife told her never to come back.",
+     1.17,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "Five years after that, she died,",
+     0.26,
+     0.93
+    ],
+    [
+     "days after giving birth to a girl.",
+     0.78,
+     0.91
+    ],
+    [
+     "They called the girl Mary, too.",
+     0.65,
+     0.92
+    ],
+    [
+     "Fuseli used to visit the house where she grew up.",
+     0.65,
+     0.94
+    ],
+    [
+     "And at eighteen,",
+     0.26,
+     0.93
+    ],
+    [
+     "she began to write *Frankenstein.*",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "Do you remember the wedding night?",
+     0.65,
+     0.92
+    ],
+    [
+     "Victor Frankenstein hears a scream.",
+     0.39,
+     0.93
+    ],
+    [
+     "He runs into the bedroom,",
+     0.26,
+     0.93
+    ],
+    [
+     "and there is his bride,",
+     0.52,
+     0.91
+    ],
+    [
+     "*thrown across the bed,*",
+     0.39,
+     0.88
+    ],
+    [
+     "*her head hanging down.*",
+     1.43,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "You know that bed.",
+     1.04,
+     0.89
+    ],
+    [
+     "But Mary Shelley changed one thing.",
+     0.65,
+     0.92
+    ],
+    [
+     "In her book,",
+     0.26,
+     0.93
+    ],
+    [
+     "the monster didn't come out of the dark.",
+     0.52,
+     0.92
+    ],
+    [
+     "A man made it.",
+     1.56,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "A century later,",
+     0.26,
+     0.94
+    ],
+    [
+     "a visitor walked into an apartment in Vienna,",
+     0.26,
+     0.95
+    ],
+    [
+     "and saw this demon on the wall.",
+     0.78,
+     0.92
+    ],
+    [
+     "The apartment belonged to Sigmund Freud.",
+     0.91,
+     0.91
+    ],
+    [
+     "Freud wrote about everybody's dreams.",
+     0.52,
+     0.94
+    ],
+    [
+     "He never wrote a word about this one.",
+     3.2,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "In the 1940s,",
+     0.26,
+     0.95
+    ],
+    [
+     "the director of the museum in Detroit wanted to buy it.",
+     0.52,
+     0.95
+    ],
+    [
+     "His board thought it was too strange.",
+     0.78,
+     0.93
+    ],
+    [
+     "So he borrowed it,",
+     0.26,
+     0.93
+    ],
+    [
+     "and hung it in his own office.",
+     1.04,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "When it was finally theirs,",
+     0.26,
+     0.94
+    ],
+    [
+     "the restorers noticed something.",
+     0.52,
+     0.93
+    ],
+    [
+     "An extra piece of canvas,",
+     0.26,
+     0.93
+    ],
+    [
+     "covering the back.",
+     0.78,
+     0.91
+    ],
+    [
+     "They took it off.",
+     1.69,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "And there she was.",
+     2.34,
+     0.83
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "Awake.",
+     0.91,
+     0.86
+    ],
+    [
+     "On her feet.",
+     0.91,
+     0.87
+    ],
+    [
+     "The same red curtain behind her.",
+     0.78,
+     0.91
+    ],
+    [
+     "One hand isn't even finished.",
+     0.78,
+     0.91
+    ],
+    [
+     "And she is looking straight at you.",
+     1.56,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5e",
+   "perf": [
+    [
+     "There is no name on her.",
+     0.52,
+     0.92
+    ],
+    [
+     "The museum just calls her a lady.",
+     0.78,
+     0.93
+    ],
+    [
+     "But the scholar who studied the discovery",
+     0.2,
+     0.95
+    ],
+    [
+     "thought he knew.",
+     0.52,
+     0.92
+    ],
+    [
+     "He said it was Anna.",
+     1.04,
+     0.88
+    ],
+    [
+     "Many others agree.",
+     0.52,
+     0.92
+    ],
+    [
+     "Nobody can prove it.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c5f",
+   "perf": [
+    [
+     "But if they're right,",
+     0.39,
+     0.91
+    ],
+    [
+     "turn the painting around,",
+     0.39,
+     0.91
+    ],
+    [
+     "and read it again.",
+     1.04,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5g",
+   "perf": [
+    [
+     "*Last night I had her in bed with me.*",
+     1.3,
+     0.86
+    ],
+    [
+     "Then the woman is Anna.",
+     0.65,
+     0.9
+    ],
+    [
+     "And the thing on her chest,",
+     0.26,
+     0.91
+    ],
+    [
+     "these scholars say,",
+     0.39,
+     0.92
+    ],
+    [
+     "is Fuseli.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5g2",
+   "perf": [
+    [
+     "This is how he drew himself.",
+     0.78,
+     0.91
+    ],
+    [
+     "Staring at you,",
+     0.39,
+     0.91
+    ],
+    [
+     "with his chin in his hands.",
+     1.56,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5h",
+   "perf": [
+    [
+     "So it was never her nightmare.",
+     0.78,
+     0.89
+    ],
+    [
+     "It was his dream.",
+     0.91,
+     0.86
+    ],
+    [
+     "He just painted what it looked like",
+     0.2,
+     0.91
+    ],
+    [
+     "from the other side.",
+     1.69,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c5i",
+   "perf": [
+    [
+     "Today the demon hangs where everyone can see him.",
+     0.65,
+     0.92
+    ],
+    [
+     "The portrait is still there, on the back,",
+     0.26,
+     0.92
+    ],
+    [
+     "with her face to the wall.",
+     1.43,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5j",
+   "perf": [
+    [
+     "So look at it one last time.",
+     0.78,
+     0.9
+    ],
+    [
+     "He is still looking at you.",
+     1.17,
+     0.87
+    ],
+    [
+     "And on the other side,",
+     0.52,
+     0.87
+    ],
+    [
+     "so is she.",
+     0.39,
+     0.82
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "nightmare": {
+   "file": "src/nightmare.jpg",
+   "commons": "File:Johann Heinrich Füssli - The Nightmare 55.5.A-d1-2019-04-15.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "demonface": [
+     0.665,
+     0.15
+    ],
+    "demon": [
+     0.68,
+     0.27
+    ],
+    "both": [
+     0.75,
+     0.36
+    ],
+    "face": [
+     0.85,
+     0.65
+    ],
+    "head": [
+     0.84,
+     0.6
+    ],
+    "hand": [
+     0.82,
+     0.88
+    ],
+    "arm": [
+     0.83,
+     0.78
+    ],
+    "horse": [
+     0.29,
+     0.24
+    ],
+    "horseeyes": [
+     0.27,
+     0.225
+    ],
+    "table": [
+     0.13,
+     0.64
+    ],
+    "bed": [
+     0.5,
+     0.66
+    ],
+    "dark": [
+     0.42,
+     0.2
+    ],
+    "scene": [
+     0.58,
+     0.36
+    ],
+    "feet": [
+     0.2,
+     0.55
+    ]
+   },
+   "depth": true,
+   "long": 3840,
+   "crop": [
+    0.009,
+    0.011,
+    0.009,
+    0.011
+   ]
+  },
+  "lady": {
+   "file": "src/lady.jpg",
+   "commons": "File:Johann Heinrich Füssli - Portrait of a Lady - Detroit Institute of Arts 55.5.B.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.51,
+     0.25
+    ],
+    "bust": [
+     0.5,
+     0.31
+    ],
+    "curtain": [
+     0.32,
+     0.22
+    ],
+    "hand": [
+     0.63,
+     0.32
+    ]
+   }
+  },
+  "version2": {
+   "file": "src/version2.jpg",
+   "commons": "File:The Nightmare (1790-1791) - Johann Heinrich Füssli.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ],
+    "demon": [
+     0.32,
+     0.37
+    ],
+    "grin": [
+     0.27,
+     0.37
+    ]
+   }
+  },
+  "selfp": {
+   "file": "src/selfp.jpg",
+   "commons": "File:Fuseli - Self-portrait, E.1028-1918.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.46,
+     0.64
+    ],
+    "eyes": [
+     0.45,
+     0.55
+    ]
+   },
+   "crop": [
+    0.05,
+    0.03,
+    0.05,
+    0.03
+   ]
+  },
+  "northcote": {
+   "file": "src/northcote.jpg",
+   "commons": "File:Henry Fuseli by James Northcote.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.47,
+     0.31
+    ],
+    "eyes": [
+     0.52,
+     0.28
+    ]
+   }
+  },
+  "friends": {
+   "file": "src/friends.jpg",
+   "commons": "File:WP Lavater - Hess - Füssli - Spalding.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.42
+    ],
+    "table": [
+     0.55,
+     0.42
+    ],
+    "right": [
+     0.74,
+     0.43
+    ]
+   },
+   "long": 3840
+  },
+  "lavater": {
+   "file": "src/lavater.jpg",
+   "commons": "File:Portret van Johann Kaspar Lavater, RP-P-1908-3214.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.55,
+     0.4
+    ]
+   }
+  },
+  "window": {
+   "file": "src/window.jpg",
+   "commons": "File:Henry Fuseli, A Woman Sitting by the Window, 1802, NGA 33898.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.45
+    ],
+    "head": [
+     0.5,
+     0.33
+    ]
+   }
+  },
+  "silence": {
+   "file": "src/silence.jpg",
+   "commons": "File:Johann Heinrich Füssli 008.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.52
+    ],
+    "head": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  "ra": {
+   "file": "src/ra.jpg",
+   "commons": "File:Tentoonstelling in de Royal Academy in Londen in 1787, RP-P-OB-63.289.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "crowd": [
+     0.52,
+     0.6
+    ],
+    "wall": [
+     0.5,
+     0.53
+    ],
+    "left": [
+     0.42,
+     0.6
+    ]
+   },
+   "long": 3840
+  },
+  "walpole": {
+   "file": "src/walpole.jpg",
+   "commons": "File:Horace Walpole.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.35
+    ],
+    "face": [
+     0.52,
+     0.27
+    ]
+   }
+  },
+  "sat1799": {
+   "file": "src/sat1799.jpg",
+   "commons": "File:The night mare. (BM 1868,0808.12511).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.48
+    ],
+    "rider": [
+     0.42,
+     0.35
+    ]
+   }
+  },
+  "satcruik": {
+   "file": "src/satcruik.jpg",
+   "commons": "File:The Night Mare Cruikshank.jpg",
+   "points": {
+    "center": [
+     0.52,
+     0.48
+    ],
+    "mayor": [
+     0.65,
+     0.35
+    ],
+    "title": [
+     0.5,
+     0.7
+    ]
+   }
+  },
+  "drawing": {
+   "file": "src/drawing.jpg",
+   "commons": "File:Füssli - The Nightmare, 1781, 1885,0314.198.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "demon": [
+     0.66,
+     0.28
+    ]
+   },
+   "crop": [
+    0.04,
+    0.03,
+    0.04,
+    0.06
+   ]
+  },
+  "darwinprint": {
+   "file": "src/darwinprint.jpg",
+   "commons": "File:The Nightmare Wellcome L0034549.jpg",
+   "points": {
+    "center": [
+     0.48,
+     0.47
+    ]
+   },
+   "credit": "Photo: Wellcome Collection, CC BY 4.0"
+  },
+  "wollstonecraft": {
+   "file": "src/wollstonecraft.jpg",
+   "commons": "File:Mary Wollstonecraft by John Opie from the National Portrait Gallery.jpg",
+   "points": {
+    "center": [
+     0.48,
+     0.38
+    ],
+    "face": [
+     0.45,
+     0.29
+    ]
+   }
+  },
+  "vindication": {
+   "file": "src/vindication.jpg",
+   "commons": "File:A Vindication of the Rights of Woman title page.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "title": [
+     0.5,
+     0.26
+    ]
+   }
+  },
+  "shelley": {
+   "file": "src/shelley.jpg",
+   "commons": "File:Portrait of Mary Wollstonecraft Shelley (Bodleian).jpg",
+   "points": {
+    "center": [
+     0.48,
+     0.35
+    ],
+    "face": [
+     0.46,
+     0.28
+    ]
+   }
+  },
+  "frontis": {
+   "file": "src/frontis.jpg",
+   "commons": "File:Frontispiece to Frankenstein 1831.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.4
+    ],
+    "victor": [
+     0.72,
+     0.28
+    ]
+   }
+  },
+  "frank1818": {
+   "file": "src/frank1818.jpg",
+   "commons": "File:Frankenstein 1818 edition title page.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "title": [
+     0.5,
+     0.22
+    ]
+   }
+  },
+  "freud": {
+   "file": "src/freud.jpg",
+   "commons": "File:Sigmund Freud, by Max Halberstadt.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.42
+    ],
+    "face": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "dia": {
+   "file": "src/dia.jpg",
+   "commons": "File:Detroit Institute of Arts, Detroit, Mich (65797).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "wife": {
+   "file": "src/wife.jpg",
+   "commons": "File:Füssli - Portrait of the artist's wife, Schiff 1085.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.55,
+     0.33
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": "cold1",
+   "img": "nightmare",
+   "from": "demonface@2.2",
+   "to": "demonface@2.32"
+  },
+  {
+   "at": "cold2",
+   "img": "nightmare",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "cold2.8-0.10",
+   "img": "nightmare",
+   "from": "demonface@1.7",
+   "to": "demonface@1.8",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3",
+   "img": "nightmare",
+   "from": "demon@1.3",
+   "to": "demon@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "cold4",
+   "img": "nightmare",
+   "from": "face@2.0",
+   "to": "face@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "cold4.3+0.10",
+   "img": "nightmare",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "kind": "image"
+  },
+  {
+   "at": "c1a",
+   "img": "nightmare",
+   "from": "hand@2.0",
+   "to": "hand@2.1",
+   "fade": 1.2
+  },
+  {
+   "at": "c1a.14-0.10",
+   "img": "nightmare",
+   "from": "head@2.0",
+   "to": "head@2.12",
+   "fade": 1.0
+  },
+  {
+   "at": "c1b",
+   "img": "nightmare",
+   "from": "table@2.2",
+   "to": "table@2.32",
+   "fade": 1.0,
+   "dim": -0.25
+  },
+  {
+   "at": "c1b.17-0.10",
+   "img": "nightmare",
+   "from": "bed@1.05",
+   "to": "bed@1.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c",
+   "img": "nightmare",
+   "from": "dark@1.4",
+   "to": "dark@1.46",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.14-0.60",
+   "img": "nightmare",
+   "from": "horseeyes@2.6",
+   "to": "horseeyes@2.7",
+   "fade": 1.0,
+   "dim": -0.2
+  },
+  {
+   "at": "c1d",
+   "img": "nightmare",
+   "from": "horse@1.6",
+   "to": "horse@1.68",
+   "fade": 1.0,
+   "dim": -0.1
+  },
+  {
+   "at": "c1d.10-0.10",
+   "img": "version2",
+   "from": "center@1.0",
+   "to": "center@1.04",
+   "fade": 1.0,
+   "gray": 0.8,
+   "dim": 0.15
+  },
+  {
+   "at": "c1d.23-0.10",
+   "img": "drawing",
+   "from": "demon@1.7",
+   "to": "demon@1.8",
+   "fade": 1.0,
+   "dim": -0.2
+  },
+  {
+   "at": "c1e",
+   "img": "nightmare",
+   "from": "demon@1.5",
+   "to": "demon@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "silence",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.2,
+   "dim": -0.25
+  },
+  {
+   "at": "c1f.18-0.10",
+   "img": "nightmare",
+   "from": "both@1.3",
+   "to": "both@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g",
+   "img": "nightmare",
+   "from": "face@2.3",
+   "to": "face@2.42",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.19-0.10",
+   "img": "nightmare",
+   "from": "head@1.5",
+   "to": "head@1.56",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h",
+   "img": "nightmare",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "kind": "image"
+  },
+  {
+   "at": "c2a",
+   "img": "northcote",
+   "from": "face@1.0",
+   "to": "face@1.08",
+   "fade": 1.2
+  },
+  {
+   "at": "c2b.10-0.10",
+   "img": "friends",
+   "from": "center@1.05",
+   "to": "center@1.12",
+   "fade": 1.0,
+   "dim": 0.2
+  },
+  {
+   "at": "c2b.28-0.10",
+   "img": "selfp",
+   "from": "eyes@1.12",
+   "to": "eyes@1.18",
+   "fade": 1.0,
+   "dim": 0.3
+  },
+  {
+   "at": "c2c",
+   "img": "window",
+   "from": "center@1.05",
+   "to": "center@1.1",
+   "fade": 1.0,
+   "dim": 0.38
+  },
+  {
+   "at": "c2c.9-0.10",
+   "img": "window",
+   "from": "head@1.5",
+   "to": "head@1.58",
+   "fade": 1.0,
+   "dim": 0.25
+  },
+  {
+   "at": "c2c.23-0.10",
+   "img": "northcote",
+   "from": "face@1.2",
+   "to": "face@1.28",
+   "fade": 1.0,
+   "gray": 0.7
+  },
+  {
+   "at": "c2e",
+   "img": "northcote",
+   "from": "eyes@2.1",
+   "to": "eyes@2.22",
+   "fade": 1.0,
+   "gray": 0.4
+  },
+  {
+   "at": "c2f",
+   "img": "nightmare",
+   "from": "face@1.8",
+   "to": "face@1.88",
+   "fade": 1.0,
+   "gray": 0.5
+  },
+  {
+   "at": "c2f.11-0.30",
+   "img": "nightmare",
+   "from": "scene@1.0",
+   "to": "scene@1.05",
+   "fade": 1.0,
+   "gray": 0.5
+  },
+  {
+   "at": "c2g",
+   "img": "selfp",
+   "from": "eyes@1.4",
+   "to": "eyes@1.5",
+   "fade": 1.0,
+   "dim": 0.3
+  },
+  {
+   "at": "c2h",
+   "img": "silence",
+   "from": "head@1.3",
+   "to": "head@1.36",
+   "fade": 1.0,
+   "dim": -0.2
+  },
+  {
+   "at": "c2h.9-0.10",
+   "img": "lavater",
+   "from": "face@1.25",
+   "to": "face@1.32",
+   "fade": 1.0,
+   "dim": 0.2
+  },
+  {
+   "at": "c2i.4-0.10",
+   "img": "nightmare",
+   "from": "bed@1.0",
+   "to": "bed@1.04",
+   "fade": 1.0
+  },
+  {
+   "at": "c2i.17-0.10",
+   "img": "nightmare",
+   "from": "demon@1.5",
+   "to": "demon@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "ra",
+   "from": "wall@1.42",
+   "to": "wall@1.48",
+   "fade": 1.2,
+   "dim": 0.15
+  },
+  {
+   "at": "c3b",
+   "img": "ra",
+   "from": "left@2.0",
+   "to": "left@2.08",
+   "fade": 1.0,
+   "dim": 0.15
+  },
+  {
+   "at": "c3b.17-0.10",
+   "img": "nightmare",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "kind": "image"
+  },
+  {
+   "at": "c3c",
+   "img": "ra",
+   "from": "crowd@2.0",
+   "to": "crowd@2.1",
+   "fade": 1.0,
+   "dim": 0.15
+  },
+  {
+   "at": "c3c.14-0.10",
+   "img": "walpole",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.30-0.60",
+   "img": "nightmare",
+   "from": "demonface@2.4",
+   "to": "demonface@2.5",
+   "fade": 0.8
+  },
+  {
+   "at": "c3d.6-0.10",
+   "img": "darwinprint",
+   "from": "center@1.05",
+   "to": "center@1.12",
+   "fade": 1.0,
+   "dim": 0.2
+  },
+  {
+   "at": "c3d.19-0.10",
+   "img": "sat1799",
+   "from": "center@1.1",
+   "to": "center@1.16",
+   "fade": 1.0,
+   "dim": 0.38
+  },
+  {
+   "at": "c3e",
+   "img": "satcruik",
+   "from": "center@1.1",
+   "to": "center@1.16",
+   "fade": 1.0,
+   "dim": 0.2
+  },
+  {
+   "at": "c3e.5-0.10",
+   "img": "version2",
+   "from": "grin@1.5",
+   "to": "grin@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "nightmare",
+   "from": "demonface@1.6",
+   "to": "demonface@1.7",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f.6-0.10",
+   "img": "nightmare",
+   "from": "face@1.9",
+   "to": "face@2.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c4a",
+   "img": "wollstonecraft",
+   "from": "face@1.0",
+   "to": "face@1.07",
+   "fade": 1.2
+  },
+  {
+   "at": "c4b.6-0.10",
+   "img": "vindication",
+   "from": "title@1.0",
+   "to": "title@1.05",
+   "fade": 1.0,
+   "dim": 0.25
+  },
+  {
+   "at": "c4b.17-0.10",
+   "img": "wollstonecraft",
+   "from": "face@1.7",
+   "to": "face@1.8",
+   "fade": 1.0
+  },
+  {
+   "at": "c4b.30-0.10",
+   "img": "wife",
+   "from": "face@1.0",
+   "to": "face@1.05",
+   "fade": 1.0,
+   "dim": 0.2
+  },
+  {
+   "at": "c4c",
+   "img": "wollstonecraft",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0,
+   "gray": 1
+  },
+  {
+   "at": "c4c.13-0.10",
+   "img": "shelley",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.29-0.10",
+   "img": "frank1818",
+   "from": "title@1.0",
+   "to": "title@1.05",
+   "fade": 1.0,
+   "dim": 0.25
+  },
+  {
+   "at": "c4d",
+   "img": "frontis",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0,
+   "dim": 0.34
+  },
+  {
+   "at": "c4d.16-0.20",
+   "img": "nightmare",
+   "from": "both@1.05",
+   "to": "both@1.12",
+   "fade": 1.0,
+   "gray": 0.6
+  },
+  {
+   "at": "c4e.4-0.30",
+   "img": "shelley",
+   "from": "face@1.6",
+   "to": "face@1.68",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e.13-0.10",
+   "img": "frontis",
+   "from": "victor@1.5",
+   "to": "victor@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "nightmare",
+   "from": "demonface@1.4",
+   "to": "demonface@1.5",
+   "fade": 1.0,
+   "gray": 0.5
+  },
+  {
+   "at": "c4f.16-0.10",
+   "img": "freud",
+   "from": "face@1.2",
+   "to": "face@1.27",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f.29-0.10",
+   "img": "freud",
+   "from": "face@1.9",
+   "to": "face@2.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c5a",
+   "img": "dia",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.2
+  },
+  {
+   "at": "c5a.14-0.10",
+   "img": "nightmare",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "kind": "image"
+  },
+  {
+   "at": "c5b",
+   "img": "nightmare",
+   "from": "dark@1.0",
+   "to": "dark@1.05",
+   "fade": 1.0,
+   "dim": 0.2
+  },
+  {
+   "at": "c5b.9-0.10",
+   "img": "nightmare",
+   "from": "dark@1.7",
+   "to": "dark@1.78",
+   "fade": 1.0,
+   "dim": 0.45
+  },
+  {
+   "at": "c5c",
+   "img": "lady",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "c5d",
+   "img": "lady",
+   "from": "face@1.7",
+   "to": "face@1.76",
+   "fade": 0.8
+  },
+  {
+   "at": "c5d.4-0.30",
+   "img": "lady",
+   "from": "curtain@1.3",
+   "to": "curtain@1.36",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.10-0.10",
+   "img": "lady",
+   "from": "hand@1.6",
+   "to": "hand@1.68",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.15-0.10",
+   "img": "lady",
+   "from": "face@2.0",
+   "to": "face@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e",
+   "img": "lady",
+   "from": "bust@1.0",
+   "to": "bust@1.06",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e.23-0.40",
+   "img": "lady",
+   "from": "face@1.5",
+   "to": "face@1.58",
+   "fade": 1.0
+  },
+  {
+   "at": "c5f.4-0.10",
+   "img": "nightmare",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.2,
+   "kind": "image"
+  },
+  {
+   "at": "c5g",
+   "img": "nightmare",
+   "from": "face@1.9",
+   "to": "face@1.98",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g.14-0.10",
+   "img": "nightmare",
+   "from": "demonface@1.7",
+   "to": "demonface@1.82",
+   "fade": 1.0
+  },
+  {
+   "at": "c5g2",
+   "img": "selfp",
+   "from": "face@1.08",
+   "to": "face@1.14",
+   "fade": 1.0,
+   "dim": 0.25
+  },
+  {
+   "at": "c5h",
+   "img": "nightmare",
+   "from": "face@1.7",
+   "to": "face@1.76",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h.10-0.10",
+   "img": "nightmare",
+   "from": "both@1.2",
+   "to": "both@1.27",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i",
+   "img": "nightmare",
+   "from": "scene@1.0",
+   "to": "scene@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i.9-0.10",
+   "img": "lady",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "dim": 0.35,
+   "kind": "image"
+  },
+  {
+   "at": "c5j",
+   "img": "nightmare",
+   "from": "demonface@1.5",
+   "to": "demonface@1.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c5j.13-0.10",
+   "img": "lady",
+   "from": "face@1.8",
+   "to": "face@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c5j$+0.60",
+   "img": "nightmare",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "fade": 1.6,
+   "kind": "image"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold4$+0.20",
+   "to": "cold4$+2.30",
+   "kicker": "HENRY FUSELI · 1781",
+   "text": "The Nightmare"
+  },
+  {
+   "type": "chapter",
+   "from": "cold4$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "On Her Chest"
+  },
+  {
+   "type": "chapter",
+   "from": "c1h$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "The Letter"
+  },
+  {
+   "type": "chapter",
+   "from": "c2i$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "Twenty Guineas"
+  },
+  {
+   "type": "chapter",
+   "from": "c3f$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "The Wedding Night"
+  },
+  {
+   "type": "chapter",
+   "from": "c4f$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "The Other Side"
+  },
+  {
+   "type": "lower",
+   "from": "c2b+0.20",
+   "to": "c2b.10-0.30",
+   "text": "Henry Fuseli",
+   "sub": "1741–1825 · PORTRAIT BY NORTHCOTE"
+  },
+  {
+   "type": "label",
+   "from": "c2c+0.40",
+   "to": "c2c.9-0.30",
+   "text": "DRAWING BY FUSELI · 1802"
+  },
+  {
+   "type": "quote",
+   "from": "c2f.11",
+   "to": "c2f$+0.80",
+   "text": "Anyone who touches her now commits adultery and incest! She is mine, and I am hers.",
+   "sub": "FUSELI TO LAVATER · 16 JUNE 1779"
+  },
+  {
+   "type": "credit",
+   "from": "c3d.6+0.20",
+   "to": "c3d.19-0.30",
+   "text": "Photo: Wellcome Collection, CC BY 4.0"
+  },
+  {
+   "type": "label",
+   "from": "c3d.19+0.40",
+   "to": "c3e-0.20",
+   "text": "CARICATURE · 1799"
+  },
+  {
+   "type": "label",
+   "from": "c3e.5+0.40",
+   "to": "c3e$+0.60",
+   "text": "SECOND VERSION · 1790–91"
+  },
+  {
+   "type": "lower",
+   "from": "c4b+0.10",
+   "to": "c4b.6-0.20",
+   "text": "Mary Wollstonecraft",
+   "sub": "1759–1797 · PORTRAIT BY OPIE"
+  },
+  {
+   "type": "lower",
+   "from": "c4c.19",
+   "to": "c4c.29-0.30",
+   "text": "Mary Shelley",
+   "sub": "1797–1851 · PORTRAIT BY ROTHWELL"
+  },
+  {
+   "type": "label",
+   "from": "c4d+0.40",
+   "to": "c4d.16-0.50",
+   "text": "FRANKENSTEIN · 1831 EDITION"
+  },
+  {
+   "type": "lower",
+   "from": "c4f.16+0.40",
+   "to": "c4f.24+0.60",
+   "text": "Sigmund Freud",
+   "sub": "1856–1939 · PHOTOGRAPH, 1921"
+  },
+  {
+   "type": "label",
+   "from": "c5g2+0.40",
+   "to": "c5g2$+0.60",
+   "text": "SELF-PORTRAIT · 1780s"
+  },
+  {
+   "type": "end",
+   "from": "c5j$+5.90",
+   "to": "c5j$+25.90",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold4$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3f$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4f$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "tracks": [
+   {
+    "file": "src/music/toccata565.ogg",
+    "commons": "File:Toccata et Fugue BWV565.ogg",
+    "from": 0,
+    "to": "c1a+1.50",
+    "start": 0,
+    "gain_db": -5,
+    "fade_in": 0.05,
+    "fade_out": 3.0,
+    "credit": "Bach, Toccata and Fugue in D minor · Ashtar Moïra, public domain"
+   },
+   {
+    "file": "src/music/summer1.ogg",
+    "commons": "File:The Modena Chamber Orchestra - Vivaldi's Summer, RV 315 - I. Allegro non molto.ogg",
+    "from": "cold4$+2.80",
+    "to": "c2a+1.50",
+    "start": 0,
+    "gain_db": 8,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Vivaldi, Summer: I. Allegro non molto · The Modena Chamber Orchestra, Musopen, public domain"
+   },
+   {
+    "file": "src/music/brahms3.flac",
+    "commons": "File:Brahms - Symphony No. 3 in F major, Op. 90 - III. Poco allegretto (Musopen Symphony).flac",
+    "from": "c1h$-0.50",
+    "to": "c3a+1.50",
+    "start": 0.33,
+    "gain_db": 6,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Brahms, Symphony No. 3: III. Poco allegretto · Musopen Symphony, public domain"
+   },
+   {
+    "file": "src/music/figaro.flac",
+    "commons": "File:Mozart - Le nozze di Figaro, K492 - Overture (Musopen Symphony).flac",
+    "from": "c2i$-0.50",
+    "to": "c4a+1.50",
+    "start": 0,
+    "gain_db": -3,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Mozart, The Marriage of Figaro: Overture · Musopen Symphony, public domain"
+   },
+   {
+    "file": "src/music/thais.ogg",
+    "commons": "File:Jules Massenet - Meditation from Thais - David Hernando Vitores - Kayoko Morimoto (Wasei Duo).ogg",
+    "from": "c3f$-0.50",
+    "to": "c4d+1.00",
+    "start": 0.28,
+    "gain_db": -1,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Massenet, Meditation from Thaïs · Wasei Dúo (David Hernando Vitores, Kayoko Morimoto), CC BY-SA 4.0"
+   },
+   {
+    "file": "src/music/coriolan.flac",
+    "commons": "File:Beethoven - Coriolan Overture, Op. 62 (Musopen Symphony).flac",
+    "from": "c4c$-0.60",
+    "to": "c5a+1.50",
+    "start": 0,
+    "gain_db": -3,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Beethoven, Coriolan Overture · Musopen Symphony, public domain"
+   },
+   {
+    "file": "src/music/clair_piano.ogg",
+    "commons": "File:Clair de lune (Claude Debussy) Suite bergamasque.ogg",
+    "from": "c4f$-0.50",
+    "start": 1.15,
+    "gain_db": 4,
+    "fade_in": 2.0,
+    "fade_out": 8.0,
+    "credit": "Debussy, Clair de lune · Laurens Goedhart, CC BY 3.0"
+   }
+  ],
+  "drops": [
+   [
+    "cold4-0.80",
+    "cold4"
+   ],
+   [
+    "c2f-0.80",
+    "c2f"
+   ],
+   [
+    "c5c-1.00",
+    "c5c"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "The Nightmare, oil on canvas, 1781, Henry Fuseli (1741–1825), Detroit Institute of Arts (55.5.A); a creature crouches on a sleeping woman",
+   "source": "https://dia.org/collection/nightmare/45573 ; https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42"
+  },
+  {
+   "claim": "Her lax hand grazes the ground; her head hangs off the bed; the creature crouches on her torso (Wright); visible in the painting",
+   "source": "https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42"
+  },
+  {
+   "claim": "'In vain to scream with quivering lips she tries … In vain she wills to run' : Erasmus Darwin's verses on the painting (the woman cannot scream or move)",
+   "source": "https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42 ; https://www.gutenberg.org/ebooks/10671"
+  },
+  {
+   "claim": "The 'mare' of nightmare is an evil spirit thought to sit on sleepers and suffocate them, not a horse; the horse is a visual pun",
+   "source": "https://www.merriam-webster.com/dictionary/nightmare ; https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42 ; https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346"
+  },
+  {
+   "claim": "The first drawing of March 1781 has no horse's head; it was added in the painting (background; not narrated)",
+   "source": "https://www.gutenberg.org/ebooks/38591"
+  },
+  {
+   "claim": "The painting is read as sleep paralysis: awake, unable to move, a threatening presence (Schneck 1969 and later authors)",
+   "source": "https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346 ; https://medlineplus.gov/ency/article/000801.htm"
+  },
+  {
+   "claim": "Scholars see both torment and erotic arousal in the woman's body ('ecstasy and torment')",
+   "source": "https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42 ; https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346"
+  },
+  {
+   "claim": "Fuseli took holy orders in Zurich in 1761 with Lavater; their pamphlet exposed the bailiff Grebel's crimes, and his powerful family made it prudent to leave the country; he settled in London and became a painter",
+   "source": "https://www.gutenberg.org/ebooks/38591"
+  },
+  {
+   "claim": "It was reported that Fuseli ate raw meat 'for the sake of obtaining splendid dreams' (De Quincey, Confessions; told as hearsay)",
+   "source": "https://www.gutenberg.org/ebooks/2040 ; https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346"
+  },
+  {
+   "claim": "In Zurich in 1778–79 Fuseli (b. 1741) fell in love with Anna Landolt, 'then in her twenty-first year', daughter of an opulent magistrate, with 'lively wit'",
+   "source": "https://www.gutenberg.org/ebooks/38591 ; https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42"
+  },
+  {
+   "claim": "Her father withheld his consent, because Fuseli depended on 'the caprice of the public'; Fuseli's mind in England was 'almost in a state of phrenzy' (Knowles). Other authors say she refused him herself: notes.txt",
+   "source": "https://www.gutenberg.org/ebooks/38591 ; https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42"
+  },
+  {
+   "claim": "Letter to Lavater, 16 June 1779: 'Last night I had her in bed with me … Anyone who touches her now commits adultery and incest! She is mine, and I am hers. And have her I will'",
+   "source": "https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42 ; https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346"
+  },
+  {
+   "claim": "The letter goes on: 'I will enforce my first right to her, or else die in the attempt – and perhaps kill somebody too' (Mason 1951, p. 155; Moffitt 2002, p. 195)",
+   "source": "https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346"
+  },
+  {
+   "claim": "The recipient, Johann Caspar Lavater, was Fuseli's closest friend and Anna's uncle; the scene was a dream",
+   "source": "https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42 ; https://openscholar.uga.edu/nanna/record/12873/files/davison_melanie_201605_ma.pdf"
+  },
+  {
+   "claim": "Anna Landolt married another man",
+   "source": "https://www.gutenberg.org/ebooks/38591 ; https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346"
+  },
+  {
+   "claim": "The Nightmare was shown at the Royal Academy exhibition of 1782 (reviews of 8–9 May)",
+   "source": "https://www.gutenberg.org/ebooks/38591 ; https://openscholar.uga.edu/nanna/record/12873/files/davison_melanie_201605_ma.pdf"
+  },
+  {
+   "claim": "It had no biblical, mythological or literary source, against the expectations of the day",
+   "source": "https://chronicle250.com/1782 ; https://openscholar.uga.edu/nanna/record/12873/files/davison_melanie_201605_ma.pdf"
+  },
+  {
+   "claim": "Morning Chronicle, 9 May 1782: 'strong marks of genius about it; but hag-riding is too unpleasant a thought to be agreeable to any one, and is unfit for furniture or reflection'",
+   "source": "https://openscholar.uga.edu/nanna/record/12873/files/davison_melanie_201605_ma.pdf ; https://chronicle250.com/1782"
+  },
+  {
+   "claim": "Horace Walpole, author of The Castle of Otranto, regarded as the first Gothic novel, wrote one word in his catalogue: 'shocking'",
+   "source": "https://enjoyer.com/henry-fuseli-the-nightmare-painting-detroit/ ; https://www.amrevmuseum.org/virtualexhibits/cost-of-revolution/pages/the-nightmare"
+  },
+  {
+   "claim": "Fuseli sold it for twenty guineas; the publisher J. R. Smith gained upwards of five hundred pounds from the prints",
+   "source": "https://www.gutenberg.org/ebooks/38591"
+  },
+  {
+   "claim": "Caricaturists borrowed it for political satire from 1784; on screen, John Chapman's The Night Mare (published 1 May 1799, British Museum) and Cruikshank's The Night Mayor (1816)",
+   "source": "https://openscholar.uga.edu/nanna/record/12873/files/davison_melanie_201605_ma.pdf ; https://www.britishmuseum.org/collection/object/P_1868-0808-12511"
+  },
+  {
+   "claim": "Fuseli painted the subject several times; in the version of 1790–91 (Goethe-Museum, Frankfurt) the creature grins (visible)",
+   "source": "https://www.gutenberg.org/ebooks/38591 ; https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42"
+  },
+  {
+   "claim": "In 1792, the year of A Vindication of the Rights of Woman, Mary Wollstonecraft proposed to Fuseli's wife to live with them; Mrs Fuseli refused and forbade her the house",
+   "source": "https://www.gutenberg.org/ebooks/38591 ; https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42"
+  },
+  {
+   "claim": "Wollstonecraft died on 10 September 1797, days after the birth of her daughter Mary; Fuseli visited the Godwin house until 1813",
+   "source": "https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42 ; https://www.gutenberg.org/ebooks/16199"
+  },
+  {
+   "claim": "Mary Shelley (b. 30 Aug 1797) began Frankenstein in the summer of 1816, aged 18",
+   "source": "https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42 ; https://www.gutenberg.org/ebooks/84"
+  },
+  {
+   "claim": "Frankenstein, ch. 23: Victor hears a scream and finds Elizabeth 'lifeless and inanimate, thrown across the bed, her head hanging down'; scholars see it as a direct replica of The Nightmare; Victor made the monster",
+   "source": "https://www.gutenberg.org/ebooks/84 ; https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42"
+  },
+  {
+   "claim": "Max Eastman saw a print of The Nightmare in Freud's apartment at Berggasse 19, Vienna, in 1926; Freud never referred to the painting in his writing",
+   "source": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481994 ; https://dia.org/collection/nightmare/45573"
+  },
+  {
+   "claim": "In the 1940s director Edgar Richardson wanted it; the DIA's trustees thought it too strange; he borrowed it and displayed it in his office; it was bought with funds from the Smoklers and Fleischmans",
+   "source": "https://enjoyer.com/henry-fuseli-the-nightmare-painting-detroit/ ; https://arsmagazine.com/producto/la-obra-la-pesadilla-de-fussli-un-demonio-en-mi-jardin/ ; https://dia.org/collection/nightmare/45573"
+  },
+  {
+   "claim": "During the restoration an extra canvas attached to the back was removed, uncovering a portrait of a woman (55.5.B, 'Portrait of a Lady'), unfinished",
+   "source": "https://openscholar.uga.edu/nanna/record/12873/files/davison_melanie_201605_ma.pdf ; https://enjoyer.com/henry-fuseli-the-nightmare-painting-detroit/"
+  },
+  {
+   "claim": "H. W. Janson (1963) proposed that the portrait is Anna Landolt and that she is the woman under the demon; many scholars (Tomory, Schiff, Powell, Myrone) accept it; unproven",
+   "source": "https://openscholar.uga.edu/nanna/record/12873/files/davison_melanie_201605_ma.pdf ; https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42 ; https://enjoyer.com/henry-fuseli-the-nightmare-painting-detroit/"
+  },
+  {
+   "claim": "Powell (1972): the woman may be a projection of Anna and the incubus is Fuseli in his imagination",
+   "source": "https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346"
+  },
+  {
+   "claim": "The portrait is still behind The Nightmare, facing the gallery wall",
+   "source": "https://enjoyer.com/henry-fuseli-the-nightmare-painting-detroit/ ; https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346"
+  },
+  {
+   "claim": "Fuseli's chalk self-portrait shows him staring out with his face resting on his hands (V&A, E.1028-1918; visible); the likeness to the demon's pose is shown, not claimed",
+   "source": "https://collections.vam.ac.uk/item/O125436/"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "Freud Kept This Demon on His Wall",
+   "Who Is the Woman Under the Demon?"
+  ],
+  "description_lead": "Henry Fuseli's The Nightmare (1781, Detroit Institute of Arts) shows a demon sitting on a sleeping woman. Everybody asks what the demon is. This film asks who she is. Fuseli, a former preacher from Zurich, had wanted to marry Anna Landolt; her father said no, and in June 1779 he wrote to her uncle, the famous Lavater, that he had had her in bed with him in a dream and that nobody else could touch her. Two years later he painted this. London was shocked in 1782, cartoonists borrowed the demon, Mary Shelley put the same bed in Frankenstein, and in the 1920s a print of it hung in Sigmund Freud's apartment in Vienna. Then, in Detroit, restorers took off a piece of canvas that covered the back of the painting, and found a portrait of a woman looking straight at us. The art historian H. W. Janson thought she was Anna. Many scholars agree; nobody can prove it.",
+  "hashtags": [
+   "#arthistory",
+   "#fuseli",
+   "#thenightmare"
+  ],
+  "credits": [
+   "Henry Fuseli, The Nightmare and Portrait of a Lady (Detroit Institute of Arts), The Nightmare, 1790–91 (Goethe-Museum, Frankfurt), The Nightmare, drawing (British Museum), Self-portrait, 1780s (Victoria and Albert Museum), Silence (Kunsthaus Zürich), Portrait of the artist's wife, and A Woman Sitting by the Window, 1802 (National Gallery of Art, Washington): public domain or CC0, via Wikimedia Commons.",
+   "James Northcote, Henry Fuseli, 1778 (National Portrait Gallery, London); Johann Kaspar Lavater, engraving, and P. A. Martini after J. H. Ramberg, The Exhibition of the Royal Academy, 1787 (Rijksmuseum, CC0); Lavater, Hess and Fuseli visiting Spalding in Barth, engraving; Joshua Reynolds, Horace Walpole; John Chapman, The Night Mare, 1799 (British Museum); George Cruikshank, The Night Mayor; John Opie, Mary Wollstonecraft (National Portrait Gallery, London); Richard Rothwell, Mary Shelley (Bodleian Libraries); Theodor von Holst, frontispiece to Frankenstein, 1831; Max Halberstadt, Sigmund Freud, 1921; title pages of A Vindication of the Rights of Woman and Frankenstein; Detroit Institute of Arts, postcard, Tichnor Brothers: public domain, via Wikimedia Commons.",
+   "The Nightmare, engraving for Erasmus Darwin's The Botanic Garden: photo Wellcome Collection, CC BY 4.0, via Wikimedia Commons.",
+   "Music, via Wikimedia Commons: Bach, Toccata and Fugue in D minor · Ashtar Moïra, public domain | Vivaldi, Summer: I. Allegro non molto · The Modena Chamber Orchestra, Musopen, public domain | Brahms, Symphony No. 3: III. Poco allegretto · Musopen Symphony, public domain | Mozart, The Marriage of Figaro: Overture · Musopen Symphony, public domain | Massenet, Meditation from Thaïs · Wasei Dúo (David Hernando Vitores, Kayoko Morimoto), CC BY-SA 4.0 | Beethoven, Coriolan Overture · Musopen Symphony, public domain | Debussy, Clair de lune · Laurens Goedhart, CC BY 3.0"
+  ],
+  "thumbnail": {
+   "image": "nightmare",
+   "focus": [
+    0.5,
+    0.388
+   ],
+   "span": 0.7,
+   "at": [
+    0.5,
+    0.5
+   ]
+  },
+  "intro_chapter": "Who Is She?",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://dia.org/collection/nightmare/45573",
+   "https://venuemahs-ojs-baylor.tdl.org/venuemahs/article/download/72/42",
+   "https://revistas.ucm.es/index.php/ARIS/en/article/download/87917/4564456566950/4564456700346",
+   "https://openscholar.uga.edu/nanna/record/12873/files/davison_melanie_201605_ma.pdf",
+   "https://www.gutenberg.org/ebooks/38591",
+   "https://www.gutenberg.org/ebooks/16199",
+   "https://www.gutenberg.org/ebooks/84",
+   "https://www.gutenberg.org/ebooks/2040",
+   "https://www.gutenberg.org/ebooks/10671",
+   "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481994",
+   "https://chronicle250.com/1782",
+   "https://enjoyer.com/henry-fuseli-the-nightmare-painting-detroit/",
+   "https://arsmagazine.com/producto/la-obra-la-pesadilla-de-fussli-un-demonio-en-mi-jardin/",
+   "https://collections.vam.ac.uk/item/O125436/",
+   "https://www.merriam-webster.com/dictionary/nightmare",
+   "https://medlineplus.gov/ency/article/000801.htm"
+  ],
+  "pinned_comment": "Fuseli's first drawing of this scene, dated March 1781, had no horse at all. He only added it in the painting.\n\nLook at the demon's face and then at Fuseli's self-portrait: do YOU see the same man? 👁️"
+ },
+ "chirp_ipa": {
+  "Walpole": "ˈwɔːlpoʊl",
+  "Landolt": "ˈlandɔlt",
+  "Lavater": "ˈlaːvaːtɐ",
+  "Sigmund": "ˈziːkmʊnt",
+  "Freud": "fʁɔʏt",
+  "Fuseli": "ˈfjuːzəli",
+  "Anna": "ˈana",
+  "Anna's": "ˈanas",
+  "Zurich": "ˈzjʊərɪk",
+  "Wollstonecraft": "ˈwʊlstənkrɑːft"
+ }
+}
