@@ -1,0 +1,708 @@
+{
+ "slug": "raphael-angels",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.96,
+ "tail": 2.6,
+ "formula": "F1",
+ "format": "reel",
+ "hook_type": "hidden",
+ "related_long": "raphael-sistine-long",
+ "teaser": "The angels Raphael painted in last",
+ "images": {
+  "sistine": {
+   "file": "src/sistine.jpg",
+   "commons": "File:Raphael - The Sistine Madonna - Google Arts & Culture.jpg",
+   "depth": true,
+   "long": 6400,
+   "crop": [
+    0,
+    0,
+    0,
+    -0.3
+   ],
+   "points": {
+    "two": [
+     0.53,
+     0.7092
+    ],
+    "left": [
+     0.435,
+     0.7115
+    ],
+    "right": [
+     0.63,
+     0.7231
+    ],
+    "leftface": [
+     0.4645,
+     0.6962
+    ],
+    "rightface": [
+     0.6275,
+     0.7192
+    ],
+    "center": [
+     0.5,
+     0.5
+    ],
+    "mother": [
+     0.47,
+     0.1846
+    ],
+    "feet": [
+     0.555,
+     0.5231
+    ],
+    "sixtus": [
+     0.24,
+     0.3615
+    ],
+    "ledge": [
+     0.53,
+     0.7385
+    ]
+   }
+  },
+  "print": {
+   "file": "src/print.jpg",
+   "commons": "File:Die Engel aus der Madonna di San Sisto.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "left": [
+     0.29,
+     0.62
+    ],
+    "right": [
+     0.7,
+     0.68
+    ]
+   }
+  },
+  "pigs": {
+   "file": "src/pigs.jpg",
+   "commons": "File:Fairbank's cherubs-Presented with the compliments of N.K. Fairbank & Co., lard refiners, Chicago & St. Louis LCCN93504536.jpg",
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "left": [
+     0.32,
+     0.5
+    ],
+    "right": [
+     0.69,
+     0.5
+    ]
+   }
+  },
+  "court": {
+   "file": "src/court.jpg",
+   "commons": "File:Cortile-triportico-san-sisto.jpg",
+   "points": {
+    "door": [
+     0.45,
+     0.45
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "cup": {
+   "file": "src/cup.jpg",
+   "commons": "File:Raffaello Sanzio (1483-1520), Engel aus Madonna des heiligen Sixtus, Porzellanmalerei, Tatzenfußtasse, D2239.jpg",
+   "credit": "Photo: Detlef Dauer, CC BY-SA 4.0",
+   "points": {
+    "center": [
+     0.5,
+     0.56
+    ],
+    "angel": [
+     0.46,
+     0.66
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Everyone knows these angels.",
+     0.35,
+     0.95
+    ],
+    [
+     "Raphael painted them *last.*",
+     0.45,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "whole",
+   "perf": [
+    [
+     "This is the whole painting.",
+     0.35,
+     0.95
+    ],
+    [
+     "They're squeezed in at the *bottom.*",
+     0.4,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "lean",
+   "perf": [
+    [
+     "Mary walks on the clouds.",
+     0.3,
+     0.95
+    ],
+    [
+     "A pope kneels.",
+     0.4,
+     0.92
+    ],
+    [
+     "These two look *bored.*",
+     0.45,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "perf": [
+    [
+     "The museum says Raphael added them",
+     0.15,
+     0.95
+    ],
+    [
+     "at the very end,",
+     0.3,
+     0.92
+    ],
+    [
+     "mostly for the *composition.*",
+     0.45,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "nobody",
+   "perf": [
+    [
+     "For almost 250 years,",
+     0.25,
+     0.94
+    ],
+    [
+     "hardly anyone noticed the painting.",
+     0.45,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "copy",
+   "perf": [
+    [
+     "Then, around 1800,",
+     0.25,
+     0.94
+    ],
+    [
+     "people began copying only the *angels.*",
+     0.4,
+     0.93
+    ],
+    [
+     "No Mary. No Jesus.",
+     0.45,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "pigs",
+   "perf": [
+    [
+     "By about 1890,",
+     0.25,
+     0.94
+    ],
+    [
+     "a Chicago lard company",
+     0.2,
+     0.94
+    ],
+    [
+     "had turned them into *pigs.*",
+     1.2,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "stamp",
+   "perf": [
+    [
+     "In 1995,",
+     0.2,
+     0.94
+    ],
+    [
+     "America put them on its *Love* stamps.",
+     0.45,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "museum",
+   "perf": [
+    [
+     "One German museum has collected",
+     0.15,
+     0.95
+    ],
+    [
+     "over a thousand angel products.",
+     0.4,
+     0.93
+    ],
+    [
+     "Including a toilet *lid.*",
+     0.65,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "again",
+   "perf": [
+    [
+     "Look again.",
+     0.3,
+     0.92
+    ],
+    [
+     "The last thing Raphael added",
+     0.25,
+     0.92
+    ],
+    [
+     "is the first thing we *remember.*",
+     0.7,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "film",
+   "perf": [
+    [
+     "The whole story is a film on our channel.",
+     0.42,
+     0.95
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Old Masters Picture Gallery, in Dresden.",
+     0.3,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "say": {
+  "250": "two hundred and fifty",
+  "1800": "eighteen hundred",
+  "1890": "eighteen ninety",
+  "1995": "nineteen ninety-five"
+ },
+ "ipa": {
+  "Raphael": "ɹˈæfeɪəl",
+  "Dresden": "dɹˈɛzdən"
+ },
+ "chirp_ipa": {
+  "Raphael": "ˈræfeɪəl",
+  "Dresden": "ˈdʁeːsdn̩"
+ },
+ "respell": {
+  "Raphael": "RAF-ay-el",
+  "Dresden": "DREZ-den"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "sistine",
+   "from": "left@3.55",
+   "to": "left@3.4",
+   "kind": "image"
+  },
+  {
+   "at": "hook.4-0.05",
+   "img": "sistine",
+   "from": "two@2.0",
+   "to": "two@2.08",
+   "hit": "small"
+  },
+  {
+   "at": "whole-0.1",
+   "img": "sistine",
+   "from": "center@0.83",
+   "to": "center@0.86",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "whole.5-0.05",
+   "img": "sistine",
+   "from": "two@1.9",
+   "to": "two@2.0",
+   "kind": "image"
+  },
+  {
+   "at": "lean-0.1",
+   "img": "sistine",
+   "from": "mother@1.6",
+   "to": "mother@1.7"
+  },
+  {
+   "at": "lean.5-0.05",
+   "img": "sistine",
+   "from": "sixtus@2.0",
+   "to": "sixtus@2.1"
+  },
+  {
+   "at": "lean.8-0.05",
+   "img": "sistine",
+   "from": "right@3.6",
+   "to": "right@3.75",
+   "kind": "image"
+  },
+  {
+   "at": "why-0.1",
+   "img": "sistine",
+   "from": "two@2.05",
+   "to": "two@2.15"
+  },
+  {
+   "at": "why.10-0.05",
+   "img": "sistine",
+   "from": "center@0.84",
+   "to": "center@0.87",
+   "kind": "image"
+  },
+  {
+   "at": "nobody-0.1",
+   "img": "court",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "gray": 1,
+   "dim": 0.4,
+   "kind": "image"
+  },
+  {
+   "at": "nobody.4-0.05",
+   "img": "sistine",
+   "from": "center@0.84",
+   "to": "center@0.88",
+   "gray": 1,
+   "dim": 0.3,
+   "kind": "image"
+  },
+  {
+   "at": "copy-0.1",
+   "img": "print",
+   "from": "center@0.45",
+   "to": "center@0.47",
+   "frame": true,
+   "kind": "image"
+  },
+  {
+   "at": "copy.6-0.05",
+   "img": "print",
+   "from": "left@1.0",
+   "to": "left@1.06",
+   "kind": "image"
+  },
+  {
+   "at": "copy.11-0.05",
+   "img": "print",
+   "from": "right@1.0",
+   "to": "right@1.06",
+   "kind": "image"
+  },
+  {
+   "at": "pigs-0.1",
+   "img": "sistine",
+   "from": "two@2.0",
+   "to": "two@2.1",
+   "kind": "image"
+  },
+  {
+   "at": "pigs.11-0.05",
+   "img": "pigs",
+   "from": "left@1.0",
+   "to": "left@1.06",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "pigs$+0.4",
+   "img": "pigs",
+   "from": "center@0.375",
+   "to": "center@0.385",
+   "frame": true,
+   "kind": "image"
+  },
+  {
+   "at": "stamp-0.1",
+   "img": "sistine",
+   "from": "left@3.4",
+   "to": "left@3.55",
+   "kind": "image"
+  },
+  {
+   "at": "museum-0.1",
+   "img": "cup",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "kind": "image"
+  },
+  {
+   "at": "museum.5-0.05",
+   "img": "cup",
+   "from": "angel@1.5",
+   "to": "angel@1.6",
+   "kind": "image"
+  },
+  {
+   "at": "museum.10-0.05",
+   "img": "sistine",
+   "from": "rightface@4.0",
+   "to": "rightface@4.15",
+   "hit": "small",
+   "kind": "image"
+  },
+  {
+   "at": "again-0.1",
+   "img": "sistine",
+   "from": "two@1.9",
+   "to": "two@2.0"
+  },
+  {
+   "at": "again.2-0.05",
+   "img": "sistine",
+   "from": "left@3.3",
+   "to": "left@3.45",
+   "kind": "image"
+  },
+  {
+   "at": "again.7-0.05",
+   "img": "sistine",
+   "from": "two@2.0",
+   "to": "two@2.1",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "film-0.1",
+   "img": "sistine",
+   "from": "center@0.83",
+   "to": "center@0.86",
+   "kind": "image"
+  },
+  {
+   "at": "ending-0.1",
+   "img": "sistine",
+   "from": "two@1.9",
+   "to": "two@2.0"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "from": "nobody",
+   "to": "nobody.4-0.05",
+   "text": "SAN SISTO, PIACENZA"
+  },
+  {
+   "type": "label",
+   "from": "pigs$+0.4",
+   "to": "stamp-0.1",
+   "text": "LARD ADVERT · C. 1890"
+  },
+  {
+   "type": "credit",
+   "from": "museum",
+   "to": "museum.10-0.1",
+   "text": "Photo: Detlef Dauer, CC BY-SA 4.0"
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "GEMÄLDEGALERIE · DRESDEN"
+  }
+ ],
+ "nocap": [],
+ "music": {
+  "pad": false,
+  "music_db": -8,
+  "duck_db": -8,
+  "fx_db": -9,
+  "drops": [
+   [
+    "pigs.10-0.1",
+    "pigs.11"
+   ],
+   [
+    "again-0.6",
+    "again"
+   ]
+  ],
+  "tracks": [
+   {
+    "file": "src/music/m_figaro.flac",
+    "commons": "File:Mozart - Le nozze di Figaro, K492 - Overture (Musopen Symphony).flac",
+    "from": 0,
+    "start": "auto",
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 1.5,
+    "credit": "Mozart, The Marriage of Figaro: Overture · Musopen Symphony, public domain"
+   }
+  ]
+ },
+ "sfx": [
+  {
+   "at": "stamp.7",
+   "fx": "tick",
+   "gain": 0.3
+  }
+ ],
+ "meta": {
+  "painter": "Raphael",
+  "born": 1483,
+  "died": 1520,
+  "painting": "The Sistine Madonna",
+  "year": "1512–1513",
+  "museum": "Gemäldegalerie Alte Meister",
+  "city": "Dresden",
+  "image": "sistine",
+  "image_credit": "Gemäldegalerie Alte Meister, Dresden, via Wikimedia Commons / Google Arts & Culture (public domain)"
+ },
+ "rights": {
+  "creator_died": 1520,
+  "note": "Raphael d. 1520; Christian Gottfried Schultze (engraving) d. 1819; N.K. Fairbank & Co. lithograph c. 1890, Library of Congress: public domain. San Sisto photo CC0. Cup photo CC BY-SA 4.0 (credited). The 1995 USPS stamps are narrated, not shown (copyright). Music: Musopen, public domain."
+ },
+ "cover": {
+  "question": "Who turned him <i>into a pig</i>?",
+  "name": "RAPHAEL",
+  "work": "The Sistine Madonna, 1512–1513",
+  "focus": [
+   0.4645,
+   0.6962
+  ],
+  "span": 0.26,
+  "at": 0.62,
+  "answered_by": "N.K. Fairbank & Co., lard refiners of Chicago and St. Louis: advertising print, c. 1890 (Library of Congress)"
+ },
+ "facts": [
+  {
+   "claim": "The two angels are 'probably the most famous angels in the world' (Arnold Nesselrath, Vatican Museums)",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_nesselrath_de.pdf"
+  },
+  {
+   "claim": "Raphael painted the two angels lounging on the lower ledge 'ganz zum Schluss' (at the very end), 'vor allem aus kompositorischen Gründen' (above all for compositional reasons): Dresden State Art Collections press text",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "Caption: the painting is 269.5 x 201 cm (8 ft 10 in tall: 'nearly nine feet')",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "Mary strides on clouds towards the earthly world; Pope Sixtus II kneels on the left, Saint Barbara on the right",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "For almost 250 years the painting stayed almost unnoticed in Piacenza",
+   "source": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf ; https://gemaeldegalerie.skd.museum/en/exhibitions/archiv/the-sistine-madonna/"
+  },
+  {
+   "claim": "Around 1800 the two angels were copied on their own for the first time: 'that was the start for their solo career'",
+   "source": "https://gemaeldegalerie.skd.museum/en/exhibitions/archiv/the-sistine-madonna/ ; https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/spazioincontro/2011/Splendore_celeste_madonna_sistina_de.pdf"
+  },
+  {
+   "claim": "Advertising lithograph 'Fairbank's cherubs', N.K. Fairbank & Co., lard refiners, Chicago & St. Louis, c. 1890: 'two angelic piglets done in the style of two cherubs in Raphael's Sistine Madonna'; shown in Dresden's 2012 exhibition (Library of Congress record)",
+   "source": "https://www.loc.gov/item/93504536/"
+  },
+  {
+   "claim": "The US Postal Service put the two cherubs on its Love stamps in 1995 (one on the first-class, the other on the two-ounce stamp)",
+   "source": "https://about.usps.com/who/profile/history/pdf/love-series-stamps.pdf ; https://stampsforever.com/stamps/love-cherub-from-sistine-1"
+  },
+  {
+   "claim": "The Hessenpark open-air museum has collected over a thousand of these angel products; one item it inventoried is a toilet lid ('Klodeckel') with the angels on it (chrismon/evangelisch.de, 18 Dec 2024)",
+   "source": "https://www.evangelisch.de/link/237385/18-12-2024/himmlische-ruhe"
+  },
+  {
+   "claim": "Caption: umbrellas, socks, chocolate and toilet paper in the 2012 exhibition display on the painting's souvenirs",
+   "source": "https://www.berliner-zeitung.de/article/sixtinische-madonna-hochmesse-am-zwinger-14815"
+  },
+  {
+   "claim": "Caption: the legend that Raphael saw two children staring into a baker's shop window (told in a 1912 magazine)",
+   "source": "https://collections.vam.ac.uk/item/O133969/cherubs-of-the-sistine-madonna-oil-painting-raphael/"
+  }
+ ],
+ "caption": "Everyone knows these two angels. Raphael painted them last.\n\nThe Sistine Madonna is almost nine feet tall: Mary walking on clouds, a pope and a saint on their knees, and two small angels leaning on the ledge at the very bottom. The Dresden museum says Raphael added them at the very end, mostly for the composition.\n\nFor almost 250 years the painting hung nearly unnoticed in Piacenza. Then, around 1800, the angels were copied on their own for the first time, and their solo career began.\n\nBy about 1890 the lard refiners N.K. Fairbank & Co. of Chicago had turned them into pigs with wings. In 1995 the US Postal Service put them on its Love stamps. The Hessenpark museum in Germany has collected over a thousand angel products, including a toilet lid.\n\nP.S. A legend says Raphael copied two children he saw staring into a baker's window. It was being told in a magazine in 1912, four centuries later.\n\n🎬 The whole story is a film on our YouTube channel: “Baby Jesus Just Saw How He Will DIE”\n\n👁️ Where have you seen these two before?",
+ "caption_short": "Everyone knows these angels. Raphael painted them last, and an ad turned them into pigs 👁️",
+ "youtube_title": "Who Turned This Angel Into a Pig? Raphael's Sistine Madonna",
+ "hashtags_instagram": [
+  "#raphael",
+  "#sistinemadonna",
+  "#arthistory",
+  "#dresden",
+  "#angels"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#raphael",
+  "#sistinemadonna",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#raphael",
+  "#sistinemadonna",
+  "#dresden",
+  "#gemäldegalerie",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#angels",
+  "#renaissance"
+ ]
+}
