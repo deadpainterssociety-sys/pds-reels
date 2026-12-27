@@ -36,8 +36,14 @@ t0 = time.time()
 while jobs and time.time() - t0 < limit:
     for name, (im, path) in list(jobs.items()):
         data, how = None, "original"
+        # a gigapixel scan (27 Dec 2026: Google Art Project's Lady with an Ermine, 1.28 billion pixels, 107 MB) stops
+        # Pillow ("decompression bomb") and that day's reel: take the 3840-px version, all a video or thumbnail needs
+        src = sources.get(name) or {}
+        huge = bool(im.get("commons")) and not im.get("audio") and (src.get("w") or 0) * (src.get("h") or 0) > 150e6
         try:
             url = im.get("url") or sources[name]["url"]
+            if huge:
+                w = next(x for x in sorted(C.STD_WIDTHS, reverse=True) if x < src["w"]); url, how = C.thumb_url(url, w), f"thumb {w}px (gigapixel original)"
             data = C.fetch(url, tries=1)
         except Exception:
             data = None
