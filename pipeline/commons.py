@@ -11,7 +11,7 @@ import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 # Put your channel/profile URL here (or export REELS_UA): Wikimedia blocks anonymous or generic agents.
 UA = os.environ.get("REELS_UA", "DeadPaintersSocietyBot/1.0 (https://www.instagram.com/thedeadpainterssociety/; art-history reels) python-urllib")
 API = "https://commons.wikimedia.org/w/api.php?"
-STD_WIDTHS = [3840, 2560, 1920, 1280, 960, 500, 330, 250]
+STD_WIDTHS = [3840, 1920, 1280, 960, 500, 330, 250]   # the sizes Wikimedia serves (2560 gives HTTP 400 since Dec 2026)
 
 
 def fetch(url, tries=8, ua=None):
