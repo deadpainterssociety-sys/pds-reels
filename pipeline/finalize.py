@@ -55,7 +55,7 @@ for f in st.get("facts", []):
         if u.rstrip(".") not in urls: urls.append(u.rstrip("."))
 extra = ("\n\n" + st["youtube_extra"]) if st.get("youtube_extra") else ""   # YouTube only: a list too long for Instagram (28 Dec 2026)
 srcs = ("\n\nSources:\n" + "\n".join(urls[:8])) if urls else ""
-txt = (f"=== INSTAGRAM (Reel) ===\n{st['caption']}\n\n{cred}\n\n{tags_ig}\n\n"
+txt = (f"=== INSTAGRAM (Reel) ===\n{st.get('caption_instagram') or st['caption']}\n\n{cred}\n\n{tags_ig}\n\n"
        f"=== TIKTOK ===\n{st.get('caption_short') or st['caption'].splitlines()[0]}\n{tags_tt}\n\n"
        f"=== YOUTUBE SHORTS ===\nTitle: {yt_title[:90]}{"" if st.get("lang", "en").startswith("es") else " #shorts"}\nDescription:\n{st['caption']}{extra}{srcs}\n\n{cred}\n\n{tags}\n")
 open(os.path.join(out, "caption.txt"), "w").write(txt)
