@@ -1,0 +1,960 @@
+{
+ "slug": "vermeer-milkmaid-cupid",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "tail": 2.2,
+ "formula": "F2",
+ "format": "two-minute",
+ "hook_type": "hidden",
+ "teaser": "What Vermeer hid behind the Milkmaid",
+ "images": {
+  "maid": {
+   "file": "src/maid.jpg",
+   "commons": "File:Johannes Vermeer - Het melkmeisje - Google Art Project.jpg",
+   "depth": true,
+   "long": 4485,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "faceup": [
+     0.58,
+     0.29
+    ],
+    "face": [
+     0.575,
+     0.25
+    ],
+    "bust": [
+     0.58,
+     0.42
+    ],
+    "maid": [
+     0.6,
+     0.5
+    ],
+    "milk": [
+     0.337,
+     0.59
+    ],
+    "jug": [
+     0.35,
+     0.57
+    ],
+    "bread": [
+     0.22,
+     0.69
+    ],
+    "rolls": [
+     0.42,
+     0.68
+    ],
+    "armL": [
+     0.42,
+     0.48
+    ],
+    "armR": [
+     0.59,
+     0.55
+    ],
+    "sleeve": [
+     0.63,
+     0.47
+    ],
+    "box": [
+     0.84,
+     0.87
+    ],
+    "coal": [
+     0.87,
+     0.89
+    ],
+    "corner": [
+     0.82,
+     0.84
+    ],
+    "skirt": [
+     0.7,
+     0.84
+    ],
+    "cupid": [
+     0.746,
+     0.862
+    ],
+    "cupidhi": [
+     0.747,
+     0.854
+    ],
+    "window": [
+     0.06,
+     0.2
+    ],
+    "pot": [
+     0.24,
+     0.27
+    ],
+    "wall": [
+     0.85,
+     0.35
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Everyone sees an *innocent* maid.",
+     0.35,
+     0.92
+    ],
+    [
+     "Look what's hiding behind her feet.",
+     1.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "intro",
+   "perf": [
+    [
+     "This is The Milkmaid,",
+     0.2,
+     0.93
+    ],
+    [
+     "by Johannes Vermeer.",
+     0.35,
+     0.93
+    ],
+    [
+     "He painted it more than 350 years ago.",
+     0.9,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "kitchen",
+   "perf": [
+    [
+     "But she isn't milking anything.",
+     0.3,
+     0.93
+    ],
+    [
+     "She's a kitchen maid,",
+     0.2,
+     0.93
+    ],
+    [
+     "probably making bread porridge.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "milk",
+   "perf": [
+    [
+     "Look at the milk.",
+     0.35,
+     0.92
+    ],
+    [
+     "One thin white thread.",
+     0.3,
+     0.9
+    ],
+    [
+     "It's the only thing moving in the room.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "bread",
+   "perf": [
+    [
+     "Now look at the bread.",
+     0.3,
+     0.93
+    ],
+    [
+     "The crust is covered in tiny dots of light.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "honest",
+   "perf": [
+    [
+     "It all looks so quiet.",
+     0.25,
+     0.92
+    ],
+    [
+     "So *pure.*",
+     0.9,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "arms",
+   "perf": [
+    [
+     "But look at her arms.",
+     0.35,
+     0.92
+    ],
+    [
+     "She has pushed up her sleeves,",
+     0.2,
+     0.93
+    ],
+    [
+     "and the skin underneath is pale.",
+     0.3,
+     0.93
+    ],
+    [
+     "Normally, you would never see it.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "reputation",
+   "perf": [
+    [
+     "In Vermeer's day, milkmaids had a reputation.",
+     0.35,
+     0.93
+    ],
+    [
+     "Men thought they were easy to seduce.",
+     0.35,
+     0.9
+    ],
+    [
+     "And in paintings, a maid like her",
+     0.2,
+     0.93
+    ],
+    [
+     "was there to make a man dream.",
+     0.9,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "box",
+   "perf": [
+    [
+     "Now look down, at the floor.",
+     0.35,
+     0.92
+    ],
+    [
+     "That little wooden box is a foot warmer.",
+     0.3,
+     0.93
+    ],
+    [
+     "There are hot coals inside.",
+     0.8,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "heat",
+   "perf": [
+    [
+     "A woman put her feet on top,",
+     0.2,
+     0.93
+    ],
+    [
+     "and the heat went up, under her skirt.",
+     0.4,
+     0.88
+    ],
+    [
+     "So in Dutch paintings,",
+     0.2,
+     0.93
+    ],
+    [
+     "this box often meant *desire.*",
+     1.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "tile",
+   "perf": [
+    [
+     "And now, the tile right next to it.",
+     0.35,
+     0.92
+    ],
+    [
+     "Look closer.",
+     0.5,
+     0.86
+    ],
+    [
+     "There's a tiny figure, holding up a bow.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "cupid",
+   "perf": [
+    [
+     "It's *Cupid.*",
+     0.6,
+     0.8
+    ],
+    [
+     "The god of love himself,",
+     0.2,
+     0.9
+    ],
+    [
+     "smaller than your thumbnail.",
+     1.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "curator",
+   "perf": [
+    [
+     "A curator at the Met, in New York, read it like this.",
+     0.35,
+     0.93
+    ],
+    [
+     "She is thinking about a man.",
+     0.35,
+     0.9
+    ],
+    [
+     "And the man looking at her",
+     0.2,
+     0.93
+    ],
+    [
+     "is thinking about *her.*",
+     1.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "scan",
+   "perf": [
+    [
+     "Then, in 2022, the museum showed its new scans.",
+     0.35,
+     0.93
+    ],
+    [
+     "Under this corner, there was something else.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "basket",
+   "perf": [
+    [
+     "First, Vermeer had painted a basket here.",
+     0.3,
+     0.93
+    ],
+    [
+     "The kind that held hot coals,",
+     0.2,
+     0.93
+    ],
+    [
+     "to keep a newborn baby warm.",
+     0.4,
+     0.9
+    ],
+    [
+     "He had one in his own house.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "swap",
+   "perf": [
+    [
+     "Then he changed his mind.",
+     0.4,
+     0.9
+    ],
+    [
+     "He painted over the baby's basket.",
+     0.35,
+     0.9
+    ],
+    [
+     "And in its place,",
+     0.25,
+     0.9
+    ],
+    [
+     "he put the foot warmer, and the tiles.",
+     1.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "reflect",
+   "perf": [
+    [
+     "Nobody knows exactly why.",
+     0.4,
+     0.9
+    ],
+    [
+     "But had you ever noticed Cupid?",
+     1.0,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "ending",
+   "perf": [
+    [
+     "It hangs in the Rijksmuseum, in Amsterdam.",
+     0.35,
+     0.93
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "img": "maid",
+   "kind": "image",
+   "from": "faceup@2.5",
+   "to": "faceup@2.35"
+  },
+  {
+   "at": "hook.5-0.05",
+   "img": "maid",
+   "from": "maid@1.0",
+   "to": "maid@1.05",
+   "sway": 0.006,
+   "hit": "big"
+  },
+  {
+   "at": "intro-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "center@0.62",
+   "to": "center@0.635",
+   "frame": true
+  },
+  {
+   "at": "intro.7-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "bust@1.5",
+   "to": "bust@1.6"
+  },
+  {
+   "at": "kitchen-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "pot@2.0",
+   "to": "pot@2.12"
+  },
+  {
+   "at": "kitchen.5-0.05",
+   "img": "maid",
+   "from": "bust@1.2",
+   "to": "bust@1.3"
+  },
+  {
+   "at": "milk-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "jug@2.6",
+   "to": "jug@2.75"
+  },
+  {
+   "at": "milk.4-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "milk@5.0",
+   "to": "milk@5.2"
+  },
+  {
+   "at": "milk.8-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "jug@1.7",
+   "to": "jug@1.6"
+  },
+  {
+   "at": "bread-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "bread@2.3",
+   "to": "bread@2.45"
+  },
+  {
+   "at": "bread.5-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "rolls@4.2",
+   "to": "rolls@4.4"
+  },
+  {
+   "at": "honest-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "window@1.7",
+   "to": "window@1.8"
+  },
+  {
+   "at": "honest.5-0.05",
+   "img": "maid",
+   "from": "faceup@2.0",
+   "to": "faceup@2.12"
+  },
+  {
+   "at": "arms-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "armR@1.9",
+   "to": "armR@2.0"
+  },
+  {
+   "at": "arms.5-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "sleeve@3.0",
+   "to": "sleeve@3.15"
+  },
+  {
+   "at": "arms.11-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "armR@3.0",
+   "to": "armR@3.15"
+  },
+  {
+   "at": "reputation-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "bust@1.4",
+   "to": "bust@1.5",
+   "gray": 1
+  },
+  {
+   "at": "reputation.7-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "faceup@2.6",
+   "to": "faceup@2.7",
+   "gray": 1
+  },
+  {
+   "at": "reputation.14-0.05",
+   "img": "maid",
+   "from": "maid@1.0",
+   "to": "maid@1.06"
+  },
+  {
+   "at": "reputation.21-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "face@3.6",
+   "to": "face@3.75"
+  },
+  {
+   "at": "box-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "corner@2.85",
+   "to": "corner@3.0"
+  },
+  {
+   "at": "box.6-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "box@3.6",
+   "to": "box@3.75",
+   "hit": "small"
+  },
+  {
+   "at": "box.14-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "coal@6.0",
+   "to": "coal@6.2",
+   "dim": -0.15
+  },
+  {
+   "at": "heat-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "box@3.4",
+   "to": "box@3.55"
+  },
+  {
+   "at": "heat.7-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "skirt@2.2",
+   "to": "skirt@2.35"
+  },
+  {
+   "at": "heat.15-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "box@3.9",
+   "to": "box@4.05"
+  },
+  {
+   "at": "tile-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "corner@3.0",
+   "to": "corner@3.18"
+  },
+  {
+   "at": "tile.8-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "cupid@3.8",
+   "to": "cupid@4.0"
+  },
+  {
+   "at": "tile.10-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "cupid@5.4",
+   "to": "cupid@5.6"
+  },
+  {
+   "at": "cupid-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "cupidhi@8.0",
+   "to": "cupidhi@8.2",
+   "hit": "big",
+   "dim": -0.15
+  },
+  {
+   "at": "cupid.2-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "cupid@3.4",
+   "to": "cupid@3.25"
+  },
+  {
+   "at": "curator-0.12",
+   "img": "maid",
+   "from": "maid@1.05",
+   "to": "maid@1.12"
+  },
+  {
+   "at": "curator.12-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "faceup@2.8",
+   "to": "faceup@2.95"
+  },
+  {
+   "at": "curator.18-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "bust@1.5",
+   "to": "bust@1.62"
+  },
+  {
+   "at": "scan-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "center@0.62",
+   "to": "center@0.635",
+   "frame": true,
+   "gray": 1
+  },
+  {
+   "at": "scan.9-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "corner@2.95",
+   "to": "corner@3.1",
+   "gray": 1
+  },
+  {
+   "at": "basket-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "box@3.5",
+   "to": "box@3.65",
+   "gray": 1
+  },
+  {
+   "at": "basket.7-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "coal@4.4",
+   "to": "coal@4.55",
+   "gray": 1
+  },
+  {
+   "at": "basket.19-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "bust@1.3",
+   "to": "bust@1.4",
+   "gray": 1
+  },
+  {
+   "at": "swap-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "corner@3.1",
+   "to": "corner@3.25",
+   "gray": 1
+  },
+  {
+   "at": "swap.11-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "corner@3.1",
+   "to": "corner@3.25"
+  },
+  {
+   "at": "reflect-0.12",
+   "img": "maid",
+   "from": "faceup@2.2",
+   "to": "faceup@2.32"
+  },
+  {
+   "at": "reflect.4-0.05",
+   "img": "maid",
+   "kind": "image",
+   "from": "cupid@5.0",
+   "to": "cupid@5.2",
+   "hit": "small"
+  },
+  {
+   "at": "ending-0.12",
+   "img": "maid",
+   "kind": "image",
+   "from": "bust@1.25",
+   "to": "bust@1.32"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "ring",
+   "at": "tile.10",
+   "to": "tile$+0.3",
+   "img": "maid",
+   "point": "cupidhi",
+   "rx": 190,
+   "ry": 210,
+   "rot": 0
+  },
+  {
+   "type": "pin",
+   "from": "ending.1",
+   "to": "ending$+0.5",
+   "text": "RIJKSMUSEUM · AMSTERDAM"
+  }
+ ],
+ "say": {
+  "350": "three hundred and fifty",
+  "2022": "twenty twenty-two"
+ },
+ "ipa": {
+  "Vermeer": "vɚmˈɪɹ",
+  "Vermeer's": "vɚmˈɪɹz",
+  "Johannes": "joʊhˈɑnəs"
+ },
+ "chirp_ipa": {
+  "Vermeer": "vərˈmeːr",
+  "Vermeer's": "vərˈmeːrs",
+  "Johannes": "joːˈɦɑnəs",
+  "Rijksmuseum": "ˈrɛiksmyˌzeːjʏm"
+ },
+ "respell": {
+  "Johannes": "yoh-HAH-nes",
+  "Vermeer's": "ver-MEERZ"
+ },
+ "nocap": [
+  [
+   "ending$+0.5",
+   "ending$+4"
+  ]
+ ],
+ "sfx": [
+  {
+   "at": "cupid.1",
+   "fx": "chime",
+   "gain": 0.25
+  }
+ ],
+ "music": {
+  "pad": false,
+  "music_db": -8,
+  "duck_db": -8,
+  "fx_db": -9,
+  "drops": [
+   [
+    "cupid-0.6",
+    "cupid"
+   ],
+   [
+    "swap.15-0.4",
+    "swap.15"
+   ]
+  ],
+  "tracks": [
+   {
+    "file": "src/music/m_winter2.ogg",
+    "commons": "File:The Modena Chamber Orchestra - Vivaldi's Winter, RV 297 - II. Largo.ogg",
+    "from": 0,
+    "start": "auto",
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 1.5,
+    "credit": "Vivaldi, Winter: II. Largo · The Modena Chamber Orchestra, Musopen, public domain"
+   }
+  ]
+ },
+ "meta": {
+  "painter": "Johannes Vermeer",
+  "born": 1632,
+  "died": 1675,
+  "painting": "The Milkmaid",
+  "year": "c. 1660",
+  "museum": "Rijksmuseum",
+  "city": "Amsterdam",
+  "image": "maid",
+  "image_credit": "Rijksmuseum, Amsterdam, via Google Art Project / Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1675,
+  "note": "Vermeer d. 1675: public domain. Commons file tagged public domain. Music: public-domain Musopen recording."
+ },
+ "cover": {
+  "question": "What is <i>hiding</i> by her feet?",
+  "name": "JOHANNES VERMEER",
+  "work": "The Milkmaid, c. 1660",
+  "focus": [
+   0.575,
+   0.255
+  ],
+  "span": 0.45,
+  "answered_by": "A Delft tile with a tiny Cupid holding up his bow, next to the foot warmer, painted over a basket for warming newborns"
+ },
+ "facts": [
+  {
+   "claim": "Johannes Vermeer, The Milkmaid, c. 1660 (the 2022 press text says 1657-58), Rijksmuseum, Amsterdam; completed more than 350 years ago",
+   "source": "https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-reveals-major-discoveries-on-vermeer-s-painting-the-milkmaid ; https://www.theartnewspaper.com/2022/09/08/investigation-of-vermeer-painting-reveals-startling-discoveries-about-his-technique"
+  },
+  {
+   "claim": "The 'milkmaid' is actually a kitchen maid pouring milk; it has been plausibly suggested that she is making bread porridge (hedged: 'probably')",
+   "source": "https://www.metmuseum.org/essays/johannes-vermeer-1632-1675-and-the-milkmaid ; https://www.metmuseum.org/exhibitions/listings/2009/vermeer/photo-gallery"
+  },
+  {
+   "claim": "The bread is covered in a pattern of bright dots (pointillé), Vermeer's most effusive use of it",
+   "source": "https://www.metmuseum.org/exhibitions/listings/2009/vermeer/photo-gallery"
+  },
+  {
+   "claim": "Her pushed-up sleeves reveal pale skin that was normally covered",
+   "source": "https://www.metmuseum.org/essays/johannes-vermeer-1632-1675-and-the-milkmaid"
+  },
+  {
+   "claim": "Milkmaids in particular had a reputation for sexual availability; earlier Netherlandish kitchen maids and Vermeer's were meant to encourage the male viewer's amorous musings",
+   "source": "https://www.metmuseum.org/essays/johannes-vermeer-1632-1675-and-the-milkmaid"
+  },
+  {
+   "claim": "The box on the floor is a foot warmer with a pot of coals; foot warmers frequently suggest feminine desire in Dutch genre paintings because they heat everything under a woman's long skirt",
+   "source": "https://www.metmuseum.org/essays/johannes-vermeer-1632-1675-and-the-milkmaid"
+  },
+  {
+   "claim": "The Delft tile beside it shows Cupid brandishing his bow (about 1.2 cm high on a canvas 45.5 cm high, measured on the scan: 2.6 % of the height)",
+   "source": "https://www.metmuseum.org/essays/johannes-vermeer-1632-1675-and-the-milkmaid"
+  },
+  {
+   "claim": "Walter Liedtke (Met curator): the maid was meant to have her own thoughts of romance and to encourage the male viewer's; Cupid beside the foot warmer suggests she may be daydreaming about a man",
+   "source": "https://www.metmuseum.org/essays/johannes-vermeer-1632-1675-and-the-milkmaid ; https://www.metmuseum.org/exhibitions/listings/2009/vermeer/photo-gallery"
+  },
+  {
+   "claim": "In research announced in September 2022 the Rijksmuseum identified a basket painted over at the lower right as a fire basket, which held glowing coals to keep newborns warm and dry nappies; Vermeer's estate inventory lists one in his house",
+   "source": "https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-reveals-major-discoveries-on-vermeer-s-painting-the-milkmaid ; https://www.theartnewspaper.com/2022/09/08/investigation-of-vermeer-painting-reveals-startling-discoveries-about-his-technique"
+  },
+  {
+   "claim": "Vermeer himself covered the basket with the foot stove (foot warmer), the Delftware tiles and the floor; the sources read it as simplification, not as a coded message (hedged: 'nobody knows exactly why')",
+   "source": "https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-reveals-major-discoveries-on-vermeer-s-painting-the-milkmaid ; https://www.theartnewspaper.com/2022/09/08/investigation-of-vermeer-painting-reveals-startling-discoveries-about-his-technique"
+  }
+ ],
+ "caption": "Everyone sees an innocent maid. Look what's hiding behind her feet.\n\nJohannes Vermeer painted The Milkmaid around 1660. She is really a kitchen maid, probably making bread porridge: stale bread, softened with milk.\n\nIt looks like pure, quiet work. But milkmaids had a reputation in Vermeer's day, and paintings of maids were often meant to make a man dream. Look at the floor: the wooden box is a foot warmer with hot coals inside. Its heat rose under a woman's skirt, so in Dutch paintings it often stood for desire.\n\nRight next to it, on a Delft tile, is a tiny Cupid holding up his bow. For the Met's curator Walter Liedtke, she was meant to have her own thoughts of romance, and to stir those of the man looking at her.\n\nIn 2022 the Rijksmuseum revealed what lies under that corner: a \"fire basket\" that Vermeer painted over, the kind used to keep newborn babies warm. He owned one himself. The foot warmer and the tiles took its place.\n\nP.S. He also dropped a rack of jugs he had sketched on the wall behind her head.\n\nIt hangs in the Rijksmuseum, in Amsterdam.\n\n👁️ Had you ever noticed Cupid?",
+ "caption_short": "Everyone sees an innocent maid. Look what's hiding behind her feet. Vermeer, The Milkmaid 👁️",
+ "youtube_title": "What Is Hiding by Her Feet? Vermeer's The Milkmaid",
+ "hashtags_instagram": [
+  "#vermeer",
+  "#themilkmaid",
+  "#arthistory",
+  "#rijksmuseum",
+  "#hiddendetails"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#vermeer",
+  "#themilkmaid",
+  "#historytok"
+ ],
+ "hashtags": [
+  "#vermeer",
+  "#johannesvermeer",
+  "#themilkmaid",
+  "#rijksmuseum",
+  "#amsterdam",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#cupid",
+  "#dutchgoldenage"
+ ]
+}
