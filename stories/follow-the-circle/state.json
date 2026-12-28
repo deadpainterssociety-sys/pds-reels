@@ -1,4 +1,8 @@
 {
- "status": "draft",
- "updated": "2026-12-28T11:01:13+01:00"
+ "status": "approved",
+ "updated": "2026-12-28T11:03:34+01:00",
+ "duration_s": 14.2,
+ "validated_at": "2026-12-28T11:03:34+01:00",
+ "approved_at": "2026-12-28T11:03:34+01:00",
+ "approved_in": "chat"
 }
