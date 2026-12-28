@@ -9,15 +9,17 @@ circle to circle in famous paintings?" Then on the first versions (27 Dec, 23:07
 - **A clear acceleration**, and **the circles must really match**: measured, not placed by eye.
 
 ## rembrandt/ → rembrandt-grows-old.mp4, 11.9 s
-A countdown instead of an age: "41 years left to live" → 0. Number = 1669 minus the owner's date. Three quick faces back in
-time (0, 17, 41), then Beethoven's fourth note lands on him laughing at 22; near the end he laughs again with 1 year left; last
-chord, 0: "Rembrandt painted every one himself." The last frame is the first one (loop). 25 self-portraits.
+A countdown instead of an age: "41 years left to live" → 0. Number = 1669 minus the date of the portrait. Three quick faces back
+in time (0, 17, 41), then Beethoven's fourth note lands on him laughing at 22; as an old man he laughs again (7 years left);
+last chord, 0: "Rembrandt painted every one himself." The last frame is the first one (loop). 25 self-portraits.
 - Music: Beethoven, Symphony No. 5, I · Fulda Symphonic Orchestra (Commons "Ludwig van Beethoven - Symphonie 5 c-moll - 1.
   Allegro con brio.ogg", public domain). `rem_audio.py` shortens both long notes and leaves out bars 9-14 (tonic to tonic).
-- Dates checked with the owners: Getty about 1628, Vienna 1652 and about 1657, Edinburgh 165[5], Washington 1659, Met 1660,
-  Karlsruhe about 1645/48, Kenwood about 1665, London 1669, **Cologne about 1668 (the museum's own date; other scholars say
-  1662-63, which would make it 6-7 years)**. Before scheduling, still check: Munich, Gardner, Stockholm, 1632 private, Louvre
-  1633, Leiden Collection, Berlin, Buckland Abbey, Royal Collection, Thyssen, Frick, Rijksmuseum (1628, 1661), Aix.
+- Dates checked (28 Dec): Getty about 1628; Munich and Gardner 1629; Stockholm 1630; Louvre INV 1744 signed 1633; Leiden Collection
+  signed 1634; Berlin 1634; Buckland Abbey 1635 (given back to Rembrandt by the National Trust in 2014); London 1640 and 1669; Royal
+  Collection signed 1642; Thyssen about 1642-43; Karlsruhe about 1645/48; Vienna 1652 and about 1657; Edinburgh 165[5]; Washington
+  signed 1659; Aix about 1659; Met 1660; Kenwood about 1665; Mauritshuis 1669. **Cologne: about 1662/63 (most scholars, and a
+  curator's article of 2024); an old page of the museum's site says about 1668. We use 1662 = 7 years, never "1 year".**
+  Still to open before scheduling: Rijksmuseum (about 1628, 1661), Frick 1658, the 1632 portrait (private collection).
 - Left out on purpose: the Wallace Collection portrait (authorship doubted by some), because the last line says "himself".
 
 ## circles/ → follow-the-circle.mp4, 14.2 s
@@ -27,7 +29,7 @@ chord, 0: "Rembrandt painted every one himself." The last frame is the first one
 - `fit.py` fits an ellipse to the painted edge from a rough guess; `over.json` holds the seven measured by hand; `circles2.py`
   warps it to one fixed ring (centre 540,800, radius 430); `ringcheck.py` measures all 50 in the finished video (28 Dec:
   centre within 4 px median, 9 px for 90 %; radius 0 and 8 px). Always run it: it caught Holbein's globe a third too small.
-- Credits needed: Handel by St Matthew's Concert Choir (CC BY 3.0) and the two photos marked CC BY-SA in `works.json`.
+- Credits needed: Handel by St Matthew's Concert Choir (CC BY 3.0) and the three photos marked CC BY-SA in `works.json` (Sower, Giotto's angel, Black Circle).
 
 Both: `mc.py` has the shared bits; the scripts read /tmp/mc/… (sources in the private releases reel-lab-rembrandt,
 -rembrandt2, -rem-h, -circles, -circ-a … -g, -music, -music2, -music3: `automation/release.py download-src <name>`).
