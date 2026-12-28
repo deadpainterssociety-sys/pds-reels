@@ -1,0 +1,116 @@
+{
+ "slug": "follow-the-circle",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "tail": 0,
+ "next": false,
+ "formula": "MC",
+ "format": "matchcut",
+ "silent": true,
+ "ai_voice": false,
+ "related_long": false,
+ "images": {},
+ "overlays": [],
+ "shots": [],
+ "say": {},
+ "nocap": [],
+ "sfx": [],
+ "hook_type": "craft",
+ "teaser": "50 masterpieces, one circle",
+ "ready_made": "matchcut/circles (sent to Gigi 28 Dec 2026, approved the same day in chat)",
+ "music": {
+  "pad": false,
+  "tracks": [
+   {
+    "commons": "File:Handel - Zadok the Priest, HWV 258 (St Matthew's Concert Choir).oga",
+    "credit": "Handel, Zadok the Priest · St Matthew's Concert Choir, CC BY 3.0 (excerpt)"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "Follow the circle.",
+     0.3,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "perf": [
+    [
+     "50 masterpieces. How many did you know?",
+     0.3,
+     1
+    ]
+   ]
+  }
+ ],
+ "meta": {
+  "painter": "50 painters and printmakers",
+  "died": 1955,
+  "painting": "50 circles in art",
+  "year": "6th century–1928",
+  "museum": "",
+  "city": "",
+  "image": "",
+  "credit_line": "📷 Photos (cropped and warped): Van Gogh's Sower by GoldenArtists, Giotto's angel by Armin Kleiner, Malevich's Black Circle by shakko · all CC BY-SA 4.0, via Wikimedia Commons",
+  "image_credit": "works.json"
+ },
+ "rights": {
+  "creator_died": 1955,
+  "note": "Latest death among the artists: Fernand Léger, 1955 (Koson 1945, Kandinsky and Munch 1944). Works public domain or CC0; three photos CC BY-SA 4.0, credited; recording CC BY 3.0, credited."
+ },
+ "cover": {
+  "question": "How many do <i>you</i> know?",
+  "name": "50 MASTERPIECES",
+  "work": "Follow the circle",
+  "answered_by": "all 50 works, named in the YouTube description",
+  "focus": [
+   0.42,
+   0.4
+  ],
+  "span": 1.0,
+  "at": 0.68
+ },
+ "caption": "Follow the circle. It never moves. Everything around it does. 👁️\n\n50 works, about 1,400 years, one ring held in the same place from a red sun to a giant eye.\n\nOn the way you pass Monet's sunrise and five Van Goghs. Then the moons of Hiroshige and Koson, a lamp in Manet's bar, van Eyck's mirror and Vermeer's globe. There's an apple by Cézanne, halos by Giotto and Rublev, a sky by Hildegard of Bingen, and a run of Kandinsky, Klee, Léger and Malevich.\n\nThe last one is by Odilon Redon: an eye that is also a hot-air balloon, printed in 1882.\n\nTry it at full speed first. Then pause it and count.\n\nHow many did you know?",
+ "caption_short": "50 masterpieces, one circle. How many did you know?",
+ "youtube_title": "50 masterpieces, one circle. How many do you know?",
+ "youtube_extra": "The 50 works, in order:\n1. Ivan Kliun, Red Light. Spherical Composition, 1923\n2. Claude Monet, Impression, Sunrise, 1872\n3. Paul Klee, Castle and Sun, 1928\n4. Vincent van Gogh, The Sower, 1888\n5. Vincent van Gogh, The Red Vineyard, 1888\n6. Edvard Munch, The Sun, 1911\n7. Henri Rousseau, The Snake Charmer, 1907\n8. Henri Rousseau, The Sleeping Gypsy, 1897\n9. Donato Creti, Astronomical Observations: the Moon, 1711\n10. Vincent van Gogh, The Starry Night, 1889\n11. Donato Creti, Astronomical Observations: Jupiter, 1711\n12. Hiroshige, Bamboo Yards, Kyōbashi Bridge, 1857\n13. Ohara Koson, Geese in Flight\n14. Ohara Koson, Heron at Full Moon\n15. Édouard Manet, A Bar at the Folies-Bergère, 1882\n16. Vincent van Gogh, The Night Café, 1888\n17. Édouard Manet, Boy Blowing Bubbles, 1867\n18. Pieter Claesz, Vanitas with a self-portrait in a glass ball\n19. Jan van Eyck, The Arnolfini Portrait, 1434\n20. Robert Campin, Werl Triptych (John the Baptist), 1438\n21. Kitagawa Utamaro, Takashima Ohisa Using Two Mirrors\n22. Johannes Vermeer, The Astronomer, 1668\n23. Hans Holbein the Younger, The Ambassadors, 1533\n24. Albrecht Dürer, Melencolia I, 1514\n25. Paul Cézanne, Apples and Oranges\n26. Vincent van Gogh, Sunflowers, 1888\n27. Giotto, Ognissanti Madonna (angel)\n28. Christ Pantocrator of Sinai, 6th century\n29. Andrei Rublev, The Trinity\n30. Matthias Grünewald, Isenheim Altarpiece: Resurrection\n31. Alphonse Mucha, Zodiac, 1896\n32. Hieronymus Bosch, The Seven Deadly Sins\n33. God the Geometer, Bible moralisée, 13th century\n34. Giovanni di Paolo, The Creation of the World and the Expulsion from Paradise, 1445\n35. Hildegard of Bingen, Scivias: the choirs of angels\n36. Hiroshige, Moon Pine, Ueno, 1857\n37. Paul Klee, Senecio, 1922\n38. El Lissitzky, Beat the Whites with the Red Wedge, 1919\n39. Robert Delaunay, Homage to Blériot, 1914\n40. Wassily Kandinsky, Color Study: Squares with Concentric Circles, 1913\n41. Fernand Léger, The Discs, 1918\n42. Albrecht Dürer, Knot with a round medallion\n43. Wassily Kandinsky, Circles in a Circle, 1923\n44. Gustave Doré, Paradiso, Canto 31\n45. Odilon Redon, Vision, 1879\n46. Étienne Léopold Trouvelot, Total Eclipse of the Sun, 1878\n47. Wassily Kandinsky, Several Circles, 1926\n48. Wassily Kandinsky, Composition 8, 1923\n49. Kazimir Malevich, Black Circle\n50. Odilon Redon, The Eye Like a Strange Balloon Mounts toward Infinity, 1882",
+ "hashtags": [
+  "#arthistory",
+  "#matchcut",
+  "#painting",
+  "#vangogh",
+  "#kandinsky",
+  "#hiroshige",
+  "#monet",
+  "#arttrivia",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety"
+ ],
+ "hashtags_instagram": [
+  "#arthistory",
+  "#matchcut",
+  "#vangogh",
+  "#kandinsky",
+  "#arttrivia"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#matchcut",
+  "#vangogh",
+  "#kandinsky"
+ ],
+ "facts": [
+  {
+   "claim": "Redon, The Eye like a Strange Balloon Mounts toward Infinity, lithograph, 1882",
+   "source": "https://www.moma.org/collection/works/68055"
+  }
+ ]
+}

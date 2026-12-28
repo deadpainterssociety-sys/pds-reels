@@ -399,7 +399,8 @@
  },
  {
   "date": "2026-12-28",
-  "slug": "bosch-stone-madness"
+  "slug": "rembrandt-years-left",
+  "pinned": true
  },
  {
   "date": "2026-12-29",
@@ -408,12 +409,21 @@
  },
  {
   "date": "2026-12-30",
+  "slug": "follow-the-circle",
+  "pinned": true
+ },
+ {
+  "date": "2026-12-31",
   "slug": "vermeer-milkmaid-cupid"
  },
  {
   "date": "2027-01-01",
   "slug": "raphael-angels",
   "pinned": true
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "bosch-stone-madness"
  },
  {
   "date": "2027-01-02",

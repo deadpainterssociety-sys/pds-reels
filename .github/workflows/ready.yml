@@ -1,0 +1,51 @@
+# A Short that was finished outside build.yml (the match cuts, 28 Dec 2026): take the files from the temporary branch
+# ready-<slug> (automation/ready_short.py park), keep them in the private release, and send them to Telegram for review.
+# approved=true only when Gigi has already said yes to this exact video in the chat: it is then booked for its slot.
+name: ready
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "story folder", required: true }
+      approved: { description: "Gigi already approved this exact video", type: boolean, default: false }
+concurrency: { group: ready, cancel-in-progress: false }
+jobs:
+  store:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: write }
+    env:
+      SLUG: ${{ inputs.slug }}
+      GITHUB_TOKEN: ${{ github.token }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 automation/ready_short.py fetch "$SLUG"
+      - name: Check and preview
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          O=stories/$SLUG/out
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration -of compact "$O/$SLUG.mp4"
+          D=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 "$O/$SLUG.mp4")
+          echo "$SLUG: $(printf %.1f "$D") s · finished outside build.yml" > "$O/qa.txt"; echo "DUR=$(printf %.1f "$D")" >> "$GITHUB_ENV"
+          ffmpeg -v error -y -i "$O/$SLUG.mp4" -vf scale=540:960 -c:v libx264 -preset veryfast -crf 26 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "$O/$SLUG-preview.mp4"
+      - run: python3 automation/release.py upload "$SLUG"
+      - name: Book it, or ask for review
+        env: { APPROVED: "${{ inputs.approved }}" }
+        run: |
+          python3 - <<'PY'
+          import os, sys
+          sys.path.insert(0, "automation")
+          import bot, telegram as T
+          from common import captions, now, set_state, title_of
+          s = os.environ["SLUG"]; set_state(s, status="built", duration_s=float(os.environ["DUR"]), validated_at=now().isoformat(timespec="seconds"))
+          if os.environ["APPROVED"] == "true":
+              set_state(s, status="approved", approved_at=now().isoformat(timespec="seconds"), approved_in="chat")
+              T.send(bot.chat_id(), f"✅ Booked, as you asked in the chat: {T.esc(captions(s)['youtube_title'])}\nIt goes out {bot.when_text(s)}. Nothing to tap.")
+          else: bot.review(s)
+          PY
+      - run: ./automation/commit.sh "ready $SLUG"
+      - if: success()
+        run: python3 automation/ready_short.py drop "$SLUG" || true
+      - if: failure()
+        run: python3 automation/bot.py say "⚠️ Could not store the finished Short $SLUG, see ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

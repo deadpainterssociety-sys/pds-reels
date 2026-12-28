@@ -1,4 +1,4 @@
-# Match-cut Shorts (27-28 Dec 2026): second versions sent to Gigi, not scheduled
+# Match-cut Shorts (27-28 Dec 2026): approved by Gigi on 28 Dec; Rembrandt out Mon 28 Dec, circles Wed 30 Dec, 21:00
 
 Gigi, 27 Dec: "Should we drastically change the approach? … a match cut edit of peoples faces? Or a match cut edit going from
 circle to circle in famous paintings?" Then on the first versions (27 Dec, 23:07), now rules for this format:
@@ -18,8 +18,8 @@ last chord, 0: "Rembrandt painted every one himself." The last frame is the firs
   signed 1634; Berlin 1634; Buckland Abbey 1635 (given back to Rembrandt by the National Trust in 2014); London 1640 and 1669; Royal
   Collection signed 1642; Thyssen about 1642-43; Karlsruhe about 1645/48; Vienna 1652 and about 1657; Edinburgh 165[5]; Washington
   signed 1659; Aix about 1659; Met 1660; Kenwood about 1665; Mauritshuis 1669. **Cologne: about 1662/63 (most scholars, and a
-  curator's article of 2024); an old page of the museum's site says about 1668. We use 1662 = 7 years, never "1 year".**
-  Still to open before scheduling: Rijksmuseum (about 1628, 1661), Frick 1658, the 1632 portrait (private collection).
+  the museum curator's article of 2018); an old page of the museum's site says about 1668. We use 1662 = 7 years, never "1 year".**
+  Rijksmuseum about 1628 and 1661, Frick 1658, the 1632 portrait (signed; Sotheby's). London 1669 is not in the video.
 - Left out on purpose: the Wallace Collection portrait (authorship doubted by some), because the last line says "himself".
 
 ## circles/ → follow-the-circle.mp4, 14.2 s
@@ -35,3 +35,9 @@ Both: `mc.py` has the shared bits; the scripts read /tmp/mc/… (sources in the 
 -rembrandt2, -rem-h, -circles, -circ-a … -g, -music, -music2, -music3: `automation/release.py download-src <name>`).
 Convert sources with a colour profile to sRGB first (`circles/srgb.py`). Past a painting's edge: a soft, darkening blur of its
 own colours, no black bars, no mirrored copies. Cuts land 0-25 ms before the attack, measured in the mix.
+
+## Publishing one
+The video is made here, not by `build.yml`, so it goes in finished: `stories/<slug>/story.json` ("formula": "MC", "format": "matchcut",
+"silent": true, texts, credits) + `out/<slug>.mp4` and `out/cover.jpg`; `python automation/plan.py add <slug> <date>`; then
+`python automation/ready_short.py park <slug>` and start the `ready` workflow with the slug. It stores the files in the private release
+and sends them to Telegram for review (or, with `approved: true`, only when Gigi has already said yes to that exact video, books them).

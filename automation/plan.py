@@ -91,13 +91,13 @@ def add(slug, date=None):
 # The daily mix (Gigi, 25 Dec 2026, from 1 Jan 2027): every two-reel day = one REACH Short (F5 and F3 in turn) + one
 # SUBSCRIBER Short (F2, F2, then F1 or F4 in turn). A one-reel day is F5 until the E6 test ends, then a subscriber Short.
 REACH, E6_END = ("F5", "F3"), "2026-12-29"
-def kind_of(f): return "reach" if f in REACH else "subscriber"
+def kind_of(f): return "reach" if f in REACH + ("MC",) else "subscriber"
 
 
 def next_formula(kind, before):
     """the formula the next `kind` Short takes, given the formulas scheduled before it (oldest first)"""
     if kind == "reach": return "F3" if ([f for f in before if f in REACH] or ["F3"])[-1] == "F5" else "F5"
-    subs = [f for f in before if f and f not in REACH]
+    subs = [f for f in before if f in ("F1", "F2", "F4")]          # MC = a match cut made outside the pipeline: no turn
     if subs[-2:] != ["F2", "F2"]: return "F2"
     return "F4" if ([f for f in subs if f in ("F1", "F4")] or ["F4"])[-1] == "F1" else "F1"
 

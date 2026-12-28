@@ -1,0 +1,145 @@
+{
+ "slug": "rembrandt-years-left",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "tail": 0,
+ "next": false,
+ "formula": "MC",
+ "format": "matchcut",
+ "silent": true,
+ "ai_voice": false,
+ "related_long": false,
+ "images": {},
+ "overlays": [],
+ "shots": [],
+ "say": {},
+ "nocap": [],
+ "sfx": [],
+ "hook_type": "dark",
+ "teaser": "Rembrandt's face, counting down",
+ "ready_made": "matchcut/rembrandt (sent to Gigi 28 Dec 2026, approved the same day in chat)",
+ "music": {
+  "pad": false,
+  "tracks": [
+   {
+    "commons": "File:Ludwig van Beethoven - Symphonie 5 c-moll - 1. Allegro con brio.ogg",
+    "credit": "Beethoven, Symphony No. 5: I. Allegro con brio · Fulda Symphonic Orchestra, public domain"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "41 years left to live",
+     0.3,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "perf": [
+    [
+     "Rembrandt painted every one himself.",
+     0.3,
+     1
+    ]
+   ]
+  }
+ ],
+ "meta": {
+  "painter": "Rembrandt van Rijn",
+  "born": 1606,
+  "died": 1669,
+  "painting": "25 self-portraits",
+  "year": "about 1628–1669",
+  "museum": "",
+  "city": "",
+  "image": "",
+  "credit_line": "🎨 Rembrandt van Rijn, 25 self-portraits, about 1628–1669\n📍 Amsterdam, Los Angeles, Munich, Boston, Stockholm, Paris, New York, Berlin, Buckland Abbey, London, Madrid, Karlsruhe, Vienna, Edinburgh, Washington, Aix-en-Provence, Cologne, The Hague",
+  "image_credit": "museums listed, public domain, via Wikimedia Commons"
+ },
+ "rights": {
+  "creator_died": 1669,
+  "note": "All paintings public domain; recording public domain."
+ },
+ "cover": {
+  "question": "How many years did he <i>have left</i>?",
+  "name": "REMBRANDT",
+  "work": "25 self-portraits, 1628–1669",
+  "answered_by": "the countdown: 41 years to 0",
+  "focus": [
+   0.4,
+   0.36
+  ],
+  "span": 1.0,
+  "at": 0.66
+ },
+ "caption": "41 years left to live, and he's laughing. 👁️\n\nEvery number here is how long Rembrandt still had when he painted that face. In the first ones he's about 22, pulling expressions at a mirror. Then come Amsterdam, success, and the hats, chains and velvet. Then the lines, the grey hair, the tired eyes.\n\nHe never stopped looking. About 80 of his self-portraits survive, counting prints and sketches, and he was still painting himself in his last months. He died in October 1669, aged 63.\n\nHe couldn't know the number. We do.\n\n(It's 1669 minus the date of each portrait. He didn't date all of them, so for some we go by the experts' estimate.)\n\nWhich one would you want to have met?",
+ "caption_short": "41 years left to live, and he's laughing.",
+ "youtube_title": "Rembrandt's face, counting down to his death",
+ "hashtags": [
+  "#rembrandt",
+  "#selfportrait",
+  "#arthistory",
+  "#painting",
+  "#mementomori",
+  "#baroque",
+  "#dutchgoldenage",
+  "#museum",
+  "#artstory",
+  "#matchcut",
+  "#deadpainterssociety"
+ ],
+ "hashtags_instagram": [
+  "#rembrandt",
+  "#selfportrait",
+  "#arthistory",
+  "#mementomori",
+  "#baroque"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#rembrandt",
+  "#selfportrait",
+  "#mementomori"
+ ],
+ "facts": [
+  {
+   "claim": "About 80 self-portraits survive (sketches, etchings, paintings); three were painted in the months before he died in 1669, aged 63; the 1640 one is in London",
+   "source": "https://www.nationalgallery.org.uk/paintings/NG221"
+  },
+  {
+   "claim": "Rijksmuseum: about 1628 and 1661 (as the Apostle Paul)",
+   "source": "https://www.rijksmuseum.nl/en/collection/SK-A-4691 ; https://www.rijksmuseum.nl/en/collection/SK-A-4050"
+  },
+  {
+   "claim": "Rembrandt Laughing, about 1628, Getty",
+   "source": "https://www.getty.edu/podcasts/art-and-ideas/anne-woollett-on-rembrandt-laughing"
+  },
+  {
+   "claim": "Signed and dated 1632, private collection",
+   "source": "https://www.sothebys.com/en/articles/rembrandts-self-portrait-and-the-art-of-reflection"
+  },
+  {
+   "claim": "Vienna: 1652 and about 1657",
+   "source": "https://www.khm.at/en/object/1516 ; https://www.khm.at/en/object/1519"
+  },
+  {
+   "claim": "The laughing old man in Cologne: about 1662/63 (the museum's curator, 2018; an older museum page says about 1668)",
+   "source": "https://the-low-countries.com/wp-content/uploads/2024/08/TLC_26_Curator_Sevcik.pdf"
+  },
+  {
+   "claim": "Signed and dated 1658, Frick",
+   "source": "https://artsandculture.google.com/asset/self-portrait/rgElkn0Mx7Hgnw"
+  },
+  {
+   "claim": "Edinburgh, 165[5]; all the other dates come from the owners' pages (matchcut/README.md)",
+   "source": "https://www.nationalgalleries.org/art-and-artists/8677"
+  }
+ ],
+ "youtube_extra": "In the video: Rijksmuseum (about 1628, 1661), Getty (about 1628), Alte Pinakothek and Isabella Stewart Gardner Museum (1629), Nationalmuseum Stockholm (1630), private collection (1632), Louvre (1633), The Leiden Collection and Gemäldegalerie Berlin (1634), Buckland Abbey (1635), National Gallery London (1640), Royal Collection (1642), Thyssen-Bornemisza (about 1642–43), Kunsthalle Karlsruhe (about 1645), Kunsthistorisches Museum (1652, about 1657), National Galleries of Scotland (1655), Frick (1658), National Gallery of Art (1659), Musée Granet (about 1659), The Met (1660), Wallraf-Richartz-Museum (about 1662), Kenwood (about 1665), Mauritshuis (1669)."
+}
