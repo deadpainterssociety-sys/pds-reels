@@ -13,6 +13,7 @@ IMAGE "file": path relative to the story folder, or "tex:<name>" for a generated
 """
 import json, os, re, sys, glob, subprocess
 from PIL import Image, ImageFilter
+from srgb import open_rgb
 from paths import ROOT, PIPE, PUBLIC, STUDIO, STORIES, story_dir
 
 sdir = story_dir(sys.argv[1])
@@ -51,7 +52,7 @@ for name, spec in st["images"].items():
     if not os.path.exists(src) or os.path.getsize(src) < 1000:
         if spec.get("optional"): print("skip missing optional image", name); continue
         raise SystemExit(f"missing image {name}: {src}  (run pipeline/fetch_images.py)")
-    im = Image.open(src).convert("RGB")
+    im = open_rgb(src)
     if spec.get("crop"):  # [left, top, right, bottom] fractions to trim (museum labels, inventory numbers, scan borders)
         l, t_, r, b = spec["crop"]
         im = im.crop((round(im.width * l), round(im.height * t_), round(im.width * (1 - r)), round(im.height * (1 - b))))

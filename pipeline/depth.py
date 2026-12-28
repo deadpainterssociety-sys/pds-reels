@@ -4,11 +4,12 @@ usage: python pipeline/depth.py <image.jpg> <out_depth.png>   (DEPTH_MODEL=vits|
 import os, sys
 import numpy as np, onnxruntime as ort
 from PIL import Image, ImageFilter
+from srgb import open_rgb
 from paths import DEPTH_DIR
 
 src, out = sys.argv[1], sys.argv[2]
 size = os.environ.get("DEPTH_MODEL", "vits")   # vits: Apache-2.0. vitb/vitl: CC-BY-NC-4.0 -> avoid on monetised channels
-im = Image.open(src).convert("RGB")
+im = open_rgb(src)
 x = np.asarray(im.resize((518, 518), Image.BICUBIC)).astype(np.float32) / 255
 x = ((x - [0.485, 0.456, 0.406]) / [0.229, 0.224, 0.225]).transpose(2, 0, 1)[None].astype(np.float32)
 sess = ort.InferenceSession(os.path.join(DEPTH_DIR, f"depth_anything_v2_{size}.onnx"), providers=["CPUExecutionProvider"])

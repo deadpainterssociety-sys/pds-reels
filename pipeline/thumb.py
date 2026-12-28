@@ -15,6 +15,7 @@ story.json "youtube": {"thumbnail": {"image": key, "focus": [x, y], "span": 0.2 
 """
 import json, os, sys, tempfile
 from PIL import Image, ImageEnhance, ImageFilter
+from srgb import open_rgb
 from playwright.sync_api import sync_playwright
 from paths import PUBLIC, story_dir
 
@@ -23,7 +24,7 @@ FONTS = os.path.join(PUBLIC, "fonts")
 
 
 def crop(src, focus, span, at, out):
-    im = Image.open(src).convert("RGB"); iw, ih = im.size
+    im = open_rgb(src); iw, ih = im.size
     vh = min(ih, span * ih); vw = vh * W / H
     if vw > iw: vw, vh = iw, iw * H / W
     x0 = min(max(focus[0] * iw - at[0] * vw, 0), iw - vw); y0 = min(max(focus[1] * ih - at[1] * vh, 0), ih - vh)

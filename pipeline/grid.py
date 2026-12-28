@@ -6,12 +6,13 @@ usage: python pipeline/grid.py <image> [--crop x0,y0,x1,y1] [--bright 2.2] [--st
           so you can zoom into a dark corner and read precise points (use --step 0.01 or 0.02 there)."""
 import os, sys
 from PIL import Image, ImageDraw, ImageEnhance
+from srgb import open_rgb
 
 a = sys.argv; src = a[1]
 opt = lambda k, d: a[a.index(k) + 1] if k in a else d
 crop = [float(v) for v in opt("--crop", "0,0,1,1").split(",")]; bright = float(opt("--bright", "1")); step = float(opt("--step", "0.1"))
 width = int(opt("--width", "1200"))
-im = Image.open(src).convert("RGB"); W, H = im.size
+im = open_rgb(src); W, H = im.size
 x0, y0, x1, y1 = crop
 c = im.crop((int(x0 * W), int(y0 * H), int(x1 * W), int(y1 * H)))
 if bright != 1: c = ImageEnhance.Brightness(c).enhance(bright)

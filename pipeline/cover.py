@@ -16,6 +16,7 @@ config.json "cover_style": one of STYLES below (Gigi's chosen finish).
 """
 import json, os, sys, math, tempfile
 from PIL import Image, ImageFilter
+from srgb import open_rgb
 from playwright.sync_api import sync_playwright
 from paths import PUBLIC, ROOT, story_dir
 
@@ -35,7 +36,7 @@ DEFAULT_STYLE = "D"   # chosen by Gigi, 2 Nov 2026
 
 def closeup(src, iw, ih, focus, span, at, out):
     """crop the painting around `focus` so it shows `span` of its height in a 9:16 frame, focus at height `at`"""
-    im = Image.open(src).convert("RGB"); iw, ih = im.size
+    im = open_rgb(src); iw, ih = im.size
     a = W / H
     vh = min(ih, max(0.12, span) * ih); vw = vh * a
     if vw > iw: vw, vh = iw, iw / a                      # a tall, narrow painting: show its full width

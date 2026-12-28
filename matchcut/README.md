@@ -1,19 +1,35 @@
-# Match-cut Shorts: prototypes (27 Dec 2026, not scheduled)
+# Match-cut Shorts (27-28 Dec 2026): second versions sent to Gigi, not scheduled
 
-Gigi, 27 Dec: "Should we drastically change the approach? ... a match cut edit of peoples faces? Or a match cut edit going
-from circle to circle in famous paintings?" Two prototypes were made for her to judge:
+Gigi, 27 Dec: "Should we drastically change the approach? … a match cut edit of peoples faces? Or a match cut edit going from
+circle to circle in famous paintings?" Then on the first versions (27 Dec, 23:07), now rules for this format:
 
-- `rembrandt.py` → rembrandt-grows-old.mp4, 15.9 s: 28 painted self-portraits (1628-1669), eyes locked at one point
-  (dlib landmarks, `rem_lm.json`), one per pulse of Vivaldi's Winter I (0.393 s), his age as the only text, music stops on
-  the last one ("He died that year."). Ages from the museums' dates; "about" dates are approximate.
-- `circles.py` → follow-the-circle.mp4, 14.2 s: 22 works, one circle at the same place and size (`circ.json`: centre x, y
-  as fractions, radius as a fraction of the width), cuts on Handel's Zadok the Priest from 86.15 s, faster and faster, the
-  choir (96.75 s) enters on Redon's eye-balloon. Credit: St Matthew's Concert Choir, CC BY 3.0.
+- **"The first three seconds are hook-critical."** Start moving on frame 0 (3-4 cuts in the first second or two), a line that
+  raises a question, a famous opening in the music, never a quiet intro.
+- **Round works on black (tondos, plates, shields) don't look good**: full-bleed paintings only.
+- **A clear acceleration**, and **the circles must really match**: measured, not placed by eye.
 
-Sources are in the private releases `reel-lab-rembrandt`, `reel-lab-rembrandt2`, `reel-lab-circles`, `reel-lab-music`
-(`python3 automation/release.py download-src <name>`, then move the folder to /tmp/mc/<name>; the scripts read from there).
-Fonts: the EB Garamond / Jost woff2 of studio/public/fonts saved as ttf in /tmp/mc/fonts.
+## rembrandt/ → rembrandt-grows-old.mp4, 11.9 s
+A countdown instead of an age: "41 years left to live" → 0. Number = 1669 minus the owner's date. Three quick faces back in
+time (0, 17, 41), then Beethoven's fourth note lands on him laughing at 22; near the end he laughs again with 1 year left; last
+chord, 0: "Rembrandt painted every one himself." The last frame is the first one (loop). 25 self-portraits.
+- Music: Beethoven, Symphony No. 5, I · Fulda Symphonic Orchestra (Commons "Ludwig van Beethoven - Symphonie 5 c-moll - 1.
+  Allegro con brio.ogg", public domain). `rem_audio.py` shortens both long notes and leaves out bars 9-14 (tonic to tonic).
+- Dates checked with the owners: Getty about 1628, Vienna 1652 and about 1657, Edinburgh 165[5], Washington 1659, Met 1660,
+  Karlsruhe about 1645/48, Kenwood about 1665, London 1669, **Cologne about 1668 (the museum's own date; other scholars say
+  1662-63, which would make it 6-7 years)**. Before scheduling, still check: Munich, Gardner, Stockholm, 1632 private, Louvre
+  1633, Leiden Collection, Berlin, Buckland Abbey, Royal Collection, Thyssen, Frick, Rijksmuseum (1628, 1661), Aix.
+- Left out on purpose: the Wallace Collection portrait (authorship doubted by some), because the last line says "himself".
 
-What makes them work: same place and same size in every frame; hard cuts only, on the beat (cut 10-25 ms before it); one
-short line at the start and one at the end; never a nude (Vitruvian Man and Circe were taken out for that); where a painting
-ends inside the frame it fades to black, never streaks; check the loudness: the climax must be louder than the build-up.
+## circles/ → follow-the-circle.mp4, 14.2 s
+50 works from a red sun to a giant eye (`works.json`: order, Commons titles, licences). Cuts per gear, in frames: 16, 10, 8,
+5-6, 4, 3, on Handel's Zadok the Priest (86.06-96.71 s); the choir enters on the eye. No Vitruvian Man, no Circe, no Mughal page
+(a naked cherub), no Bosch tunnel (a disc on black).
+- `fit.py` fits an ellipse to the painted edge from a rough guess; `over.json` holds the seven measured by hand; `circles2.py`
+  warps it to one fixed ring (centre 540,800, radius 430); `ringcheck.py` measures all 50 in the finished video (28 Dec:
+  centre within 4 px median, 9 px for 90 %; radius 0 and 8 px). Always run it: it caught Holbein's globe a third too small.
+- Credits needed: Handel by St Matthew's Concert Choir (CC BY 3.0) and the two photos marked CC BY-SA in `works.json`.
+
+Both: `mc.py` has the shared bits; the scripts read /tmp/mc/… (sources in the private releases reel-lab-rembrandt,
+-rembrandt2, -rem-h, -circles, -circ-a … -g, -music, -music2, -music3: `automation/release.py download-src <name>`).
+Convert sources with a colour profile to sRGB first (`circles/srgb.py`). Past a painting's edge: a soft, darkening blur of its
+own colours, no black bars, no mirrored copies. Cuts land 0-25 ms before the attack, measured in the mix.
