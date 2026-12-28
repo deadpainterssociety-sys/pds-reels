@@ -1,8 +1,20 @@
 {
- "status": "approved",
- "updated": "2026-12-28T11:18:58+01:00",
+ "status": "posted",
+ "updated": "2026-12-28T21:18:16+01:00",
  "duration_s": 14.2,
  "validated_at": "2026-12-28T11:18:58+01:00",
  "approved_at": "2026-12-28T11:18:58+01:00",
- "approved_in": "chat"
+ "approved_in": "chat",
+ "instagram": {
+  "id": "18087008753360065",
+  "url": "https://www.instagram.com/reel/DhgV4TEhFRc/"
+ },
+ "youtube": {
+  "id": "kl_8i4c0XeY",
+  "url": "https://youtube.com/shorts/kl_8i4c0XeY"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-28T21:18:16+01:00"
 }
