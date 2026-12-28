@@ -16,7 +16,7 @@
  "nocap": [],
  "sfx": [],
  "hook_type": "dark",
- "teaser": "Rembrandt's face, counting down",
+ "teaser": "Watch Rembrandt grow old",
  "ready_made": "matchcut/rembrandt (sent to Gigi 28 Dec 2026, approved the same day in chat)",
  "music": {
   "pad": false,
@@ -66,10 +66,10 @@
   "note": "All paintings public domain; recording public domain."
  },
  "cover": {
-  "question": "How many years did he <i>have left</i>?",
+  "question": "Watch him <i>grow old</i>",
   "name": "REMBRANDT",
   "work": "25 self-portraits, 1628–1669",
-  "answered_by": "the countdown: 41 years to 0",
+  "answered_by": "25 self-portraits from about 22 to 63",
   "focus": [
    0.4,
    0.36

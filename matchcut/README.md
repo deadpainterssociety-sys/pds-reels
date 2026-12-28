@@ -1,4 +1,4 @@
-# Match-cut Shorts (27-28 Dec 2026): approved by Gigi on 28 Dec; Rembrandt out Mon 28 Dec, circles Wed 30 Dec, 21:00
+# Match-cut Shorts (27-28 Dec 2026): approved by Gigi on 28 Dec; circles out Mon 28 Dec (Gigi: our 100th reel on Instagram), Rembrandt Wed 30 Dec, 21:00
 
 Gigi, 27 Dec: "Should we drastically change the approach? … a match cut edit of peoples faces? Or a match cut edit going from
 circle to circle in famous paintings?" Then on the first versions (27 Dec, 23:07), now rules for this format:
