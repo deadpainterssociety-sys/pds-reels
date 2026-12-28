@@ -609,3 +609,12 @@ Ours, F5 so far (n = 5 with 72-h data): median 1,048 views, VVSA 33.1 %, 14 s / 
 39 breakouts in the window; the 4 new dossiers are numbers only and none is for us (3 more Samita "Rate this painting",
 Artelic's Ron Francis again). Nothing new was watched, so the counts stay at n = 28. Bronzino is now at 1.27M, 910×.
 Ours: F5 median at 72 h is 650 with the stalled Medusa (n = 6), 1,048 without it. P1 (the echo ending) is unchanged.
+
+## 2026-12-28 — Monday lab (numbers only)
+
+48 breakouts in the window; the runner's 8 new dossiers are numbers only, so nothing was watched and the counts stay at
+n = 28. To watch next: the "Europe vs Asia" comparisons, 10–12 s, five breakouts (Art, explained. "Women" 3.8M · 131×,
+"Demons" 682k · 23×, "Witches" 555k · 19×, "Werewolves" 327k · 11×; Old_History01 "Part 4" 923k · 30×), and Thinking Bigger
+Compilation "The Mona Lisa's Hidden Twin" (1.4M · 95× · 51 s; the Prado copy).
+Ours: F5 median at 72 h is 1,107 with the stalled Medusa (n = 9). El Greco (107 %) and Fouquet (103 %) are watched past their
+own length without an echo ending, which weakens the case for the 24 Dec proposal.
