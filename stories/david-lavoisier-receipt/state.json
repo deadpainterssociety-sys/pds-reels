@@ -1,9 +1,22 @@
 {
- "status": "approved",
- "updated": "2026-12-29T13:13:58+01:00",
+ "status": "posted",
+ "updated": "2026-12-29T21:02:38+01:00",
  "validated_at": "2026-12-24T03:43:39+01:00",
  "duration_s": 57.0,
  "review_message": 1272,
  "sent_at": "2026-12-29T09:47:29+01:00",
- "approved_at": "2026-12-29T13:13:58+01:00"
+ "approved_at": "2026-12-29T13:13:58+01:00",
+ "instagram": {
+  "id": "18150601996607234",
+  "url": "https://www.instagram.com/reel/Dhi42koBte2/"
+ },
+ "youtube": {
+  "id": "mjzmSmL78D0",
+  "url": "https://youtube.com/shorts/mjzmSmL78D0"
+ },
+ "tiktok": {
+  "skipped": "turned off in config.json"
+ },
+ "posted_at": "2026-12-29T21:02:38+01:00",
+ "related_told": "david-lavoisier-long"
 }
