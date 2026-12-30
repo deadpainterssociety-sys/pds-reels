@@ -300,6 +300,22 @@ def posted_slugs(days=ACTIVE_DAYS):
     return out
 
 
+def short_curves(m, t):
+    """each Short's retention curve (30 Dec 2026, Gigi: "people leave before even finishing"): once when it has 3 days of
+    data, again after 10 days (final). m["reels"][slug]["youtube"]["retention"] = [[share of the video, watch ratio, relative], …]"""
+    n = 0
+    for slug, r in m["reels"].items():
+        y = r.get("youtube") or {}; pa = (r.get("features") or {}).get("posted_at")
+        if not y.get("id") or not pa or r["features"].get("format") == "long": continue
+        age = (t - _parse(pa)).total_seconds() / 86400; had = y.get("retention_age_d", 0)
+        if age < 3 or had >= 10 or (had and age < 10): continue
+        try:
+            c = retention(_H, y["id"])
+            if c: y["retention"] = c; y["retention_age_d"] = round(age, 1); n += 1
+        except RuntimeError as e: print("retention:", slug, str(e)[:160])
+    if n: print(f"retention curves: {n} Shorts")
+
+
 def collect():
     m = load(); notes = m.setdefault("notes", {}); t = now()
     if m.get("backfilled_on") != t.date().isoformat():
@@ -337,9 +353,11 @@ def collect():
             for vid, slug in yt_ids.items():
                 try: m["reels"][slug]["youtube"]["traffic"] = traffic(_H, vid)
                 except RuntimeError as e: print("traffic:", slug, str(e)[:160])
+            short_curves(m, t)
             try: m["channel"] = {"daily": channel_daily(_H, notes), "audience": audience(_H), "at": _iso(t)}
             except RuntimeError as e: notes["youtube_channel"] = str(e)[:200]; print("channel:", str(e)[:200])
             m["daily_on"] = t.date().isoformat()
+        if not daily and not any((r.get("youtube") or {}).get("retention") for r in m["reels"].values()): short_curves(m, t)   # first time: all of them now
         reach(m, _H, notes)   # every run: two cheap list calls; new daily reports are downloaded as soon as they appear
     spanish(m, t, notes)
     for slug in slugs:   # Instagram numbers only when config.json "learning_platforms" lists it (6 Nov 2026: YouTube decides)
