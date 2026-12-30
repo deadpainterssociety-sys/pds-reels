@@ -13,6 +13,12 @@ Nothing. The four Shorts parked for E6 are back on the calendar since 25 Dec 202
 **Finished film coming back:** `goya-saturn-long` (the Black Paintings) goes out again on Mon 11 Jan 2027 (Gigi, 30 Dec: she had deleted it only
 because she had no time to watch it). It is written: don't write another film on the Black Paintings.
 
+## Made in the chat (the nightly run SKIPS these: many pictures, own renderer, `matchcut/README.md`)
+
+| Target | Short | Concept | Notes |
+|---|---|---|---|
+| Wed 6 Jan 2027, 21:00 (reach slot) | **How medieval Europe painted animals** (Gigi, 30 Dec 2026: "a super engaging video that loops (end = beginning) … free creativity on how to do it or what animals … Super viral format but keeping our aesthetic") | Deadpan cards over badly wrong animals: "This is a cat." "This is a lion." "This is an elephant." "This is a crocodile." … getting stranger and faster. **Eye match cut**: every animal's eye(s) held at the same spot and size (👁️), one cut per beat. **The loop is in the sentence**: the last card is only "And…", and the replay answers "This is a cat." Same picture, framing and music bar at both ends | 10–14 s, 15–25 miniatures, silent, EB Garamond, no voice. Strongest and funniest animal first: the first three seconds decide. Every animal must be what the library's own catalogue says it is. Never say they had "never seen" the animal across the board (check: Matthew Paris is said to have drawn Henry III's elephant from life, 1255). Only public-domain/CC0 scans (check each library's licence). Music lead: Saint-Saëns, *The Carnival of the Animals* (safe recording to find). The viral original (China vs medieval Europe, dogs, 23M) is the format, not the model: other animals, other pictures, no China comparison |
+
 ## Pinned (write these first)
 
 Timely stories Gigi asked for. A row with a date: write it in the run that falls within 5 days of that date and schedule it
