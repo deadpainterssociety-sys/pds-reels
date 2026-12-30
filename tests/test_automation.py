@@ -175,6 +175,13 @@ check(V.hook_problems(good) == [], "a one-line hook with type + teaser passes")
 bad["hashtags_tiktok"] = ["#a", "#b", "#c", "#d", "#e", "#f"]
 pb = " | ".join(V.hook_problems(bad))
 check(all(k in pb for k in ("hook_type", "teaser missing", "words", "date or a scene-setting", "tail", "hashtags_instagram missing", "(max 5)")), "date opening, long hook, no type/teaser, short tail, hashtags: all caught")
+V.CONFIG["shorts_loop"] = True   # E7 (30 Dec 2026): every Short loops
+lp = {"loop": True, "tail": 0.35, "shots": [{"at": 0, "img": "m"}, {"at": "b", "img": "x"}, {"at": "loop-0.1", "img": "m"}],
+      "lines": [{"id": "hook", "perf": [["His head is being cut open.", 0.4, 1]]}, {"id": "loop", "perf": [["So which one is the *madman?*", 0.3, 0.9]]}]}
+check(V.loop_problems(lp) == [], "a looping Short with an open question passes")
+old = {**lp, "loop": False, "tail": 2.2, "overlays": [{"type": "pin", "from": "loop.1"}], "lines": [lp["lines"][0], {"id": "loop", "perf": [["It hangs in the Prado, in Madrid.", 0.3, 0.9]]}]}
+check(len(V.loop_problems(old)) >= 5, "an old-style ending (museum line, pin, long tail) is caught")
+check(V.loop_problems({"format": "matchcut"}) == [] and V.loop_problems({"format": "long"}) == [], "match cuts and films are left alone")
 sd = os.path.join(tmp, "vis"); os.makedirs(os.path.join(sd, "build"))
 json.dump({"lines": [{"e": 3.0}]}, open(os.path.join(sd, "build", "timeline.json"), "w"))
 def shots_ok(shots, nude=False, span=0.6):

@@ -57,7 +57,7 @@ def features(slug):
             "youtube_title": st.get("youtube_title"), "nude": bool(m.get("nude")), "words": words,
             "duration_s": s.get("duration_s"), "experiment": st.get("experiment"), "formula": st.get("formula", "F1"),
             "slot": slot_time(slug), "posted_at": posted, "weekday": pt.strftime("%a") if pt else None,
-            "posted_hour": pt.hour if pt else None, "manual": bool(s.get("manual")), "format": st.get("format", "reel")}
+            "posted_hour": pt.hour if pt else None, "manual": bool(s.get("manual")), "loop": bool(st.get("loop")), "format": st.get("format", "reel")}
 
 
 # ---------------------------------------------------------------- YouTube
@@ -312,7 +312,7 @@ def short_curves(m, t):
         try:
             c = retention(_H, y["id"])
             if c: y["retention"] = c; y["retention_age_d"] = round(age, 1); n += 1
-        except RuntimeError as e: print("retention:", slug, str(e)[:160])
+        except (RuntimeError, KeyError) as e: print("retention:", slug, str(e)[:160])
     if n: print(f"retention curves: {n} Shorts")
 
 
@@ -504,6 +504,8 @@ def table(d="lab"):
             row[f"{p}_follows_per_1k"] = per_k(last.get("subs") if p == "youtube" else last.get("follows"), v)
             row[f"{p}_comments_per_1k"] = per_k(last.get("comments"), v)
         yid = r.get("youtube", {}).get("id")
+        for x, w, _ in r.get("youtube", {}).get("retention") or []:   # % still watching (replays count) at these points of the Short
+            if round(x * 100) in (25, 50, 80, 90, 100): row[f"youtube_ret_{round(x * 100)}"] = round(w * 100, 1)
         row.update(reach_cols(m, yid, "youtube")); row.update(traffic_cols(r.get("youtube", {}).get("traffic"), "youtube"))
         rows.append(row)
     long_table(m, d)

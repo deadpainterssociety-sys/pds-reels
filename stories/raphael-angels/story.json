@@ -3,7 +3,7 @@
  "voice": "af_heart",
  "lang": "en-us",
  "speed": 0.96,
- "tail": 2.6,
+ "tail": 0.35,
  "formula": "F1",
  "format": "reel",
  "hook_type": "hidden",
@@ -293,6 +293,16 @@
    ]
   },
   {
+   "id": "film",
+   "perf": [
+    [
+     "The whole story is a film on our channel.",
+     0.6,
+     0.95
+    ]
+   ]
+  },
+  {
    "id": "again",
    "perf": [
     [
@@ -313,22 +323,17 @@
    ]
   },
   {
-   "id": "film",
+   "id": "loop",
    "perf": [
     [
-     "The whole story is a film on our channel.",
-     0.42,
-     0.95
-    ]
-   ]
-  },
-  {
-   "id": "ending",
-   "perf": [
+     "Close your eyes.",
+     0.35,
+     0.92
+    ],
     [
-     "It hangs in the Old Masters Picture Gallery, in Dresden.",
+     "Who do you *still* see?",
      0.3,
-     0.95
+     0.9
     ]
    ]
   }
@@ -506,6 +511,13 @@
    "kind": "image"
   },
   {
+   "at": "film-0.1",
+   "img": "sistine",
+   "from": "center@0.83",
+   "to": "center@0.86",
+   "kind": "image"
+  },
+  {
    "at": "again-0.1",
    "img": "sistine",
    "from": "two@1.9",
@@ -527,17 +539,11 @@
    "kind": "image"
   },
   {
-   "at": "film-0.1",
+   "at": "loop-0.1",
    "img": "sistine",
-   "from": "center@0.83",
-   "to": "center@0.86",
-   "kind": "image"
-  },
-  {
-   "at": "ending-0.1",
-   "img": "sistine",
-   "from": "two@1.9",
-   "to": "two@2.0"
+   "kind": "image",
+   "from": "left@3.55",
+   "to": "left@3.55"
   }
  ],
  "overlays": [
@@ -558,12 +564,6 @@
    "from": "museum",
    "to": "museum.10-0.1",
    "text": "Photo: Detlef Dauer, CC BY-SA 4.0"
-  },
-  {
-   "type": "pin",
-   "from": "ending.1",
-   "to": "ending$+0.5",
-   "text": "GEMÄLDEGALERIE · DRESDEN"
   }
  ],
  "nocap": [],
@@ -704,5 +704,11 @@
   "#deadpainterssociety",
   "#angels",
   "#renaissance"
- ]
+ ],
+ "loop": true,
+ "next": false,
+ "experiment": {
+  "id": "E7",
+  "arm": "B"
+ }
 }

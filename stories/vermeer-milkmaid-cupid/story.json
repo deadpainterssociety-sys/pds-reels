@@ -3,7 +3,7 @@
  "voice": "af_heart",
  "lang": "en-us",
  "speed": 0.92,
- "tail": 2.2,
+ "tail": 0.35,
  "formula": "F2",
  "format": "two-minute",
  "hook_type": "hidden",
@@ -438,23 +438,18 @@
    "perf": [
     [
      "Nobody knows exactly why.",
-     0.4,
+     0.9,
      0.9
-    ],
-    [
-     "But had you ever noticed Cupid?",
-     1.0,
-     0.88
     ]
    ]
   },
   {
-   "id": "ending",
+   "id": "loop",
    "perf": [
     [
-     "It hangs in the Rijksmuseum, in Amsterdam.",
-     0.35,
-     0.93
+     "So what do you see in her *now?*",
+     0.3,
+     0.92
     ]
    ]
   }
@@ -765,19 +760,11 @@
    "to": "faceup@2.32"
   },
   {
-   "at": "reflect.4-0.05",
+   "at": "loop-0.1",
    "img": "maid",
    "kind": "image",
-   "from": "cupid@5.0",
-   "to": "cupid@5.2",
-   "hit": "small"
-  },
-  {
-   "at": "ending-0.12",
-   "img": "maid",
-   "kind": "image",
-   "from": "bust@1.25",
-   "to": "bust@1.32"
+   "from": "faceup@2.5",
+   "to": "faceup@2.5"
   }
  ],
  "overlays": [
@@ -790,12 +777,6 @@
    "rx": 190,
    "ry": 210,
    "rot": 0
-  },
-  {
-   "type": "pin",
-   "from": "ending.1",
-   "to": "ending$+0.5",
-   "text": "RIJKSMUSEUM · AMSTERDAM"
   }
  ],
  "say": {
@@ -817,12 +798,7 @@
   "Johannes": "yoh-HAH-nes",
   "Vermeer's": "ver-MEERZ"
  },
- "nocap": [
-  [
-   "ending$+0.5",
-   "ending$+4"
-  ]
- ],
+ "nocap": [],
  "sfx": [
   {
    "at": "cupid.1",
@@ -956,5 +932,11 @@
   "#deadpainterssociety",
   "#cupid",
   "#dutchgoldenage"
- ]
+ ],
+ "loop": true,
+ "next": false,
+ "experiment": {
+  "id": "E7",
+  "arm": "B"
+ }
 }

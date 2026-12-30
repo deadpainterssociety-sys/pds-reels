@@ -3,13 +3,13 @@
  "voice": "af_heart",
  "lang": "en-us",
  "speed": 0.95,
- "tail": 0.8,
+ "tail": 0.6,
  "next": false,
  "formula": "F5",
  "format": "caption",
  "silent": true,
  "experiment": {
-  "id": "E6",
+  "id": "E7",
   "arm": "B"
  },
  "style": {
@@ -34,7 +34,7 @@
     "file": "src/music/m_mountainking.flac",
     "commons": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac",
     "from": 0,
-    "start": 86,
+    "start": 108.4,
     "gain_db": 0,
     "fade_in": 0.05,
     "fade_out": 0.15,
@@ -94,24 +94,17 @@
    ]
   },
   {
-   "id": "ending",
+   "id": "loop",
    "perf": [
     [
-     "It hangs in the Prado, in Madrid.",
+     "So which one is the *madman?*",
      0.3,
-     0.95
+     0.9
     ]
    ]
   }
  ],
- "overlays": [
-  {
-   "type": "pin",
-   "from": "ending.1",
-   "to": "ending$+0.5",
-   "text": "PRADO · MADRID"
-  }
- ],
+ "overlays": [],
  "images": {
   "painting": {
    "file": "src/painting.jpg",
@@ -201,12 +194,12 @@
    "kind": "image"
   },
   {
-   "at": "ending-0.12",
+   "at": "loop-0.1",
    "img": "painting",
-   "from": "cut@2.65",
+   "kind": "image",
+   "from": "cut@2.8",
    "to": "cut@2.8",
-   "dim": -0.2,
-   "kind": "image"
+   "dim": -0.2
   }
  ],
  "facts": [
@@ -281,5 +274,6 @@
   "#hieronymusbosch",
   "#stoneofmadness",
   "#darkhistory"
- ]
+ ],
+ "loop": true
 }

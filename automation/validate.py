@@ -39,6 +39,31 @@ def visual_problems(st, sd):
     return p
 
 
+ENDING = re.compile(r"\b(it|she|he|they|both|you can (see|find|visit))\b.{0,20}\b(hangs?|is on display|can be seen)\b|\bhangs in\b|film on our channel|follow (us|for)|part (two|2)", re.I)
+
+
+def loop_problems(st):
+    """E7 (Gigi, 30 Dec 2026): no ending. The last line is an open question (or an unfinished sentence) that line 1 answers,
+    over shot 1's image; nothing after it. While config.json "shorts_loop" is true, every Short does this."""
+    if not CONFIG.get("shorts_loop") or st.get("format") in ("long", "matchcut"): return []
+    p, lines = [], st.get("lines") or [{}]
+    text = lambda l: " ".join(re.sub(r"\*", "", ph[0]) for ph in l.get("perf", [])).strip()
+    last = text(lines[-1]); full = " ".join(text(l) for l in lines)
+    if st.get("loop") is not True: p.append('"loop": true missing: every Short loops now (FORMULAS.md, "The loop")')
+    if ENDING.search(last): p.append(f"the last line is an ending ({last[:60]!r}): make it the open question that line 1 answers")
+    elif not re.search(r"(\?|\.\.\.|…|,|:)$", last): p.append(f"the last line closes the story ({last[:60]!r}): end on an open question or an unfinished sentence that line 1 answers")
+    if len(re.split(r"(?<=[.!?…])\s+", last)[-1].split()) > 10: p.append("the closing question is over 10 words")
+    if re.search(r"\bhangs in the\b", full): p.append('no "It hangs in the …" line in Shorts: the museum goes in the caption')
+    if not 0.2 <= float(st.get("tail", 2.2)) <= 0.7: p.append("tail must be 0.35 (narrated) to 0.6 (silent): the replay starts at once")
+    sh, L = st.get("shots") or [], lines[-1].get("id", "")
+    if sh and sh[-1].get("img") != sh[0].get("img"): p.append("the last shot must show the same image as shot 1 (the build makes the framing match)")
+    if sh and not str(sh[-1].get("at", "")).startswith(L): p.append(f"the last shot must start with the last line ('{L}-0.1'), not before: coming back early feels like an ending")
+    if any(o.get("type") in ("pin", "next") for o in st.get("overlays", [])): p.append("no museum pin and no NEXT card in a looping Short")
+    if any(str(o.get("from", o.get("at", ""))).startswith(L) for o in st.get("overlays", []) if o.get("type") != "credit"): p.append("no overlay on the last line: only the caption, then the first frame again")
+    if st.get("related_long") and not any("film on our channel" in text(l).lower() for l in lines[:-1]): p.append('a trailer Short says "The whole story is a film on our channel." inside the story, before the last beat')
+    return p
+
+
 def hook_problems(st):
     """PLAYBOOK §1–2 (1 Nov): one punchy hook line, a hook_type, a teaser for the NEXT card, room for the card."""
     p = []
@@ -51,7 +76,7 @@ def hook_problems(st):
     if len(hook.split()) > HOOK_MAX_WORDS: p.append(f"hook is {len(hook.split())} words (max {HOOK_MAX_WORDS}: one punchy line)")
     if re.search(r"\b1\d{3}\b", hook) or SCENE_SETTING.match(hook):
         p.append("hook opens with a date or a scene-setting: start with a claim about the painting on screen")
-    loops = st.get("formula") == "F5" or st.get("next") is False   # F5 loops with no NEXT card (E6, 14 Dec 2026)
+    loops = st.get("formula") == "F5" or st.get("next") is False or st.get("loop") is True   # F5 loops with no NEXT card (E6, 14 Dec 2026)
     if not loops and float(st.get("tail", 1.0)) < 2.0: p.append("tail must be ≥ 2.0 s (room for the NEXT card)")
     for k in ("hashtags_instagram", "hashtags_tiktok"):   # Instagram and TikTok accept 5 hashtags at most (2 Nov 2026)
         tags = st.get(k) or []
@@ -84,7 +109,7 @@ def problems(slug):
         sh = st.get("shots") or []
         if sh and (sh[-1].get("img") != sh[0].get("img") or str(sh[-1].get("from", "")).split("@")[0] != str(sh[0].get("from", "")).split("@")[0]):
             p.append("F5 loops: the last shot must show the same image and point as the first (same framing), so the replay is seamless")
-        if st.get("next") is not False: p.append('F5 loops: "next": false (no NEXT card at the end)')
+        if st.get("next") is not False and not st.get("loop"): p.append('F5 loops: "next": false (no NEXT card at the end)')
         if float(st.get("tail", 2.2)) > 1.0: p.append("F5 loops: tail 0.6-1.0 s, so the replay starts at once")
     facts = st.get("facts", [])
     if len(facts) < 4: p.append(f"only {len(facts)} facts listed")
@@ -109,7 +134,7 @@ def problems(slug):
     if any(len(o.get("text", "")) > 28 for o in labels): p.append("a label over 28 characters: keep labels to place · year")
     if sum(1 for o in st.get("overlays", []) if o.get("type") == "stamp") > 1: p.append("more than one stamp")
     ending = " ".join(ph[0] for ph in (st.get("lines") or [{}])[-1].get("perf", []))
-    if m.get("museum") and m["museum"].split()[-1].lower() not in ending.lower() and m.get("city", "").lower() not in ending.lower():
+    if not st.get("loop") and m.get("museum") and m["museum"].split()[-1].lower() not in ending.lower() and m.get("city", "").lower() not in ending.lower():
         p.append("last line does not say where the painting hangs")
     for k, im in st.get("images", {}).items():
         if not os.path.exists(os.path.join(sd, im.get("file", ""))): p.append(f"image {k} not downloaded")
@@ -119,14 +144,15 @@ def problems(slug):
     if os.path.exists(tl):
         t = json.load(open(tl))
         lo, hi = {"two-minute": (95, 170), "caption": (13, 36), "series": (26, 48)}.get(fmt, (48, 80))
-        if bold: lo, hi = 13, 24
+        if st.get("loop") and fmt not in ("caption",): lo -= 6 if fmt != "series" else 4   # no ending line, no end card
+        if bold: lo, hi = (11 if st.get("loop") else 13), 24
         if not lo <= t.get("duration", 0) <= hi: p.append(f"duration {t.get('duration')} s (want {lo}-{hi} for format {fmt})")
         bad = [f"{l['id']} ({l.get('match')})" for l in t["lines"] if l.get("match") is not None and l["match"] < 0.85]
         if bad: p.append("voice check failed on: " + ", ".join(bad))
     if not st.get("caption") or not st.get("hashtags"): p.append("caption/hashtags missing")
     if any(re.search("[\\u2764\\u2665\\U0001F5A4\\U0001F90D\\U0001F90E\\U0001F9E1\\U0001F49B-\\U0001F49F\\U0001F493-\\U0001F498\\U0001FA75-\\U0001FA77]", str(st.get(k, ""))) for k in ("caption", "caption_short", "youtube_title")):
         p.append("a heart emoji in the captions: our signature is 👁️ (PLAYBOOK, 23 Nov)")
-    p += hook_problems(st) + visual_problems(st, sd)
+    p += loop_problems(st) + hook_problems(st) + visual_problems(st, sd)
     if not any(e["slug"] == slug for e in schedule()): p.append("not on the schedule (run automation/plan.py add)")
     return p
 

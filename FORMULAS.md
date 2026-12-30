@@ -35,21 +35,47 @@ Two Shorts a day, 17:00 and 21:00, one of each kind; `python automation/plan.py 
   formula and say so in the run notes. Never force a weak story into a formula.
 - Every formula keeps the standing rules: a true, sourced story with one throughline; painter dead 70+ years, a visitable
   museum, public-domain images; hook ≤ 12 words making a claim, no date; shot 1 a colour close-up of the main painting;
-  `teaser`; `tail` 2.2; the plain ending "It hangs in the …, in …" (F3: as its last caption card); PLAYBOOK §4 rules.
+  `teaser`; the loop ("The loop" below: no ending); PLAYBOOK §4 rules.
 - Record `"formula": "F3"` in story.json, plus the formula's own fields below. The lab compares the formulas on VVSA, AVD
   and subscribers per 1,000 views (LAB.md, "The three numbers we polish").
+
+## The loop — every Short, every formula (test E7, from 31 Dec 2026; it overrides any older line about endings)
+
+Evidence (our own retention curves, 30 Dec 2026, 78 Shorts): viewers leave about 3.5 times faster once the ending starts (5.3 %
+of them a second, against 1.5 % just before), in 76 of 78 Shorts, and a quarter of those who reached the ending leave during
+it. Gigi: "our reels show a too evident ending, so people leave before even finishing". So **a Short has no ending**:
+
+- **`"loop": true`, `"next": false`**, `tail` 0.35 (narrated) or 0.6 (silent). No "It hangs in the …", no museum pin, no NEXT card,
+  no summing up, no moral, no goodbye. The museum goes in the caption (added automatically from `meta`).
+- **The last line is an open question of ≤ 10 words that LINE 1 ANSWERS** (id `loop`). Write lines 1 and last together and read them
+  aloud one after the other: "So which one is the madman?" → "His head is being cut open, and he's wide awake." · "So why does the
+  blood fly like that?" → "The blood in this beheading may follow Galileo's physics." · "Who do you still see?" → "Everyone
+  knows these angels." · "So what is he doing in Hell?" → "One damned soul is biting into another man's neck." An unfinished
+  sentence that line 1 completes works too ("And that is why…"). If line 1 doesn't answer it, rewrite the question; never bend a fact.
+  Not a quiz for the comments, not "watch again", never a question the Short already answered.
+- **The payoff comes late and the question follows at once**: payoff at 85–90 % of the length, a pause of ≤ 0.9 s, the question, cut.
+  F2's coda goes BEFORE the payoff. Nothing in the picture or the music slows down at the end.
+- **Picture**: the last shot starts with the last line (`"at": "loop-0.1"`), on shot 1's image and point. The build then moves it
+  exactly into the first frame. Don't go back to that framing in the shot before: coming back early feels like an ending.
+- **Music**: one track over the whole Short; the build drops the fades and joins its end to its start (it may slide `start` a
+  little). Pick a stretch that is as loud at its end as at its start, or the replay sounds like a restart:
+  `python pipeline/loop_music.py <recording> <seconds>` lists the best starts. A `!! loop: the music jumps…` line means: choose
+  another start. Never a final chord.
+- **Trailer Shorts**: "The whole story is a film on our channel." is said INSIDE the story, just before the last beat (the film card
+  shows on that line); the last line is the loop question like in any Short.
+- `"experiment": {"id": "E7", "arm": "B"}`. `validate.py` checks all of this. Caption, cover and `teaser` stay as before.
 
 ## F1 — The Story (our classic)
 
 `"format": "reel"`. Narrated by Enceladus, 130–145 words, 59–69 s; hook → painting by 3 s → 4–7 backstory beats with
-archive images → back to the painting → payoff → ending line. Everything in PLAYBOOK.md and CLAUDE.md steps 1–10.
+archive images → back to the painting → payoff → loop question. Everything in PLAYBOOK.md and CLAUDE.md steps 1–10.
 
 ## F2 — One Painting, Two Minutes (E2 arm B, approved by Gigi 11 Nov 2026)
 
 `"format": "two-minute"`. 260–340 narrated words (≈ 110–150 s). The MAIN painting only for the whole reel (no archive
 images or maps; the past = the same painting with `gray`); 3+ "Look at …" beats that move the eye to a detail; the hook
 (≤ 12 words) promises one concrete payoff (two words, one sentence, a name) that the reel delivers at ~70 %; after the
-payoff a short coda (a later echo, then one reflective line); the plain ending. Case study: Brushstroke Secrets'
+payoff the loop question at once (any later echo goes before the payoff). Case study: Brushstroke Secrets'
 Innocent X Short, 385k. In the rotation it replaces E2's A/B test: the lab compares F2 with F1 directly.
 
 ## F5 — The Bold Short (E6, 14 Dec 2026: every Short until 29 Dec; then half of the reach slots)
@@ -68,10 +94,9 @@ F3's rules apply (`"format": "caption"`, `"silent": true`, channel font, caption
 - **Short: 4–6 cards, 25–60 words, 13–24 s.** Every card raises the stakes; the last card before the ending is the
   twist or the cost.
 - **It loops**: the LAST shot returns to the FIRST shot's image and point (same framing; it may drift the other way), the
-  last card is the plain ending line ("It hangs in the Uffizi, in Florence."), `"next": false` (no NEXT card), `tail`
-  0.6–1.0, and the music runs to the very end (no fade-out to silence). The replay should feel like the same moment.
+  last card is the loop question ("The loop" above), `"next": false`, `tail` 0.6. The replay should feel like the same moment.
 - **Cover**: the same detail, question ≤ 28 characters (PLAYBOOK §1).
-- `"formula": "F5"`, `"experiment": {"id": "E6", "arm": "B"}`. validate.py checks the length, the loop and the tail.
+- `"formula": "F5"` (E6 ended on 29 Dec 2026). validate.py checks the length, the loop and the tail.
 
 ## F3 — The Caption Short (first safari, 15 Nov 2026)
 
@@ -91,7 +116,7 @@ self-portraits Short (11.9M, 20 s, 120×) also carries its whole story in captio
   hook: ≤ 12 words, no question, no date.
 - Cards 2–5 escalate: each image and fact stronger than the last (the eye follows a progression). Then the payoff card
   (the twist, the cost, the dark fact). Optionally one reflective question to the viewer before the ending card ("If
-  nobody was watching, would you still care?" — art decoded's ending). Last card: the plain ending line.
+  nobody was watching, would you still care?" — art decoded's ending). Last card: the loop question.
 - Style in story.json: `"style": {"captionWords": 14, "captionChars": 72, "captionTop": 1170, "captionMode": "card"}` —
   the channel's own caption font and size (Newsreader 86: never another font, Gigi 15 Nov 2026), one full sentence per card (only . ! ? … end a
   card, so commas may stay inside it), shown whole and held until the next card, centred in the lower middle. Keep faces
@@ -115,7 +140,7 @@ the change.
   between them IS the story (illness, grief, blindness, ageing, love, war).
 - Open in the middle of it: the main image = the most striking work of the series (the end of the change), close-up at
   0 s; the hook names the change ("Watch his self-portraits as the drugs wear off.", ≤ 12 words); then back to the first
-  work and forward through the years; the payoff is the human cause or cost; the plain ending (where the main one hangs).
+  work and forward through the years; the payoff is the human cause or cost; the loop question.
 - **Reference: `stories/rembrandt-self-portraits/story.json`** (first F4, 19 Nov 2026): 5 works (c. 1628, 1640, 1652,
   1658, 1669), 85 words, 44.9 s; each year spoken as its own short phrase and shown in a `label` ("1658 · FRICK, NEW
   YORK"); a `tick` on every year; the change carries the reel, a museum fact (the painted-out brush) is the payoff. Kokoro
@@ -137,6 +162,8 @@ the change.
 The lab writes the latest numbers here in its brief (VVSA, AVD in s and %, subs per 1,000, views at 72 h, n per formula).
 
 ## Approved changes (Gigi's ✅ on a safari proposal)
+
+(Where these say "the plain ending card/line": since 31 Dec 2026 read "the loop question", see "The loop".)
 
 - (2026-11-19, safari · brief 2026-11-19 P2) **F3 'Look closer': one painting, detail by detail** — **F3 · Look closer (19 Nov 2026).** For stories whose payoff is inside the painting (`hidden`, `sacred-strange`), an F3 may stay on the main image for the whole reel; record `"variant": "look-closer"` in story.json. Card 1: a dare or claim about the figure on screen (≤ 12 words, e.g. "This woman at the dinner party isn't a woman."). Then 3–5 "Look at …" cards, each a tighter close-up than the last (a hand → the background → an object), with a `ring` or `hotspot` on the detail. Then a reveal card of one or two words, then the plain ending card. F3's length limits stay (35–75 words, 15–32 s). The video answers its own question: never "meaning in the comments". The next 2 F3 stories that fit use it; the lab compares them with Monet–Camille (F3 with archive images) on VVSA and AVD %.
 - (2026-11-26, safari · brief 2026-11-26 P1) **F2 opens on the myth, closes on the detail** — **F2 · The icon + the turn (26 Nov 2026).** F2 picks a painting most viewers already know (Mona Lisa, The Scream, Girl with a Pearl Earring, Night Watch-level fame, inside our rights rules). Line 1 states the belief everyone holds and turns it, ≤ 12 words ("Everyone thinks he's screaming. Look at his hands."); the "Look at …" beats are the proof; the line before the plain ending asks whether the viewer had noticed that one detail ("Had you seen the words in the sky?"), answered by the reel itself, never "the meaning is in the comments". The next 2 F2 stories use it; the lab compares them with Bruegel's Blue Cloak and La Tour's Cheat (F2) on VVSA and AVD %.

@@ -18,14 +18,14 @@ marked "(1 Nov)" below come from that review and from the Inspiraggio competitor
 - One true, sourced story with a single throughline and a punchline. No tangents. If a fact needs a second story to explain it, cut it.
 - Shape: **hook (one line) → early reveal of the painting (≤3 s) → backstory in 4–7 short beats → return to the painting → payoff.** The payoff answers the cover question.
 - **The hook (1 Nov): one punchy line, at most 12 words, that makes a claim about the painting on screen.** "Nobody was ever supposed to see this." / "Someone wrote on The Scream itself. In pencil." Never open with a date or a scene-setting ("One morning in 1911…", "A woman walks into the National Gallery…"): viewers swiped those away in under 2 seconds.
-- **Ending (29 Oct): just say plainly where it hangs** ("It hangs in the Louvre, in Paris."). No jokes, puns or wink lines (no "maybe not after lunch" / "don't gape").
+- **No ending (30 Dec 2026, test E7; before: "It hangs in the Louvre, in Paris."): the last line is an open question that line 1 answers, and the Short loops** (FORMULAS.md, "The loop"). No jokes, puns or wink lines (no "maybe not after lunch" / "don't gape").
 - Gossip and scandal are welcome, but every claim must be checked against at least one solid source: museum page, Wikipedia with its references, a foundation catalogue or a scholar. Use two sources when they differ.
 - Hedge in the narration whenever scholars hedge ("historians think…", "the legend says…"). Never state a legend as fact.
 - **Painter dead more than 70 years** (EU public domain). Images from Wikimedia Commons, preferring files tagged *Public domain*. A scan of a public-domain original tagged CC BY-SA is acceptable only with a credit line in the caption.
 - Prefer paintings in live, visitable museums (Prado, Uffizi, Thyssen, Louvre, National Gallery, and so on), so the "go see it" ending works.
 
 **Script and voice**
-- Length: 130–145 spoken words, about 61–67 s including the 2.2 s end card (`tail` 2.2).
+- Length: 130–145 spoken words, about 55–66 s (no end card while Shorts loop, E7).
 - Short phrases. Every phrase is written as `[text, pause_after_seconds, speed]`:
   - 0.25–0.4 s pause between clauses.
   - 0.8–1.0 s after a beat lands.
@@ -51,7 +51,7 @@ marked "(1 Nov)" below come from that review and from the Inspiraggio competitor
   - Stamps sparingly: at most one per reel.
   - Credits for archival photos.
   - `cut` (added 29 Oct): a dashed red line around the part that was kept, with the removed strips tinted red (`box` = kept area in image fractions, `shade` = when the tint comes in). Pair it with the `snip` sound.
-- **Silent NEXT card (1 Nov).** The last ~1.6 s show a small "NEXT" over the next scheduled story's `teaser`, added automatically at build time (`pipeline/build_story.py`). It is a quiet promise of tomorrow, so viewers have a reason to follow. No voice, no slogan, no branding; the spoken ending stays plain. Each story writes its own `teaser` (≤ 48 characters, e.g. "The nude the Inquisition investigated") for the reel before it to show.
+- **Silent NEXT card (1 Nov; switched off since 31 Dec 2026, E7: Shorts loop).** The last ~1.6 s show a small "NEXT" over the next scheduled story's `teaser`, added automatically at build time (`pipeline/build_story.py`). It is a quiet promise of tomorrow, so viewers have a reason to follow. No voice, no slogan, no branding; the spoken ending stays plain. Each story writes its own `teaser` (≤ 48 characters, e.g. "The nude the Inquisition investigated") for the reel before it to show.
 - Captions: EB Garamond 600, 90 px (since 29 Nov 2026; Newsreader before), 3-word chunks, emphasis in italics.
 - Dark copies or low-light paintings: brighten with a negative `dim` (e.g. `-0.3`) on that shot.
 - No Vincent branding or watermark for now.
@@ -69,7 +69,7 @@ marked "(1 Nov)" below come from that review and from the Inspiraggio competitor
 - **The image decides as much as the words (1 Nov).** The close-up must be readable at thumbnail size on a phone. (Inspiraggio: "This Painting Is Beyond Insane" got 2.25M views, "This Painting Is Absolutely Insane" got 32.8k. Same words; the picture made the difference.)
 - Painter in spaced caps (Jost); painting and year in italic (EB Garamond); an intriguing question in EB Garamond 110 px with the loaded words in italics (since 29 Nov 2026).
 - **The video must answer the question.**
-- The cover is also the first frame of the video (0.1 s), so TikTok and YouTube can use it as the thumbnail. On Instagram, upload `cover.jpg` as the cover as well.
+- (Not in looping Shorts since 31 Dec 2026: it flashed at every replay. Instagram still gets `cover.jpg`.) The cover is also the first frame of the video (0.1 s), so TikTok and YouTube can use it as the thumbnail. On Instagram, upload `cover.jpg` as the cover as well.
 
 ---
 
@@ -213,4 +213,5 @@ Rules Gigi added after watching reels or reading the analytics. They override an
 - (25 Dec 2026) Long-video titles name the famous person when the film has one: the Dead Christ film tells how it tormented Dostoevsky and neither title said so; Gigi had to change it on YouTube. Said on 11 and 22 Nov already; now `validate_long.py` checks it (a famous name spoken 3+ times must be in a title). LONG.md step 6.
 - (26 Dec 2026) Say what is wrong in words anyone can check with their own eyes, before any number (Gigi on the Ingres odalisque F5: "Bad storytelling again. 5 bones what? I don't understand what is wrong with her?"). Card 1 names the visible oddity ("Her back is far too long."), never a count or a term the picture can't show ("five bones too many"). A number comes only with its comparison to the viewer or to normal ("Your lower back has five bones, but hers would need ten."). Then why the artist did it. Test: a stranger who sees only the cards can say what is odd, compared with what, and why.
 - (26 Dec 2026) Long videos: never two overlapping pictures ("it looks very badly edited and cheap, and it's a heavily recurring error in our videos"). A whole painting fading in over a close-up left the close-up showing on both sides; found in all 19 films, because the stills were always taken after the change. Now the old picture goes to black first (Long.tsx), the changes are looked at (`preview_stills.py <slug> changes`) and `long_qa.py` stops a film that has it.
+- (30 Dec 2026) **No more endings: every Short loops** (Gigi: "remove the 'it hangs in ...' ending, and force that all the shorts endings loop onto the beginning … with an image and maybe with an open question … a sudden ending (no ending vibe)"). Our curves agree: viewers left 3.5 times faster once the ending started, in 76 of 78 Shorts. How: FORMULAS.md "The loop"; test E7 in EXPERIMENTS.md. It replaces the rules of 29 Oct (plain ending), 1 Nov (NEXT card) and 22 Nov (ending texts) for Shorts. Long videos keep their own ending.
 <!-- new rules go here -->

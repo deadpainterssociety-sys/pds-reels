@@ -6,7 +6,7 @@
  "voice": "af_heart",
  "lang": "en-us",
  "speed": 0.92,
- "tail": 2.2,
+ "tail": 0.35,
  "teaser": "The queen whose portraits never aged",
  "images": {
   "rainbow": {
@@ -266,12 +266,12 @@
    ]
   },
   {
-   "id": "ending",
+   "id": "loop",
    "perf": [
     [
-     "It hangs in Hatfield House, in Hatfield.",
+     "So who had they been looking at, all those *years?*",
      0.3,
-     0.97
+     0.92
     ]
    ]
   }
@@ -399,11 +399,11 @@
    "hit": "big"
   },
   {
-   "at": "ending-0.1",
+   "at": "loop-0.1",
    "img": "rainbow",
-   "from": "faceup@1.5",
-   "to": "faceup@1.6",
-   "sway": 0.006
+   "kind": "image",
+   "from": "eyes@2.6",
+   "to": "eyes@2.6"
   }
  ],
  "overlays": [
@@ -440,14 +440,8 @@
   {
    "type": "label",
    "from": "payoff",
-   "to": "ending-0.1",
+   "to": "loop-0.1",
    "text": "AFTER 1603 · CORSHAM COURT"
-  },
-  {
-   "type": "pin",
-   "from": "ending.1",
-   "to": "ending$+0.5",
-   "text": "HATFIELD HOUSE · HATFIELD"
   }
  ],
  "sfx": [
@@ -606,5 +600,12 @@
   "#deadpainterssociety",
   "#tudors",
   "#maskofyouth"
- ]
+ ],
+ "nocap": [],
+ "loop": true,
+ "next": false,
+ "experiment": {
+  "id": "E7",
+  "arm": "B"
+ }
 }

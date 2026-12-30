@@ -21,8 +21,15 @@ vid, cover, final = os.path.join(sdir, "build", "video.mp4"), os.path.join(out, 
 run = lambda *a: subprocess.run(a, check=True, capture_output=True, text=True)
 ONLY_CAPTIONS = "--captions-only" in sys.argv
 
+LOOP = bool(st.get("loop"))   # E7 (30 Dec 2026): a looping Short has no cover flash at 0 s (Instagram gets cover.jpg on its own)
+LEAD = 0.0 if LOOP else 0.1
 if not ONLY_CAPTIONS:
     for crf in (21, 23, 25):
+        if LOOP:
+            run("ffmpeg", "-y", "-i", vid, "-vf", "setsar=1,fps=30", "-c:v", "libx264", "-preset", "medium", "-crf", str(crf), "-maxrate", "10.5M", "-bufsize", "21M",
+                "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", final)
+            if os.path.getsize(final) < 95 * 1024 * 1024: break
+            continue
         run("ffmpeg", "-y", "-loop", "1", "-framerate", "30", "-t", "0.1", "-i", cover, "-i", vid, "-filter_complex",
             "[0:v]scale=1080:1920,format=yuv420p,setsar=1,fps=30[c];[1:v]setsar=1,fps=30[v];[c][v]concat=n=2:v=1:a=0[vo];"
             "[1:a]adelay=100|100,apad=pad_dur=0[ao]",
@@ -70,7 +77,7 @@ tl = json.load(open(os.path.join(sdir, "build", "timeline.json")))
 norm = lambda s: re.sub(r"[^\w ]", "", s.lower().replace("-", " "))
 lines, scores = [], []
 for l in ([] if st.get("silent") else tl["lines"]):   # +0.1 s: the cover frame shifts everything (F3 silent: nothing to hear)
-    heard, _ = transcribe(a[int((l["s"] + 0.05) * sr): int((l["e"] + 0.2) * sr)], sr)
+    heard, _ = transcribe(a[int((l["s"] + LEAD - 0.05) * sr): int((l["e"] + LEAD + 0.1) * sr)], sr)
     r = difflib.SequenceMatcher(a=norm(l["text"]).split(), b=norm(heard).split()).ratio(); scores.append(r)
     lines.append(f"{l['id']:10s} {r:4.2f}  {heard}")
 dur = float(run("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", final).stdout)

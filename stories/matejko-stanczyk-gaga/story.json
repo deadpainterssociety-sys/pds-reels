@@ -3,15 +3,15 @@
  "voice": "af_heart",
  "lang": "en-us",
  "speed": 0.95,
- "tail": 2.2,
+ "tail": 0.6,
  "formula": "F3",
  "format": "caption",
  "variant": "look-closer",
  "silent": true,
  "hook_type": "hidden",
  "experiment": {
-  "id": "E5",
-  "arm": "A"
+  "id": "E7",
+  "arm": "B"
  },
  "teaser": "The jester who heard the bad news first",
  "music": {
@@ -105,12 +105,12 @@
    ]
   },
   {
-   "id": "ending",
+   "id": "loop",
    "perf": [
     [
-     "It hangs in the National Museum, in Warsaw.",
+     "So where have you seen his *face* before?",
      0.3,
-     0.95
+     0.9
     ]
    ]
   }
@@ -238,12 +238,11 @@
    "gray": 1
   },
   {
-   "at": "ending-0.12",
+   "at": "loop-0.1",
    "img": "painting",
    "kind": "image",
-   "from": "center@0.41",
-   "to": "center@0.42",
-   "frame": true
+   "from": "faceup@2.7",
+   "to": "faceup@2.7"
   }
  ],
  "overlays": [
@@ -266,20 +265,9 @@
    "rx": 120,
    "ry": 200,
    "rot": 20
-  },
-  {
-   "type": "pin",
-   "from": "ending.1",
-   "to": "ending$+0.5",
-   "text": "NATIONAL MUSEUM · WARSAW"
   }
  ],
- "nocap": [
-  [
-   "ending$+0.5",
-   "ending$+4"
-  ]
- ],
+ "nocap": [],
  "sfx": [],
  "meta": {
   "painter": "Jan Matejko",
@@ -375,5 +363,7 @@
   "#deadpainterssociety",
   "#ladygaga",
   "#polishhistory"
- ]
+ ],
+ "loop": true,
+ "next": false
 }

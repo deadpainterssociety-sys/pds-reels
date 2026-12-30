@@ -30,7 +30,7 @@ export type Style = {
 export type Story = {
   slug: string; duration: number; audio: string; images: Record<string, Img>; shots: Shot[]; overlays: Overlay[];
   flashes: number[]; shakes: number[]; words: { line: string; words: Word[] }[]; nocap: [number, number][]; maps: Record<string, MapData>; style?: Style;
-  silent?: boolean;
+  silent?: boolean; loop?: boolean;   // loop: the last frame runs into the first (E7, 30 Dec 2026)
 };
 
 const lerpPose = (a: V3, b: V3, p: number): Pose => ({ x: lerp(a[0], b[0], p), y: lerp(a[1], b[1], p), z: Math.exp(lerp(Math.log(a[2]), Math.log(b[2]), p)) });
@@ -78,11 +78,12 @@ export const Reel: React.FC<{ slug: string }> = ({ slug }) => {
   const p = clamp((t - sh.t) / Math.max(0.2, (nx ? nx.t : S.duration) - sh.t));
   const e = ease(p) * 0.5 + p * 0.5;                                                   // half eased, half linear: never static
   let pose = lerpPose(sh.from, sh.to, e);
-  pose = { ...pose, z: pose.z * (1 + 0.035 * Math.exp(-(t - sh.t) * 6)) };              // micro push-in that settles after every cut
+  if (!(S.loop && si === 0)) pose = { ...pose, z: pose.z * (1 + 0.035 * Math.exp(-(t - sh.t) * 6)) };   // micro push-in that settles after every cut (a loop has no cut at 0 s)
   // 2.5D depth: only a hint of relief (Gigi, 15 Nov 2026: faces must never bulge or "jump out"). The dolly rises gently
   // over at most DOLLY_RAMP s to a capped amount and then holds, however long the shot; the drift is capped too.
   const sway = Math.min(sh.sway ?? 0.006, SWAY_CAP);
-  const shift: [number, number] = [Math.sin(t * 0.9) * sway, Math.cos(t * 0.7) * sway * 0.6];   // slow 2.5D drift
+  const cyc = (w: number) => (S.loop ? (Math.max(1, Math.round((w * S.duration) / (2 * Math.PI))) * 2 * Math.PI) / S.duration : w);   // whole cycles: same drift at both ends
+  const shift: [number, number] = [Math.sin(t * cyc(0.9)) * sway, Math.cos(t * cyc(0.7)) * sway * 0.6];   // slow 2.5D drift
   const dur = Math.max(0.2, (nx ? nx.t : S.duration) - sh.t);
   const dolly = sh.dolly ? lerp(Math.min(sh.dolly[0], DOLLY_CAP), Math.min(sh.dolly[1], DOLLY_CAP), easeOutSine(clamp((t - sh.t) / Math.min(DOLLY_RAMP, dur)))) : 0;
   const img = S.images[sh.img];

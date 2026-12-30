@@ -8,7 +8,7 @@
  "voice": "af_heart",
  "lang": "en-us",
  "speed": 0.95,
- "tail": 2.2,
+ "tail": 0.6,
  "images": {
   "painting": {
    "file": "src/painting.jpg",
@@ -160,20 +160,20 @@
    ]
   },
   {
-   "id": "ending",
+   "id": "loop",
    "perf": [
     [
-     "It hangs in the Musée d'Orsay, in Paris.",
+     "So what is he doing in *Hell?*",
      0.3,
-     0.95
+     0.9
     ]
    ]
   }
  ],
  "teaser": "Two damned souls, one bite, one famous aria",
  "experiment": {
-  "id": "E5",
-  "arm": "A"
+  "id": "E7",
+  "arm": "B"
  },
  "style": {
   "captionWords": 14,
@@ -264,28 +264,15 @@
    "hit": "big"
   },
   {
-   "at": "ending-0.12",
-   "img": "paintingwhole",
+   "at": "loop-0.1",
+   "img": "painting",
    "kind": "image",
-   "from": "center@0.62",
-   "to": "center@0.64",
-   "frame": true
+   "from": "biteup@2.6",
+   "to": "biteup@2.6"
   }
  ],
- "overlays": [
-  {
-   "type": "pin",
-   "from": "ending.1",
-   "to": "ending$+0.5",
-   "text": "MUSÉE D'ORSAY · PARIS"
-  }
- ],
- "nocap": [
-  [
-   "ending$+0.5",
-   "ending$+4"
-  ]
- ],
+ "overlays": [],
+ "nocap": [],
  "sfx": [],
  "meta": {
   "painter": "William-Adolphe Bouguereau",
@@ -382,5 +369,7 @@
   "#danteinferno",
   "#puccini",
   "#omiobabbinocaro"
- ]
+ ],
+ "loop": true,
+ "next": false
 }

@@ -23,6 +23,7 @@ tl = json.load(open(os.path.join(sdir, "build", "timeline.json")))
 L = {l["id"]: l for l in tl["lines"]}
 pub = os.path.join(PUBLIC, "stories", slug); os.makedirs(pub, exist_ok=True)
 MAIN = st["meta"]["image"]
+LOOP = bool(st.get("loop")) and st.get("format") != "long"   # E7 (Gigi, 30 Dec 2026): no ending, the last frame runs into the first
 LONG = st.get("format") == "long"   # 16:9 long-form: bigger images, no whoosh on every cut, no NEXT card, 16:9 maps
 
 
@@ -113,6 +114,20 @@ for s in st["shots"]:
     if s.get("hit") == "big": flashes.append(o["t"]); shakes.append(o["t"])
     shots.append(o); cuts.append((o["t"], s.get("hit"), s.get("whoosh", not LONG)))
 shots.sort(key=lambda x: x["t"])
+if LOOP:   # the last shot lands exactly on the first frame, still moving the way shot 1 starts to move: no seam, no stop
+    a, z = shots[0], shots[-1]
+    if z["img"] != a["img"] or z.get("kind") == "map": raise SystemExit(f"loop: the last shot must show '{a['img']}' like shot 1 (it shows '{z['img']}')")
+    if len(shots) < 3: raise SystemExit("loop: a Short needs at least 3 shots")
+    k = min(1.6, max(0.3, (tl["duration"] - z["t"]) / max(0.4, shots[1]["t"] - a["t"])))
+    r = max(0.9, min(1.1, (a["from"][2] / a["to"][2]) ** k))
+    z["from"] = [round(a["from"][i] - (a["to"][i] - a["from"][i]) * k, 4) for i in (0, 1)] + [round(max(a["from"][2] * r, min(1.5, a["from"][2])), 4)]
+    z["to"] = list(a["from"])
+    for f in ("gray", "dim", "contrast", "frame", "kind", "sway"):
+        z.pop(f, None)
+        if f in a: z[f] = a[f]
+    z.pop("dolly", None)
+    if a.get("dolly"): z["dolly"] = [a["dolly"][0], a["dolly"][0]]
+    print(f"loop: the last shot ({tl['duration'] - z['t']:.1f} s) runs into shot 1")
 for a, b in zip(shots, shots[1:]):
     if b["t"] - a["t"] < 0.35: print(f"!! very short shot at {a['t']:.2f}s ({b['t'] - a['t']:.2f}s) — intended?")
 
@@ -178,8 +193,14 @@ def full_film():
 
 
 film = full_film()
-teaser = None if (LONG or film) else next_teaser()
-if film:
+teaser = None if (LONG or film or LOOP) else next_teaser()
+film_line = next((l for l in tl["lines"][:-1] if "film on our channel" in l["text"].lower()), None) if LOOP else None
+if film and LOOP:   # a looping trailer Short: the film card sits on the line that announces it, inside the story, never at the end
+    if not film_line: raise SystemExit('loop + related_long: say "The whole story is a film on our channel." before the last beat')
+    after = next(l["s"] for l in tl["lines"] if l["s"] > film_line["s"])
+    overlays.append({**film, "t0": round(film_line["s"] - 0.1, 3), "t1": round(after - 0.1, 3)})
+    print(f"FULL FILM card: {film['text']} ({film_line['s']:.1f}-{after:.1f} s)")
+elif film:
     t0 = round(tl["lines"][-1]["e"] + 0.6, 3)
     if tl["duration"] - t0 < 1.8: print(f"!! the FULL FILM card gets only {tl['duration'] - t0:.1f} s: set \"tail\": 2.6")
     overlays.append({**film, "t0": t0, "t1": tl["duration"] + 1})
@@ -189,10 +210,12 @@ elif teaser:
     if tl["duration"] - t0 < 1.2: print(f"!! the NEXT card gets only {tl['duration'] - t0:.1f} s: set \"tail\": 2.2 and re-run from step 1")
     overlays.append({"type": "next", "kicker": "NEXT", "text": teaser, "t0": t0, "t1": tl["duration"] + 1})
     print(f"NEXT card: {teaser}")
+elif LOOP: print("NEXT card: none (this Short loops)")
 elif not LONG:
     print("NEXT card: none (no teaser for the next scheduled story)")
 for f in st.get("flashes", []): flashes.append(T(f))
 nocap = [[T(a), T(b)] for a, b in st.get("nocap", [])]
+if film_line: nocap.append([round(film_line["s"] - 0.3, 3), round(film_line["e"] + 1.7, 3)])   # the card carries these words
 words = [{"line": l["id"], "words": [{"w": w["w"], "s": w["s"], "e": w["e"], **({"em": 1} if w.get("em") else {})} for w in l["words"]]}
          for l in tl["lines"]]
 sfx = [{"t": T(x["at"]), "fx": x["fx"], "gain": x.get("gain", 0.5)} for x in st.get("sfx", [])]
@@ -205,7 +228,7 @@ if "drops" in music: music["drops"] = [[T(a), T(b)] for a, b in music["drops"]]
 resolved = {"slug": slug, "format": st.get("format", "reel"), "duration": tl["duration"], "audio": f"stories/{slug}/audio.wav", "images": images, "shots": shots,
             "overlays": overlays, "flashes": sorted(flashes), "shakes": sorted(shakes), "words": words, "nocap": nocap, "maps": maps,
             "style": st.get("style", {}), "cuts": cuts, "sfx": sfx, "music": music,
-            "silent": bool(st.get("silent"))}   # FORMULAS.md F3: captions only, the narration is muted in the mix
+            "loop": LOOP, "silent": bool(st.get("silent"))}   # FORMULAS.md F3: captions only, the narration is muted in the mix
 json.dump(resolved, open(os.path.join(sdir, "build", "resolved.json"), "w"), ensure_ascii=False)
 
 # ---------- publish every built story to the studio (one composition per story: reel-<slug>) ----------

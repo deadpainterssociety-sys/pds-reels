@@ -66,7 +66,7 @@ Every proposal says which of the three it is meant to move.
    When you conclude it and EXPERIMENTS.md "## Next" has a row, propose that row as the next experiment (same id, arms and
    metric, word for word): Gigi approved it in advance, so her ✅ only starts it.
 6. The playbook's standing rules are fixed and are never proposals: true, sourced stories with one throughline; the
-   plain ending "It hangs in the …, in …"; no Vincent branding; painter dead 70+ years; English; the cover style D; the
+   no ending (every Short loops while E7 runs: FORMULAS.md "The loop"); no Vincent branding; painter dead 70+ years; English; the cover style D; the
    reels' own audio stays as it is (Gigi adds trending sounds in the apps); Gigi's dated rules in PLAYBOOK §4.
 
 ## Topic waves (every other Monday: only when `lab/waves/waves.json` exists)

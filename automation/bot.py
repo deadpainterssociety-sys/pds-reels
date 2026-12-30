@@ -69,7 +69,7 @@ def review(slug, revised=False):
     except (OSError, ValueError): pass
     cap = (f"{head}\n\n<b>{T.esc(m.get('painter', ''))}</b>, <i>{T.esc(m.get('painting', ''))}</i> ({T.esc(m.get('year', ''))})\n"
            f"📍 {T.esc(m.get('museum', ''))}, {T.esc(m.get('city', ''))}\n“{T.esc(q)}”\n"
-           f"🎣 {T.esc(st.get('hook_type', '?'))} · ⏭ NEXT card: {T.esc(nxt) if nxt else 'none'}\n\n"
+           f"🎣 {T.esc(st.get('hook_type', '?'))} · " + ("🔁 loops: the end runs into the beginning" if st.get("loop") else f"⏭ NEXT card: {T.esc(nxt) if nxt else 'none'}") + "\n\n"
            f"⏱ {dur.group(1) if dur else '?'} s · " + (f"🔇 caption Short ({st.get('formula', 'F3')})" if st.get("silent") else
            f"🗣 voice check {heard.group(1) if heard else '?'}") + f" · 🧬 {st.get('formula', 'F1')} · 📚 {len(st.get('facts', []))} sourced facts")
     T.photo(chat, os.path.join(out, "cover.jpg"), cap)

@@ -46,13 +46,14 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
 - **A test running in `EXPERIMENTS.md`?** Give each new story the arm that keeps the two arms balanced (count the
   stories that already have `"experiment": {"id": …}` for it; on a tie take A), follow that arm's instruction, and
   record `"experiment": {"id": "E1", "arm": "A"}` in story.json. Everything else stays as the playbook says.
+  **E7 (from 31 Dec 2026) has no arm A to write: every new Short is `{"id": "E7", "arm": "B"}` and loops** (FORMULAS.md, "The loop").
 - Slug: `painter-keyword` in lowercase ASCII (e.g. `caravaggio-goliath`).
 - **Trailer Shorts** (a Pinned row says "Trailer Short for `<long-slug>`"; Gigi, 21 Nov 2026): a Short that sends viewers
   to one of our long videos. Same painting as the long video on purpose: the never-repeat rule doesn't apply to it.
   Set `"related_long": "<long-slug>"`. Tell ONLY the row's one anecdote, complete in itself; never retell the film's main
-  story or give away its payoff. The line before the last is exactly "The whole story is a film on our channel." (the
-  verbal cue YouTube recommends in the last 5 s), then the usual last line; `tail` 2.6 (the end card shows the film's
-  thumbnail and title with an arrow to the link, instead of the NEXT card; still write a `teaser`). Caption: one line
+  story or give away its payoff. Say exactly "The whole story is a film on our channel." as its own line just before the
+  last beat (the build shows the film's thumbnail and title with an arrow on that line), then the last beat and the loop
+  question like in any Short; still write a `teaser`. Caption: one line
   before the closing question, "🎬 The whole story is a film on our YouTube channel: “<film title>”". Formula: F1, or F3
   when the day already has a subscriber Short. Trailers don't move the formula turn on (`plan.py next` skips them).
 
@@ -82,14 +83,15 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
 
 ### 4. Script (`lines`) — read PLAYBOOK §1 "Script and voice" again before writing
 - Shape: hook → painting revealed by 3 s → 4–7 short backstory beats in time order → back to the painting →
-  payoff that answers the cover question → **last line exactly in this form: "It hangs in the <Museum>, in <City>."**
+  payoff that answers the cover question → **the loop question, a last line that line 1 answers (FORMULAS.md, "The loop"). No
+  ending: never "It hangs in the …" (test E7, Gigi, 30 Dec 2026).**
 - **The hook (line 1) is ONE punchy line, ≤ 12 words, making a claim about the painting on screen**: "Nobody was ever
   supposed to see *this.*" Never a date or a scene-setting ("One morning in 1911…", "A woman walks into…"): week-1
   viewers swiped those away in under 2 s. Dates go in the second line.
 - `teaser` (≤ 48 characters): how the reel the day BEFORE announces this one on its silent NEXT card, e.g. "The nude the
   Inquisition investigated", "Rembrandt's masterpiece, cut to fit a wall". A plain intriguing phrase: no question mark,
   no "you won't believe", no superlatives.
-- `tail`: 2.2 (room for the NEXT card after the last line).
+- `"loop": true`, `"next": false`, `tail` 0.35 (narrated) or 0.6 (silent): the replay starts at once.
 - 130–145 spoken words. Short phrases; each phrase `[text, pause_after_s, speed]` (0.25–0.4 s between clauses,
   0.8–1.0 s after a beat lands; speed 0.9–0.97, 0.78–0.88 for words that must hit). `*word*` = italic caption.
 - Years and numbers: write digits in the text and add the spoken form to `say` ("1715": "seventeen fifteen").
@@ -105,7 +107,7 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
 - Every line must come back N/N as written (digits vs words are fine). Fix mishearings: usually a name (add `ipa`), a
   word swallowed before "…" (give it its own phrase or rephrase), or a plural ghost ("hall" heard as "halls" → rephrase).
   Audition alternatives fast: `python pipeline/try_phrase.py af_heart en-us 0.88 "variant one" "variant two"`.
-- Duration 59–69 s including the 2.2 s tail, ≈ 130–140 wpm. Too fast → add pauses / lower speed (0.90–0.92 overall); too long → cut words.
+- Duration 55–66 s (F1), ≈ 130–140 wpm. Too fast → add pauses / lower speed (0.90–0.92 overall); too long → cut words.
 - **The final voice is Google's Chirp 3 HD "Enceladus" (British, male; Gigi's pick, 12 Nov 2026)**, made at the morning build
   (`pipeline/tts_chirp.py`). Your checks here still use the fast Kokoro voice. Chirp reads plain text with its own pace:
   keep the phrase structure, pauses and per-phrase speeds as usual (they become Chirp's speaking rate); `ipa` and `respell`
@@ -138,12 +140,12 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   zoom ≥ 1.5 (and the cover at `span` ≤ 0.45) on a face, hands, an object or the damage, never breasts, buttocks or genitals; no full-painting reveal.
 - Shots (see the reference reel): close-up of the painting at 0 s → reveal (`"hit": "big"`) on the hook's key word →
   a new shot on almost every phrase → archival/backstory images (`"gray": 1` for "the past") → back to the painting in
-  colour for the payoff (`"hit": "big"` once more) → ending on a face/detail with the museum pin.
+  colour for the payoff (`"hit": "big"` once more) → last shot = shot 1's image and point, starting with the loop question.
   Pose `"<point>@<zoom>"` (z = 1 fills the 9:16 frame; z < 1 + `"frame": true` = small framed picture). Keep motion
   gentle (`from`→`to` zoom change ≤ 0.2). Don't put the caption zone (lower third) over the only face in a shot.
 - Overlays — **bare minimum (Gigi, 28 Nov 2026: too much info text "loses class and elegance")**: the captions already
   carry the words, so add text only where the eye needs it. `label` (mono caps top-left: place · year, ≤ 28
-  characters, at most 3 per reel; F4 series: one per work), `pin` (museum, on the ending), `title` (a name worth
+  characters, at most 3 per reel; F4 series: one per work), (no `pin`: test E7), `title` (a name worth
   reading; add its span to `nocap`), `ring`/`hotspot` (point at a detail), `cut` (dashed keep-line + tinted removed
   strips), `stamp` (max one per reel, usually none), `credit` (CC photos, required). `validate.py` counts labels.
 - Recordings (F3 and any reel with `music.tracks`): never a famous performer, conductor or orchestra, or a transfer of a
@@ -178,7 +180,7 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
   small scene; ≤ 0.45 for nudes, on a face). The focus lands at 60% of the frame height, under the text (`cover.at` to
   move it). Look at `out/cover.jpg`: the face is not under the question, nothing awkward is cut, it is not blurry (the
   script warns when the close-up is upscaled more than 2.4×).
-- The NEXT card: `build/resolved.json` has a `next` overlay when the next scheduled story already has a `teaser` (the
+- (Not while Shorts loop, E7.) The NEXT card: `build/resolved.json` has a `next` overlay when the next scheduled story already has a `teaser` (the
   morning build re-resolves it, so a missing card at night is normal). Check it once you see it:
   `python pipeline/preview_stills.py <slug> <duration − 0.3>`.
 
@@ -208,11 +210,11 @@ For each reel, do steps 1–10 completely before starting the next one. Budget �
 - [ ] Every narrated claim has a source in `facts`; hedges where sources hedge.
 - [ ] `meta`: painter, born, died, painting, year, museum, city, image, image_credit. `rights.creator_died` set.
 - [ ] 130–145 words, 58–68 s, every line heard N/N.
-- [ ] Last line: "It hangs in the <Museum>, in <City>."
+- [ ] Last line = an open question (≤ 10 words) that line 1 answers; last shot = shot 1's image; no pin, no NEXT card, no "It hangs in…".
 - [ ] Stills and cover looked at and clean; cover question answered by the video.
 - [ ] CC images credited (image `credit` + `credit` overlay).
 - [ ] Scheduled; STORY_QUEUE updated.
-- [ ] `hook_type` set; hook ≤ 12 words with no date; shot 1 is a colour close-up of the painting; `teaser` written; `tail` 2.2.
+- [ ] `hook_type` set; hook ≤ 12 words with no date; shot 1 is a colour close-up of the painting; `teaser` written; `loop` true, `tail` 0.35–0.6.
 - [ ] `python automation/validate.py <slug> --report-only` prints no problems (fix every one it lists, then run it again).
 The workflow then runs `automation/validate.py`: a story missing any of these is dropped automatically.
 
@@ -228,7 +230,7 @@ changed. Do not reschedule.
 ## Story file reference (`stories/<slug>/story.json`)
 
 ```
-slug, voice "af_heart", lang "en-us", speed 0.92, tail 2.2
+slug, voice "af_heart", lang "en-us", speed 0.92, loop true, tail 0.35 (silent: 0.6), next false
 hook_type "dark"|"time-gap"|"craft"|"sacred-strange"|"dark-legend"|"damage"|"hidden"     (PLAYBOOK §2)
 teaser    "≤ 48 characters, shown on the previous reel's NEXT card"
 experiment {id, arm} while a test runs (EXPERIMENTS.md)

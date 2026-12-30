@@ -3,7 +3,7 @@
  "voice": "af_heart",
  "lang": "en-us",
  "speed": 0.92,
- "tail": 2.6,
+ "tail": 0.35,
  "formula": "F1",
  "format": "reel",
  "hook_type": "craft",
@@ -312,6 +312,16 @@
    ]
   },
   {
+   "id": "film",
+   "perf": [
+    [
+     "The whole story is a film on our channel.",
+     0.6,
+     0.95
+    ]
+   ]
+  },
+  {
    "id": "again",
    "perf": [
     [
@@ -332,22 +342,12 @@
    ]
   },
   {
-   "id": "film",
+   "id": "loop",
    "perf": [
     [
-     "The whole story is a film on our channel.",
-     0.42,
-     0.95
-    ]
-   ]
-  },
-  {
-   "id": "ending",
-   "perf": [
-    [
-     "It hangs in the Uffizi Gallery, in Florence.",
+     "So why does the blood fly like *that?*",
      0.3,
-     0.95
+     0.9
     ]
    ]
   }
@@ -509,6 +509,13 @@
    "gray": 1
   },
   {
+   "at": "film-0.1",
+   "img": "judith",
+   "from": "center@1.05",
+   "to": "center@1.1",
+   "sway": 0.006
+  },
+  {
    "at": "again-0.1",
    "img": "judith",
    "from": "center@1.0",
@@ -531,17 +538,11 @@
    "kind": "image"
   },
   {
-   "at": "film-0.1",
+   "at": "loop-0.1",
    "img": "judith",
-   "from": "center@1.05",
-   "to": "center@1.1",
-   "sway": 0.006
-  },
-  {
-   "at": "ending-0.1",
-   "img": "judith",
-   "from": "jface@1.8",
-   "to": "jface@1.9"
+   "kind": "image",
+   "from": "jets@2.4",
+   "to": "jets@2.4"
   }
  ],
  "overlays": [
@@ -578,12 +579,6 @@
    "from": "pay",
    "to": "pay.12-0.05",
    "text": "GRAND DUKE COSIMO II"
-  },
-  {
-   "type": "pin",
-   "from": "ending.1",
-   "to": "ending$+0.5",
-   "text": "UFFIZI GALLERY · FLORENCE"
   }
  ],
  "music": {
@@ -716,5 +711,12 @@
   "#deadpainterssociety",
   "#galileo",
   "#womeninart"
- ]
+ ],
+ "nocap": [],
+ "loop": true,
+ "next": false,
+ "experiment": {
+  "id": "E7",
+  "arm": "B"
+ }
 }

@@ -81,6 +81,7 @@ def _at(x):
     return (ln["e"] if m.group(2) else ln["s"]) + float(m.group(3) or 0)
 
 
+LOOP, LEAD_IN = bool(rs.get("loop")), None   # E7 (30 Dec 2026): the music doesn't end, its last moment leads into its first
 side = np.zeros(len(t))   # the recordings' stereo width (L-R)/2; `music` is the mono mid. Everything below that shapes the
                           # mid shapes the side too, and it is added back at the very end (25 Dec 2026: real stereo music;
                           # on a mono speaker the mix is exactly what it was)
@@ -94,18 +95,41 @@ if M.get("tracks"):
         if st0 == "auto":   # the first note: where the sound first passes -45 dB, minus 0.05 s (25 Dec 2026)
             env = np.sqrt(signal.fftconvolve(lr.mean(1) ** 2, np.ones(SR // 100) / (SR // 100), mode="same").clip(0))
             st0 = max(0.0, float(np.argmax(env > 10 ** (-45 / 20))) / SR - 0.05); print(f"{os.path.basename(tr['file'])}: first note at {st0:.2f} s")
-        lr = lr[int(float(st0) * SR):]
+        if LOOP and _at(tr["from"]) < 0.05 and (tr.get("to") is None or _at(tr["to"]) >= D - 0.05):   # one piece over the whole loop
+            import loop_music
+            mono = lr.mean(1)
+            if tr.get("start", 0) != "auto":   # a chosen spot: slide it a little to where the end joins the start best
+                b = loop_music.best_start(mono, SR, D, float(st0))
+                if b: print(f"loop: {os.path.basename(tr['file'])} starts at {b[1]:.2f} s instead of {float(st0):.2f} s (joins itself best there)"); st0 = b[1]
+            q = lambda s: 20 * np.log10(np.sqrt(np.mean(mono[int(s * SR):int((s + 1.2) * SR)] ** 2)) + 1e-6) if int((s + 1.2) * SR) <= len(mono) else -120
+            jump = lambda s: q(s + D - 1.2) - q(s)
+            if tr.get("start", 0) == "auto" and abs(jump(float(st0))) > 7:   # a quiet opening under a loud end: start later in the piece
+                b = loop_music.open_start(mono, SR, D, float(st0))
+                if b: print(f"loop: {os.path.basename(tr['file'])} jumps {jump(float(st0)):+.0f} dB from end to start, so it starts at {b[1]:.2f} s instead"); st0 = b[1]
+            if abs(jump(float(st0))) > 7: print(f"!! loop: the music jumps {jump(float(st0)):+.0f} dB from its end to its start, the replay will be heard as a restart: python pipeline/loop_music.py {tr['file']} {D:.1f}")
+        i_st = int(float(st0) * SR); before = lr[max(0, i_st - int(0.45 * SR)): i_st]   # what the recording plays just before our start
+        lr = lr[i_st:]
         a, w = lr.mean(1), (lr[:, 0] - lr[:, 1]) / 2
-        lufs = pyln.Meter(SR).integrated_loudness(a[: SR * 120] if len(a) > SR * 120 else a)
+        lufs = pyln.Meter(SR).integrated_loudness(a[: int(D * SR)] if LOOP and len(a) > D * SR else a[: SR * 120] if len(a) > SR * 120 else a)
         g = 10 ** ((-23.0 - lufs + float(tr.get("gain_db", 0))) / 20); a = a * g; w = w * g          # every recording at the same loudness
         t0 = _at(tr["from"]); t1 = min(D, _at(tr["to"]) if tr.get("to") is not None else D)
         n = max(0, min(len(a), int((t1 - t0) * SR))); a = a[:n]; w = w[:n]
         fi, fo = int(float(tr.get("fade_in", 2.5)) * SR), int(float(tr.get("fade_out", 4)) * SR)
+        if LOOP and t0 < 0.05: fi = min(fi, int(0.02 * SR)); LEAD_IN = (before.mean(1) * g, (before[:, 0] - before[:, 1]) / 2 * g) if len(before) else None
+        if LOOP and t1 >= D - 0.05: fo = 0
+        if LOOP and t1 >= D - 0.05 and n < int((t1 - t0) * SR) - SR // 10: print(f"!! loop: the recording runs out {(t1 - t0) - n / SR:.1f} s before the end: start it earlier or loop a longer piece")
         for x in (a, w):
             if fi and n: x[:min(fi, n)] *= np.linspace(0, 1, min(fi, n))
             if fo and n: x[-min(fo, n):] *= np.linspace(1, 0, min(fo, n))
         i0 = int(t0 * SR); music[i0:i0 + n] += a[: len(music) - i0]; side[i0:i0 + n] += w[: len(side) - i0]
         print(f"track {os.path.basename(tr['file'])}: {t0:.1f}-{t0 + n / SR:.1f} s")
+    if LOOP:
+        loud = lambda x: float(np.sqrt(np.mean(np.square(x)))) if len(x) else 0.0
+        if LEAD_IN is not None and len(LEAD_IN[0]) > SR // 5 and loud(LEAD_IN[0]) > 0.15 * loud(music):   # crossfade into the bar before our start
+            n = len(LEAD_IN[0]); x = np.linspace(0, np.pi / 2, n)
+            music[-n:] = music[-n:] * np.cos(x) + LEAD_IN[0] * np.sin(x); side[-n:] = side[-n:] * np.cos(x) + LEAD_IN[1] * np.sin(x); print(f"loop: music crossfades into its own start ({n / SR:.2f} s)")
+        else:   # the piece starts from silence: stop on the breath before the first note
+            n = int(0.12 * SR); k = np.linspace(1, 0, n); music[-n:] *= k; side[-n:] *= k; print("loop: music cuts to its first note")
     music *= 10 ** (23.0 / 20) / 10; side *= 10 ** (23.0 / 20) / 10   # back to roughly the pad's scale (peak ~1 for a -23 LUFS piano)
     if "drop" in sec and not M.get("pad"): k = 1 - 0.95 * mask(*sec["drop"], 0.25); music *= k; side *= k       # the silences stay silent
     if M.get("heartbeat") and not M.get("pad"):                                                 # and the heartbeats stay
@@ -141,7 +165,7 @@ else:
     duck = S.duck_env(v, M.get("duck_db", -10), rel=float(M.get("duck_release", 1.0 if long else 0.35)), hold=float(M.get("duck_hold", 0.7 if long else 0.0)))
     side *= 10 ** (M.get("music_db", -12) / 20) * duck
     mix = v + music * 10 ** (M.get("music_db", -12) / 20) * duck + fx * 10 ** (M.get("fx_db", -6.5) / 20)
-fade = int(0.8 * SR); mix[-fade:] *= np.linspace(1, 0, fade); side[-fade:] *= np.linspace(1, 0, fade)
+fade = int((0.01 if LOOP else 0.8) * SR); mix[-fade:] *= np.linspace(1, 0, fade); side[-fade:] *= np.linspace(1, 0, fade)
 g = 10 ** ((-14.0 - pyln.Meter(SR).integrated_loudness(mix)) / 20); mix *= g; side *= g   # measured on the mono mix, as before
 soft = lambda x: np.where(np.abs(x) > 0.7, np.sign(x) * (0.7 + 0.28 * np.tanh((np.abs(x) - 0.7) / 0.28)), x)   # soft clip
 L, R = soft(mix + side), soft(mix - side)
