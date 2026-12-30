@@ -618,3 +618,107 @@ n = 28. To watch next: the "Europe vs Asia" comparisons, 10–12 s, five breakou
 Compilation "The Mona Lisa's Hidden Twin" (1.4M · 95× · 51 s; the Prado copy).
 Ours: F5 median at 72 h is 1,107 with the stalled Medusa (n = 9). El Greco (107 %) and Fouquet (103 %) are watched past their
 own length without an echo ending, which weakens the case for the 24 Dec proposal.
+
+## 2026-12-30 — seventh safari (scheduled, watched in the built-in browser)
+
+Search (Data API, last 60 days, 625 units) found 48 breakouts; most already studied or not storytelling (the airline ad,
+8 Samita "Rate this painting", 4 "Europe vs Asia" memes, a Minecraft "painting" horror clip, a nude-photo shoot, acrylic
+markers, Artelic news and sculpture). New this week: **Some Stories** (@SomeStoriesByLina, 4.9k subs, median Short 48k),
+which has 9 breakouts in the window and was never in this notebook. Watched 5 new ones plus 1 from "To watch next" (Art
+After Dark's Bruegel), muted (frame sheet + 4 large frames; no transcript came through, so voices are read from the
+burned-in captions and YouTube's auto-captions on screen). Some Stories' Vantablack Short is about living artists: watched
+for the channel's method, not counted.
+
+| Short | channel (subs, median Short) | views | × median | length | voice | frame 1 |
+|---|---|---|---|---|---|---|
+| The Mona Lisa's Hidden Twin (Prado copy) | Thinking Bigger Compilation (3.1k, 20k) | 2.2M | 107× | 51 s | voice-over, one-word captions | the Louvre Mona Lisa in its glass case + "This is not what the Mona Lisa really looks like" |
+| These paintings shouldn't look this modern… | Some Stories (4.9k, 48k) | 1.46M | 31× | 22 s | none, music; two-line cards | Bloch's *In a Roman Osteria* (the side-eye) + "These paintings shouldn't look this modern…" |
+| Paintings vs reality! (Queen Victoria) | Artelic (1.7k, 33k) | 849k | 26× | 21 s | none, a French pop song; two labels | Winterhalter's coronation portrait + "Queen Victoria: Art VS Real Life" |
+| The Dark Side of Da Vinci's Last Supper | Toaster Tales (20k, 20k) | 566k | 28× (in 1 day) | 41 s | voice-over, one-word sticker captions | an AI cartoon Leonardo at his easel + "When Leonardo da Vinci began…" |
+| She's Cheating on Him, and He's Wearing the Proof (Bruegel, *Netherlandish Proverbs*) | Art After Dark (1.7k, ~4.3k over its last 15) | 63k | ~15× | 41 s | voice in fragments + 1–3-word captions | the woman hanging the blue cloak on her husband + "This woman is cheating on her husband." |
+| The Most Petty War in Art History (Kapoor vs Semple, Vantablack) | Some Stories | 5.5M | 116× | 22 s | captions (sentence cards, one word in CAPS) | Kapoor beside his black void + "This greedy artist literally BANNED a color" (living artists: not counted) |
+
+Per Short:
+- **The Mona Lisa's Hidden Twin** — premise: the Prado's copy shows her as she looked; the Louvre's is the faded one.
+  The Louvre painting in its case (0–3 s) → the Prado copy, bright, "what's under the sleeves" → the Louvre restorers
+  can't clean theirs ("too fragile", a swab over the cracked face) → the Prado's was dismissed as a flat copy with a black
+  background → restorers wiped the black off ("it off") → **split screen, Louvre on top and Prado below, the same detail
+  aligned**: the eyes, the eyebrows, the hands, then the same corrected finger outlined in red on both ("Every change… A
+  copyist wouldn't…") → two easels side by side: it was painted next to Leonardo, at the same time → "agreed: she really
+  looked [like this]. The famous one in the Louvre is the faded one." over the cracked Louvre face. A cut every ~4 s; the
+  images are partly AI-made scenes (the museum room, the easels). The ending restates the opening claim (an echo of the
+  idea, not of the words). Why: VVSA from a claim against the most famous painting on Earth, true and checkable; AVD from
+  the split screens (the eye compares, and keeps comparing); 107× on a 3k channel, 8 days old.
+- **These paintings shouldn't look this modern** — 8 works, ~2.5 s each, each card = the year + a 2–4-word modern
+  comparison: "1790 · Not a modern doodle", "1917 · Pure Pinterest energy" (Schiele), "1650 · 17th-century pimple patches",
+  "1968 · Not a video game", "1918 · Not an album cover", "1888 · Pure meme energy", "1st century AD · Painted from life"
+  (a Fayum portrait, the oldest last). No story, no payoff beyond the oldest one; the description lists every work. It is
+  Past Cover's "then vs now" turned into a list: the viewer's job is to be surprised by the date.
+- **Paintings vs reality (Victoria)** — "Art VS Real Life": 7 painted portraits (~1.5 s each, label "In Art:"), then 6
+  photographs ("In Real Life:"), ending on the old widow. No words beyond the labels; a commercial French song (not for
+  us). The same idea as Historix Cyma's 40× Victoria Short (24 Dec), shorter and without voice. Description asks "Which one
+  surprised you the most?".
+- **The Dark Side of Da Vinci's Last Supper** — the old legend (one model sat for Jesus and, years later, as a ruined
+  man, for Judas: "you've chosen me to be the face of Judas"), told as fact over AI-cartoon scenes; ends on a finger
+  pointing at Judas in the fresco, the twist being the last word ("Judas."). Not for us twice: the images are invented and
+  the legend is unsourced. The pattern that still counts: the story ends on the reveal word, no coda.
+- **She's Cheating on Him (Bruegel)** — the same method as their Bronzino: 3-word fragments ("This woman is / cheating on
+  her / husband. / And he's wearing the / proof."), the detail first, the meaning second, then "And that's just one." →
+  the whole painting ("Acted out.") → proverb by proverb, each a joke in the present tense ("Fire in one hand. Water in
+  the other. We've all dated her.") → the woman tying the devil to a pillow, "she's so stubborn she could beat the devil
+  himself. **Respect.**" No echo this time; a one-word verdict ends it. The description sends to their 8-minute film.
+  Their other Shorts since the Bronzino sit at 2–63k: the 915× did not carry the channel, so it was the topic (a mother's
+  kiss), not the telling. Note: our own `bruegel-blue-cloak` (F2) tells the same detail.
+- **Kapoor vs Semple (not counted)** — Some Stories' method in one Short: stacked images (two per frame, top and bottom),
+  one sentence per card with ONE word in capitals ("BANNED"), a feud in 5 escalating moves (bought the black → the pinkest
+  pink "for everyone except Kapoor" → his middle finger dipped in it → glitter made of crushed glass → "Warning Kapoor:
+  don't dip your finger here"), 22 s, ends on the last move.
+
+Patterns (n = 33 art-history Shorts studied by eye, seven safaris; living artists, re-uploads and the smiley not counted):
+- Length 6–170 s, median ≈ 30 s; 20 of 33 ≤ 37 s.
+- Frame 1 states the premise or dares the viewer about the image on screen: 30/33 (the AI Leonardo opens on a scene and
+  is the exception that still broke out, on the legend's fame).
+- NEW, the strongest this week — **two versions, compared**: the famous image against another version of it (the Prado
+  copy against the Louvre original; painted Victoria against photographed Victoria twice; painting against modern habit
+  in Past Cover's pregnancy Short; "1917 · Pure Pinterest energy"). 5/33, all ≥ 26× (Mona Lisa twin 107×, Past Cover 89×,
+  Historix Cyma 40×, Some Stories 31×, Artelic 26×). The eye's job is to compare, and comparing holds it (AVD); the claim
+  "this is not what X really looks like" is checkable at a glance (VVSA). Only the Mona Lisa twin puts both in ONE frame
+  (a horizontal split screen, the same detail aligned), and it is the one that also tells a full, true story.
+- One painting (or one painting and its twin) for the whole Short: 17/33.
+- The echo ending: 4/33 (the Mona Lisa twin restates its opening claim). Art After Dark's Bruegel has none, so it is not
+  that channel's habit; with El Greco and Fouquet past 100 % without it (28 Dec lab), the 24 Dec proposal looks weaker.
+- Voice: no voice, music + text 18/33; voice 13/33. All three voiced ones this week break the voice into fragments or
+  single captioned words.
+- Ending on the reveal word, no coda ("Judas.", "Respect."): 2 this week; with Bronzino's "That's his mother." the
+  three voiced Shorts all end on a 1–3-word line.
+
+Not for us (noted so we don't drift): AI-made scenes and legends told as fact (Toaster Tales), commercial songs
+(Artelic), living artists (Kapoor/Semple), pure "rate/compare" lists with no story (the modern-looking paintings; it is
+a fine F3 caption idea only if each card carries a true fact, not a joke).
+
+Our own cases to watch: the Prado *Mona Lisa* (Museo del Prado, Madrid; workshop copy painted beside Leonardo, d. 1519;
+restored 2011–12) is not in our stories (we have `mona-lisa-theft`) and fits a split-screen comparison exactly. Other
+pairs the archive holds: Leonardo's two *Virgin of the Rocks* (Louvre / National Gallery), Munch's versions, a painting
+before and after restoration (Ecce Homo is post-1956 damage on a pre-1956 work: rights to check).
+
+To watch next: Some Stories' other breakouts ("How Every Guest at This Party Stood 6'7"", "The $2.5M Gold Silk Spun From
+Clam Saliva", "They Copied Kids' Makeup Sketches"): do they keep the stacked-image method?; Art After Dark "The Devil Is
+Hiding in This Face" (56k); the "Europe vs Asia" comparisons (Art, explained., 3.8M · 131×, to see the split layout);
+Realidad B's 3-minute voiced lives; Stories Behind Art's all-time top (NmhXQb4WVl8).
+
+### Proposals for the lab
+
+**ONE change: a new F3 variant, "The twin" (split screen).** For a story whose payoff is a difference between two
+versions of one image (the original and its copy, two versions by the painter, before and after a restoration, the
+painting and a photograph of the sitter), an F3 may split the 9:16 frame horizontally: the famous version on top, the
+other below, the SAME detail aligned in both halves (eyes, hands, a corrected finger) with a `ring` on the difference.
+Card 1 at 0 s, over the famous version alone: "This is not what <X> really looks like." (≤ 12 words, a claim). Then 3–4
+split cards, one detail each, tighter each time; then the reason (who painted the other one, when, why it differs); then
+the line that turns the belief ("The famous one is the faded one."); then the plain ending card over the famous version
+again (loop). F3's limits stay (35–75 words, 15–32 s); `"variant": "twin"`. Needs engine work: a `split` shot that shows
+two images (or two points of two images) in the top and bottom halves; the caption zone moves to the seam.
+Evidence: Thinking Bigger Compilation · "The Mona Lisa's Hidden Twin" · 2.2M · 107× · 51 s (the only one with a split
+screen and a full true story); Past Cover · pregnancy then vs now · 9.6M · 89× · 18 s; Historix Cyma · Victoria painting
+vs camera · 1.4M · 40× · 36 s; Some Stories · "These paintings shouldn't look this modern" · 1.46M · 31× · 22 s; Artelic ·
+"Paintings vs reality!" · 849k · 26× · 21 s. First story: the Prado *Mona Lisa* (Prado, Madrid).
+Test: the first 2 "twin" F3s against the last 4 F3s on VVSA and AVD %.
