@@ -1,0 +1,2761 @@
+{
+ "slug": "hogarth-marriage-long",
+ "format": "long",
+ "slot": "2027-01-07",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "tail": 26.0,
+ "lead": 3.0,
+ "hook_type": "dark",
+ "meta": {
+  "painter": "William Hogarth",
+  "born": 1697,
+  "died": 1764,
+  "painting": "Marriage A-la-Mode: 1, The Marriage Settlement",
+  "year": "about 1743",
+  "museum": "National Gallery",
+  "city": "London",
+  "image": "s1",
+  "image_credit": "The National Gallery, London, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1764,
+  "note": "Hogarth d. 1764, Richardson d. 1745, Morellon de la Cave and Parr 18th century: public domain. One Wellcome Collection photograph (CC BY 4.0) credited on screen and in the description. Music: Musopen, US Air Force Band and performer-released recordings (Zadok the Priest CC BY 3.0, Gymnopédie CC BY-SA 4.0): no famous performers or label transfers."
+ },
+ "say": {
+  "1741": "seventeen forty-one"
+ },
+ "ipa": {
+  "Hogarth": "hˈoʊɡɑːɹθ",
+  "Hogarth's": "hˈoʊɡɑːɹθs"
+ },
+ "chirp_say": {},
+ "lines": [
+  {
+   "id": "cold1",
+   "perf": [
+    [
+     "This man is selling his son.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "cold2",
+   "perf": [
+    [
+     "That man is buying him,",
+     0.26,
+     0.92
+    ],
+    [
+     "for his daughter.",
+     0.65,
+     0.91
+    ],
+    [
+     "The money is already on the table.",
+     1.04,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "cold3",
+   "perf": [
+    [
+     "Now look at the boy's neck.",
+     0.91,
+     0.9
+    ],
+    [
+     "Nobody in this room is looking at that black spot.",
+     1.04,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "cold4",
+   "perf": [
+    [
+     "By the last picture,",
+     0.26,
+     0.92
+    ],
+    [
+     "it will be on somebody else.",
+     0.91,
+     0.89
+    ],
+    [
+     "So who pays for this marriage?",
+     4.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c1a",
+   "perf": [
+    [
+     "Start with the man who's selling.",
+     0.52,
+     0.93
+    ],
+    [
+     "He's an earl.",
+     0.52,
+     0.92
+    ],
+    [
+     "His foot is wrapped up, because he has gout.",
+     0.52,
+     0.94
+    ],
+    [
+     "One hand is on his heart.",
+     0.39,
+     0.93
+    ],
+    [
+     "The other is pointing at his family tree.",
+     0.52,
+     0.93
+    ],
+    [
+     "It grows out of William the Conqueror.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c1b",
+   "perf": [
+    [
+     "Now look out of his window.",
+     0.52,
+     0.93
+    ],
+    [
+     "That's his new house.",
+     0.52,
+     0.93
+    ],
+    [
+     "It isn't finished.",
+     0.52,
+     0.91
+    ],
+    [
+     "He's out of money.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c1c",
+   "perf": [
+    [
+     "The man in red has plenty.",
+     0.52,
+     0.93
+    ],
+    [
+     "He's a London merchant,",
+     0.26,
+     0.94
+    ],
+    [
+     "and he wants a lord in the family.",
+     0.65,
+     0.93
+    ],
+    [
+     "The gold is in front of the earl.",
+     0.39,
+     0.94
+    ],
+    [
+     "The empty bags are on the floor.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c1d",
+   "perf": [
+    [
+     "So this isn't really a wedding.",
+     0.52,
+     0.92
+    ],
+    [
+     "It's a sale.",
+     0.78,
+     0.87
+    ],
+    [
+     "And the goods are on the sofa.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1e",
+   "perf": [
+    [
+     "Look at her.",
+     0.52,
+     0.92
+    ],
+    [
+     "She has threaded her ring onto a handkerchief,",
+     0.26,
+     0.94
+    ],
+    [
+     "and she's playing with it.",
+     0.65,
+     0.93
+    ],
+    [
+     "He has turned his back on her.",
+     0.39,
+     0.92
+    ],
+    [
+     "He's admiring himself in the mirror.",
+     0.78,
+     0.92
+    ],
+    [
+     "The only man who talks to her",
+     0.2,
+     0.93
+    ],
+    [
+     "is the lawyer.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1f",
+   "perf": [
+    [
+     "Look down.",
+     0.52,
+     0.91
+    ],
+    [
+     "Two dogs,",
+     0.26,
+     0.92
+    ],
+    [
+     "chained together at the neck.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1g",
+   "perf": [
+    [
+     "And that spot?",
+     0.65,
+     0.9
+    ],
+    [
+     "In these paintings, it means one thing.",
+     0.65,
+     0.92
+    ],
+    [
+     "Syphilis.",
+     1.04,
+     0.85
+    ],
+    [
+     "The English called it the French disease.",
+     0.52,
+     0.94
+    ],
+    [
+     "You caught it in bed,",
+     0.26,
+     0.92
+    ],
+    [
+     "and you brought it home.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c1h",
+   "perf": [
+    [
+     "Everything here has a price.",
+     0.52,
+     0.92
+    ],
+    [
+     "The title.",
+     0.39,
+     0.9
+    ],
+    [
+     "The daughter.",
+     0.39,
+     0.9
+    ],
+    [
+     "The son.",
+     0.78,
+     0.88
+    ],
+    [
+     "But nobody asks what the spot will cost.",
+     3.2,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c2a",
+   "perf": [
+    [
+     "The man who painted this didn't buy his wife.",
+     0.78,
+     0.92
+    ],
+    [
+     "He ran off with her.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2b",
+   "perf": [
+    [
+     "William Hogarth was a printmaker.",
+     0.39,
+     0.95
+    ],
+    [
+     "Her father was a famous painter,",
+     0.26,
+     0.94
+    ],
+    [
+     "and a knight.",
+     0.52,
+     0.92
+    ],
+    [
+     "They married in secret,",
+     0.26,
+     0.93
+    ],
+    [
+     "and it took her father a long time to forgive them.",
+     0.91,
+     0.93
+    ],
+    [
+     "About fourteen years later,",
+     0.26,
+     0.94
+    ],
+    [
+     "Hogarth painted the other kind of marriage.",
+     1.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2c",
+   "perf": [
+    [
+     "It's past noon.",
+     0.52,
+     0.92
+    ],
+    [
+     "She's stretching.",
+     0.39,
+     0.92
+    ],
+    [
+     "She has been up all night, playing cards,",
+     0.39,
+     0.94
+    ],
+    [
+     "and she looks very pleased with herself.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2d",
+   "perf": [
+    [
+     "He's only just come home.",
+     0.65,
+     0.92
+    ],
+    [
+     "Look at his pocket.",
+     0.52,
+     0.92
+    ],
+    [
+     "There's a woman's cap in it,",
+     0.26,
+     0.93
+    ],
+    [
+     "and the dog has smelled it.",
+     1.04,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c2e",
+   "perf": [
+    [
+     "His sword is on the floor,",
+     0.26,
+     0.93
+    ],
+    [
+     "broken.",
+     0.65,
+     0.89
+    ],
+    [
+     "And the spot is still there.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c2f",
+   "perf": [
+    [
+     "Now look at the man walking out.",
+     0.52,
+     0.93
+    ],
+    [
+     "He runs their house.",
+     0.39,
+     0.93
+    ],
+    [
+     "His hand is full of bills.",
+     0.52,
+     0.92
+    ],
+    [
+     "Exactly one of them has been paid.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c2g",
+   "perf": [
+    [
+     "The first owner of these paintings kept an old description of them.",
+     0.39,
+     0.95
+    ],
+    [
+     "His family believed it was Hogarth's own.",
+     0.65,
+     0.94
+    ],
+    [
+     "It says this couple has nothing in common",
+     0.26,
+     0.92
+    ],
+    [
+     "but a house.",
+     3.2,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3a",
+   "perf": [
+    [
+     "Then Hogarth opens a door you were never meant to open.",
+     1.17,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c3b",
+   "perf": [
+    [
+     "This is a doctor's room.",
+     0.52,
+     0.93
+    ],
+    [
+     "There's a skull on the table,",
+     0.26,
+     0.93
+    ],
+    [
+     "and a skeleton in the cupboard.",
+     0.78,
+     0.92
+    ],
+    [
+     "The husband has come about the spot.",
+     0.65,
+     0.92
+    ],
+    [
+     "And he hasn't come alone.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c3c",
+   "perf": [
+    [
+     "Look how small she is.",
+     0.91,
+     0.88
+    ],
+    [
+     "Her skirt is far too long for her.",
+     0.52,
+     0.92
+    ],
+    [
+     "She's holding a handkerchief to her mouth.",
+     0.65,
+     0.92
+    ],
+    [
+     "She's a child.",
+     0.78,
+     0.86
+    ],
+    [
+     "And she's sick.",
+     1.43,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3d",
+   "perf": [
+    [
+     "The National Gallery isn't certain she caught it from him.",
+     0.52,
+     0.94
+    ],
+    [
+     "But somebody seems to have sold her to him.",
+     1.43,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c3e",
+   "perf": [
+    [
+     "The woman with the knife is probably her mother.",
+     0.65,
+     0.93
+    ],
+    [
+     "She's furious.",
+     0.52,
+     0.91
+    ],
+    [
+     "But look at her chest.",
+     0.52,
+     0.92
+    ],
+    [
+     "Two faint letters.",
+     0.52,
+     0.91
+    ],
+    [
+     "That was the mark of a convicted prostitute.",
+     0.65,
+     0.93
+    ],
+    [
+     "And she has the spots, too.",
+     1.3,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c3f",
+   "perf": [
+    [
+     "So here is another parent,",
+     0.39,
+     0.92
+    ],
+    [
+     "and another sale.",
+     1.43,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c3g",
+   "perf": [
+    [
+     "Now look at him.",
+     0.65,
+     0.91
+    ],
+    [
+     "He's holding out a box of pills.",
+     0.52,
+     0.93
+    ],
+    [
+     "They're probably mercury,",
+     0.26,
+     0.93
+    ],
+    [
+     "and mercury could kill you before the disease did.",
+     0.78,
+     0.92
+    ],
+    [
+     "He isn't sorry.",
+     0.52,
+     0.89
+    ],
+    [
+     "He's complaining that they don't work.",
+     0.91,
+     0.91
+    ],
+    [
+     "And he's smiling.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c3h",
+   "perf": [
+    [
+     "You never see the girl again.",
+     0.65,
+     0.91
+    ],
+    [
+     "Hogarth doesn't say what happens to her.",
+     0.91,
+     0.91
+    ],
+    [
+     "You might think she's the one who pays.",
+     0.65,
+     0.92
+    ],
+    [
+     "She isn't the last.",
+     3.2,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c4a",
+   "perf": [
+    [
+     "Do you remember the lawyer?",
+     0.78,
+     0.9
+    ],
+    [
+     "He has his feet up on her sofa.",
+     1.04,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c4b",
+   "perf": [
+    [
+     "The old earl is dead.",
+     0.52,
+     0.93
+    ],
+    [
+     "His son has the title now,",
+     0.26,
+     0.93
+    ],
+    [
+     "so she is a countess.",
+     0.65,
+     0.92
+    ],
+    [
+     "The crown is right there, over her bed.",
+     0.78,
+     0.93
+    ],
+    [
+     "Her husband is nowhere.",
+     1.17,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c4c",
+   "perf": [
+    [
+     "The lawyer is offering her a ticket to a masked ball.",
+     0.65,
+     0.93
+    ],
+    [
+     "Down in the corner,",
+     0.26,
+     0.93
+    ],
+    [
+     "a boy is laughing at a statue with horns.",
+     0.52,
+     0.92
+    ],
+    [
+     "Horns meant a husband whose wife was cheating.",
+     1.3,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c4d",
+   "perf": [
+    [
+     "But the thing that matters most here is tiny.",
+     0.65,
+     0.92
+    ],
+    [
+     "It's hanging from her chair.",
+     0.65,
+     0.92
+    ],
+    [
+     "A piece of red coral,",
+     0.39,
+     0.92
+    ],
+    [
+     "for a baby to chew on.",
+     1.43,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4e",
+   "perf": [
+    [
+     "There's a child in this house.",
+     0.65,
+     0.89
+    ],
+    [
+     "You can look for it.",
+     0.52,
+     0.91
+    ],
+    [
+     "It isn't in the room.",
+     1.56,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4f",
+   "perf": [
+    [
+     "After the ball, they rent a bed.",
+     0.52,
+     0.92
+    ],
+    [
+     "Their masks are still on the floor.",
+     0.52,
+     0.92
+    ],
+    [
+     "And her husband walks in.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4g",
+   "perf": [
+    [
+     "You're too late for the fight.",
+     0.52,
+     0.92
+    ],
+    [
+     "There's blood on his shirt.",
+     0.52,
+     0.91
+    ],
+    [
+     "She's on her knees,",
+     0.26,
+     0.92
+    ],
+    [
+     "begging.",
+     0.65,
+     0.89
+    ],
+    [
+     "And the lawyer is climbing out of the window",
+     0.2,
+     0.92
+    ],
+    [
+     "in his nightshirt.",
+     1.3,
+     0.89
+    ]
+   ]
+  },
+  {
+   "id": "c4h",
+   "perf": [
+    [
+     "Behind the husband, there's a mirror.",
+     0.52,
+     0.92
+    ],
+    [
+     "It's the last one he'll ever have.",
+     0.91,
+     0.89
+    ],
+    [
+     "And the spot is still on his neck.",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c4i",
+   "perf": [
+    [
+     "He pays with his life.",
+     0.52,
+     0.9
+    ],
+    [
+     "The lawyer will hang for it.",
+     0.78,
+     0.9
+    ],
+    [
+     "So that must be the end of the bill.",
+     3.2,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5a",
+   "perf": [
+    [
+     "She goes home to her father.",
+     0.78,
+     0.91
+    ],
+    [
+     "He's rich,",
+     0.26,
+     0.92
+    ],
+    [
+     "and there's one egg on the table.",
+     0.52,
+     0.92
+    ],
+    [
+     "The dog is so hungry that it's stealing the meat.",
+     1.17,
+     0.91
+    ]
+   ]
+  },
+  {
+   "id": "c5b",
+   "perf": [
+    [
+     "Look at the floor.",
+     0.52,
+     0.91
+    ],
+    [
+     "The paper has a gallows on it.",
+     0.52,
+     0.92
+    ],
+    [
+     "They've hanged the lawyer.",
+     0.78,
+     0.9
+    ],
+    [
+     "The bottle next to it is empty.",
+     0.91,
+     0.88
+    ],
+    [
+     "It was poison.",
+     1.43,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5c",
+   "perf": [
+    [
+     "And there's her father,",
+     0.39,
+     0.92
+    ],
+    [
+     "the man who bought a lord.",
+     0.78,
+     0.91
+    ],
+    [
+     "He's holding her hand.",
+     1.3,
+     0.88
+    ],
+    [
+     "Look closer.",
+     0.78,
+     0.88
+    ],
+    [
+     "He's taking off her ring.",
+     1.56,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5d",
+   "perf": [
+    [
+     "In England then, suicide was a crime,",
+     0.39,
+     0.94
+    ],
+    [
+     "and everything you owned went to the Crown.",
+     0.65,
+     0.93
+    ],
+    [
+     "So he's getting it back,",
+     0.39,
+     0.91
+    ],
+    [
+     "while she's still breathing.",
+     1.43,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5e",
+   "perf": [
+    [
+     "Her husband has paid.",
+     0.52,
+     0.91
+    ],
+    [
+     "The lawyer has paid.",
+     0.52,
+     0.91
+    ],
+    [
+     "She has paid.",
+     0.91,
+     0.89
+    ],
+    [
+     "But there's one more person in this room.",
+     1.95,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5f",
+   "perf": [
+    [
+     "Look at the child's cheek.",
+     2.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "c5g",
+   "perf": [
+    [
+     "The same black spot.",
+     1.17,
+     0.86
+    ],
+    [
+     "Now look at the legs.",
+     0.65,
+     0.9
+    ],
+    [
+     "They're in braces.",
+     0.78,
+     0.89
+    ],
+    [
+     "This child was born with it.",
+     1.56,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c5h",
+   "perf": [
+    [
+     "The gold,",
+     0.26,
+     0.91
+    ],
+    [
+     "the title,",
+     0.26,
+     0.91
+    ],
+    [
+     "the contract:",
+     0.39,
+     0.91
+    ],
+    [
+     "it was all for this child.",
+     0.78,
+     0.9
+    ],
+    [
+     "It probably won't live.",
+     0.65,
+     0.89
+    ],
+    [
+     "The family tree stops here.",
+     1.43,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5i",
+   "perf": [
+    [
+     "Hogarth knew about unwanted children.",
+     0.52,
+     0.93
+    ],
+    [
+     "In 1741, a home for abandoned babies opened in London,",
+     0.26,
+     0.95
+    ],
+    [
+     "and he was one of its governors.",
+     0.52,
+     0.94
+    ],
+    [
+     "He and his wife even fostered some of them.",
+     0.91,
+     0.92
+    ],
+    [
+     "But on the first night, there was a rule.",
+     0.65,
+     0.92
+    ],
+    [
+     "No baby with the *French pox.*",
+     1.3,
+     0.87
+    ]
+   ]
+  },
+  {
+   "id": "c5j",
+   "perf": [
+    [
+     "Even there,",
+     0.39,
+     0.9
+    ],
+    [
+     "a child born with this spot would have been turned away.",
+     1.69,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "c5k",
+   "perf": [
+    [
+     "That old description has words for this child.",
+     0.52,
+     0.93
+    ],
+    [
+     "*The melancholy production of an unfortunate marriage.*",
+     1.56,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "c5l",
+   "perf": [
+    [
+     "So go back to the table.",
+     0.78,
+     0.9
+    ],
+    [
+     "He's still pointing at his family.",
+     0.52,
+     0.92
+    ],
+    [
+     "The boy is still looking in the mirror.",
+     1.04,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "c5m",
+   "perf": [
+    [
+     "Everyone here thinks somebody else will pay.",
+     0.91,
+     0.89
+    ],
+    [
+     "They're right.",
+     1.17,
+     0.86
+    ],
+    [
+     "Somebody will.",
+     0.91,
+     0.85
+    ],
+    [
+     "They just haven't been born yet.",
+     0.39,
+     0.82
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "s1": {
+   "file": "src/s1.jpg",
+   "commons": "File:William Hogarth - Marriage A-la-Mode 1 The Marriage Settlement.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "earl": [
+     0.79,
+     0.57
+    ],
+    "earltree": [
+     0.81,
+     0.72
+    ],
+    "tree": [
+     0.8,
+     0.86
+    ],
+    "foot": [
+     0.68,
+     0.84
+    ],
+    "house": [
+     0.76,
+     0.34
+    ],
+    "alderman": [
+     0.48,
+     0.58
+    ],
+    "gold": [
+     0.66,
+     0.68
+    ],
+    "goldbags": [
+     0.53,
+     0.78
+    ],
+    "table": [
+     0.62,
+     0.6
+    ],
+    "sofa": [
+     0.2,
+     0.58
+    ],
+    "groom": [
+     0.12,
+     0.56
+    ],
+    "neck": [
+     0.112,
+     0.526
+    ],
+    "bride": [
+     0.24,
+     0.56
+    ],
+    "ring": [
+     0.29,
+     0.65
+    ],
+    "lawyer": [
+     0.29,
+     0.5
+    ],
+    "dogs": [
+     0.12,
+     0.87
+    ],
+    "scene": [
+     0.5,
+     0.58
+    ]
+   },
+   "depth": true,
+   "long": 3840
+  },
+  "s2": {
+   "file": "src/s2.jpg",
+   "commons": "File:William Hogarth - Marriage A-la-Mode 2 The Tête à Tête.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "clock": [
+     0.92,
+     0.22
+    ],
+    "wife": [
+     0.56,
+     0.48
+    ],
+    "husband": [
+     0.87,
+     0.52
+    ],
+    "neck": [
+     0.884,
+     0.481
+    ],
+    "cap": [
+     0.9,
+     0.71
+    ],
+    "sword": [
+     0.86,
+     0.88
+    ],
+    "steward": [
+     0.13,
+     0.46
+    ],
+    "bills": [
+     0.08,
+     0.57
+    ],
+    "couple": [
+     0.7,
+     0.55
+    ]
+   },
+   "long": 3840
+  },
+  "s3": {
+   "file": "src/s3.jpg",
+   "commons": "File:William Hogarth - Marriage A-la-Mode 3 The Inspection.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "skull": [
+     0.13,
+     0.62
+    ],
+    "skeleton": [
+     0.65,
+     0.35
+    ],
+    "man": [
+     0.6,
+     0.52
+    ],
+    "neck": [
+     0.61,
+     0.512
+    ],
+    "pair": [
+     0.66,
+     0.55
+    ],
+    "girl": [
+     0.735,
+     0.54
+    ],
+    "girlwhole": [
+     0.73,
+     0.68
+    ],
+    "woman": [
+     0.44,
+     0.45
+    ],
+    "chest": [
+     0.433,
+     0.455
+    ],
+    "pills": [
+     0.48,
+     0.62
+    ],
+    "smile": [
+     0.59,
+     0.495
+    ],
+    "group": [
+     0.58,
+     0.52
+    ]
+   },
+   "long": 3840
+  },
+  "s4": {
+   "file": "src/s4.jpg",
+   "commons": "File:William Hogarth - Marriage A-la-Mode 4 The Toilette.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "lawyer": [
+     0.78,
+     0.58
+    ],
+    "crown": [
+     0.37,
+     0.24
+    ],
+    "countess": [
+     0.63,
+     0.58
+    ],
+    "ticket": [
+     0.71,
+     0.63
+    ],
+    "horns": [
+     0.86,
+     0.8
+    ],
+    "coral": [
+     0.578,
+     0.655
+    ],
+    "left": [
+     0.28,
+     0.58
+    ],
+    "room": [
+     0.5,
+     0.62
+    ]
+   },
+   "long": 3840
+  },
+  "s5": {
+   "file": "src/s5.jpg",
+   "commons": "File:William Hogarth - Marriage A-la-Mode 5 The Bagnio.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "masks": [
+     0.24,
+     0.86
+    ],
+    "husband": [
+     0.57,
+     0.46
+    ],
+    "wife": [
+     0.44,
+     0.58
+    ],
+    "window": [
+     0.28,
+     0.5
+    ],
+    "neck": [
+     0.555,
+     0.43
+    ],
+    "mirror": [
+     0.55,
+     0.41
+    ],
+    "pair": [
+     0.5,
+     0.53
+    ],
+    "door": [
+     0.9,
+     0.42
+    ]
+   },
+   "long": 3840
+  },
+  "s6": {
+   "file": "src/s6.jpg",
+   "commons": "File:William Hogarth - Marriage A-la-Mode 6 The Lady's Death.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "table": [
+     0.82,
+     0.62
+    ],
+    "dog": [
+     0.87,
+     0.61
+    ],
+    "paper": [
+     0.47,
+     0.86
+    ],
+    "father": [
+     0.17,
+     0.5
+    ],
+    "ring": [
+     0.165,
+     0.555
+    ],
+    "cheek": [
+     0.316,
+     0.54
+    ],
+    "kiss": [
+     0.32,
+     0.52
+    ],
+    "legs": [
+     0.4,
+     0.68
+    ],
+    "bottle": [
+     0.5,
+     0.885
+    ],
+    "left": [
+     0.28,
+     0.55
+    ],
+    "window": [
+     0.84,
+     0.36
+    ],
+    "nurse": [
+     0.35,
+     0.53
+    ]
+   },
+   "long": 3840
+  },
+  "pug": {
+   "file": "src/pug.jpg",
+   "commons": "File:Self-portrait with a Pug Dog (Tramp) by William Hogarth.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "thornhill": {
+   "file": "src/thornhill.jpg",
+   "commons": "File:Sir James Thornhill by Jonathan Richardson.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  "jane": {
+   "file": "src/jane.jpg",
+   "commons": "File:Mrs Jane Hogarth.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "face": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  "tyburn": {
+   "file": "src/tyburn.jpg",
+   "commons": "File:Pl. 11. The idle 'prentice executed at Tyburn - DPLA - c7050c05739c048b9752e48e288ad9b2.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "gallows": [
+     0.6,
+     0.35
+    ]
+   },
+   "long": 3840
+  },
+  "hospital": {
+   "file": "src/hospital.jpg",
+   "commons": "File:The Foundling Hospital, Holborn, London; a bird's-eye view o Wellcome M0013522.jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   },
+   "credit": "Photo: Wellcome Collection, CC BY 4.0",
+   "long": 3840
+  },
+  "foundlings": {
+   "file": "src/foundlings.jpg",
+   "commons": "File:(The Foundlings) (BM Cc,1.122).jpg",
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "s1",
+   "from": "earl@2.0",
+   "to": "earl@2.15"
+  },
+  {
+   "at": "cold2",
+   "img": "s1",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "hit": "big",
+   "kind": "image"
+  },
+  {
+   "at": "cold2.8-0.10",
+   "img": "s1",
+   "from": "table@1.6",
+   "to": "table@1.68",
+   "fade": 0.8
+  },
+  {
+   "at": "cold3-0.50",
+   "img": "s1",
+   "from": "groom@2.0",
+   "to": "groom@2.1",
+   "fade": 1.0
+  },
+  {
+   "at": "cold3.6-0.10",
+   "img": "s1",
+   "from": "neck@2.85",
+   "to": "neck@3.0",
+   "fade": 1.0
+  },
+  {
+   "at": "cold4.10-0.10",
+   "img": "s1",
+   "from": "scene@1.0",
+   "to": "scene@1.05",
+   "fade": 1.2
+  },
+  {
+   "at": "c1a",
+   "img": "s1",
+   "from": "earl@1.7",
+   "to": "earl@1.78",
+   "fade": 1.2
+  },
+  {
+   "at": "c1a.9-0.10",
+   "img": "s1",
+   "from": "foot@2.0",
+   "to": "foot@2.1",
+   "fade": 1.0,
+   "dim": -0.15
+  },
+  {
+   "at": "c1a.18+0.30",
+   "img": "s1",
+   "from": "earltree@1.5",
+   "to": "earltree@1.58",
+   "fade": 1.0
+  },
+  {
+   "at": "c1a.32-0.20",
+   "img": "s1",
+   "from": "tree@2.3",
+   "to": "tree@2.42",
+   "fade": 1.0,
+   "dim": -0.1
+  },
+  {
+   "at": "c1b",
+   "img": "s1",
+   "from": "house@2.0",
+   "to": "house@2.15",
+   "fade": 1.0,
+   "dim": -0.15
+  },
+  {
+   "at": "c1c",
+   "img": "s1",
+   "from": "alderman@1.9",
+   "to": "alderman@2.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c1c.19-0.50",
+   "img": "s1",
+   "from": "goldbags@1.6",
+   "to": "goldbags@1.7",
+   "fade": 1.0,
+   "dim": -0.1
+  },
+  {
+   "at": "c1d",
+   "img": "s1",
+   "from": "scene@1.0",
+   "to": "scene@1.04",
+   "fade": 1.0
+  },
+  {
+   "at": "c1d.9-0.20",
+   "img": "s1",
+   "from": "sofa@1.6",
+   "to": "sofa@1.66",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e",
+   "img": "s1",
+   "from": "bride@2.1",
+   "to": "bride@2.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.16-0.10",
+   "img": "s1",
+   "from": "groom@1.8",
+   "to": "groom@1.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c1e.30-0.30",
+   "img": "s1",
+   "from": "lawyer@2.1",
+   "to": "lawyer@2.2",
+   "fade": 1.0
+  },
+  {
+   "at": "c1f",
+   "img": "s1",
+   "from": "dogs@2.0",
+   "to": "dogs@2.1",
+   "fade": 1.0,
+   "dim": -0.15
+  },
+  {
+   "at": "c1g",
+   "img": "s1",
+   "from": "neck@2.4",
+   "to": "neck@2.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c1g.11-0.10",
+   "img": "s1",
+   "from": "groom@1.7",
+   "to": "groom@1.78",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h",
+   "img": "s1",
+   "from": "table@1.3",
+   "to": "table@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c1h.11-0.20",
+   "img": "s1",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.2,
+   "kind": "image"
+  },
+  {
+   "at": "c2a",
+   "img": "pug",
+   "from": "face@1.0",
+   "to": "face@1.07",
+   "fade": 1.2
+  },
+  {
+   "at": "c2b.5-0.10",
+   "img": "thornhill",
+   "from": "face@1.0",
+   "to": "face@1.06",
+   "fade": 1.0,
+   "gray": 0.8
+  },
+  {
+   "at": "c2b.14-0.10",
+   "img": "jane",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "kind": "image"
+  },
+  {
+   "at": "c2b.29-0.10",
+   "img": "s2",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "kind": "image"
+  },
+  {
+   "at": "c2c",
+   "img": "s2",
+   "from": "wife@1.7",
+   "to": "wife@1.85",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d",
+   "img": "s2",
+   "from": "husband@1.7",
+   "to": "husband@1.76",
+   "fade": 1.0
+  },
+  {
+   "at": "c2d.9-0.60",
+   "img": "s2",
+   "from": "cap@2.3",
+   "to": "cap@2.42",
+   "fade": 1.0
+  },
+  {
+   "at": "c2e-0.50",
+   "img": "s2",
+   "from": "sword@2.3",
+   "to": "sword@2.38",
+   "fade": 1.0,
+   "dim": -0.1
+  },
+  {
+   "at": "c2e.7-0.20",
+   "img": "s2",
+   "from": "neck@2.8",
+   "to": "neck@2.9",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f",
+   "img": "s2",
+   "from": "steward@1.6",
+   "to": "steward@1.68",
+   "fade": 1.0
+  },
+  {
+   "at": "c2f.11-0.10",
+   "img": "s2",
+   "from": "bills@2.5",
+   "to": "bills@2.62",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g",
+   "img": "s2",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c2g.15-0.10",
+   "img": "s2",
+   "from": "couple@1.35",
+   "to": "couple@1.43",
+   "fade": 1.0
+  },
+  {
+   "at": "c3a",
+   "img": "s3",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.2,
+   "kind": "image"
+  },
+  {
+   "at": "c3b-0.40",
+   "img": "s3",
+   "from": "skull@2.0",
+   "to": "skull@2.08",
+   "fade": 1.0,
+   "dim": -0.2
+  },
+  {
+   "at": "c3b.11-0.10",
+   "img": "s3",
+   "from": "skeleton@2.0",
+   "to": "skeleton@2.08",
+   "fade": 1.0,
+   "dim": -0.3
+  },
+  {
+   "at": "c3b.20+0.10",
+   "img": "s3",
+   "from": "man@1.9",
+   "to": "man@1.98",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c-0.30",
+   "img": "s3",
+   "from": "girlwhole@1.3",
+   "to": "girlwhole@1.38",
+   "fade": 1.0
+  },
+  {
+   "at": "c3c.13-0.10",
+   "img": "s3",
+   "from": "girl@2.2",
+   "to": "girl@2.32",
+   "fade": 1.0
+  },
+  {
+   "at": "c3d",
+   "img": "s3",
+   "from": "group@1.2",
+   "to": "group@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c3e",
+   "img": "s3",
+   "from": "woman@1.7",
+   "to": "woman@1.8",
+   "fade": 1.0
+  },
+  {
+   "at": "c3e.11-0.10",
+   "img": "s3",
+   "from": "chest@2.7",
+   "to": "chest@2.85",
+   "fade": 1.0,
+   "dim": -0.1
+  },
+  {
+   "at": "c3e.27-0.70",
+   "img": "s3",
+   "from": "woman@2.7",
+   "to": "woman@2.8",
+   "fade": 1.0
+  },
+  {
+   "at": "c3f",
+   "img": "s3",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g",
+   "img": "s3",
+   "from": "man@1.6",
+   "to": "man@1.66",
+   "fade": 1.0
+  },
+  {
+   "at": "c3g.11-0.10",
+   "img": "s3",
+   "from": "pills@2.3",
+   "to": "pills@2.4",
+   "fade": 1.0,
+   "dim": -0.1
+  },
+  {
+   "at": "c3g.23-0.10",
+   "img": "s3",
+   "from": "smile@2.4",
+   "to": "smile@2.6",
+   "fade": 1.0
+  },
+  {
+   "at": "c3h",
+   "img": "s3",
+   "from": "girl@1.8",
+   "to": "girl@1.88",
+   "fade": 1.0
+  },
+  {
+   "at": "c3h.13-0.10",
+   "img": "s3",
+   "from": "girl@2.1",
+   "to": "girl@2.25",
+   "fade": 1.0,
+   "gray": 0.6
+  },
+  {
+   "at": "c4a",
+   "img": "s4",
+   "from": "lawyer@1.8",
+   "to": "lawyer@1.88",
+   "fade": 1.2
+  },
+  {
+   "at": "c4b",
+   "img": "s4",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "kind": "image"
+  },
+  {
+   "at": "c4b.17-0.30",
+   "img": "s4",
+   "from": "crown@1.7",
+   "to": "crown@1.78",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c",
+   "img": "s4",
+   "from": "ticket@1.7",
+   "to": "ticket@1.78",
+   "fade": 1.0
+  },
+  {
+   "at": "c4c.11-0.10",
+   "img": "s4",
+   "from": "horns@2.2",
+   "to": "horns@2.34",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d",
+   "img": "s4",
+   "from": "countess@1.6",
+   "to": "countess@1.66",
+   "fade": 1.0
+  },
+  {
+   "at": "c4d.14-0.30",
+   "img": "s4",
+   "from": "coral@2.8",
+   "to": "coral@2.95",
+   "fade": 1.0
+  },
+  {
+   "at": "c4e",
+   "img": "s4",
+   "from": "left@1.3",
+   "to": "left@1.36",
+   "fade": 1.0
+  },
+  {
+   "at": "c4f",
+   "img": "s5",
+   "from": "masks@2.0",
+   "to": "masks@2.1",
+   "fade": 1.2,
+   "dim": -0.35
+  },
+  {
+   "at": "c4f.14-0.10",
+   "img": "s5",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "dim": -0.3,
+   "kind": "image"
+  },
+  {
+   "at": "c4g.6-0.50",
+   "img": "s5",
+   "from": "pair@1.7",
+   "to": "pair@1.82",
+   "fade": 1.0,
+   "dim": -0.3
+  },
+  {
+   "at": "c4g.16",
+   "img": "s5",
+   "from": "window@2.1",
+   "to": "window@2.2",
+   "fade": 1.0,
+   "dim": -0.4
+  },
+  {
+   "at": "c4h",
+   "img": "s5",
+   "from": "mirror@2.4",
+   "to": "mirror@2.65",
+   "fade": 1.0,
+   "dim": -0.35
+  },
+  {
+   "at": "c4h.13-0.10",
+   "img": "s5",
+   "from": "neck@2.8",
+   "to": "neck@2.92",
+   "fade": 1.0,
+   "dim": -0.35
+  },
+  {
+   "at": "c4i.5-0.10",
+   "img": "tyburn",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "fade": 1.0,
+   "dim": 0.3
+  },
+  {
+   "at": "c5a",
+   "img": "s6",
+   "from": "table@1.3",
+   "to": "table@1.4",
+   "fade": 1.2
+  },
+  {
+   "at": "c5a.16-0.30",
+   "img": "s6",
+   "from": "dog@2.3",
+   "to": "dog@2.4",
+   "fade": 1.0,
+   "dim": -0.1
+  },
+  {
+   "at": "c5b",
+   "img": "s6",
+   "from": "paper@2.2",
+   "to": "paper@2.4",
+   "fade": 1.0,
+   "dim": -0.1
+  },
+  {
+   "at": "c5b.16-0.30",
+   "img": "s6",
+   "from": "bottle@2.7",
+   "to": "bottle@2.85",
+   "fade": 1.0,
+   "dim": -0.15
+  },
+  {
+   "at": "c5c",
+   "img": "s6",
+   "from": "father@1.5",
+   "to": "father@1.56",
+   "fade": 1.0
+  },
+  {
+   "at": "c5c.14-0.20",
+   "img": "s6",
+   "from": "ring@2.6",
+   "to": "ring@2.75",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d",
+   "img": "s6",
+   "from": "father@1.7",
+   "to": "father@1.8",
+   "fade": 1.0
+  },
+  {
+   "at": "c5d.15-0.10",
+   "img": "s6",
+   "from": "left@1.9",
+   "to": "left@2.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c5e",
+   "img": "s5",
+   "from": "husband@1.6",
+   "to": "husband@1.66",
+   "fade": 1.0,
+   "gray": 0.7,
+   "dim": -0.3
+  },
+  {
+   "at": "c5e.8-0.20",
+   "img": "s6",
+   "from": "whole@1.0",
+   "to": "whole@1.03",
+   "fade": 1.0,
+   "kind": "image"
+  },
+  {
+   "at": "c5f",
+   "img": "s6",
+   "from": "cheek@2.85",
+   "to": "cheek@3.0",
+   "hit": "big"
+  },
+  {
+   "at": "c5g.4-0.10",
+   "img": "s6",
+   "from": "legs@2.4",
+   "to": "legs@2.5",
+   "fade": 1.0,
+   "dim": -0.15
+  },
+  {
+   "at": "c5g.12-0.90",
+   "img": "s6",
+   "from": "kiss@1.9",
+   "to": "kiss@1.98",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h-0.90",
+   "img": "s1",
+   "from": "table@1.5",
+   "to": "table@1.56",
+   "fade": 1.0,
+   "gray": 0.5
+  },
+  {
+   "at": "c5h.6+0.20",
+   "img": "s6",
+   "from": "nurse@1.5",
+   "to": "nurse@1.56",
+   "fade": 1.0
+  },
+  {
+   "at": "c5h.17-1.00",
+   "img": "s1",
+   "from": "tree@1.8",
+   "to": "tree@1.88",
+   "fade": 1.0,
+   "dim": -0.1
+  },
+  {
+   "at": "c5i-0.60",
+   "img": "pug",
+   "from": "face@1.2",
+   "to": "face@1.26",
+   "fade": 1.0
+  },
+  {
+   "at": "c5i.5-0.10",
+   "img": "hospital",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0,
+   "dim": 0.2
+  },
+  {
+   "at": "c5i.16-0.10",
+   "img": "foundlings",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "fade": 1.0,
+   "dim": 0.2
+  },
+  {
+   "at": "c5i.31-0.10",
+   "img": "hospital",
+   "from": "center@1.4",
+   "to": "center@1.48",
+   "fade": 1.0,
+   "dim": 0.3,
+   "gray": 1
+  },
+  {
+   "at": "c5j",
+   "img": "s6",
+   "from": "cheek@2.0",
+   "to": "cheek@2.12",
+   "fade": 1.0
+  },
+  {
+   "at": "c5k",
+   "img": "s6",
+   "from": "left@1.2",
+   "to": "left@1.28",
+   "fade": 1.0
+  },
+  {
+   "at": "c5l-1.00",
+   "img": "s1",
+   "from": "earltree@1.2",
+   "to": "earltree@1.3",
+   "fade": 1.2
+  },
+  {
+   "at": "c5l.13-0.80",
+   "img": "s1",
+   "from": "groom@1.9",
+   "to": "groom@2.0",
+   "fade": 1.0
+  },
+  {
+   "at": "c5m",
+   "img": "s1",
+   "from": "table@1.2",
+   "to": "table@1.26",
+   "fade": 1.0
+  },
+  {
+   "at": "c5m.9-0.10",
+   "img": "s1",
+   "from": "neck@2.1",
+   "to": "neck@2.22",
+   "fade": 1.0
+  },
+  {
+   "at": "c5m$+0.60",
+   "img": "s1",
+   "from": "whole@1.0",
+   "to": "whole@1.04",
+   "fade": 1.6,
+   "kind": "image"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "from": "cold4$+0.20",
+   "to": "cold4$+2.30",
+   "kicker": "WILLIAM HOGARTH · ABOUT 1743",
+   "text": "Marriage A-la-Mode"
+  },
+  {
+   "type": "chapter",
+   "from": "cold4$+3.20",
+   "to": "c1a+1.60",
+   "kicker": "CHAPTER I",
+   "text": "The Sale"
+  },
+  {
+   "type": "chapter",
+   "from": "c1h$+0.35",
+   "to": "c2a+1.60",
+   "kicker": "CHAPTER II",
+   "text": "The Morning After"
+  },
+  {
+   "type": "chapter",
+   "from": "c2g$+0.35",
+   "to": "c3a+1.60",
+   "kicker": "CHAPTER III",
+   "text": "The Girl"
+  },
+  {
+   "type": "chapter",
+   "from": "c3h$+0.35",
+   "to": "c4a+1.60",
+   "kicker": "CHAPTER IV",
+   "text": "The Ticket"
+  },
+  {
+   "type": "chapter",
+   "from": "c4i$+0.35",
+   "to": "c5a+1.60",
+   "kicker": "CHAPTER V",
+   "text": "The Last Bill"
+  },
+  {
+   "type": "lower",
+   "from": "c2b.14+0.30",
+   "to": "c2b.29-0.40",
+   "text": "Jane Hogarth",
+   "sub": "PORTRAIT BY HER HUSBAND"
+  },
+  {
+   "type": "label",
+   "from": "c2b.29+1.20",
+   "to": "c2c-0.20",
+   "text": "SCENE 2 OF 6"
+  },
+  {
+   "type": "label",
+   "from": "c3b+0.40",
+   "to": "c3b.11-0.30",
+   "text": "SCENE 3 OF 6"
+  },
+  {
+   "type": "label",
+   "from": "c4b+0.60",
+   "to": "c4b.17-0.60",
+   "text": "SCENE 4 OF 6"
+  },
+  {
+   "type": "label",
+   "from": "c4f.14+0.60",
+   "to": "c4g-0.20",
+   "text": "SCENE 5 OF 6"
+  },
+  {
+   "type": "label",
+   "from": "c5a.8+0.40",
+   "to": "c5a.16-0.60",
+   "text": "SCENE 6 OF 6"
+  },
+  {
+   "type": "label",
+   "from": "c5i.5+0.60",
+   "to": "c5i.16-0.40",
+   "text": "THE FOUNDLING HOSPITAL"
+  },
+  {
+   "type": "credit",
+   "from": "c5i.5+0.60",
+   "to": "c5i.16-0.40",
+   "text": "Photo: Wellcome Collection, CC BY 4.0"
+  },
+  {
+   "type": "quote",
+   "from": "c5k.8-0.10",
+   "to": "c5k$+0.90",
+   "text": "…her child, the melancholy production of an unfortunate marriage.",
+   "sub": "FROM THE FIRST OWNER'S PAPERS"
+  },
+  {
+   "type": "end",
+   "from": "c5m$+5.90",
+   "to": "c5m$+25.90",
+   "kicker": "NEXT",
+   "text": ""
+  }
+ ],
+ "sfx": [
+  {
+   "at": "cold4$+3.20",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c1h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c2g$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c3h$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  },
+  {
+   "at": "c4i$+0.35",
+   "fx": "impact",
+   "gain": 0.2
+  }
+ ],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -8.0,
+  "duck_db": -7,
+  "fx_db": -12,
+  "transpose": 0,
+  "bar": 5.5,
+  "tracks": [
+   {
+    "file": "src/music/zadok.oga",
+    "commons": "File:Handel - Zadok the Priest, HWV 258 (St Matthew's Concert Choir).oga",
+    "from": 0,
+    "to": "cold4$",
+    "start": 66.0,
+    "gain_db": 9,
+    "fade_in": 0.05,
+    "fade_out": 0.6,
+    "credit": "Handel, Zadok the Priest · St Matthew's Concert Choir, CC BY 3.0"
+   },
+   {
+    "file": "src/music/zadok.oga",
+    "commons": "File:Handel - Zadok the Priest, HWV 258 (St Matthew's Concert Choir).oga",
+    "from": "cold4$+0.05",
+    "to": "c1a+2.00",
+    "start": 96.3,
+    "gain_db": -2,
+    "fade_in": 0.05,
+    "fade_out": 3.0,
+    "credit": "Handel, Zadok the Priest · St Matthew's Concert Choir, CC BY 3.0"
+   },
+   {
+    "file": "src/music/winter2.ogg",
+    "commons": "File:The Modena Chamber Orchestra - Vivaldi's Winter, RV 297 - II. Largo.ogg",
+    "from": "cold4$+3.00",
+    "to": "c2a+1.50",
+    "start": 0.9,
+    "gain_db": 10,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Vivaldi, Winter: II. Largo · The Modena Chamber Orchestra, Musopen, public domain"
+   },
+   {
+    "file": "src/music/morning.flac",
+    "commons": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (Musopen Symphony).flac",
+    "from": "c1h$-0.50",
+    "to": "c3a+1.50",
+    "start": 0,
+    "gain_db": 3,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Grieg, Morning Mood · Musopen Symphony, public domain"
+   },
+   {
+    "file": "src/music/gymno1.flac",
+    "commons": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
+    "from": "c2g$-0.50",
+    "to": "c4a+1.50",
+    "start": 0,
+    "gain_db": 0,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Satie, Gymnopédie No. 1 · Michael Laucke (guitar), CC BY-SA 4.0"
+   },
+   {
+    "file": "src/music/anitra.flac",
+    "commons": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - III. Anitra's Dance (Musopen Symphony).flac",
+    "from": "c3h$-0.50",
+    "to": "c4f+1.00",
+    "start": 5.1,
+    "gain_db": 11,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Grieg, Anitra's Dance · Musopen Symphony, public domain"
+   },
+   {
+    "file": "src/music/summer3.ogg",
+    "commons": "File:The Modena Chamber Orchestra - Vivaldi's Summer, RV 315 - III. Presto.ogg",
+    "from": "c4e$-0.60",
+    "to": "c5a+1.50",
+    "start": 1.0,
+    "gain_db": -2,
+    "fade_in": 2.0,
+    "fade_out": 3.0,
+    "credit": "Vivaldi, Summer: III. Presto (the storm) · The Modena Chamber Orchestra, Musopen, public domain"
+   },
+   {
+    "file": "src/music/nocturne20.flac",
+    "commons": "File:Chopin - Nocturne No. 20 in C-sharp minor, B. 49 (Frank Levy).flac",
+    "from": "c4i$-0.50",
+    "to": "c5f-1.00",
+    "start": 0.95,
+    "gain_db": 0,
+    "fade_in": 2.0,
+    "fade_out": 0.8,
+    "credit": "Chopin, Nocturne No. 20 in C-sharp minor · Frank Levy, Musopen, public domain"
+   },
+   {
+    "file": "src/music/air.mp3",
+    "commons": "File:Air - Air Force Strings - United States Air Force Band.mp3",
+    "from": "c5f$+0.05",
+    "start": 3.95,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 8.0,
+    "credit": "Bach, Air on the G String · Air Force Strings, United States Air Force Band, public domain"
+   }
+  ],
+  "drops": [
+   [
+    "cold4.10-0.80",
+    "cold4$"
+   ],
+   [
+    "c3c-0.80",
+    "c3c"
+   ],
+   [
+    "c5f-1.00",
+    "c5f"
+   ]
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Marriage A-la-Mode, six paintings by William Hogarth (1697–1764), about 1743, National Gallery, London (NG113–118): the earl marries his son to a rich alderman's daughter for ready cash",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-1-the-marriage-settlement ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "The earl has gout (bandaged foot), one hand on his chest, the other pointing to a family tree that goes back to William the Conqueror",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-1-the-marriage-settlement ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "The new house seen through the window is unfinished; the earl 'has spent his whole fortune, and has not sufficient to finish the same'",
+   "source": "https://www.gutenberg.org/ebooks/51978 ; https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-1-the-marriage-settlement"
+  },
+  {
+   "claim": "The bride's father is a rich Alderman of the City of London (red coat, gold chain) who wants a noble alliance; the cash has been emptied from the money bags onto the table",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-1-the-marriage-settlement ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "The bride plays with her ring on a handkerchief; the viscount turns away and admires himself in a mirror; the lawyer, Silvertongue, whispers to her",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-1-the-marriage-settlement ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "Two dogs chained together at the couple's feet stand for the marriage",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-1-the-marriage-settlement ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "The large black spot on the groom's neck indicates syphilis, known as the French disease",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-1-the-marriage-settlement ; https://hekint.org/2017/01/24/a-night-with-venus-a-lifetime-with-mercury-syphilis-among-the-british-aristocracy-in-william-hogarths-marriage-a-la-mode/"
+  },
+  {
+   "claim": "Hogarth, trained as an engraver, married Jane, daughter of the painter Sir James Thornhill, privately on 23 March 1729 without her father's consent; he was reconciled only after some time",
+   "source": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Hogarth,_William_(1697-1764) ; https://www.cambridge.org/core/product/B6847063F5F6FF0D96E8BACC2A4611E0/core-reader"
+  },
+  {
+   "claim": "Scene 2: it is past noon by the clock; the wife stretches after a night of cards and looks smug; the husband has only just come home",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-2-the-tete-a-tete ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "A dog sniffs at a woman's cap in the husband's pocket; his sword is broken; the black spot is on his neck",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-2-the-tete-a-tete ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "The steward leaves with a handful of unpaid bills and one single receipt",
+   "source": "https://www.gutenberg.org/ebooks/51978 ; https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-2-the-tete-a-tete"
+  },
+  {
+   "claim": "A description of the paintings was found among the papers of their first owner, Mr Lane; his family believed it to be Hogarth's own explanation (its editor thought it more probably made up from his remarks). 'Such husbands and wives have nothing in common but a house'",
+   "source": "https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "Scene 3: a doctor's consulting room with a pitted skull on the table and a skeleton in the cupboard; the viscount has come about his disease with a sickly little girl",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-3-the-inspection ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "The girl is 'a sickly looking little girl' whose skirt is far too long for her; it is 'far from certain' that he infected her",
+   "source": "https://www.nationalgallery.org.uk/paintings/NG115 ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "The older woman is probably the girl's mother and procuress; the tattooed letters FC on her chest mark a convicted prostitute; the black spots show that she is infected too; she unclasps a knife",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-3-the-inspection ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "He holds out a pill box as if complaining that the pills don't work; the pills were probably mercury, whose side effects could kill the patient before the disease did",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-3-the-inspection ; https://hekint.org/2017/01/24/a-night-with-venus-a-lifetime-with-mercury-syphilis-among-the-british-aristocracy-in-william-hogarths-marriage-a-la-mode/"
+  },
+  {
+   "claim": "Scene 4: the old earl has died, the wife is now a countess, with a coronet over her bed; Silvertongue lounges on the sofa and offers her a ticket to a masquerade",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-4-the-toilette ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "A page boy laughs at the antlers of a statue of Actaeon, the sign of the cuckold",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-4-the-toilette"
+  },
+  {
+   "claim": "A coral baby's teether hangs from the countess's chair: she has a child, who doesn't appear until the last scene",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-4-the-toilette ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "Scene 5: after the masquerade the lovers take a room in a bagnio (masks on the floor); the earl bursts in and is fatally wounded; the countess kneels; Silvertongue escapes through the window in his nightshirt; the spot is still on the earl's neck and a mirror hangs behind his head",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-5-the-bagnio ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "Scene 6: back in her father's house the countess has taken laudanum; the bottle lies empty beside a broadsheet with the gallows where Silvertongue was hanged; a boiled egg is on the table and a starved dog gnaws a pig's head",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-6-the-lady-s-death ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "Her father takes the ring from the finger of his dying daughter: suicide was a crime and a suicide's possessions were forfeited to the Crown until 1822",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-6-the-lady-s-death ; https://www.gutenberg.org/ebooks/51978"
+  },
+  {
+   "claim": "The child has a black spot on its cheek and legs in surgical boots and braces: congenital syphilis; it is unlikely to live, which ends the family line of the first scene",
+   "source": "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-6-the-lady-s-death ; https://hekint.org/2017/01/24/a-night-with-venus-a-lifetime-with-mercury-syphilis-among-the-british-aristocracy-in-william-hogarths-marriage-a-la-mode/"
+  },
+  {
+   "claim": "The Foundling Hospital admitted its first babies on 25 March 1741; Hogarth was a Governor from the beginning; he and his wife also fostered foundlings",
+   "source": "https://foundlingmuseum.org.uk/event/hogarths-children/ ; https://foundlingmuseum.org.uk/tokens-of-history/tokens-and-foundling-hospital/becoming-a-foundling-child/ ; https://coramstory.org.uk/explore/content/blog/admissions-to-the-foundling-hospital/"
+  },
+  {
+   "claim": "The notice for the first night: no child 'shall have the French Pox, Evil, Leprosy or Diseases of the like Nature'; children who failed the examination were sent away",
+   "source": "https://coramstory.org.uk/explore/content/blog/admissions-to-the-foundling-hospital/ ; https://foundlingmuseum.org.uk/tokens-of-history/tokens-and-foundling-hospital/becoming-a-foundling-child/"
+  },
+  {
+   "claim": "'An old servant in tears makes her kiss her child, the melancholy production of an unfortunate marriage' (the description found among Mr Lane's papers)",
+   "source": "https://www.gutenberg.org/ebooks/51978"
+  }
+ ],
+ "next": false,
+ "youtube": {
+  "titles": [
+   "This Is the Most Disturbing Wedding in Art",
+   "What Is That Black Spot on the Groom's Neck?"
+  ],
+  "description_lead": "William Hogarth's Marriage A-la-Mode (six paintings, about 1743, National Gallery, London) begins with a sale: a broke earl marries his son to the daughter of a rich London alderman. The groom has a black spot on his neck, Hogarth's sign for syphilis, and nobody in the room is looking at it. This film follows that spot through all six pictures and asks who pays for this marriage: the sick girl in the doctor's room, the husband, the lawyer Silvertongue, the bride whose father takes the ring off her finger while she dies, or somebody who wasn't born when the contract was signed. Hogarth himself had married in secret, without permission, and was a governor of London's Foundling Hospital, whose first notice, in 1741, refused any baby with the \"French Pox\".",
+  "hashtags": [
+   "#arthistory",
+   "#hogarth",
+   "#nationalgallery"
+  ],
+  "credits": [
+   "William Hogarth, Marriage A-la-Mode, 1–6, about 1743 (National Gallery, London); Self-portrait with a Pug Dog; Mrs Jane Hogarth; The Idle 'Prentice Executed at Tyburn, 1747; The Foundlings, engraved by F. Morellon de la Cave, 1739 (British Museum); Jonathan Richardson, Sir James Thornhill: public domain, via Wikimedia Commons.",
+   "The Foundling Hospital, a bird's-eye view, engraving by Nathaniel Parr: photo Wellcome Collection, CC BY 4.0, via Wikimedia Commons.",
+   "Music, via Wikimedia Commons: Handel, Zadok the Priest · St Matthew's Concert Choir, CC BY 3.0 | Vivaldi, Winter: II. Largo · The Modena Chamber Orchestra, Musopen, public domain | Grieg, Morning Mood · Musopen Symphony, public domain | Satie, Gymnopédie No. 1 · Michael Laucke (guitar), CC BY-SA 4.0 | Grieg, Anitra's Dance · Musopen Symphony, public domain | Vivaldi, Summer: III. Presto (the storm) · The Modena Chamber Orchestra, Musopen, public domain | Chopin, Nocturne No. 20 in C-sharp minor · Frank Levy, Musopen, public domain | Bach, Air on the G String · Air Force Strings, United States Air Force Band, public domain"
+  ],
+  "thumbnail": {
+   "image": "s1",
+   "focus": [
+    0.215,
+    0.545
+   ],
+   "span": 0.32,
+   "at": [
+    0.5,
+    0.5
+   ]
+  },
+  "intro_chapter": "Who Pays?",
+  "outro_chapter": "The Painting Alone",
+  "sources": [
+   "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-1-the-marriage-settlement",
+   "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-2-the-tete-a-tete",
+   "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-3-the-inspection",
+   "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-4-the-toilette",
+   "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-5-the-bagnio",
+   "https://www.nationalgallery.org.uk/paintings/william-hogarth-marriage-a-la-mode-6-the-lady-s-death",
+   "https://www.gutenberg.org/ebooks/51978",
+   "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Hogarth,_William_(1697-1764)",
+   "https://www.cambridge.org/core/product/B6847063F5F6FF0D96E8BACC2A4611E0/core-reader",
+   "https://hekint.org/2017/01/24/a-night-with-venus-a-lifetime-with-mercury-syphilis-among-the-british-aristocracy-in-william-hogarths-marriage-a-la-mode/",
+   "https://foundlingmuseum.org.uk/event/hogarths-children/",
+   "https://foundlingmuseum.org.uk/tokens-of-history/tokens-and-foundling-hospital/becoming-a-foundling-child/",
+   "https://coramstory.org.uk/explore/content/blog/admissions-to-the-foundling-hospital/"
+  ],
+  "pinned_comment": "When Hogarth finally sold these six paintings, the buyer expected a room full of noblemen. He found only Hogarth and one friend, and took all six for 120 guineas.\n\nWho do YOU think pays the most in this story? 👁️"
+ },
+ "chirp_ipa": {
+  "Hogarth": "ˈhoʊɡɑːrθ",
+  "Hogarth's": "ˈhoʊɡɑːrθs"
+ }
+}
