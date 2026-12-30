@@ -57,7 +57,7 @@ YT = {"titles": ["Goya Painted THIS on His Dining Room Wall", "Why Does This Mon
       "pinned_comment": "The plates J. Laurent took before the murals came off the walls show a Saturn who looks astonished, straight at the viewer; the eyes in the Prado today were partly repainted by the restorer.\n\nWhat do YOU see in his eyes: hunger, madness or fear? 👁️"}
 
 story = {
- "slug": "goya-saturn-long", "format": "long", "slot": "2026-12-21", "voice": "af_heart", "speed": 0.94, "tail": 26.0, "lead": 3.0,
+ "slug": "goya-saturn-long", "format": "long", "slot": "2027-01-11", "voice": "af_heart", "speed": 0.94, "tail": 26.0, "lead": 3.0,
  "hook_type": "dark", "experiment": {"id": "E4", "arm": "A"},
  "meta": {"painter": "Francisco de Goya", "born": 1746, "died": 1828, "painting": "Saturn Devouring His Son", "year": "c. 1820–1823",
           "museum": "Museo del Prado", "city": "Madrid", "image": "saturn",
