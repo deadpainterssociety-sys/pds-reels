@@ -738,3 +738,11 @@ Proposed: F3 "The twin" (P1), changed from 30 Dec: straight cuts on the same det
 has none), the loop instead of the plain ending, and only from 14 Jan, after E7's last Short. The echo ending is withdrawn: E7
 removed the ending card it was built on.
 Ours, F3 since 18 Nov (n = 23): VVSA 50.0 %, 62 % viewed, 26 % still watching at the last frame.
+
+### Second lab run, 31 Dec (numbers only)
+
+49 breakouts in the window; again no video for the 8 dossiers, so the counts stay at n = 33. Three new entries. For us: Thinking
+Bigger Compilation "She Almost Died for This Painting" (Millais's *Ophelia*, 132k · 5.8× · 50 s, published 30 Dec; the freezing
+bathtub, which our `millais-ophelia` and `millais-ophelia-long` already tell). To watch next, with their Mona Lisa twin (2.4M ·
+105×): do both open on a claim and compare? Not for us: Some Stories' "Kids' Makeup Sketches" (381k · 7.3×) and "6'7" Tall" party
+(265k · 5.1×), contemporary art. P1 (F3 "The twin") is unchanged.
