@@ -17,8 +17,8 @@ Two Shorts a day, 17:00 and 21:00, one of each kind; `python automation/plan.py 
   subscribers (0.8 per 1,000 views against 2.6 for the other formulas). F3 is never more than one Short in three.
 - **Subscriber Short: F2, F2, then F1 or F4 in turn.** Narrated. F2 converts best (3.1 per 1,000 since 18 Nov).
 - The reach Short takes 17:00 on odd dates and 21:00 on even dates, so the lab can compare the two slots.
-- E6 (F5 only, one a day) runs to 29 Dec 2026; 30 and 31 Dec are one subscriber Short a day. The lab's E6 verdict on 1 Jan
-  can change F5's share of the reach slot, not the two a day.
+- E6 (F5 only, one a day) runs to 29 Dec 2026; 30 and 31 Dec are one subscriber Short a day. E6 verdict (31 Dec): same
+  ceiling as before (median 1,107 against 1,022 views), so F5 keeps its turn in the reach slot and does not become the main format.
 - This replaces the rotation below and the 7 Dec rule ("one F3 every day").
 
 ## Rotation (until 31 Dec 2026; replaced by the daily mix)

@@ -31,7 +31,26 @@ last chord, 0: "Rembrandt painted every one himself." The last frame is the firs
   centre within 4 px median, 9 px for 90 %; radius 0 and 8 px). Always run it: it caught Holbein's globe a third too small.
 - Credits needed: Handel by St Matthew's Concert Choir (CC BY 3.0) and the three photos marked CC BY-SA in `works.json` (Sower, Giotto's angel, Black Circle).
 
-Both: `mc.py` has the shared bits; the scripts read /tmp/mc/… (sources in the private releases reel-lab-rembrandt,
+## animals/ → medieval-animals.mp4, 12.2 s (first version sent to Gigi on 31 Dec 2026, waiting for her yes)
+Gigi, 30 Dec: "a super engaging video that loops (end = beginning) of how medieval europe painted animals". Deadpan cards: "This is
+a cat." over a cat with a bearded man's face, then 21 more, all from ONE book. Four animals on 2 beats, eight on 1, ten on half
+a beat, then the cat again from further away: "And what is *this?*" The replay answers "This is a cat." Same picture, same
+framing and speed, same bar of music at the join. The eye(s) of every animal sit on 640,548.
+- The book: Jacob van Maerlant, *Der naturen bloeme* ("The Flower of Nature"), a Dutch verse encyclopedia of about 1270; this copy The Hague, KB, national
+  library, KA 16, about 1350, Flanders or Utrecht. Public domain (Commons, "Miniatures from Der naturen bloeme - KB KA 16" + the full pages).
+- **The scribe names every animal under its picture; checked on the page (31 Dec):** "Musio dat es een cat" · "Testudo dats slecke in latijn / die in
+  India so groot sijn" (a snail; in India they are so big) · "Foca dats een stier van der zee" (**the seal is "a bull of the sea": hence the
+  horns**) · "Ostrea dats der oester name" · "Elephas dats dolifant" · "Cancer dats die kerviese in walsch" (**a crayfish**, not Commons' "lobster") · "Bubo
+  dats hule" · "Papilio … es een worm die te vlieghen pleghet" (a worm that flies) · "Camaleon … es een serpent". Equus fluminis = river horse = hippo;
+  Equus maris = sea horse; Camelus pardalis = giraffe ("camel-leopard": hence the humps). Left out as unclear: Perna, Stella, Chama, Istrix, Mantichora, the beaver.
+- Commons' turtle (folio 127r) is mirrored; the page shows it the right way round, and so do we.
+- `reg2.py` finds where each miniature sits on its own page (SIFT) and `animals.py` lays the sharp miniature over the enlarged page, so the frame is full of
+  manuscript. `audio.py`: Saint-Saëns, Fossils (*The Carnival of the Animals*), 2.645-6.850 + 10.885-18.913 s of the recording = 24 beats that join themselves.
+- Credit needed: "Saint-Saëns, Fossils · Seattle Youth Symphony, cond. Vilem Sokol, CC BY-SA 2.0". Sources: private releases lab-animals-c, -d, -music.
+- Run: `audio.py <recording.wav> beats.npy <work>` then `animals.py <out.mp4> <work>/mix.wav <work>/grid.json`.
+- Don't claim: that the painters had never seen these animals (cats!), or that this is how "all" of medieval Europe painted them.
+
+All: `mc.py` has the shared bits; the scripts read /tmp/mc/… (sources in the private releases reel-lab-rembrandt,
 -rembrandt2, -rem-h, -circles, -circ-a … -g, -music, -music2, -music3: `automation/release.py download-src <name>`).
 Convert sources with a colour profile to sRGB first (`circles/srgb.py`). Past a painting's edge: a soft, darkening blur of its
 own colours, no black bars, no mirrored copies. Cuts land 0-25 ms before the attack, measured in the mix.
