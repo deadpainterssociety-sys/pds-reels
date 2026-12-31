@@ -722,3 +722,19 @@ screen and a full true story); Past Cover · pregnancy then vs now · 9.6M · 89
 vs camera · 1.4M · 40× · 36 s; Some Stories · "These paintings shouldn't look this modern" · 1.46M · 31× · 22 s; Artelic ·
 "Paintings vs reality!" · 849k · 26× · 21 s. First story: the Prado *Mona Lisa* (Prado, Madrid).
 Test: the first 2 "twin" F3s against the last 4 F3s on VVSA and AVD %.
+
+## 2026-12-31 — Thursday lab (numbers only)
+
+48 breakouts in the window; the runner's 8 new dossiers are numbers only (YouTube refused the downloads), so nothing was
+watched and the counts stay at n = 33. New channels, to watch next:
+- Articulate - Animated Stories (406 subs), "Girl with a Pearl Earring: The Missing Pearl" · 567k · 884× · 62 s (our
+  `vermeer-pearl` tells the same detail).
+- History's Canvas (1.4k subs, median 12.8k), 6 breakouts of 15–17 s: Picasso drawing a bird (3.0M · 236×; film footage of a
+  painter still in copyright, not for us), "When did progress become so ugly?" (711k · 56×), Hadrian and Antinous (442k · 35×),
+  Arabian princesses vs Disney (250k · 20×), Timoclea and her attacker (169k · 13×; a story idea if a painting fits our rules).
+Not for us: Ru&Chai, Artistomg, Manfred Baumann, the airline, Samita. Still growing: the Mona Lisa twin 2.4M · 104×, Toaster Tales'
+Last Supper 830k · 41× (invented scenes, unsourced legend).
+Proposed: F3 "The twin" (P1), changed from 30 Dec: straight cuts on the same detail instead of a split screen (the Shorts renderer
+has none), the loop instead of the plain ending, and only from 14 Jan, after E7's last Short. The echo ending is withdrawn: E7
+removed the ending card it was built on.
+Ours, F3 since 18 Nov (n = 23): VVSA 50.0 %, 62 % viewed, 26 % still watching at the last frame.
