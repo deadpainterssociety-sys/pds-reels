@@ -1,0 +1,20 @@
+# Previews of many Commons pictures at once, for choosing (automation/scout.py). Started by Claude.
+name: scout
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "lab folder, e.g. lab-animals", required: true }
+      queries: { description: "cat:Category|search words|…", required: true }
+      n: { description: "most per query", required: false, default: "60" }
+concurrency: { group: "scout-${{ inputs.slug }}", cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env: { GITHUB_TOKEN: "${{ github.token }}", SLUG: "${{ inputs.slug }}", Q: "${{ inputs.queries }}", N: "${{ inputs.n }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 automation/release.py download-src "$SLUG" || echo "nothing yet"
+      - run: python3 automation/scout.py "$SLUG" "$Q" --n "$N"
+      - run: python3 automation/release.py upload-src "$SLUG"
