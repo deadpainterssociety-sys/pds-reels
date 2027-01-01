@@ -1,0 +1,419 @@
+{
+ "slug": "sargent-vases",
+ "formula": "F3",
+ "format": "caption",
+ "silent": true,
+ "related_long": "sargent-boit-long",
+ "experiment": {
+  "id": "E7",
+  "arm": "B"
+ },
+ "hook_type": "hidden",
+ "teaser": "What the museum found inside the giant vases",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.95,
+ "loop": true,
+ "next": false,
+ "tail": 0.6,
+ "style": {
+  "captionWords": 14,
+  "captionChars": 72,
+  "captionTop": 1170,
+  "captionMode": "card"
+ },
+ "meta": {
+  "painter": "John Singer Sargent",
+  "born": 1856,
+  "died": 1925,
+  "painting": "The Daughters of Edward Darley Boit",
+  "year": "1882",
+  "museum": "Museum of Fine Arts",
+  "city": "Boston",
+  "image": "boit",
+  "image_credit": "Museum of Fine Arts, Boston, via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1925,
+  "note": "Sargent d. 1925: public domain. Vase: 19th-century Japanese porcelain, MFA photograph, public domain on Commons. Music: Darrell Jacobi, CC BY 3.0 (credited)."
+ },
+ "say": {
+  "1882": "eighteen eighty-two"
+ },
+ "ipa": {},
+ "chirp_ipa": {},
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "An old *doughnut* was found inside these vases.",
+     0.5,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "real",
+   "perf": [
+    [
+     "Sargent painted them in 1882: one family's real vases, six feet tall.",
+     0.35,
+     1.03
+    ]
+   ]
+  },
+  {
+   "id": "sea",
+   "perf": [
+    [
+     "They crossed the Atlantic more than a dozen times.",
+     0.38,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "museum",
+   "perf": [
+    [
+     "When they reached a museum, they weren't *empty.*",
+     0.5,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "things",
+   "perf": [
+    [
+     "A tennis ball, a paper airplane, pages of geography lessons.",
+     0.38,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "film",
+   "perf": [
+    [
+     "The whole story is a film on our channel.",
+     1.55,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "silent",
+   "perf": [
+    [
+     "Sargent painted four silent girls.",
+     0.42,
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "mess",
+   "perf": [
+    [
+     "Their vases kept the mess of real *life.*",
+     0.5,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "loop",
+   "perf": [
+    [
+     "So what *else* was in there?",
+     0.3,
+     0.9
+    ]
+   ]
+  }
+ ],
+ "images": {
+  "boit": {
+   "file": "src/boit.jpg",
+   "commons": "File:The Daughters of Edward Darley Boit, John Singer Sargent, 1882 (unfree frame crop).jpg",
+   "depth": true,
+   "long": 3840,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "julia": [
+     0.61,
+     0.76
+    ],
+    "mary": [
+     0.14,
+     0.5
+    ],
+    "vase": [
+     0.31,
+     0.45
+    ],
+    "vaser": [
+     0.97,
+     0.45
+    ],
+    "pair": [
+     0.45,
+     0.42
+    ],
+    "open": [
+     0.37,
+     0.44
+    ],
+    "low": [
+     0.5,
+     0.72
+    ],
+    "upper": [
+     0.5,
+     0.36
+    ]
+   }
+  },
+  "whole": {
+   "file": "src/boit.jpg",
+   "commons": "File:The Daughters of Edward Darley Boit, John Singer Sargent, 1882 (unfree frame crop).jpg",
+   "crop": [
+    0,
+    0,
+    0,
+    -0.5
+   ],
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "vase": {
+   "file": "src/vase.jpg",
+   "commons": "File:SC218371 - vase with birds and flowers.jpg",
+   "points": {
+    "mouth": [
+     0.5,
+     0.2
+    ],
+    "bird": [
+     0.62,
+     0.62
+    ],
+    "peony": [
+     0.42,
+     0.76
+    ],
+    "top": [
+     0.5,
+     0.26
+    ],
+    "belly": [
+     0.5,
+     0.62
+    ],
+    "center": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "img": "boit",
+   "kind": "image",
+   "from": "open@1.7",
+   "to": "open@1.6"
+  },
+  {
+   "at": "real-0.12",
+   "img": "whole",
+   "kind": "image",
+   "from": "center@0.84",
+   "to": "center@0.87",
+   "hit": "small"
+  },
+  {
+   "at": "real.5-0.05",
+   "img": "vase",
+   "kind": "image",
+   "from": "center@1.0",
+   "to": "center@1.05",
+   "hit": "big"
+  },
+  {
+   "at": "sea-0.12",
+   "img": "boit",
+   "kind": "image",
+   "from": "vaser@2.0",
+   "to": "vaser@2.1",
+   "gray": 0.4,
+   "dim": -0.3
+  },
+  {
+   "at": "museum-0.12",
+   "img": "vase",
+   "kind": "image",
+   "from": "top@1.15",
+   "to": "top@1.25",
+   "dim": 0.25
+  },
+  {
+   "at": "things-0.12",
+   "img": "vase",
+   "kind": "image",
+   "from": "mouth@1.7",
+   "to": "mouth@1.8",
+   "dim": 0.3
+  },
+  {
+   "at": "things.3-0.05",
+   "img": "vase",
+   "kind": "image",
+   "from": "bird@1.7",
+   "to": "bird@1.8",
+   "dim": 0.35
+  },
+  {
+   "at": "things.6-0.05",
+   "img": "vase",
+   "kind": "image",
+   "from": "peony@1.7",
+   "to": "peony@1.8",
+   "dim": 0.35
+  },
+  {
+   "at": "film-0.12",
+   "img": "boit",
+   "kind": "image",
+   "from": "center@1.0",
+   "to": "center@1.05"
+  },
+  {
+   "at": "silent-0.12",
+   "img": "boit",
+   "kind": "image",
+   "from": "mary@1.9",
+   "to": "mary@1.95"
+  },
+  {
+   "at": "silent.2-0.05",
+   "img": "boit",
+   "kind": "image",
+   "from": "julia@1.9",
+   "to": "julia@1.95"
+  },
+  {
+   "at": "mess-0.12",
+   "img": "vase",
+   "kind": "image",
+   "from": "center@1.0",
+   "to": "center@1.06",
+   "dim": 0.2,
+   "hit": "big"
+  },
+  {
+   "at": "loop-0.1",
+   "img": "boit",
+   "kind": "image",
+   "from": "open@1.7",
+   "to": "open@1.7"
+  }
+ ],
+ "overlays": [],
+ "nocap": [],
+ "sfx": [],
+ "music": {
+  "pad": false,
+  "whooshes": false,
+  "music_db": -4,
+  "tracks": [
+   {
+    "file": "src/music/m_cello1.ogg",
+    "commons": "File:IMSLP173147-PMLP164349-Bach BWV1007 CelloSuite1 01 darjac.ogg",
+    "from": 0,
+    "start": "auto",
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 1.5,
+    "credit": "Bach, Cello Suite No. 1: Prelude · Darrell Jacobi, CC BY 3.0"
+   }
+  ]
+ },
+ "cover": {
+  "question": "What was <i>inside</i> this vase?",
+  "name": "JOHN SINGER SARGENT",
+  "work": "The Daughters of Edward Darley Boit, 1882",
+  "focus": [
+   0.385,
+   0.345
+  ],
+  "span": 0.85,
+  "answered_by": "An old doughnut, a tennis ball, a paper airplane and geography lessons, among other things"
+ },
+ "facts": [
+  {
+   "claim": "When the two vases arrived at the Museum of Fine Arts, Boston, in 1986 they contained, among handfuls of excelsior, a cigar stub, a paper airplane, a pink ribbon, a tennis ball, sheets of geography lessons, a letter about the repeal of Prohibition, an Arrow shirt collar, an old doughnut, an admission card to a dance at the Eastern Yacht Club in Marblehead, three badminton shuttlecocks, many coins and a feather (reported by curator Erica Hirshler)",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "Sargent painted the picture in Paris in 1882; it shows the four daughters of Edward Darley Boit with the family's vases",
+   "source": "https://collections.mfa.org/objects/31782/the-daughters-of-edward-darley-boit ; https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "The vases are six feet tall, Japanese, blue on white, made for the Western market",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters ; https://americanart.si.edu/node/888"
+  },
+  {
+   "claim": "The vases accompanied their owners on more than a dozen journeys across the Atlantic",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "They are the only objects from the household to have survived, damaged by travel, and now flank the painting in Boston",
+   "source": "https://www.lrb.co.uk/v32/n15/ruth-bernard-yeazell/maisies-sisters"
+  },
+  {
+   "claim": "No parent and no play: the four girls are shown apart, still, not interacting ('silent' is our reading)",
+   "source": "https://art.stanford.edu/news/looking-and-feeling-psychological-intensity-unusual-parisian-portrait"
+  }
+ ],
+ "caption": "An old doughnut was found inside these vases. 👁️\n\nIn 1882, in Paris, John Singer Sargent painted the four daughters of Edward Darley Boit. The two blue-and-white vases that tower over the girls were real. They were Japanese, six feet tall, and belonged to the family, who took them across the Atlantic on more than a dozen journeys.\n\nIn 1986 the vases reached the Museum of Fine Arts in Boston, and they weren't empty. Among the packing material were a tennis ball, a paper airplane, a pink ribbon, sheets of geography lessons, a cigar stub, three badminton shuttlecocks, many coins, a feather and the doughnut. One letter was about the repeal of Prohibition, so things were still going in some fifty years after Sargent painted them.\n\nToday the two vases stand on either side of the painting, a little battered by all that travelling. They are the only objects from the household known to have survived.\n\n🎬 The whole story is a film on our YouTube channel: “Someone Is MISSING From This Family Portrait”\n\n👁️ What would a museum find in your family's vase?",
+ "caption_short": "A museum received the giant vases from this painting. There was an old doughnut inside 👁️",
+ "youtube_title": "What Was Inside This Vase? Sargent's Daughters of Edward Boit",
+ "hashtags": [
+  "#johnsingersargent",
+  "#sargent",
+  "#daughtersofedwarddarleyboit",
+  "#mfaboston",
+  "#boston",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#hiddenhistory"
+ ],
+ "hashtags_instagram": [
+  "#johnsingersargent",
+  "#daughtersofedwarddarleyboit",
+  "#arthistory",
+  "#mfaboston",
+  "#hiddenhistory"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#johnsingersargent",
+  "#daughtersofedwarddarleyboit",
+  "#historytok"
+ ]
+}
