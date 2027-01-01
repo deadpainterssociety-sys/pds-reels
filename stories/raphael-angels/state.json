@@ -1,5 +1,8 @@
 {
- "status": "draft",
- "updated": "2026-12-27T03:45:46+01:00",
- "validated_at": "2026-12-27T03:45:46+01:00"
+ "status": "sent",
+ "updated": "2027-01-01T16:47:51+01:00",
+ "validated_at": "2026-12-27T03:45:46+01:00",
+ "duration_s": 57.7,
+ "review_message": 1304,
+ "sent_at": "2027-01-01T16:47:51+01:00"
 }
