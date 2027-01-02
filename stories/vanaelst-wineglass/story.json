@@ -1,0 +1,1004 @@
+{
+ "slug": "vanaelst-wineglass",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.9,
+ "tail": 0.35,
+ "loop": true,
+ "next": false,
+ "formula": "F2",
+ "format": "two-minute",
+ "hook_type": "hidden",
+ "teaser": "The man hiding in a glass of wine",
+ "experiment": {
+  "id": "E7",
+  "arm": "B"
+ },
+ "images": {
+  "fruit": {
+   "file": "src/fruit.jpg",
+   "commons": "File:Vruchten en wijnglas - Willem van Aelst - KMSKA.jpg",
+   "depth": true,
+   "long": 6298,
+   "points": {
+    "center": [
+     0.5,
+     0.5
+    ],
+    "glass": [
+     0.415,
+     0.43
+    ],
+    "bowl": [
+     0.415,
+     0.4
+    ],
+    "man": [
+     0.43,
+     0.4
+    ],
+    "manc": [
+     0.43,
+     0.408
+    ],
+    "winL": [
+     0.36,
+     0.375
+    ],
+    "winR": [
+     0.475,
+     0.38
+    ],
+    "rooftop": [
+     0.345,
+     0.39
+    ],
+    "peaches": [
+     0.28,
+     0.63
+    ],
+    "toppeach": [
+     0.285,
+     0.595
+    ],
+    "fly": [
+     0.281,
+     0.583
+    ],
+    "rot": [
+     0.235,
+     0.668
+    ],
+    "rotc": [
+     0.232,
+     0.672
+    ],
+    "leaves": [
+     0.235,
+     0.77
+    ],
+    "holes": [
+     0.35,
+     0.74
+    ],
+    "snail": [
+     0.785,
+     0.685
+    ],
+    "snailc": [
+     0.787,
+     0.69
+    ],
+    "grapes": [
+     0.78,
+     0.56
+    ],
+    "white": [
+     0.6,
+     0.62
+    ],
+    "moth": [
+     0.118,
+     0.275
+    ],
+    "moth2": [
+     0.222,
+     0.445
+    ],
+    "lady": [
+     0.745,
+     0.395
+    ],
+    "sign": [
+     0.825,
+     0.888
+    ],
+    "signw": [
+     0.81,
+     0.86
+    ],
+    "fringe": [
+     0.78,
+     0.84
+    ],
+    "cloth": [
+     0.45,
+     0.84
+    ],
+    "table": [
+     0.42,
+     0.58
+    ],
+    "curtain": [
+     0.75,
+     0.15
+    ],
+    "stem": [
+     0.42,
+     0.56
+    ]
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "perf": [
+    [
+     "There's a man",
+     0.1,
+     0.9
+    ],
+    [
+     "*hiding* in this wine glass.",
+     0.9,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "miss",
+   "perf": [
+    [
+     "You probably didn't see him.",
+     0.35,
+     0.93
+    ],
+    [
+     "We'll come back for him.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "intro",
+   "perf": [
+    [
+     "Because at first,",
+     0.2,
+     0.93
+    ],
+    [
+     "this is just a table full of fruit.",
+     0.35,
+     0.93
+    ],
+    [
+     "Willem van Aelst painted it in 1659.",
+     0.9,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "fly",
+   "perf": [
+    [
+     "But look at the top peach.",
+     0.35,
+     0.92
+    ],
+    [
+     "There's a fly on it.",
+     0.9,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "rot",
+   "perf": [
+    [
+     "Now look at the one below.",
+     0.35,
+     0.92
+    ],
+    [
+     "It's already going bad.",
+     0.9,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "eaten",
+   "perf": [
+    [
+     "Something has eaten holes in the leaves.",
+     0.35,
+     0.92
+    ],
+    [
+     "And there's a snail,",
+     0.2,
+     0.92
+    ],
+    [
+     "right under the grapes.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "message",
+   "perf": [
+    [
+     "That was the message.",
+     0.35,
+     0.9
+    ],
+    [
+     "All of this is dying.",
+     0.4,
+     0.86
+    ],
+    [
+     "Even the light in the glass",
+     0.2,
+     0.92
+    ],
+    [
+     "will be gone in a moment.",
+     1.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "id": "cloth",
+   "perf": [
+    [
+     "Now look down, at the tablecloth.",
+     0.35,
+     0.92
+    ],
+    [
+     "There's a name on it, in gold.",
+     0.35,
+     0.92
+    ],
+    [
+     "But he didn't write Willem.",
+     0.3,
+     0.92
+    ],
+    [
+     "He wrote it the Italian way.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "duke",
+   "perf": [
+    [
+     "Because he had been a court painter in Florence,",
+     0.25,
+     0.94
+    ],
+    [
+     "for the Grand Duke of Tuscany.",
+     0.35,
+     0.93
+    ],
+    [
+     "And the duke gave him a gold medal,",
+     0.2,
+     0.93
+    ],
+    [
+     "on a chain.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "mayor",
+   "perf": [
+    [
+     "Back in Amsterdam,",
+     0.2,
+     0.93
+    ],
+    [
+     "the story goes,",
+     0.2,
+     0.93
+    ],
+    [
+     "he had an argument with a mayor.",
+     0.35,
+     0.92
+    ],
+    [
+     "He pulled open his coat,",
+     0.25,
+     0.92
+    ],
+    [
+     "and there was the medal.",
+     0.8,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "perf": [
+    [
+     "You were born",
+     0.1,
+     0.92
+    ],
+    [
+     "with a bag of money around your neck, he said.",
+     0.4,
+     0.92
+    ],
+    [
+     "But what I am,",
+     0.25,
+     0.88
+    ],
+    [
+     "I am by *merit.*",
+     1.0,
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "shy",
+   "perf": [
+    [
+     "This was *not* a shy man.",
+     0.4,
+     0.9
+    ],
+    [
+     "So why would he hide?",
+     1.0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "back",
+   "perf": [
+    [
+     "Now go back to the glass.",
+     0.4,
+     0.92
+    ],
+    [
+     "On the left, you can see windows.",
+     0.3,
+     0.92
+    ],
+    [
+     "And behind them, rooftops, and a piece of sky.",
+     0.9,
+     0.92
+    ]
+   ]
+  },
+  {
+   "id": "room",
+   "perf": [
+    [
+     "That isn't on the table.",
+     0.35,
+     0.92
+    ],
+    [
+     "It's the room in *front* of the table.",
+     0.35,
+     0.9
+    ],
+    [
+     "The painter's own studio.",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "dark",
+   "perf": [
+    [
+     "Now look between the windows,",
+     0.3,
+     0.9
+    ],
+    [
+     "where it's dark.",
+     0.7,
+     0.84
+    ],
+    [
+     "There's a head.",
+     0.5,
+     0.84
+    ],
+    [
+     "And shoulders.",
+     0.9,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "him",
+   "perf": [
+    [
+     "It's *him.*",
+     0.6,
+     0.8
+    ],
+    [
+     "The painter,",
+     0.2,
+     0.9
+    ],
+    [
+     "looking at his own glass of wine.",
+     0.9,
+     0.88
+    ]
+   ]
+  },
+  {
+   "id": "twice",
+   "perf": [
+    [
+     "So he signed this picture twice.",
+     0.4,
+     0.9
+    ],
+    [
+     "Once in gold,",
+     0.3,
+     0.88
+    ],
+    [
+     "and once in the dark.",
+     0.8,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "loop",
+   "perf": [
+    [
+     "So what did you miss the *first* time?",
+     0.3,
+     0.92
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "img": "fruit",
+   "kind": "image",
+   "from": "glass@2.5",
+   "to": "glass@2.35",
+   "dim": -0.3
+  },
+  {
+   "at": "miss-0.12",
+   "img": "fruit",
+   "from": "table@1.05",
+   "to": "table@1.12",
+   "hit": "big",
+   "dim": -0.2
+  },
+  {
+   "at": "miss.5-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "bowl@1.7",
+   "to": "bowl@1.8",
+   "dim": -0.3
+  },
+  {
+   "at": "intro-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "center@0.62",
+   "to": "center@0.635",
+   "frame": true,
+   "dim": -0.2
+  },
+  {
+   "at": "intro.11-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "grapes@1.5",
+   "to": "grapes@1.6",
+   "dim": -0.2
+  },
+  {
+   "at": "fly-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "toppeach@2.3",
+   "to": "toppeach@2.45",
+   "dim": -0.1
+  },
+  {
+   "at": "fly.6-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "fly@6.0",
+   "to": "fly@6.2",
+   "hit": "small",
+   "dim": -0.1
+  },
+  {
+   "at": "rot-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "peaches@2.2",
+   "to": "peaches@2.1",
+   "dim": -0.1
+  },
+  {
+   "at": "rot.6-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "rotc@5.0",
+   "to": "rotc@5.2",
+   "dim": -0.1
+  },
+  {
+   "at": "eaten-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "leaves@2.6",
+   "to": "leaves@2.75",
+   "dim": -0.1
+  },
+  {
+   "at": "eaten.7-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "snail@3.2",
+   "to": "snail@3.35",
+   "dim": -0.1
+  },
+  {
+   "at": "eaten.11-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "snailc@5.2",
+   "to": "snailc@5.35",
+   "dim": -0.1
+  },
+  {
+   "at": "message-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "moth@3.4",
+   "to": "moth@3.55",
+   "dim": -0.2
+  },
+  {
+   "at": "message.4-0.05",
+   "img": "fruit",
+   "from": "table@1.0",
+   "to": "table@1.07",
+   "dim": -0.2
+  },
+  {
+   "at": "message.9-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "bowl@2.6",
+   "to": "bowl@2.75",
+   "dim": -0.3
+  },
+  {
+   "at": "cloth-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "cloth@1.5",
+   "to": "cloth@1.6",
+   "dim": -0.1
+  },
+  {
+   "at": "cloth.6-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "signw@2.8",
+   "to": "signw@2.95",
+   "dim": -0.1
+  },
+  {
+   "at": "cloth.13-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "sign@5.0",
+   "to": "sign@5.2",
+   "hit": "small",
+   "dim": -0.1
+  },
+  {
+   "at": "duke-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "curtain@1.6",
+   "to": "curtain@1.7",
+   "gray": 1,
+   "dim": -0.5
+  },
+  {
+   "at": "duke.9-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "grapes@1.4",
+   "to": "grapes@1.5",
+   "gray": 1,
+   "dim": -0.2
+  },
+  {
+   "at": "duke.15-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "fringe@2.4",
+   "to": "fringe@2.55",
+   "gray": 1,
+   "dim": -0.1
+  },
+  {
+   "at": "mayor-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "center@0.62",
+   "to": "center@0.635",
+   "frame": true,
+   "gray": 1,
+   "dim": -0.2
+  },
+  {
+   "at": "mayor.6-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "lady@3.2",
+   "to": "lady@3.35",
+   "gray": 1,
+   "dim": -0.3
+  },
+  {
+   "at": "mayor.13-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "signw@2.2",
+   "to": "signw@2.35",
+   "gray": 1,
+   "dim": -0.1
+  },
+  {
+   "at": "quote-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "white@2.2",
+   "to": "white@2.35",
+   "gray": 1,
+   "dim": -0.25
+  },
+  {
+   "at": "quote.13-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "sign@4.2",
+   "to": "sign@4.4",
+   "dim": -0.1
+  },
+  {
+   "at": "shy-0.12",
+   "img": "fruit",
+   "from": "table@1.15",
+   "to": "table@1.22",
+   "dim": -0.2
+  },
+  {
+   "at": "shy.6-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "glass@2.0",
+   "to": "glass@2.12",
+   "dim": -0.3
+  },
+  {
+   "at": "back-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "bowl@2.8",
+   "to": "bowl@2.95",
+   "dim": -0.3
+  },
+  {
+   "at": "back.6-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "winL@5.0",
+   "to": "winL@5.2",
+   "dim": -0.25
+  },
+  {
+   "at": "back.13-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "rooftop@8.0",
+   "to": "rooftop@8.2",
+   "dim": -0.25
+  },
+  {
+   "at": "room-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "stem@1.9",
+   "to": "stem@1.8",
+   "dim": -0.2
+  },
+  {
+   "at": "room.5-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "bowl@3.0",
+   "to": "bowl@3.15",
+   "dim": -0.3
+  },
+  {
+   "at": "room.13-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "winR@5.0",
+   "to": "winR@5.2",
+   "dim": -0.25
+  },
+  {
+   "at": "dark-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "man@5.0",
+   "to": "man@5.2",
+   "dim": -0.5
+  },
+  {
+   "at": "dark.8-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "man@8.0",
+   "to": "man@8.2",
+   "dim": -1.2
+  },
+  {
+   "at": "him-0.12",
+   "img": "fruit",
+   "kind": "image",
+   "from": "manc@10.5",
+   "to": "manc@10.7",
+   "dim": -1.6,
+   "hit": "big"
+  },
+  {
+   "at": "him.2-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "man@6.5",
+   "to": "man@6.3",
+   "dim": -1.0
+  },
+  {
+   "at": "twice-0.12",
+   "img": "fruit",
+   "from": "table@1.0",
+   "to": "table@1.05",
+   "dim": -0.2
+  },
+  {
+   "at": "twice.6-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "sign@4.6",
+   "to": "sign@4.75",
+   "dim": -0.1
+  },
+  {
+   "at": "twice.9-0.05",
+   "img": "fruit",
+   "kind": "image",
+   "from": "man@7.5",
+   "to": "man@7.3",
+   "dim": -1.2
+  },
+  {
+   "at": "loop-0.1",
+   "img": "fruit",
+   "kind": "image",
+   "from": "glass@2.5",
+   "to": "glass@2.5",
+   "dim": -0.3
+  }
+ ],
+ "overlays": [
+  {
+   "type": "ring",
+   "at": "dark.10",
+   "to": "dark$+0.2",
+   "img": "fruit",
+   "point": "man",
+   "rx": 250,
+   "ry": 330,
+   "rot": 0
+  }
+ ],
+ "say": {
+  "1659": "sixteen fifty-nine"
+ },
+ "ipa": {
+  "Willem": "wˈɪləm",
+  "Aelst": "ˈɑːlst",
+  "van": "vˈɑn"
+ },
+ "chirp_ipa": {
+  "van": "vɑn",
+  "Willem": "ˈʋɪləm",
+  "Aelst": "aːlst"
+ },
+ "respell": {
+  "Willem": "WILL-em",
+  "Aelst": "AHLST"
+ },
+ "nocap": [],
+ "sfx": [
+  {
+   "at": "him.1",
+   "fx": "chime",
+   "gain": 0.25
+  }
+ ],
+ "music": {
+  "pad": false,
+  "music_db": -8,
+  "duck_db": -8,
+  "fx_db": -9,
+  "drops": [
+   [
+    "him-0.6",
+    "him"
+   ]
+  ],
+  "tracks": [
+   {
+    "file": "src/music/m_aquarium.ogg",
+    "commons": "File:Saint-Saens - The Carnival of the Animals - 07 Aquarium.ogg",
+    "from": 0,
+    "start": 9.2,
+    "gain_db": 0,
+    "fade_in": 0.05,
+    "fade_out": 1.5,
+    "credit": "Saint-Saëns, Aquarium · Seattle Youth Symphony, cond. Vilem Sokol, CC BY-SA 2.0"
+   }
+  ]
+ },
+ "meta": {
+  "painter": "Willem van Aelst",
+  "born": 1627,
+  "died": 1683,
+  "painting": "Fruit and a Glass of Wine",
+  "year": "1659",
+  "museum": "Royal Museum of Fine Arts (KMSKA)",
+  "city": "Antwerp",
+  "image": "fruit",
+  "image_credit": "Royal Museum of Fine Arts Antwerp (KMSKA), via Wikimedia Commons (public domain)"
+ },
+ "rights": {
+  "creator_died": 1683,
+  "note": "Van Aelst d. 1683: public domain. KMSKA image public domain / CC0."
+ },
+ "cover": {
+  "question": "Who is <i>hiding</i> in this glass?",
+  "name": "WILLEM VAN AELST",
+  "work": "Fruit and a Glass of Wine, 1659",
+  "focus": [
+   0.42,
+   0.425
+  ],
+  "span": 0.42,
+  "answered_by": "The painter himself: his dark silhouette stands between the reflected studio windows"
+ },
+ "facts": [
+  {
+   "claim": "Willem van Aelst, Fruit and a Glass of Wine, 1659, oil on canvas, 81 x 66 cm, KMSKA Antwerp, inv. 729; currently on display",
+   "source": "https://kmska.be/en/masterpiece/fruit-and-glass-wine ; https://vlaamsekunstcollectie.be/en/collection/729"
+  },
+  {
+   "claim": "A fly sits on the top peach; a snail is on a vine leaf; nibbled leaves and overripe, slightly spoiled fruit symbolize transience, as do the fleeting reflections in the glass",
+   "source": "https://kmska.be/en/still-life-with-class ; https://vlaamsekunstcollectie.be/en/collection/729"
+  },
+  {
+   "claim": "The signature in gold calligraphy on the tablecloth, lower right, reads 'Guillmo van Aelst 1659', his Italianized name",
+   "source": "https://kmska.be/en/still-life-with-class ; https://kmska.be/en/masterpiece/fruit-and-glass-wine"
+  },
+  {
+   "claim": "He was court painter to Grand Duke Ferdinand II de' Medici in Florence, and was then active in Amsterdam",
+   "source": "https://kmska.be/en/still-life-with-class ; https://vlaamsekunstcollectie.be/en/collection/729"
+  },
+  {
+   "claim": "The Grand Duke of Tuscany gave him a gold medal and chain",
+   "source": "https://www.dbnl.org/tekst/houb005groo01_01/houb005groo01_01_0114.php ; https://www.dbnl.org/onzekinderboeken/tekst/aa__001biog01_01/aa__001biog01_01_0026.php"
+  },
+  {
+   "claim": "Houbraken (1718), from someone who told him: in a dispute with the Amsterdam burgomaster Maarseveen, Van Aelst pulled open his coat, showed the medal and said 'Gy zyt met een geldzak om uw hals geboren, en dat is 't al; maar dat ik ben, ben ik door verdienste' (our translation: you were born with a bag of money around your neck, and that is all; but what I am, I am by merit). Hedged as 'the story goes'",
+   "source": "https://www.dbnl.org/tekst/houb005groo01_01/houb005groo01_01_0114.php ; https://www.dbnl.org/onzekinderboeken/tekst/aa__001biog01_01/aa__001biog01_01_0026.php"
+  },
+  {
+   "claim": "The glass (a roemer) reflects the studio windows, possibly overlooking Amsterdam, with the dark silhouette of the painter in the centre",
+   "source": "https://kmska.be/en/still-life-with-class ; https://vlaamsekunstcollectie.be/en/collection/729"
+  },
+  {
+   "claim": "He fell for his maid, married her and had three children with her (caption only)",
+   "source": "https://www.dbnl.org/tekst/houb005groo01_01/houb005groo01_01_0114.php"
+  }
+ ],
+ "caption": "There's a man hiding in this wine glass. You probably didn't see him.\n\nWillem van Aelst painted Fruit and a Glass of Wine in 1659. At first it's a table full of luxury. Then you notice the fly on the top peach, the spoiled spots on the one below, the eaten leaves and the snail. Nothing here will last, not even the light in the glass.\n\nOn the red cloth he signed in gold: “Guillmo van Aelst”, the Italian way, because he had been court painter to the Grand Duke of Tuscany in Florence. He was proud of it. His early biographer Houbraken tells how, in a row with a burgomaster of Amsterdam, he pulled open his coat to show the duke's gold medal: you were born with a bag of money around your neck, but what I am, I am by merit.\n\nNow look into the glass. It reflects the windows of his studio, perhaps with Amsterdam outside. And between them, in the dark, stands the painter himself.\n\nP.S. Houbraken also says this proud man lost his heart to his own maid. He married her, and they had three children.\n\n👁️ How long did it take you to find him?",
+ "caption_short": "There's a man hiding in this wine glass. Willem van Aelst, 1659 👁️",
+ "youtube_title": "Who Is Hiding in This Wine Glass? Willem van Aelst's Secret",
+ "hashtags_instagram": [
+  "#willemvanaelst",
+  "#stilllife",
+  "#arthistory",
+  "#antwerp",
+  "#hiddendetails"
+ ],
+ "hashtags_tiktok": [
+  "#arthistory",
+  "#arttok",
+  "#willemvanaelst",
+  "#stilllife",
+  "#mystery"
+ ],
+ "hashtags": [
+  "#willemvanaelst",
+  "#stilllife",
+  "#kmska",
+  "#antwerp",
+  "#dutchgoldenage",
+  "#arthistory",
+  "#painting",
+  "#museum",
+  "#artstory",
+  "#deadpainterssociety",
+  "#hiddendetails",
+  "#vanitas"
+ ]
+}
