@@ -1,9 +1,10 @@
 {
- "status": "sent",
- "updated": "2027-01-02T09:14:15+01:00",
+ "status": "approved",
+ "updated": "2027-01-02T12:03:01+01:00",
  "validated_at": "2026-12-13T03:39:07+01:00",
  "parked_note": "E6 (14 Dec 2026): one bold Short a day; re-add with plan.py add <slug> after the test",
  "duration_s": 26.8,
  "review_message": 1317,
- "sent_at": "2027-01-02T09:14:15+01:00"
+ "sent_at": "2027-01-02T09:14:15+01:00",
+ "approved_at": "2027-01-02T12:03:01+01:00"
 }
